@@ -1,0 +1,36 @@
+{
+  "command": [
+    "outputs/multi-threshold-rg/code/reproduce.py",
+    "work/mt/main"
+  ],
+  "cpu": "arm64",
+  "inputs": {
+    "qed.csv": "9f33920eb3f849e2bd0856d72d7e63f98dd5158a3e801b942dcda794b45e3d4d",
+    "yukawa.csv": "37b4b0436b2ec77dc9d79a04a30e40daa87dd0fdc2ebf4aa17a79e81b405500f"
+  },
+  "interpreter": "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+  "os": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "packages": {
+    "matplotlib": "3.10.8",
+    "mpmath": "1.3.0",
+    "numpy": "2.2.4",
+    "scipy": "1.15.2",
+    "sympy": "1.13.3"
+  },
+  "python": "3.13.2",
+  "seed_hash": 0,
+  "sources": {
+    "bands.py": "fb665b9e0ad4c5760c96e51db9df29fec12d877c1e04c61abe8cd22be119bf71",
+    "bench.py": "cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b",
+    "checks.py": "2ab0dd60539c5b987ce0acc2d5af832380dd2843912cc2bdf17518a337ff7ab5",
+    "flow.py": "22a5ad63ad411cfb25ade22305e12b5c5835d43752d329cbb309a823c921b70f",
+    "kl.py": "4b640404c111b4c245106b3465e04de66e6690e74b0aa1f955f4eea7ffbc724e",
+    "plots.py": "af1fddc0a5eb360b31d39161ce743bfcfc1f31e34a47f60e4a284528cc3f7e0a",
+    "qed.py": "ec114c33fc542e58a3cce3bebbe1ff391b1e3998f7d438df0dc8a22d70293b6c",
+    "reproduce.py": "4868029d2ba49e43e4b5928ecea7b203db5d16152c8dbb03ffb5cb86658c7b9e",
+    "residual.py": "0aa6ac88488c0c5c8278e9fc2647b0733a844b8d90522f9da7fd562ffe346147",
+    "yukawa.py": "cd657895c6a9891d0fa2113d29664252ce6decceb87ff587ce1d6b5801a2ef33"
+  },
+  "start_utc": "2026-12-14T11:18:55.629960+00:00",
+  "threads": 1
+}

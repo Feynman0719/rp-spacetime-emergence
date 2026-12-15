@@ -1,0 +1,30 @@
+2026-12-14T11:19:01.259426+00:00 checks seed 90102
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/checks.py work/mt/main/results/checks
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+checks.py 2ab0dd60539c5b987ce0acc2d5af832380dd2843912cc2bdf17518a337ff7ab5
+CSV legacy 96 rows 5f789deaeba17a177713173327316a50f3e63650c6dbde48302e081442f983d9
+CSV identities 16 rows b52adc34d1cfbf9547ec75cffc8b5be2476ef37d8885a1af938339698d66aa9d
+CSV resolution 24 rows 4f4f0a0a5653a43cd7eabee90b0851896acce1a7d229aff1afdce2243bb2a00e
+CSV moments 24 rows f3155f669c3fd276b7eb02b56c28fdf196949333e8096143c2fd36d2892d28df
+CSV refit 36 rows 04a1e5a00343aa192fee403233ecf750b817878ff107d3340a94fd821923e296
+CSV transient 26 rows b9b3e1e93d8a4d942d08b2f02abc9c6f9eec84b9e06ec16c589802e530cb126f
+legacy_error = 5.768150761819653e-14
+PASS legacy_direct
+gauge_error = 1.4209384253029079e-15
+PASS ward_gauge
+mom_error = 1.3933298959045715e-14
+PASS hankel_integrals
+tangent_error = 2.2742308036782788e-11
+PASS metric_derivative
+PASS no_metric_fit
+quad = 2.864375403532904e-14
+PASS quadrature
+PASS nested
+mode_change = 0.0012307027268670945
+angle_change = 0.0
+refit_rel = 0.00015257292613346518
+PASS optimized_asymptotics
+PASS transient
+ALL CHECKS PASSED 9 elapsed_s 2.811

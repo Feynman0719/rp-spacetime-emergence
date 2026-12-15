@@ -1,0 +1,46 @@
+{
+  "checks": {
+    "all_charts": true,
+    "boosted_outer_clusters": true,
+    "end_leg": true,
+    "exact_exponents": true,
+    "exceptional_codim": true,
+    "gaussian_clip": true,
+    "hidden_integers": true,
+    "higher_exponents": true,
+    "incomplete_gamma": true,
+    "induction_closes": true,
+    "pair_contractions": true,
+    "planar_rate": true,
+    "product_vs_direct": true,
+    "separation_of_atoms": true,
+    "strict_negative": true,
+    "tail": true,
+    "uniform_displacement": true
+  },
+  "metrics": {
+    "bounded_Q": -1.2445850860843937e-09,
+    "clipping_error": 1.731330674527684e-16,
+    "planar_error": 8.881784197001252e-16,
+    "rotation_wick_error": 7.663538692526117e-10
+  },
+  "rows": {
+    "all_orders": 99,
+    "chaos": 576,
+    "charts": 50,
+    "clip": 24,
+    "contact": 160,
+    "cubature": 5,
+    "ends": 171,
+    "hidden": 13,
+    "induction": 100,
+    "planar": 174,
+    "planar_check": 36,
+    "rotated_clusters": 144,
+    "sinh": 13,
+    "tail": 116,
+    "ties": 300
+  },
+  "seed": 614414,
+  "tag": "N4-limits"
+}

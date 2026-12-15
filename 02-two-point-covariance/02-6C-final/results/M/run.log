@@ -1,0 +1,52 @@
+2026-12-14T07:43:21.993338+00:00 6C-M seed 614001
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/massless.py work/mnr/j1/results/M
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+massless.py 997a948cb3920df984ba59047af0e7159c87b9cd19c6f62e8ab50dda7eb2989b
+CSV IR 30 rows 3ae62975ece27306f6248e3554dacf6492592d1bb1f11b1852b5885e585eff0e
+rel_heat_max = 1.5543122344752192e-15
+PASS heat_kernel_vs_Bessel
+PASS two_precisions
+PASS fractional_signs_and_massless_null
+alpha1p5_det_norm_k1 = -0.08038727532252771
+alpha1p5_det_norm_k1e-10 = -9.609205790350579e-20
+CSV cosine 18 rows 3eec93237d3a5a544cf6f06f39afba773f27837e69bce7e94fdb66c49dc15a57
+abs_cosine_max = 5.828670879282072e-16
+PASS direct_cosine
+CSV bump 24 rows d26e11ea694722827325b0844304d2d08b42c595b3d9561c1fb6308a295fd58e
+PASS smooth_wavepacket_negative_for_3over2
+negative_bump_width0p03 = -0.006035151297894724
+bump_delta_orders = 2.5628984325412607e-09
+PASS bump_refinement
+PASS noncommuting_residues
+CSV atom 23 rows 3af418ebe87e295951da8ad23e28b38cb9d60ab4927e3afe04b057df74cc1809
+atom_residual_s1e-16 = 1.2999999965401798e-08
+PASS IR_residue
+PASS spectral_quadratures
+CSV matrix_gram 5 rows fa36336dbfa89b282cf7dc750940139b7c86877f007d6522a8f7f420f3bd1c81
+PASS mixed_matrix_gram
+CSV shift 48 rows aacc39cbbfab5d81b98e293cce84e2045a45f97443030c5770924e15c1f616e5
+shift_raw_max = 1.588305737243445e-05
+shift_conditioned_count = 40
+PASS shift_atoms_conditioned
+CSV shift_mp 48 rows 070b5e8857956623d3250b928c94b6f58a107d99ec89b8612eecb045836b8486
+shift_85digit_max = 7.0164746707728e-75
+PASS shift_high_precision_all
+CSV permutation 90 rows 8938704fe8a85cfaa8352d503af42c0e57a947b8fbd33f75247ec5836aa7ec80
+PASS discrete_not_continuous
+PASS diagonal_double_pole_negative
+CSV charts 4320 rows 6c1345d36e1b6f95d3509db631db149fb64c2abf3538d3fe453066d235d3a48c
+PASS angular_chart_bound
+CSV KG 90 rows 67fefb186d5c1906c37e92a565a3c8901564fe4cb00771e59b8a57d8185f555f
+PASS shell_inside_outside
+PASS Fourier_tail_consistency
+KG_max_abs_diff_960 = 1.6653345369377348e-16
+KG_outside_abs_960 = 5.07639505392413e-17
+KG_massless_peak = 0.587767508512123
+PASS massive_inside_nonzero
+CSV scalar_weak_limit 7 rows 482a997466ed58355334c1d23dc76b2c725115e5fe4bb1c737bcc2638486059c
+PASS massless_4D_gaussian_pairing
+CSV cluster_atom 9 rows 769a3a7eaf809ed4e89e5289c9a8bd1b75cd1f340cb41222693df16aa0680db9
+PASS cluster_distinguishes_momentum_atom
+ALL CHECKS PASSED 20 elapsed_s 1.0688

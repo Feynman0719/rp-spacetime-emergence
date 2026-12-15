@@ -1,0 +1,20 @@
+2026-12-14T21:05:52.452712+00:00 N4-hidden seed 614419
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/hidden.py work/n4/ad2/results/hidden
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+hidden.py d81b917e2c68f70083617e93d9d2f5114f9a84444451c201d8649dc52a3c8a39
+python-flint 0.9.0 dps 640
+CSV gram 728 rows 7a5db3be2610a048e6df7d5ee8a7d3b3d0f494b91784c5eff04e55b87a1843de
+CSV pivots 1227 rows d3b42fe2ef8057f6f957498c6107592c2146f0017f9b6b568f218362a21e63d7
+CSV minors 1800 rows 4312a721b8a6d2f415deaeacb454f6803c814ba35c4bbc47605f79dafe72b8d5
+CSV first 40 rows 3e61a5484ef92b23150cd6500297dd99acbda5d587eb74044210b4f082699609
+CSV witness 595 rows b636284d6049a517379084439c0b2770c023d00743e9ca1053b63d2eb2206ab1
+PASS wick
+PASS detected
+PASS two_slices
+PASS pivots
+CSV other 8 rows 26c212d330de3cf6fc2a31c97604201936bea6dd896e645ea0381dd6476f609b
+PASS product_interval
+PASS smooth_input
+ALL CHECKS PASSED 6 elapsed_s 7.6152

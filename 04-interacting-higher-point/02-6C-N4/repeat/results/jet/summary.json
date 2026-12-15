@@ -1,0 +1,25 @@
+{
+  "checks": {
+    "SO3_strict": true,
+    "SO3_weak": true,
+    "Wick": true,
+    "band": true,
+    "critical": true,
+    "flat": true,
+    "six": true,
+    "three_lines": true
+  },
+  "metrics": {
+    "maximum_band_error": 1.5543122344752192e-15,
+    "maximum_mode": 3.335805035405601e-17
+  },
+  "rows": {
+    "flat": 21,
+    "lines": 240,
+    "orders": 2520,
+    "six_points": 210,
+    "wick": 36
+  },
+  "seed": 614421,
+  "tag": "N4-jet"
+}

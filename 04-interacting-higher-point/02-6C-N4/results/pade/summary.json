@@ -1,0 +1,26 @@
+{
+  "checks": {
+    "Legendre_filter": true,
+    "Pade_moments": true,
+    "direct_vertex": true,
+    "filter_reversal": true,
+    "no_exact_null": true,
+    "radial_derivatives": true,
+    "spectral_lower_bound": true
+  },
+  "metrics": {
+    "base_check": 3.778610091487167e-09,
+    "mass_integral_difference": 6.870060076380469e-13,
+    "max_moment_error": 4.440892098500626e-16,
+    "parts_refinement": 8.881784197001252e-16
+  },
+  "rows": {
+    "filtered": 52,
+    "moments": 156,
+    "nodes": 78,
+    "pade": 39,
+    "refine": 52
+  },
+  "seed": 614402,
+  "tag": "N4-pade"
+}

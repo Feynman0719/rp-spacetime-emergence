@@ -1,0 +1,29 @@
+{
+  "checks": {
+    "analytic_free": true,
+    "nested": true,
+    "positive_control": true,
+    "quad": true,
+    "relative_bound": true,
+    "skew_response": true,
+    "slopes": true
+  },
+  "metrics": {
+    "max_abs_change_N10_to_18": 7.661120895179779e-07,
+    "max_quad_10": 7.821689737581312e-14,
+    "max_response_error": 1.7616422209876248e-10,
+    "rank_error": 1.5847204387414752e-13
+  },
+  "rows": {
+    "audit": 162,
+    "cutoff": 90,
+    "defects": 2403,
+    "free_check": 35,
+    "integrals": 60,
+    "response": 12,
+    "slices": 9612,
+    "slopes": 36
+  },
+  "seed": 61552,
+  "tag": "kernels"
+}

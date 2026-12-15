@@ -1,0 +1,33 @@
+{
+  "checks": {
+    "gamma_integral": true,
+    "landau_fit": true,
+    "landau_null": true,
+    "landau_sweep": true,
+    "negative_witnesses": true,
+    "precision": true,
+    "responses": true,
+    "strict_late_time": true,
+    "ward_bianchi_gauge": true,
+    "xi_dependence": true,
+    "zero_coupling": true
+  },
+  "metrics": {
+    "derivative_error": 3.002875725854892e-13,
+    "max_rel_change": 1.4556568689401954e-45,
+    "worst_tensor_residual": 6.661996018404924e-16
+  },
+  "rows": {
+    "gamma": 5,
+    "identities": 1170,
+    "landau_fit": 4,
+    "longitudinal": 9,
+    "null": 3,
+    "precision": 8,
+    "response": 24,
+    "sweep": 60,
+    "tails": 30
+  },
+  "seed": 71603,
+  "tag": "check"
+}

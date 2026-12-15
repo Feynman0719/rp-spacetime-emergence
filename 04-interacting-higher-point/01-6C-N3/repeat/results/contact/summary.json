@@ -1,0 +1,21 @@
+{
+  "checks": {
+    "Bessel_vs_spectral": true,
+    "RP_finite_coefficients": true,
+    "negative_ordinary_both_signs": true,
+    "ordinary_quadrature": true,
+    "swap_centred_blind": true
+  },
+  "metrics": {
+    "kernel_err": 2.0816681711721685e-16,
+    "min_fourth": -127699449.76022884,
+    "ordinary_error": 1.7536754964467674e-13
+  },
+  "rows": {
+    "contact_gram": 60,
+    "contact_rp": 12,
+    "ordinary": 36
+  },
+  "seed": 614306,
+  "tag": "N3-contact"
+}

@@ -1,0 +1,268 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[hmargin=20mm,top=22mm,bottom=22mm]{geometry}
+\usepackage{amsmath,amssymb,mathtools,fix-cm}
+\usepackage{fontspec,kotex,xcolor,graphicx,booktabs,array}
+\usepackage[unicode,colorlinks=true,urlcolor=bluegreen,linkcolor=bluegreen]{hyperref}
+
+\definecolor{navy}{HTML}{172F46}
+\definecolor{bluegreen}{HTML}{006C65}
+\definecolor{fog}{HTML}{516879}
+\definecolor{lead}{HTML}{1B2F3F}
+\definecolor{softbg}{HTML}{F4F7F9}
+
+\setmainfont{texgyrepagella-regular.otf}[BoldFont=texgyrepagella-bold.otf]
+\setsansfont{texgyreheros-regular.otf}[BoldFont=texgyreheros-bold.otf]
+\setmainhangulfont{UnBatang.ttf}[BoldFont=UnBatangBold.ttf]
+\setsanshangulfont{UnDotum.ttf}[BoldFont=UnDotumBold.ttf]
+
+\usepackage{needspace}
+\hypersetup{
+  pdftitle={유한 반사양성성에서 시공간 공변성과 상호작용 4점함수로},
+  pdfauthor={}
+}
+\pagestyle{plain}
+\raggedbottom
+\setlength\parindent{0pt}
+\setlength\emergencystretch{2em}
+
+\newcommand{\strongko}[1]{{\sffamily\bfseries\color{navy}#1}}
+\newcommand{\sectiontitle}[1]{%
+  \par\Needspace{6\baselineskip}\addvspace{14pt}%
+  {\sffamily\bfseries\color{navy}\fontsize{14.5}{20}\selectfont #1\par}\nopagebreak\vspace{2pt}%
+}
+\newcommand{\smalltitle}[1]{%
+  \par\Needspace{4\baselineskip}\addvspace{8pt}%
+  {\sffamily\bfseries\color{bluegreen}\fontsize{11.4}{16}\selectfont #1\par}\nopagebreak\vspace{1pt}%
+}
+
+\widowpenalty=5500
+\clubpenalty=5500
+\displaywidowpenalty=5500
+\predisplaypenalty=10000
+\postdisplaypenalty=400
+
+\begin{document}
+\color{lead}
+\fontsize{10.5}{16.8}\selectfont
+\setlength\parskip{5pt plus 1pt minus 1pt}
+\abovedisplayskip=8pt plus 1pt minus 2pt
+\belowdisplayskip=7pt plus 1pt minus 2pt
+\renewcommand{\arraystretch}{1.22}
+
+% --- 표제 ---
+\pdfbookmark[1]{표제 및 요약}{title}
+\begin{center}
+  {\sffamily\bfseries\color{navy}\fontsize{18.5}{26}\selectfont
+  유한 반사양성성에서 시공간 공변성과\\상호작용 4점함수로\par}
+  \vspace{2.5mm}
+  {\sffamily\color{fog}\fontsize{11}{15.5}\selectfont
+  연구 동기 · 기초 자유장 반례 · $B_4$ 공변성 · 정량적 안정성 및 RG · 고차 상관함수 종합 보고서\par}
+  \vspace{2mm}
+  {\color{fog}\fontsize{9.5}{13}\selectfont 2026-12-15 · \texttt{QM\_github} 정본 17개 모듈 + 추록(\texttt{05-addenda}) 통합 요약}
+\end{center}
+
+\vspace{3mm}
+\noindent\colorbox{softbg}{%
+  \parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
+    \strongko{핵심 요약.} 유클리드 양자장론(Osterwalder–Schrader 재구성)은 보통 $O(4)$ 회전 대칭과 단일 시간축 반사양성성(RP)을 함께 가정한다. 이 연구는 \textbf{$O(4)$ 회전 대칭과 공통 광속을 가정에서 제거}하고, 유한 개의 반사 초평면($B_4$의 네 단순반사)에 대한 반사양성성만을 요구할 때 무엇이 강제되는지를 추적한다.
+    \begin{itemize}\setlength\itemsep{2pt}\setlength\parskip{0pt}
+      \item \strongko{단일 방향의 한계:} 등시간 진공, 양의 에너지, 유한 전파, 단일 시간축 RP만으로는 서로 다른 특성속도($1, \sqrt{3}$), 헬리시티 분리 페르미온, Proca 편극 혼합을 배제할 수 없다.
+      \item \strongko{2점 공변성:} $B_4$ 네 방향 RP를 부과하면 스칼라·페르미온·벡터 2점함수의 $O(4)$ 공변성과 공통 인과 원뿔이 강제되며, 아핀 수준집합 반사만으로도 공통 계량이 복원된다.
+      \item \strongko{안정성과 RG:} 근사 RP의 결함($h=\Theta(\Delta)$ vs $d=\Theta(\Delta^2)$)을 정량화하고, Yukawa·QED 1-loop RG 흐름에서 속도비 $r\to 1$ 수렴에 따른 결함 감쇠를 추적했다.
+      \item \strongko{상호작용 4점함수:} 등방 2점함수 위에서 $B_4$ 다항식 RP만으로 비등방 4점 꼭짓점이 배제됨을 자유/유한 극점(\texttt{6C-N3}), 연속 Källén–Lehmann 스펙트럼(\texttt{6C-N4}), 두 질량 혼합 스칼라(\texttt{05-addenda})에서 확인했다.
+    \end{itemize}
+  }%
+}
+
+\vspace{4mm}
+\begin{table}[h!]
+\centering\small
+\begin{tabular}{@{}p{0.17\linewidth}p{0.27\linewidth}p{0.31\linewidth}p{0.19\linewidth}@{}}
+\toprule
+\strongko{단계} & \strongko{핵심 질문} & \strongko{주요 결과 및 반례} & \strongko{수록 경로} \\
+\midrule
+00 · 동기 & OS 공리에서 회전 대칭을 빼면? & 단일 축 한계와 $B_4$ 문제 설정 & \texttt{00-motivation/} \\
+01 · 자유장 & 유한 전파로 생성자가 유일한가? & 5B 다중 광속($1,\sqrt{3}$) 반례 외 5종 & \texttt{01-foundations-.../} \\
+02 · 2점 공변성 & $B_4$ 4방향 RP는 무엇을 강제하나? & 정리 M·F·V·T, 아핀 계량 복원 & \texttt{02-two-point-.../} \\
+03 · 안정성·RG & 근사 RP와 RG 흐름에서 수렴하나? & $h$/$d$ 분리, KL 안정성, Yukawa/QED RG & \texttt{03-stability-.../} \\
+04 · 고차 상관 & 비등방 4점 꼭짓점이 남을 수 있나? & \texttt{6C-N3}(유한 극점), \texttt{6C-N4}(연속 KL) & \texttt{04-interacting-.../} \\
+05 · 추록 & 다중 질량·접촉항·통합 비교는? & $m_1\neq m_2$ 위반, 로그 꼬리, 5종 벤치마크 & \texttt{05-addenda/} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ======================================================================
+\pdfbookmark[1]{제1부 · 연구 동기와 문제 설정}{p1}
+\sectiontitle{제1부 · 연구 동기와 문제 설정}
+
+표준 유클리드 양자장론의 Osterwalder–Schrader(OS) 재구성에서는 유클리드 회전 대칭 $O(4)$와 단일 시간축 $e_0$에 대한 반사양성성(Reflection Positivity, RP)이 동시에 주어진다. 이 경우 모든 입자와 상호작용이 동일한 광속과 로런츠 대칭을 공유하는 것은 사실상 입력 가정에 이미 포함되어 있다.
+
+이 연구는 두 가정을 분리해 다음과 같은 역문제를 제기한다.
+\begin{quote}
+\emph{“$O(4)$ 회전 대칭과 공통 광속을 사전에 가정하지 않고, 유한 개의 반사 초평면에 대한 반사양성성만을 요구할 때 시공간 공변성, 공통 인과 원뿔, 그리고 상호작용 고차 상관함수의 등방성이 어디까지 강제되는가?”}
+\end{quote}
+
+법선 $n$에 대한 초평면 반사 $r_n x = x - 2(n\cdot x)n$과 필드 반사 $\Theta_n$(좌표 반사와 복소켤레의 합성)에 대해, 열린 반공간 $n\cdot x > 0$에 지지된 다항식 관측량 $F$의 반사 Gram 행렬
+\[
+Q_n(F,F) = \mathbb{E}[(\Theta_n F)F] \ge 0
+\]
+을 검사한다. 좌표축 반사만으로는 서로 다른 시공간 축을 섞을 수 없으므로, 이 연구에서는 4차원에서 부호 붙은 좌표 순열군 $B_4$를 생성하는 네 단순반사 법선을 기본 입력으로 사용한다.
+\[
+n_0 = e_0,\qquad n_1 = \frac{e_0-e_1}{\sqrt{2}},\qquad n_2 = \frac{e_1-e_2}{\sqrt{2}},\qquad n_3 = \frac{e_2-e_3}{\sqrt{2}}.
+\]
+한 개의 법선 방향에서라도 음의 고유값이 검출되면 해당 모형은 $B_4$ 반사양성성을 위반하며 즉시 탈락한다.
+
+% ======================================================================
+\pdfbookmark[1]{제2부 · 기초 자유장 역문제와 반례}{p2}
+\sectiontitle{제2부 · 기초 자유장 역문제와 반례 (\texttt{01-foundations})}
+
+먼저 유클리드 다방향 반사양성성으로 넘어가기 전에, 실시간 자유장에서 \strongko{등시간 진공, 양의 에너지, 엄밀한 유한 전파}만으로 동역학이 얼마나 결정되는지를 6단계에 걸쳐 분류하고 수치 반례를 구성했다.
+
+\begin{table}[h!]
+\centering\small
+\begin{tabular}{@{}p{0.18\linewidth}p{0.34\linewidth}p{0.42\linewidth}@{}}
+\toprule
+\strongko{모듈} & \strongko{설정} & \strongko{판정 및 핵심 반례} \\
+\midrule
+\texttt{01-vacuum-time} & 1D 단일 실수 스칼라, 고정 Fock 진공 & 유한 전파 $\implies H = aH_0 + uP$ (유일) \\
+\texttt{02-multi-vacuum} & 1D 복수 실수 스칼라, 고정 진공 & 유한 전파만으로는 다중 광속 반례 존재 \\
+\texttt{03-fermion-time} & 3D Weyl/Dirac, 고정 진공 & 헬리시티별 속도 분리($1, 1/2$) 반례 존재; 공통 원뿔 시 Clifford 관계 유도 \\
+\texttt{04-vector-time} & 3D Maxwell / Proca & Maxwell은 4계수, Proca는 10계수 허용; 편극 혼합으로 다중 내부 전면 발생 \\
+\texttt{05-scalar-5A} & 3D 단일 스칼라, 미지 Gaussian 진공 & $E(k) = u\cdot k + \sqrt{m^2 + k^T G k}$ 도출 \\
+\texttt{06-scalar-5B} & 3D 복수 스칼라, 일반 Gaussian 진공 & \strongko{다중 광속 반례:} $c_- = 1,\ c_+ = \sqrt{3}$ 공존 및 단일 시간축 RP 통과 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\smalltitle{핵심 반례: 5B 두 스칼라 혼합계}
+3차원 운동량 $k$와 $s=|k|^2$에 대해 $P(k)=\operatorname{diag}(1,4)+sG_0$, $G_0=\left(\begin{smallmatrix}2&1\\1&2\end{smallmatrix}\right)$로 두면, 같은 등시간 진공과 양의 에너지를 유지하면서 고주파 특성속도가 $c_-=1$과 $c_+=\sqrt{3}$으로 나뉜다. \texttt{quickstart/demo1}의 재현 결과, 시간축 $e_0$의 33개 운동량에 대한 RP 최소 고유값은 $-1.274\times 10^{-16}$(수치 오차 0)으로 시간축 RP를 통과한다.
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.82\linewidth]{01-foundations-free-fields/06-scalar-5B/results/mixed.png}
+\caption{\texttt{06-scalar-5B} 혼합 모형의 위상속도(왼쪽)와 초기 반지름 $0.3$ 펄스의 $t=1$ 방사형 응답(오른쪽). 두 장 모두 $r=1.7$에서 신호가 존재하며, 외곽 $0.3+\sqrt{3}\approx 2.032$ 밖에서는 사라진다.}
+\end{figure}
+
+% ======================================================================
+\pdfbookmark[1]{제3부 · 2점함수 공변성과 아핀 기하 복원}{p3}
+\sectiontitle{제3부 · 다방향 반사양성성과 2점함수 공변성 (\texttt{02-two-point})}
+
+한 방향 RP가 허용했던 5B 다중 광속 반례는, $B_4$의 $45^\circ$ 기울어진 반사면을 추가하는 순간 즉시 붕괴한다.
+
+\smalltitle{입문 검산: 각도 스캔 (\texttt{01-euclidean-6} 및 \texttt{demo2})}
+5B 혼합계에서 느린 주모드의 $\pm$ 접선 운동량을 짝지어 반사면 각도 $\theta$를 $0^\circ$에서 $90^\circ$까지 회전하면, $0^\circ$와 $90^\circ$에서는 에르미트성 위반과 최소 고유값이 $0$($\sim 10^{-17}$)이지만, 중간 각도에서는 모두 음수가 된다. 특히 $B_4$ 단순반사에 해당하는 $45^\circ$에서 반에르미트 크기 $6.5765\times 10^{-3}$, 실수 대칭 부분 최소 고유값 \strongko{$-3.7246\times 10^{-5}$}가 검출되어 다중 광속이 배제된다.
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.78\linewidth]{02-two-point-covariance/01-euclidean-6/figures/directions.png}
+\caption{\texttt{01-euclidean-6}에서 5B 혼합계의 반사면 각도별 반사 결함과 음의 고유값 출현. $45^\circ$에서 반사양성성이 가장 강하게 깨진다.}
+\end{figure}
+
+\smalltitle{일반 2점함수 정리 (\texttt{02-6C-final} 및 \texttt{03-affine-final})}
+\begin{itemize}\setlength\itemsep{2pt}
+  \item \strongko{정리 M (스칼라):} 4차원 유클리드 계량과 기약 유한 반사군(예: $B_4$)의 선형 RP, 국소 적분 가능성, 원점 밖 연속성 및 자외선 감쇠가 주어지면 $C(p)=\int (|p|^2+\lambda)^{-1}d\rho(\lambda)$인 $O(4)$ 불변 Källén–Lehmann(KL) 표현이 따른다.
+  \item \strongko{정리 F · V · T (스핀 장):} 페르미온(정리 F)에서는 Clifford 대수 구조가 도출되고, 벡터 및 2-형식(정리 V)에서는 기하학적 지표 반사와 공변성에서 공통 원뿔이 강제된다. 스핀-2의 예외는 \texttt{6C-final} §T에 분류되어 있다.
+  \item \strongko{정리 M$'$ (아핀 기하 복원):} 유클리드 내적을 미리 주지 않고 4차원 아핀 공간의 수준집합 반사 사상만 입력해도, 스칼라 밀도의 감쇠와 RP로부터 반사군이 보존하는 양의 계량이 전체 배율까지 유일하게 복원된다.
+\end{itemize}
+
+% ======================================================================
+\pdfbookmark[1]{제4부 · 정량적 안정성과 1-loop RG 흐름}{p4}
+\sectiontitle{제4부 · 정량적 안정성과 1-loop RG 흐름 (\texttt{03-stability-and-rg})}
+
+실제 물리 모형이나 수치 근사에서는 RP가 근사적으로만 성립할 수 있다. \texttt{rp-stability-final}, \texttt{spin-stability-final}, \texttt{kl-stability}는 2점함수가 등방성에서 $\Delta$만큼 벗어날 때 두 종류의 RP 결함이 서로 다른 스케일링을 따름을 보였다.
+\begin{itemize}\setlength\itemsep{2pt}
+  \item \strongko{반에르미트 결함 $h = \Theta(\Delta)$:} 기울어진 반사에서 나타나는 선형 오차. 일반 연속 KL 스펙트럼에서도 선형 안정성이 유지된다.
+  \item \strongko{음의 고유값 결함 $d = \Theta(\Delta^2)$:} $d = \Theta(\Delta^2)$은 스펙트럼이 이산적일 때와 동치이며, 24개 직선 튜브 반례에서 보이듯 작은 결함만으로 전역 회전 안정성을 곧바로 보장할 수는 없다.
+\end{itemize}
+
+또한 \texttt{yukawa-rg}, \texttt{qed-rg}, \texttt{multi-threshold-rg}에서는 비등방 Yukawa 및 $U(1)$ QED의 1-loop 재규격화군(RG) 흐름을 적분해, 적외선 극한에서 속도비 $r\to 1$로 수렴함에 따라 RP 결함($h$)이 4차원에서 로그 형태로 감쇠함을 확인했다(QED는 184자리 내부 정수 격자 인증 로그 \texttt{certify.py} 포함).
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.76\linewidth]{03-stability-and-rg/04-yukawa-rg/figures/flow.png}
+\caption{\texttt{04-yukawa-rg}의 1-loop RG 흐름에서 속도비의 $r\to 1$ 수렴과 RP 결함 감쇠.}
+\end{figure}
+
+% ======================================================================
+\pdfbookmark[1]{제5부 · 상호작용 고차 상관함수}{p5}
+\sectiontitle{제5부 · 상호작용 고차 상관함수: 단일 스칼라 (\texttt{6C-N3}, \texttt{6C-N4})}
+
+목표 1의 핵심은 \emph{“2점함수가 이미 등방적일 때, $B_4$ 네 방향의 다항식 RP만으로 비등방 3·4점 상호작용 꼭짓점이 배제되는가?”}이다.
+
+\smalltitle{1. 자유 및 유한 극점 2점함수 (\texttt{01-6C-N3})}
+2점함수가 자유 전파함수(또는 유한 개 극점)일 때, $D=-\Delta+m^2$ 필터를 한 장에 적용하면 선형 반사 노름 $Q_{11}=0$인 영노름 상태를 만들 수 있다. 양의 준정부호 Gram 행렬에서 $Q_{11}=0$이면 교차항 $Q_{13}$도 $0$이어야 하므로, $Q_{13}\neq 0$을 만드는 모든 비등방 미분 4점 꼭짓점은 6점 대각 $Q_{33}$의 크기와 무관하게 $\det Q = -|Q_{13}|^2 < 0$으로 탈락한다(정리 F, P, S, V). 반면 확률측도 양성을 빼고 형식적 모멘트만 취하면, 모든 차수의 다항식 RP를 통과하는 비등방 \strongko{세 점 일치 접촉항}이 존재함을 명시적으로 구성했다.
+
+\smalltitle{2. 연속 Källén–Lehmann 스펙트럼 (\texttt{02-6C-N4})}
+연속 질량대가 있으면 영노름 상태가 사라져 $Q_{11} > 0$이 남는다. \texttt{6C-N4}는 영노름 없이 반사 반군 $T(t)=e^{-tH_n}$, 에너지 원뿔 $|P_l|\le H_n$, 복소 회전각 해석적 접속, 그리고 $SL_2(\mathbb{C})^2$ 사원수 조화 차수 모순($Q_r(4r) \ge c r^\alpha$ vs $o(r^\alpha)$)을 결합해 \strongko{서로 다른 네 점에서의 $S_4$ $O(4)$ 공변성}을 직접 증명했다(정리 F3$'$, F2).
+
+수치적으로는 중심 거리 $L$에 따른 거리 경쟁비 $\mathcal{R} = |Q_{13}|^2 / (Q_{11}Q_{33})$를 추적했다. 전체 KL 외선($m=Z=1,\ d\sigma=0.4\,\mathbf{1}_{[4,5]}d\lambda,\ \kappa=0.02$)에서 $L=3$일 때는 $\mathcal{R}=0.2878$로 미검출이지만, $L=4$에서 $\mathcal{R}=4.1659$, $L=5$에서 \strongko{$\mathcal{R}=50.4701 > 1$}이 되어 $\det Q < 0$으로 RP 위반이 확정된다.
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.72\linewidth]{04-interacting-higher-point/02-6C-N4/figures/degree.png}
+\caption{\texttt{02-6C-N4}에서 한 입자 외선 $G_1$의 장거리($R=2L$) 첫 위반 필터 차수 및 로그 보정 경계.}
+\end{figure}
+
+% ======================================================================
+\pdfbookmark[1]{제6부 · 추록 및 통합 벤치마크}{p6}
+\sectiontitle{제6부 · 추록: 다중 질량, 접촉항 경계, 통합 벤치마크 (\texttt{05-addenda})}
+
+단일 스칼라(\texttt{N4})에서 다중 스핀·게이지 상호작용(\texttt{N5})으로 넘어가기 전, 세 가지 연결고리를 추가로 수치 검산했다.
+
+\smalltitle{1. 질량이 다른 두 스칼라의 혼합 4점 꼭짓점}
+$m_1=1,\ m_2=2$인 두 스칼라 $\phi_1, \phi_2$에 $B_4$ 대칭을 보존하는 비등방 꼭짓점 $K_{B_4}=\kappa \sum_{\mu=0}^3 \int (\partial_\mu u_1)^2 (\partial_\mu u_2)^2 d^4x$를 부여하고, 실제 Poisson·Gaussian 확률장으로 구현(\texttt{mixed\_law})한 결과에서도 네 법선 모두에서 RP 위반이 검출되었다.
+
+\begin{table}[h!]
+\centering\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+\strongko{2점 스펙트럼 추가항 $W$} & \strongko{$L=1$ 축 $Q_{22}$ 최소 고유값} & \strongko{$L=5$ 축 $1+3$ 결합} & \strongko{$L=5$ 최초 위반 차수(네 법선 공통)} \\
+\midrule
+없음 (자유 극점) & $-0.218812$ & $-142.14$ & 2차 \\
+유한 복수 극점 ($0.4 G_{49}$) & $-0.212771$ & $-142.14$ & 2차 \\
+연속 KL $[4,5]$ & $-0.007036$ & $-142.14$ & 3차 \\
+연속 KL $[49,50]$ & $-0.213097$ & $-142.14$ & 2차 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\smalltitle{2. 로그 KL 꼬리와 삼중 일치 접촉항 경계}
+임의로 느린 로그 꼬리($C(p)\sim 1/\log(2+|p|^2)$)에서 미결로 남은 삼중 일치 접촉항에 대해 시간 경계 시험함수 $X_\epsilon$의 6차 모멘트 $\epsilon^3 S_6$을 탐색했다. 동일한 반사 Gram 행렬을 유지하면서도 연결 6점항 선택에 따라 $\epsilon^3 S_6$의 발산률이 $0$, 유한 상수($2.25810\times 10^6$), 또는 $\epsilon^{-2}$ 발산으로 달라짐을 확인했다. 다만 접촉항을 포함한 세 형식적 후보는 모두 통상 확률 양성성을 위반한다.
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.76\linewidth]{05-addenda/data/boundary.png}
+\caption{\texttt{05-addenda}의 로그 KL 꼬리 시간 경계 시험에서 $\epsilon \to 0$에 따른 $\epsilon^3 S_6$ 거동 비교.}
+\end{figure}
+
+\smalltitle{3. 대표 꼭짓점 5종 통합 벤치마크 ($L=5$, 동일 4차원 기저)}
+\begin{table}[h!]
+\centering\small
+\begin{tabular}{@{}llrr@{}}
+\toprule
+\strongko{비등방 후보} & \strongko{최초 위반 블록} & \strongko{최소 고유값} & \strongko{위반 법선 수} \\
+\midrule
+$(\partial_0\phi)^4$ & 2차 $Q_{22}$ & $-0.104159$ & 4/4 \\
+$\phi^2(\partial_0\phi)^2$ & 2차 $Q_{22}$ & $-0.000770$ & 4/4 \\
+비등방 3점 미분항 & 1·2차 결합 & $-36.405406$ & 4/4 \\
+E1 연속 Gaussian 혼합 (대조군) & 미검출 & — & 0/4 \\
+단일 스칼라 연속 KL & 2차 $Q_{22}$ & $-0.310562$ & 4/4 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ======================================================================
+\pdfbookmark[1]{제7부 · 가정, 한계 및 검증 현황}{p7}
+\sectiontitle{제7부 · 가정, 한계 및 향후 과제}
+
+\smalltitle{입력 가정과 도출 결과의 경계}
+\begin{itemize}\setlength\itemsep{2pt}
+  \item \strongko{입력한 전제:} 4차원 아핀/유클리드 공간과 $B_4$ 반사 기하, 시공간 병진 불변성, 모든 고정 차수 모멘트의 완만성(temperedness), 실제 확률장(통상 확률 양성 $\mathbb{E}|F|^2\ge 0$), 그리고 상호작용 단계에서의 등방 KL 2점함수.
+  \item \strongko{가정하지 않고 도출한 결론:} $O(4)$ 회전 및 로런츠 대칭, 공통 광속, 질량 간극($m>0$), 고립 1입자 극점, 에르고딕성(F3$'$·F2 불필요).
+  \item \strongko{열린 경계:} (i) 임의로 느린 KL 꼬리에서의 3중 일치 접촉항($\delta(x_2-x_1)\delta(x_3-x_1)L_R(x_1-x_4)$) 완전 배제, (ii) 추가 조건 없는 $n\ge 6$점 함수의 모멘트 비결정성 문제, (iii) 페르미온·게이지·힉스 확장(\texttt{6C-N5}) 및 스핀-통계·모듈러 창발(목표 2·3).
+\end{itemize}
+
+\smalltitle{재현 및 검증 현황}
+새 Python 3.13 가상환경에서 통합 검증기 \texttt{scripts/verify\_all.py} 실행 결과 정본 \strongko{17/17 모듈 PASS}, 입문자용 \texttt{quickstart/} 데모 \strongko{3/3 PASS}(약 4.2초), 그리고 \texttt{05-addenda/verify.py}의 116개 Gram 행렬(85자리 정밀도) 및 20개 극좌표 적분 교차검산이 모두 통과했다. 단, 수치 검사는 보관된 자료와 독립 검산 코드의 일관성을 확인한 것이며, 무한차원 해석적 증명에 대한 외부 동료 심사는 별도 과제로 남아 있다.
+
+\end{document}

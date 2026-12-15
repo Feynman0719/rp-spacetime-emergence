@@ -1,0 +1,35 @@
+{
+  "checks": {
+    "continuous_KL": true,
+    "convergence": true,
+    "energy": true,
+    "identity": true,
+    "increments": true,
+    "nonGaussian": true,
+    "quadratic_bound": true,
+    "reversible": true,
+    "semigroup": true,
+    "triangle": true
+  },
+  "metrics": {
+    "energy_max_error": 3.122502256758253e-16,
+    "k4": -0.6743149026912434,
+    "max_increment_error": 4.474198789239381e-14,
+    "max_kl_error": 9.992007221626409e-16,
+    "max_triangle_residual": 2.220446049250313e-16
+  },
+  "rows": {
+    "bounds": 39,
+    "energy": 324,
+    "forms": 68,
+    "generator": 6,
+    "increments": 39,
+    "kl": 90,
+    "matrix": 4,
+    "nonGaussian": 3,
+    "polynomial": 15,
+    "sylvester": 3
+  },
+  "seed": 853216,
+  "tag": "N4-sharp"
+}

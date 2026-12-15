@@ -1,0 +1,18 @@
+python 3.13.2 sympy 1.13.3
+PASS source file hashes
+PASS two runs and archived results, 27 entries
+PASS second run source files
+PASS all suite summaries and empirical CSV counts
+PASS empirical counts {'checks': 22, 'rows': 18459, 'tables': 20}
+PASS velocity and coupling coefficients
+PASS unscaled Yukawa vertex plus legs
+PASS positive isotropic quartic ratio
+PASS all 78 fitted slopes from raw tables
+PASS unit invariants
+PASS Zb and conditioning
+PASS two independently assembled charge sectors
+PASS combined defect
+PASS analytic unit-gap bound and kinetic loss on grid
+PASS integrals at s=9 in the three flows
+PASS large-time sign at isotropy
+ARCHIVE AUDIT COMPLETE

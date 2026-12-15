@@ -1,0 +1,46 @@
+{
+  "checks": {
+    "Casimir_identity_and_degree2_cut": true,
+    "Cayley_even_odd_laws": true,
+    "D3_vs_SO2": true,
+    "alias_exactly_the_60_degree_pair": true,
+    "all_B4_coxeter_relations_up_to_spin_center": true,
+    "contact_vacuum_block_distinguishes": true,
+    "directional_factors_not_mutually_commuting": true,
+    "disconnected_multiple_geometries": true,
+    "invisible_indefinite_contact": true,
+    "noncommuting_mass_bound_sharp": true,
+    "only_60deg_first_harmonic_alias": true,
+    "only_minus_weight_survives": true,
+    "opposite_resonant_witness": true,
+    "plane_signed_coefficients": true,
+    "resonant_Fourier": true,
+    "smooth_both_resonance_signs": true,
+    "smooth_resonance_refined": true,
+    "spin_conjugation_words": true,
+    "unknown_nonnormal_exchange": true,
+    "wedge_commutant_scalar": true
+  },
+  "metrics": {
+    "normalization_max": 2.7690440535839806e-14,
+    "resonance_direct_error": 1.1199374760906267e-14
+  },
+  "rows": {
+    "D3_covariance": 8,
+    "aliases": 30,
+    "angular_norm": 28,
+    "contact": 64,
+    "disconnected": 64,
+    "nonlocal_exchange": 48,
+    "positive_factors": 12,
+    "resonance": 24,
+    "resonance_bumps": 24,
+    "spin_cover": 6,
+    "spin_words": 48,
+    "tau_rho": 40,
+    "top_mode": 48,
+    "wedge_commutant": 10
+  },
+  "seed": 614004,
+  "tag": "6C-common"
+}

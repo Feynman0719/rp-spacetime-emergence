@@ -1,0 +1,32 @@
+{
+  "checks": {
+    "analytic_bound": true,
+    "analytic_bounds": true,
+    "direct_recursion": true,
+    "fourth_cumulant": true,
+    "identity": true,
+    "kl": true,
+    "lower_bracket_event": true,
+    "positive_shifts": true,
+    "tends_to_identity": true,
+    "two_moment_methods": true,
+    "wrong_support_inverse_fails": true
+  },
+  "metrics": {
+    "k4": 327.0985880225711,
+    "max_inverse": 1.3019791076199177e-14,
+    "max_moment": 2.220446049250313e-16,
+    "variance": 5.9551290571266335
+  },
+  "rows": {
+    "direct": 48,
+    "inverse": 48,
+    "moments": 18,
+    "probes": 48,
+    "spectral": 11,
+    "support": 16,
+    "tilt": 12
+  },
+  "seed": 614429,
+  "tag": "N4-cyclic"
+}

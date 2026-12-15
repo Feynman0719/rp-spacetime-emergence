@@ -1,0 +1,29 @@
+{
+  "checks": {
+    "atom": true,
+    "basis": true,
+    "center": true,
+    "depth_tail": true,
+    "exponential": true,
+    "support": true,
+    "tree": true,
+    "young": true
+  },
+  "metrics": {
+    "frames": 10,
+    "largest_near_to_broad": 0.7312742044614904,
+    "max_tree_depth": 7,
+    "tree_max_error": 4.440892098500626e-16,
+    "worst_multiplier": 0.9859705946763774
+  },
+  "rows": {
+    "depth": 19,
+    "frames": 625,
+    "sign": 38,
+    "spectral": 42,
+    "tree": 699,
+    "young": 60
+  },
+  "seed": 559813,
+  "tag": "N4-remote"
+}

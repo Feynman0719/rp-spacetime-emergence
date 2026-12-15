@@ -1,0 +1,42 @@
+{
+  "checks": {
+    "Cauchy_upper": true,
+    "all_vs_radial": true,
+    "compact_limit": true,
+    "continuum_budget_small": true,
+    "exponential_tail": true,
+    "no_pole_law": true,
+    "noncompact_failure": true,
+    "one_particle_coefficients": true,
+    "ordinary_one_three_failure": true,
+    "pole_plus_continuum": true,
+    "polynomial_failure": true,
+    "position_vs_Lorentz_phase": true,
+    "refine": true,
+    "tail_contrast": true,
+    "three_body_positive": true,
+    "threshold_fit": true
+  },
+  "metrics": {
+    "C_recheck": 2.9976021664879227e-14,
+    "Q13_recheck": 1.3322676295501878e-14,
+    "pole_angular": -5.8113653743605564e-09,
+    "pole_value": -3.725056201114362e-07,
+    "power_spread": 0.02010920459693133,
+    "refine_error": 2.353672812205332e-14,
+    "unfiltered_recheck": 3.3011371414204405e-12
+  },
+  "rows": {
+    "compact_check": 20,
+    "fast_cut": 10,
+    "noncompact_quadratic": 80,
+    "optimal": 80,
+    "phase_space": 20,
+    "pole": 20,
+    "polynomial": 184,
+    "projection": 80,
+    "threshold_fit": 4
+  },
+  "seed": 614407,
+  "tag": "N4-spectrum"
+}

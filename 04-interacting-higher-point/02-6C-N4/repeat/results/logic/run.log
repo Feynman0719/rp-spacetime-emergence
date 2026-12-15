@@ -1,0 +1,22 @@
+2026-12-14T21:05:06.798254+00:00 N4-logic seed 614408
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/logic.py work/n4/ad2/results/logic
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+logic.py 05193eed5fa7798625d94ff32bd4b7af0023d9ae08e0063488549c14ab4021f1
+CSV projector 8 rows 2df3f510b2696613f0a427c4694d780f72bb01a08f3f7d0a6f823d11730eda13
+CSV bezout 13 rows 7fc8114b5244f3b62f232247741c8824e523277006c24c9924f13186dd4bf19a
+PASS projector_zeros
+PASS bezout
+CSV laurent 24 rows 0f143a32372c10e2658a92cc39c63cb38863cfd054083e8b1acb9f4daaca300a
+PASS laurent_signs
+CSV gaps 152 rows 9f48007d4d4035edaedf31fb7867f7134c487395e986d3878ddff5de8ddbd80d
+PASS all_adjacent
+CSV paths 1440 rows 26079a476ffc1b27a62b87f145356c7cdeee7f2f7451f63e43e9842270434412
+smallest_separation = 2.1875e-20
+PASS tilted_paths
+CSV signs 24 rows 9198e8bcb4dff2ef472d83e2f636dca7a5819187dc3e5a5c108026ecd7fd9b4a
+PASS tensor_signs
+CSV jets 3 rows 533562e594e510e65ebc9d1f4ba3272a646e1f6ea3cd4de0e13b4d7648c618ea
+PASS jet_separation
+ALL CHECKS PASSED 7 elapsed_s 2.2165

@@ -1,0 +1,38 @@
+2026-12-14T21:02:53.580162+00:00 N4-strings seed 614413
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/strings.py work/n4/ad1/results/strings
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+strings.py d721a7f1a72be909b937b634caefa820502532d000001ff7a59d0304973769e6
+CSV width 9 rows 9eaf93c34df4d36c2067ebb8c2d5cd79e01eed7c2adbbc568b06d4e3d8d410bc
+PASS exact_dyadic_growth
+PASS bounded_outer_loss
+CSV strip 20 rows f747a4bcba33f2cd4f19282d525889da09714a35b9e116ba6cb7ca155e5bbf1b
+max_strip_error = 6.661338147750939e-16
+PASS harmonic_measure
+CSV curve 75 rows 1b7aaade7c1c3565fcc672a37bff5256a8703ebdc0e3b8b527a45f77324370fa
+CSV walk 1470 rows 4a045223ccf798e0361f1ea620b2306431c595ee72bd590145e210875801770b
+shift_error = 2.151059235203718e-13
+PASS shift_identity
+log_loss_envelope = 12.288263630210555
+PASS angle_cost
+CSV leg 75 rows 7381a464721633cc54588683835b42a35644a6ae4875936225a0faf119cadb07
+PASS outer_KL
+CSV reproduce 10 rows e9c91b28f7f7189f31c2ef1cc8e0790078a41bead3b140673b2f117633914cf6
+CSV two_formulas 50 rows 58406b401f48f81b2f618c129ec104a84c4cd91d145cd26bd793ab1068710a4b
+moment_error = 2.6201263381153694e-14
+PASS moments
+PASS filter
+CSV budget 240 rows 785815ee92259c5498061a1d6bd2ebf16a33b52c40de5212a8d7b3d960b056b8
+PASS telescoping_margin
+CSV gaussian 12 rows ae8c92eb503f931203d0eb938d52ea3415ff57aa46170adef732cbb174e17366
+PASS positive_strings
+CSV rare 15 rows 071bab1c5daba39ba638935308a5f2827bf07a463affb504ad47c8bdc5d004d7
+PASS adverse_control
+CSV cuts 36 rows cc5ca812263c62acb56a16fa468d93bf00ad4873fa4718c5aff6b5ce74af33b0
+recut_error = 3.02931792207201e-15
+PASS Wick_recut
+PASS Wick_complex_cauchy
+CSV thin 11 rows 109e7b770fe0890b3e2abb52e67eedea242295cf89c6a3462c424b9b743d3c07
+PASS thin_tails
+ALL CHECKS PASSED 14 elapsed_s 0.2511

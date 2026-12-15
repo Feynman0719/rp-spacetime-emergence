@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "all_routes_visited": true,
+    "paths_and_diagonals": true,
+    "row_cover": true,
+    "separation": true
+  },
+  "metrics": {
+    "all_distinct": 658416,
+    "counts": [
+      542528,
+      43072,
+      1344,
+      15104
+    ],
+    "path_min": 1,
+    "row_pairs": 2880
+  },
+  "rows": {
+    "paths": 4784,
+    "rows": 65,
+    "triples": 89,
+    "vectors": 89
+  },
+  "seed": 432171,
+  "tag": "N4-pairs"
+}

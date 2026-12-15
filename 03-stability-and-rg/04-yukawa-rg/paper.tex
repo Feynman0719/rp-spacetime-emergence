@@ -1,0 +1,315 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[hmargin=21mm,top=23mm,bottom=23mm]{geometry}
+\usepackage{amsmath,amssymb,mathtools,fix-cm}
+\usepackage{fontspec,kotex,xcolor,graphicx}
+\usepackage[unicode,colorlinks=true,urlcolor=bluegreen,linkcolor=bluegreen]{hyperref}
+\definecolor{navy}{HTML}{172F46}\definecolor{bluegreen}{HTML}{006C65}
+\definecolor{fog}{HTML}{516879}\definecolor{lead}{HTML}{1B2F3F}
+\setmainfont{texgyrepagella-regular.otf}[BoldFont=texgyrepagella-bold.otf]
+\setsansfont{texgyreheros-regular.otf}[BoldFont=texgyreheros-bold.otf]
+\setmainhangulfont{UnBatang.ttf}[BoldFont=UnBatangBold.ttf]
+\setsanshangulfont{UnDotum.ttf}[BoldFont=UnDotumBold.ttf]
+
+\usepackage{needspace}
+\hypersetup{pdftitle={두 속도 Yukawa 모형의 RG 흐름과 반사양성},pdfauthor={}}
+\ifdefined\Edition\pagestyle{empty}\else\pagestyle{plain}\fi
+\raggedbottom
+\setlength\parindent{0pt}\setlength\emergencystretch{2em}
+\newcommand{\strongko}[1]{{\sffamily\bfseries\color{navy}#1}}
+\newcommand{\sectiontitle}[1]{{\sffamily\bfseries\color{navy}\fontsize{15}{21}\selectfont #1\par}\nopagebreak}
+\newcommand{\smalltitle}[1]{{\sffamily\bfseries\color{bluegreen}\fontsize{11.6}{16.7}\selectfont #1\par}\nopagebreak}
+\widowpenalty=5500 \clubpenalty=5500 \displaywidowpenalty=5500
+\predisplaypenalty=10000 \postdisplaypenalty=400
+\providecommand{\FigDir}{.}\begin{document}\color{lead}
+\fontsize{10.8}{16.9}\selectfont\setlength\parskip{4.6pt plus 1pt minus 1pt}
+\abovedisplayskip=8pt plus 1pt minus 2pt\belowdisplayskip=7pt plus 1pt minus 2pt
+\abovedisplayshortskip=6pt\belowdisplayshortskip=6pt
+\renewcommand{\arraystretch}{1.15}
+
+\pdfbookmark[1]{초록}{abstract}
+{\sffamily\bfseries\color{navy}\centering\fontsize{18}{27}\selectfont 두 속도 Yukawa 모형의 RG 흐름과 반사양성\par}
+\vspace{1mm}
+\strongko{결과} 실수 스칼라 하나와 4성분 Dirac 하나가 결합한 무질량 임계 모형에서 속도비 $r=v_\phi/v_\psi$는 비영 Yukawa 결합의 1-loop 흐름을 따라 양쪽에서 1로 간다. $t=\log(\Lambda/\mu)$이고 $r_0\ne1$일 때 양의 상수 $K$에 대해
+\[
+|r-1|\sim K\begin{cases}
+t^{-7/15} & D=4,\\
+e^{-7\epsilon t/15}=(\mu/\Lambda)^{7\epsilon/15} & D=4-\epsilon,\quad \epsilon>0 .
+\end{cases}
+\]\par
+4차원에서 결합은 꺼지지만 그 제곱의 RG 시간 적분은 발산한다. 따라서 수렴이 매우 느리다. $r_0=1.4$에서 $\mu/\Lambda=e^{-20}$에 흐름을 멈추면 $r$은 4차원에서 1.24772, 3.9차원에서 1.16021이다. 이 수치와 지수는 아래 1-loop 방정식의 결과다.\par
+\strongko{반사 시험} 두 장에 같은 좌표를 쓰고 각 장의 진폭을 따로 나눴다. 매 스케일에서 단위 접선 운동량을 고정한 $45^\circ$ 시간핵을 조사한다. 운동항 근사에서는 에르미트성 결함 $h$가 속도 차이에 비례하고 음의 부분 $d$는 그 제곱에 비례한다. 운동량 의존 1-loop 보정을 넣어도 $h$의 차수는 유지된다. $d$는 훨씬 민감하다. 엄격한 1차 절단을 모든 시간까지 연장하면 속도가 같아도 음의 방향이 생긴다. 등방점의 스펙트럼 양성을 보존하도록 보완한 한 가지 핵에서는 전체 결함 $\max(d,h)$가 속도 차이와 같은 차수임을 증명한다. 비등속 초기값에서 strict의 전체 결함까지 이 결론을 확장한 것은 $D=4$에 한한다. 이때 $y^2=o(|r-1|)$이다. $4-\epsilon$에서 양의 고정점 결합이 남으면 이 비교는 성립하지 않는다. $h$ 단독의 선형성은 두 처방에 공통이다.\par
+\strongko{적용 경계} 임계 전파함수는 원점에서 특이하다. 스핀 안정성 보고서의 정리 6은 유계성을 요구하므로 그 적용은 단위 갭 대조군으로 분리했다. 로그 손실 $L=[h\log(e/h)]^{2/3}$은 두 시험에서 속도 차이를 점별로 제어하지만 $\int L\,dt$는 4차원에서 발산한다. 속도 베타 함수에 나타나는 결합 가중치로 적분하면 두 차원 모두 수렴한다. 이는 이미 알려진 $h\asymp|r-1|$과 $ds=y\,dt$에서 따르며, 정리 6의 로그 손실이 필요한지를 판별하지 않는다. 이 연구는 2점 시험이며 상호작용 상태의 전체 반사양성성(RP), 고차 상관함수의 공변성, 실제 3차원의 정확한 임계 지수를 확립하지 않는다.\par
+\par\Needspace{6\baselineskip}\addvspace{11pt}\pdfbookmark[1]{1 · 모형과 베타 함수}{s1}\sectiontitle{1 · 모형과 베타 함수}
+\par\Needspace{4.3\baselineskip}\addvspace{6pt}\smalltitle{1.1 입력과 단위}
+유클리드 시간 운동항을 매 스케일에서 1로 정규화한다. 공간 회전군, 실수 양의 속도 $b=v_\phi$, $f=v_\psi$, 표준 에르미트 감마행렬과 $\operatorname{tr} I=4$를 입력한다. 스칼라 질량은 임계면에 맞추고 페르미온 질량은 0이다. 이산 카이랄 대칭을 갖는 작용의 해당 항은
+\[
+\mathcal L=\tfrac12[(\partial_0\phi)^2+b^2|\nabla\phi|^2]
++\bar\psi(\gamma_0\partial_0+f\gamma_j\partial_j)\psi
++\mu^{\epsilon/2}g\phi\bar\psi\psi+\mu^\epsilon\lambda\phi^4 .
+\]\par
+페르미온 상자 도표가 생성하는 사차항도 포함한다. $\lambda$에는 $1/4!$를 붙이지 않는다. 질량 독립 차원 정규화에서 4차원 로그 발산의 계수를 사용하고 공학 차원에 $\epsilon=4-D$를 보존한다. $f^3$은 이 계수에서 나오는 공간 부피 인자다. $\epsilon=0.1$을 주 대조군으로 삼고 $\epsilon=1$은 같은 식의 형식적 외삽으로만 둔다. 비정수 차원에서 연속하는 대상은 RG 계수다. 반사 시험은 4차원 지표와 실제 정수 차원 단면 위에서 수행한다.\par
+두 서로 다른 시간 정규화 이차형을 동시에 보존하는 반사들의 군은 시간축과 공간을 보존하는 $O(3)\times\mathbb Z_2$이다. 실제로 상대 계량의 두 고유공간이 그 분해다. 공통 허용 반사 자체는 군의 부분집합이며 주축과 순수 공간 법선만 남는다. 아래 RG 방정식은 기울어진 방향의 RP를 가정하지 않는다.\par
+\par\Needspace{4.3\baselineskip}\addvspace{6pt}\smalltitle{1.2 로그 발산 계수}
+\[
+r=b/f,\qquad y=\frac{g^2}{8\pi^2 f^3},\qquad u=\frac{\lambda}{8\pi^2 f^3},\qquad
+D_x=1+x(r^2-1).
+\]\par
+내부 공간 운동량을 $f$배 하면 질량 없는 페르미온의 분모는 등방적이다. 두 분모에서 스칼라 비중을 $x$로 두면 완전제곱 뒤 시간 이동량은 $xp_0$, 공간 이동량은 $xr^2 f\mathbf p/D_x$이고 상수항은 $x(1-x)(p_0^2+b^2|\mathbf p|^2/D_x)$이다. 공간 적분의 야코비안은 $D_x^{-3/2}$이다. 따라서 페르미온의 시간 및 공간 운동항에 곱하는 로그 계수는 각각 $y W_t$, $y W_s$이다.
+\[
+\begin{aligned}
+W_t&=\int_0^1 xD_x^{-3/2}\,dx=\frac{2}{r(1+r)^2},\\
+W_s&=\int_0^1 xr^2D_x^{-5/2}\,dx=\frac{1+2r}{3}W_t,\\
+V&=\int_0^1 D_x^{-3/2}\,dx=\frac{2}{r(1+r)}.
+\end{aligned}
+\]\par
+마지막 식은 영 외부 운동량에서 두 내부 페르미온 분자의 곱이 분모 하나를 상쇄한 꼭짓점 보정이다. IR 발산을 피하려면 외부 운동량이나 보조 질량을 남겨 UV 계수만 뽑는다. 공통 로그는 $\int d^4k/(2\pi)^4(k^2)^{-2}=dt/(8\pi^2)$의 껍질 계수로 정했다.\par
+스칼라 자기 에너지의 페르미온 고리에는 $2k\cdot(k+p)=k^2+(k+p)^2-p^2$를 쓴다. 운동량 독립항을 질량으로 돌리면 페르미온 부호와 대각합 4로부터 $2y(p_0^2+f^2|\mathbf p|^2)dt$가 남는다. 시간항을 다시 나누면 $d(b^2)/dt=2y(f^2-b^2)$를 얻는다. 페르미온의 공간항 변화에서는 시간항 변화를 뺀다. 꼭짓점과 두 종류 외선의 기여는 $V+W_t+1$이다.\par
+\par\Needspace{4.3\baselineskip}\addvspace{6pt}\smalltitle{1.3 닫힌 방정식과 문헌 대조}
+점을 $t$ 미분으로 쓰고 $F=W_s-W_t$, $B_g=1+W_t+V$, $C=2B_g+3F$라 놓으면
+\[
+\begin{aligned}
+\dot f/f &=yF,\qquad \dot b=y(f^2-b^2)/b,\qquad
+\dot g/g=\epsilon/2-yB_g,\\
+\dot y&=y(\epsilon-Cy),\\
+\dot u&=\epsilon u-36u^2/r^3-4yu+y^2-3yFu,\\
+\frac{d\log Z_\phi}{dt}&=-2y,\qquad
+\frac{d\log Z_\psi}{dt}=-y W_t .
+\end{aligned}
+\]\par
+$Z_i$는 전파함수의 곱인자다. 역전파함수의 계수로 정의하면 부호가 바뀐다. 사차항에서 스칼라 고리는 $3(24)^2/(2\cdot24)=36$과 $b^{-3}$을, 페르미온 고리는 일정한 스칼라 배경에 대한 $-2\log(k^2+g^2\phi^2)$의 4차항으로 $+g^4 f^{-3}$을 준다. 나머지는 외선과 $f^{-3}$의 변화다. 이 차수에서 $u$가 속도나 $y$로 되먹임하지 않는다.\par
+$\epsilon=0$에서 세 식을 $g,b,f$로 풀어 쓰고 미분 부호를 바꾸면 \href{https://arxiv.org/pdf/1102.0789\#page=3}{Anber와 Donoghue의 식 (18)–(19)}와 일치한다. $r=1$에서는 $\dot y=\epsilon y-5y^2$, $\dot u=\epsilon u-36u^2-4yu+y^2$이고 이상 차원은 $2y,y/2$이다. 이는 \href{https://arxiv.org/pdf/1709.05057\#page=5}{Zerf 등의 chiral Ising 식 (21)–(23), (26), (29), (32)}에서 Dirac 종수 1에 해당한다. 이 문헌 대조는 RG 계수에 관한 것이다. 이하의 반사핵 시험과 로그 누적 판정은 이 연구에서 계산했다.\par
+\par\Needspace{6\baselineskip}\addvspace{11pt}\pdfbookmark[1]{2 · 속도비의 적외선 극한}{s2}\sectiontitle{2 · 속도비의 적외선 극한}
+\par\Needspace{4.3\baselineskip}\addvspace{6pt}\smalltitle{2.1 전 구간에서의 해석적 판정}
+$r$의 방정식은 두 속도 식에서 바로 얻는다.
+\[
+\dot r=-y(r-1)G(r),\quad G(r)=\frac{1+r}{r}+\frac{4}{3(1+r)^2},\qquad
+F(r)=\frac{4(r-1)}{3r(1+r)^2}.
+\]\par
+$y_0>0,\ 0<r_0<\infty$로 놓자. 양의 $y$에서 $r$은 1을 가로지르지 않으며 $r_0$와 1 사이의 콤팩트 구간에 머문다. 그 위에서 $C=2+2V+2rW_t$와 $G$는 양의 상하한을 가진다. $1/y$의 선형 방정식 $(1/y)'=C-\epsilon/y$에 의해 4차원에서는 $y\asymp(1+t)^{-1}$이고, 양의 $\epsilon$에서는 양의 하한이 있다. 따라서
+\[
+s(t)=\int_0^t y(\tau)\,d\tau\longrightarrow\infty,\qquad
+r-1=(r_0-1)\exp\!\left[-\int_0^{s(t)}G(r(\xi))\,d\xi\right].
+\]\par
+이것이 속도 수렴의 원인이다. $g_0=0$이면 두 속도는 고정되고, $r_0=1$이면 모든 스케일에서 정확히 같다. $s$를 쓰면 $d\log f/ds=F$이고 $F/(r-1)$는 1에서 매끄럽다. 공통 극한은 유한한 양수다.
+\[
+c_\infty=f_0\exp\int_1^{r_0}\frac{F(r)}{(r-1)G(r)}\,dr .
+\]\par
+$G(1)=7/3$이며 $G(r)-G(1)$은 $s$에서 지수 감쇠한다. 따라서 $|r-1|\sim K_s e^{-7s/3}$이다. $dy/ds=\epsilon-Cy$에 $C(1)=5$를 대입하고 적분가능한 차이를 떼어 내면 $\epsilon=0$일 때 $y\sim K_y e^{-5s}$, $t\sim e^{5s}/(5K_y)$이다. $\epsilon>0$일 때는 $y-\epsilon/5$가 $s$에서 지수 감쇠하고 $t-5s/\epsilon$이 유한 극한을 갖는다. 이로써 초록의 두 점근식이 따른다. 양의 $\epsilon$에서 지수의 고차 보정은 $O(\epsilon^2)$부터 예상되며 여기서는 계산하지 않았다.\par
+$w=u/y$는 $dw/ds=1+(2B_g-4)w-36w^2/r^3$을 만족한다. 양의 초기값에서 0을 통과하지 못하고 큰 값에서는 도함수가 음수다. 계수가 극한에 접근하므로 양의 안정근 $(1+\sqrt{145})/72$의 임의의 작은 이웃 밖에서는 충분히 늦은 시각에 그쪽을 향한다. 따라서 $\epsilon>0$이면 $u_*=w_*\epsilon/5$, $g_*^2=8\pi^2 c_\infty^3\epsilon/5$이다. 4차원에서는 두 결합 모두 0으로 간다.\par
+\par\Needspace{4.3\baselineskip}\addvspace{6pt}\smalltitle{2.2 수치 적분과 컷오프}
+$f_0=1,\ r_0\in\{1.4,0.75,1\},\ y_0=0.02,\ w_0=0.16,\ Z_i(0)=1$로 두었다. $s$를 독립변수로 한 적분과 $\log(1+t)$를 변수로 한 원래 $b,f,g$ 방정식의 적분을 따로 했다. $s$ 방법은 $\log|(r-1)/(r_0-1)|$에 해당하는 감쇠 지수를 적분해 작은 차이를 보존하며 등속 초기값에도 연속이다. 직접 적분과 로그 결합, 두 속도, 두 로그 진폭 및 사차항을 비교했을 때 최대 절대차는 $4.68\times10^{-10}$이었다.\par
+\par\Needspace{15\baselineskip}\begin{center}\includegraphics[width=.89\linewidth]{\FigDir/figures/flow.png}\end{center}
+\strongko{그림 1} 가로축은 모두 RG 시간이며 왼쪽은 로그 눈금이다. 점선은 해석 지수를 사용해 한 점에서 맞춘 기준선이다. $r_0=1.4,0.75$에서 $c_\infty$는 각각 1.04520480, 0.95759622이다. $s\in[3,4.4]$에서 4차원은 $\log t$에 대해, 나머지는 $t$에 대해 $\log|r-1|$의 기울기를 측정했다.
+\[
+\begin{array}{c|c|cc|c}
+D&\text{예측 감쇠율}&r_0=1.4&r_0=0.75&t(s=4.4),\ r_0=1.4\\ \hline
+4&0.466667&0.466716&0.466645&1.91691\times10^{10}\\
+3.9&0.0466667&0.0466716&0.0466645&213.740\\
+3\ (\epsilon=1)&0.466667&0.466716&0.466645&23.6766
+\end{array}
+\]\par
+매우 큰 $t$에서는 $\mu/\Lambda$의 부동소수점 값이 0이 되므로 $\log_{10}(\mu/\Lambda)$를 보존했다. 같은 $s$에서는 서로 다른 차원의 속도 궤적이 정확히 같다. 비교의 물리적 차이는 같은 $t$에 도달한 $s$다.\par
+\strongko{극한의 순서} 임계 흐름은 먼저 질량을 0으로 고정하고 $t\to\infty$를 취한다. 별도 실험에서는 고정 $\mu_{\min}>0$에 도달하는 순간에 적분을 끝냈다. 이때는 $r_0\ne1$이면 차이가 남는다. 예를 들어 4차원의 $r_0=1.4$에서 $t=10,20,100$의 $r$은 1.29860, 1.24772, 1.13169다. 실제 유질량 이론의 문턱 함수와 질량 재규격화는 계산하지 않았다. 이 실험은 지정한 IR 컷오프의 효과를 분리한다.\par
+\par\Needspace{6\baselineskip}\addvspace{11pt}\pdfbookmark[1]{3 · 스케일을 맞춘 반사 시험}{s3}\sectiontitle{3 · 스케일을 맞춘 반사 시험}
+\par\Needspace{4.3\baselineskip}\addvspace{6pt}\smalltitle{3.1 무엇을 측정하는가}
+공통 공간 단위를 $c=\sqrt{bf}$로 잡는다. $P=(p_0/\mu,c\mathbf p/\mu)$, $v_b=b/c=\sqrt r$, $v_f=f/c=1/\sqrt r$이며 $P_v=(P_0,v\mathbf P)$, $Q_v=P_v^2$로 쓴다. 아래 첨자 $b,f$는 이 무차원 속도의 선택이다. 시간 단위벡터 $e_0$에서의 진폭으로 나눈 전파함수는
+\[
+\widehat C=\mu^2 C_\mu/Z_\phi,\qquad \widehat S=\mu S_\mu/Z_\psi,\qquad
+\widehat C(e_0)=\|\widehat S(e_0)\|=1
+\]\par
+의 규약을 따른다. 공통 속도 단위의 변경과 두 장의 독립적인 진폭 변경이 소거된다. 장마다 다른 공간 좌표를 쓰면 속도 차이까지 사라지므로 쓰지 않는다. 전파함수 전역의 상한이 무한인 임계 모형에서 접선 운동량의 크기는 1로 고정했다. 이 단면의 승산기 노름은 아래 매개변수 구간에서 위아래로 일정하게 제어된다.
+\[
+n=(e_0-e_1)/\sqrt2,\qquad t_*=(e_0+e_1)/\sqrt2,\qquad
+P=qn+k,\quad k=z t_*+\sqrt{1-z^2}\,e_2 .
+\]\par
+공간 대칭과 켤레 대칭으로 $0\le z\le1$이면 충분하다. $q$에는 날카로운 컷오프를 두지 않는다. 그런 절단 자체가 시간핵의 양성을 바꿀 수 있다. 역변환은 $A^\vee(u)=\int e^{iqu}A(q)\,dq/(2\pi)$이다. 양의 시간 $\tau,\tau'>0$, $U=\tau+\tau'$에 대해
+\[
+T_b(\tau,\tau')=\widehat C^\vee(-U,k),\qquad
+T_f^\sigma(\tau,\tau')=\sigma[\gamma(n)\widehat S]^\vee(\sigma U,k),\quad\sigma=\pm1 .
+\]\par
+교환을 표준 $\gamma(n)$으로 고정했으므로 조건수는 1이다. $L^2$ 반직선에서 $H_T=(T+T^\dagger)/2$, $K_T=(T-T^\dagger)/(2i)$로 놓고
+\[
+d_i=\sup_{z,\sigma}\|(H_T)_-\|,\quad h_i=\sup_{z,\sigma}\|K_T\|,\quad
+\delta_{45}=\max(d_\phi,h_\phi,d_\psi,h_\psi)
+\]\par
+로 정의한다. 스칼라에는 전하 표시가 없다. 위 정의의 전파함수에 이미 장별 진폭 정규화가 들어 있다. 이는 각 $\mu$에 맞춘 단면의 2점 결함이다. 모든 스케일을 포함하는 단일 상태의 전역 결함이나 비선형 관측량의 Gram 양성은 측정량에 포함되지 않는다.\par
+\par\Needspace{4.3\baselineskip}\addvspace{6pt}\smalltitle{3.2 속도 좌표와 아핀 특잇값}
+위치 계량은 $G_i=\operatorname{diag}(1,v_i^{-2},v_i^{-2},v_i^{-2})$이고 상대 행렬의 스칼라 배율을 제거한 거리는
+\[
+\inf_\alpha\|G_f^{-1}G_b-\alpha I\|_{\rm op}=\tfrac12|1-r^{-2}|\asymp |r-1|.
+\]\par
+원래 관측 좌표는 $f_0=1$로 고정한다. $D_c=\operatorname{diag}(1,c,c,c)$, $T_j=D_c R_jD_c^{-1}$로 놓는다. $R_j$는 $e_0$와 세 인접 차분 $(e_j-e_{j+1})/\sqrt2$에 대한 네 직교반사다. 대칭행렬의 Frobenius 정규직교 기저에서
+\[
+X\longmapsto (T_j^T X T_j-X)_{j=1}^4
+\]\par
+의 작은 쪽 두 번째 특잇값이 $\sigma_2$다. 영공간은 $D_c^{-T}D_c^{-1}$의 배수다. 부호 반전과 순열에 불변인 대칭행렬이 스칼라 행렬이기 때문이다. $c$가 양의 콤팩트 구간에 있으므로 $\sigma_2$의 하한은 양수다. 표본 범위는 0.78138에서 0.90703이다. 고정한 초기 단위 없이 좌표를 임의로 늘리면 이 수치도 바뀐다. 공통 이동 좌표에서 계산하면 $\sigma_2(1)$로 일정하다.\par
+\par\Needspace{15\baselineskip}\begin{center}\includegraphics[width=.89\linewidth]{\FigDir/figures/frames.png}\end{center}
+\strongko{그림 2} $D=3.9,\ r_0=1.4$이다. 왼쪽에서 관측 속도를 1로 고정하면 처음에는 페르미온 속도와 일치하고 나중에는 $h_\psi$가 약 0.0175에 남는다. 공통 극한 속도를 처음부터 기준으로 잡아도 기하평균을 쓸 때처럼 0으로 간다. 오른쪽은 §6의 단위 갭 대조군과 아핀 특잇값이다. 이 계산은 선택한 반사 가족의 수치적 조건을 검사한다. 상태가 네 반사를 정확히 허용한다는 전제는 쓰지 않았다.\par
+\par\Needspace{6\baselineskip}\addvspace{11pt}\pdfbookmark[1]{4 · 운동항 근사의 정확한 시간핵}{s4}\sectiontitle{4 · 운동항 근사의 정확한 시간핵}
+스케일마다 $\widehat C_0=1/Q_b$, $\widehat S_0=-i\gamma(P_f)/Q_f$로 둔다. 두 경우 모두 해당하는 상대 속도 $v$에 대해
+\[
+\begin{gathered}
+a=(1+v^2)/2,\quad \alpha=(1-v^2)z/(2a),\quad
+W^2=v^2(1-z^2+z^2/a),\\
+Q_v=a(q+\alpha)^2+W^2,\qquad \omega=W/\sqrt a,\qquad x=\alpha/\omega .
+\end{gathered}
+\]\par
+스칼라 시간핵은 $e^{-\omega U+i\alpha U}/(2\sqrt a W)$다. 페르미온은 $L_v=\operatorname{diag}(1,v,v,v)$, $\nu=L_vn/\sqrt a$, $Y=L_v(k-\alpha n)$을 쓰면 $Y\perp\nu$이고 $|Y|=W$이다. 분모의 두 극점에서
+\[
+T_f^\sigma=a^{-1/2}e^{-\omega U-i\sigma\alpha U}
+\gamma(n)\gamma(\nu)\Pi_\sigma,\qquad
+\Pi_\sigma=\tfrac12[I+\sigma i\gamma(Y)\gamma(\nu)/W]
+\]\par
+를 얻는다. 세 벡터가 생성하는 부분에서는 2차원 Pauli 블록을 쓸 수 있다. 두 블록은 짝수 Clifford 곱에서 유니터리 동치이며 $\Pi_\sigma$는 각 블록에서 랭크 1이다.\par
+각 시간함수를 단위 노름으로 바꾸면 작용소가 $L|u\rangle\langle v'|$ 꼴이다. $m=\langle v',u\rangle$는 시간 위상과 지표 겹침의 곱이다. 지표 인자는 $\operatorname{tr}(\gamma(n)\gamma(\nu)\Pi_\sigma)$를 한 블록에서 구한다.
+\[
+\begin{array}{c|c|c}
+&L&m\\ \hline
+\phi&1/(4W^2)&1/(1-ix)\\[2pt]
+\psi^\sigma&1/(2W)&
+\displaystyle\frac{(1+v)/(2\sqrt a)-i\sigma(n\cdot Y)/W}{1+i\sigma x}
+\end{array}
+\]\par
+여기서 $n\cdot Y=[(1-v)z-\alpha(1+v)]/2$이다. 두 벡터의 생성공간에서 $H_T,K_T$의 대각합은 각각 $L\Re m,L\Im m$이며 행렬식은 모두 $-L^2(1-|m|^2)/4$다. $D_m=1-|m|^2$라 놓으면
+\[
+\begin{aligned}
+d(z)&=\frac{L D_m}{2(\sqrt{(\Re m)^2+D_m}+\Re m)},\\
+h(z)&=\frac L2\left(|\Im m|+\sqrt{(\Im m)^2+D_m}\right).
+\end{aligned}
+\]\par
+수치에서는 상쇄를 막기 위해 $D_m$의 분자를 스칼라는 $x^2$, 페르미온은 $x^2+(v-1)^2/(4a)-(n\cdot Y)^2/W^2$로 평가하고 $1+x^2$로 나눈다. $|m|$의 지표 인자는 1 이하이므로 $D_m\ge x^2/(1+x^2)$이다. $z=1$이면 $|x|\asymp|v-1|$이고 모든 $z$에서 $D_m=O((v-1)^2)$, $\Im m=O(|v-1|)$, $\Re m\to1$이다. 따라서 두 장에 각각
+\[
+d_i=\Theta(|r-1|^2),\qquad h_i=\Theta(|r-1|),\qquad
+\delta_{45}=\Theta(|r-1|)
+\]\par
+가 성립한다. 이는 작은 차이에서의 균일한 양면 추정이다. 4차원 $r_0=1.4$에서 $d_\phi,d_\psi$의 회귀 감쇠 지수는 0.933352, 0.933393이고 $h_\phi,h_\psi$는 0.466663, 0.466703이다. 첫 두 값의 예측치는 $14/15$이다.\par
+\par\Needspace{6\baselineskip}\addvspace{11pt}\pdfbookmark[1]{5 · 운동량 의존 자기 에너지와 양성의 범위}{s5}\sectiontitle{5 · 운동량 의존 자기 에너지와 양성의 범위}
+\par\Needspace{4.3\baselineskip}\addvspace{6pt}\smalltitle{5.1 두 가지 1-loop 구현}
+국소 운동항과 유한한 비국소 보정을 구분한다. $P=e_0$에서 두 운동항의 계수를 빼는 규약을 사용했다. §1의 완전제곱에서 나오는 $\log[x(1-x)]$와 상수는 국소 계수에 흡수된다. 잔여 로그의 인자는
+\[
+Q_x=P_0^2+\frac r{D_x}|\mathbf P|^2,\qquad
+J=\left(P_0\int_0^1 xD_x^{-3/2}\log Q_x\,dx,\
+v_f\mathbf P\int_0^1 xr^2D_x^{-5/2}\log Q_x\,dx\right).
+\]\par
+$\log |P|=\tfrac12\log P^2$이므로 스칼라 역전파함수에서 $yQ_f\log Q_f$, 페르미온 역전파함수에서 $i(y/2)\gamma(J)$를 뺀다. 역행렬을 1차까지만 펼치고 $\gamma(P_f)\gamma(J)\gamma(P_f)=2(P_f\cdot J)\gamma(P_f)-Q_f\gamma(J)$를 쓰면 엄격한 절단식(strict)이 된다. $\widehat S=-i\gamma(R)$로 쓴다.
+\[
+\widehat C_{\rm st}=\frac1{Q_b}+y\frac{Q_f\log Q_f}{Q_b^2},
+\qquad R_{\rm st}=\frac{P_f}{Q_f}
++\frac{y}{2Q_f}\left[\frac{2(P_f\cdot J)P_f}{Q_f}-J\right].
+\]\par
+전 시간핵은 매우 큰 운동량과 긴 시간도 본다. 고정 차수 로그 전개가 균일하지 않은 곳에서 민감도를 판단하기 위해 다음 거듭제곱 보완식(power)도 계산했다.
+\[
+\begin{aligned}
+a_f&=y W_t/2,\qquad E_a(Q)=Q^a-1-a\log Q,\\
+\widehat C_{\rm pw}&=\widehat C_{\rm st}+E_y(Q_b)/Q_b,\\
+R_{\rm pw}&=R_{\rm st}+P_f E_{a_f}(Q_f)/Q_f .
+\end{aligned}
+\]\par
+고정된 비영 운동량에서 두 식은 1-loop까지 같다. 이 보완은 유일하지 않으며 고차 보정의 불확실성을 남긴다. $r=1$일 때 각각 $Q^{-1+y}, P Q^{-1+y/4}$로 정확히 줄어든다는 성질로 선택했다.\par
+\par\Needspace{4.3\baselineskip}\addvspace{6pt}\smalltitle{5.2 보완식의 양성과 결함 상하계}
+$0<a<1$에서는
+\[
+Q^{-1+a}=\frac{\sin\pi a}{\pi}\int_0^\infty\frac{\lambda^{a-1}}{Q+\lambda}\,d\lambda .
+\]\par
+이는 $\lambda=Qx$로 치환한 베타 적분이다. 페르미온 분자는 질량 $\pm\sqrt\lambda$의 Dirac 전파함수 두 개를 평균하면 남는다. 두 부호의 질량에서 각각 양의 사영이 생긴다. 구체적으로 §4의 등속 사영에서 $\sigma i\gamma(Y)\gamma(\nu)/W$를 $\sigma(m+i\gamma(k))\gamma(n)/\sqrt{1+m^2}$로 바꾸면 된다. 단위 접선에서 $a_f<1/2$이므로 큰 질량의 작용소 노름까지 적분 가능하다. $a=0$은 자유장으로 처리한다. 따라서 보완식은 등속에서 두 전하 모두 양성이다.\par
+$0.75\le r\le1.4$, $0\le y\le0.4$에서 $Q_b,Q_f,Q_x$는 $Q=1+q^2$와 균일하게 비교되고 $a_f<1/2$이다. 이 구간은 수치 초기값을 포함한다. $C=2+2V+2rW_t>2.5$이므로 $y=0.4$에서 $\dot y<0$이다. $r$ 미분 두 번까지 생기는 로그의 거듭제곱은 남은 음의 운동량 지수로 제어된다. Fourier 승산기 압축의 노름은 기호 상한 이하이므로 $r=1$과의 작용소 차이는 $O(|r-1|)$다. 등속에서 strict도 에르미트이므로 두 처방 모두 $h_i=O(|r-1|)$이고 power는 $d_i=O(|r-1|)$까지 따른다.\par
+하계는 첫 Laguerre 함수 $\sqrt2 e^{-\tau}$로 얻는다. 스칼라에서 $z=1$, 페르미온에서 $z=0$으로 두고 각각 $\widehat C$와 $t_*\cdot R$의 $r=1$ 미분 중 $q$에 홀수인 항을 구한다. 페르미온의 이 항은 $\gamma(n)\gamma(t_*)$ 방향의 반에르미트 성분을 검출한다. $Q_x$ 미분은 $1-2x$를 포함하며 $\int_0^1 x(1-2x)\,dx=-1/6$이다. §5.1을 미분하면 다음과 같다.
+\[
+\begin{array}{c|cc}
+&\partial_r\widehat C\ \text{홀수부}&\partial_r(t_*\cdot R)\ \text{홀수부}\\ \hline
+{\rm st}&\dfrac{q}{Q^2}[1+y(1+3\log Q)]&
+\dfrac qQ[\tfrac14+\tfrac{7y}{48}\log Q]\\[6pt]
+{\rm pw}&\dfrac{q}{Q^2}[(1-y)Q^y+2y(1+\log Q)]&
+\dfrac qQ[\tfrac14 Q^{y/4}+\tfrac y{12}\log Q]
+\end{array}
+\]\par
+각 항에 $2q/(\pi Q^2)$를 곱해 실축 적분한 절댓값은 첫 압축의 반에르미트 행렬 계수다. 페르미온은 정규화한 지표 대각합으로 해당 Clifford 성분을 뽑으므로 이 값도 노름 이하이다. 모두 $y=0$의 값 $1/8,1/16$ 이상이다. 따라서 균일한 이차 나머지와 합쳐
+\[
+h_\phi,h_\psi=\Theta(|r-1|)\quad\text{두 처방 모두},\qquad
+\delta_{45}^{\rm pw}=\Theta(|r-1|)
+\]\par
+가 성립한다. 4차원에서 strict와 power의 단면 노름 차이는 $O(y^2)$이다. 이는 $E_a$의 지수함수 나머지를 $\log^2 Q$와 감쇠 인자로 제어하면 된다. 이 경우 $y^2=o(|r-1|)$이므로 $r_0\ne1$이면 $\delta_{45}^{\rm st}$도 같은 차수다. 양의 $\epsilon$에서는 이 마지막 논증이 통하지 않는다.\par
+\par\Needspace{4.3\baselineskip}\addvspace{6pt}\smalltitle{5.3 등속에서도 생기는 엄격한 절단의 음의 방향}
+$Q=1+q^2$에서 등방 로그 절단은 $(1+a\log Q)/Q$이다. 스칼라에는 $a=y$, 페르미온에는 $a=y/4$를 쓴다. $f_\nu=(Q^{-\nu})^\vee$라 하자. $(1\pm iq)^{-\nu}$의 반직선 감마 밀도를 합성하면 $U>0$에서
+\[
+f_\nu(U)=\frac{e^{-U}}{\Gamma(\nu)^2}\int_0^\infty e^{-2x}x^{\nu-1}(x+U)^{\nu-1}\,dx .
+\]\par
+따라서 $f_1=e^{-U}/2$이고 $\partial_\nu f_\nu|_1/f_1=\log(U/2)+\gamma_E+E(U)$이다. 여기서 $E(U)=\int_0^\infty e^{-x}/(2U+x)\,dx$이고 $E'=2E-1/U$다. 절단핵은 $f_1-a\partial_\nu f_\nu|_1$이며 페르미온의 지표 평균은 그 음의 시간 미분이다. 양의 자유장 값으로 나누면
+\[
+1-a[\log(U/2)+\gamma_E+E(U)],\qquad
+1-a[\log(U/2)+\gamma_E-E(U)]
+\]\par
+를 얻는다. $U=2\exp(1/a+1)$에서 $0<E(U)<1/(2U)<\gamma_E$이므로 둘 다 $-a$보다 작다. $U/2$ 근처에 지지된 시험함수를 취하고 페르미온은 음의 편극을 택하면 엄밀히 $d>0$이다. 지수적으로 작은 $e^{-U}$ 자체를 부동소수점에서 뺄 필요가 없다.\par
+이는 등속 대조군에서 수치가 0에 가까워도 전 시간의 RP가 보장되지 않는 구체적인 예다. $y\to y_*>0$인 흐름에서는 단면 작용소의 연속성으로 strict의 $d$에 양의 극한이 남는다. 그 증인은 고정 차수 근사가 통제되지 않는 시간에 있다. 물리적 상호작용 이론의 양성 위반으로 해석할 근거는 없다.\par
+\par\Needspace{6\baselineskip}\addvspace{11pt}\pdfbookmark[1]{6 · 정칙성, 원점 시험과 로그 손실}{s6}\sectiontitle{6 · 정칙성, 원점 시험과 로그 손실}
+\par\Needspace{4.3\baselineskip}\addvspace{6pt}\smalltitle{6.1 임계 단면에서 균일하게 추적할 수 있는 양}
+$\eta_\phi=2y$, $\eta_\psi=yW_t$로 쓰자. 국소 지수 $\zeta_\phi=2-\eta_\phi$, $\zeta_\psi=1-\eta_\psi$를 각 스케일에서 고정된 기호의 꼬리 비교에 사용한다. 등속 고정점에서는 통상적인 거듭제곱과 일치한다. 흐름 중에는 이 수치를 완전한 전파함수의 실제 UV 지수와 동일시하지 않는다.\par
+진폭을 나눈 기호 $X=\widehat C,\widehat S$에 대해 $A_X=\sup_{|P|\ge1}|P|^{\zeta_X}\|X(P)\|$로 잡는다. $\widehat S=-i\gamma(R)$의 실수 운동량 노름은 $|R|$이다. $R_0=|P|\ge1$에서 각 이차형은 $R_0^2$와 균일하게 비교된다. 로그항은 스칼라에서 $y\log R_0$, 페르미온에서 $y W_t\log R_0$에 균일한 상수들을 곱한 크기다. $x e^{-x}\le1/e$와 $W_s/W_t$ 유계성을 쓰면 두 처방의 $A_X$는 균일 유계이고 $X(e_0)$로부터 1 이상이다. 측정된 $\zeta_\phi,\zeta_\psi$의 최솟값은 1.57424, 0.89905다.\par
+임계 원점에는 Taylor 나머지 상수가 없다. 대신 $P=e_0+\rho l$에서 실수 단위벡터 $l$과 $0<|\rho|\le1/8$을 쓰고 $m_\phi=2,\ m_\psi=1$로 놓는다. 스케일에서의 정칙성 지표는
+\[
+B_X^{\rm loc}=\sup_{\rho,l}\frac{\|X(e_0+\rho l)-T_{m_X}X(e_0;\rho l)\|}{|\rho|^{m_X+1}}
+\]\par
+이다. $T_m$은 해당 차수까지의 Taylor 다항식이다. 복소 $|\rho|=1/4$에서 모든 $Q_i$에 대해 $|Q_i-1|\le1/2+1.4/16<0.6$이다. 주 로그와 거듭제곱이 이 원판에서 해석적이고 균일 유계다. 원주 상한을 $M_X$라 하면 Cauchy 추정으로 $B_X^{\rm loc}\le2\cdot4^{m_X+1}M_X$이다. 따라서 $B_X^{\rm loc}/A_X$가 발산하지 않는다. 이 결론은 $Z$가 0으로 가도 유지된다.\par
+원주 40점과 방향 13개, 실수 반지름 3개로 Taylor 나머지를 측정하고 $1\le |P|\le10^5$의 표본에서 꼬리와 비교했다. 두 처방과 모든 스케일에서 표본 비율의 최대는 스칼라 4.735, 페르미온 1.330 이하였다. 이 수치는 상한의 증명에 쓰지 않았다. 균일성의 근거는 위의 원판과 꼬리 추정이다.\par
+\par\Needspace{4.3\baselineskip}\addvspace{6pt}\smalltitle{6.2 단위 갭 대조군에서 원점 정리의 직접 시험}
+스핀 안정성 보고서의 정리 6을 점검하기 위해 같은 속도 이력을 갖는 별도 정칙 기호를 사용한다.
+\[
+C^{\rm gap}=\frac1{1+Q_b},\qquad
+S^{\rm gap}=\frac{-i\gamma(P_f)}{1+Q_f}.
+\]\par
+후자는 질량 부호를 평균한 기호다. 두 장에서 기준 진폭을 1로 두었다. 기호 상한은 각각 1과 $1/2$이며 후자의 기준 단위 차이는 고정 상수다. $1/(1+Q)=1-Q+Q^2/(1+Q)$에서 스칼라 4차, 페르미온 3차 나머지가 나온다. 두 경우 모두 $\beta=2$를 쓸 수 있다. 각각의 나머지 상수와 UV 지수 2, 1의 허용 상수는
+\[
+B_b=\max(1,v_b^2)^2,\quad B_f=\max(1,v_f)^3,\quad
+A_b=\max(1,v_b^{-2}),\quad A_f=\max(1,v_f^{-1})
+\]\par
+이다. 모든 상수가 따로 균일하다. 비율만 유계라는 조건으로 정리의 나머지 가정을 대체할 수는 없다.\par
+페르미온에서 $k=0$, $a=(1+v_f^2)/2$이면 시간핵은 $\gamma(n)\gamma(L_{v_f}n)e^{-U/\sqrt a}/(2a)$이다. 지표의 반에르미트 부분 노름은 $|1-v_f|/2$이고 시간 인자의 노름은 $\sqrt a/2$이다. 따라서
+\[
+h_{\rm test}=\frac{|1-v_f|}{8\sqrt a}\le h^{\rm gap}_\psi,\qquad
+|r-1|=8\sqrt a\,\frac{1+v_f}{v_f^2}\, h_{\rm test}\le30 h_{\rm test}.
+\]\par
+상수 30은 $1/\sqrt{1.4}\le v_f\le1/\sqrt{0.75}$에서 충분하다. 시간 지수함수로 압축한 실축 적분과의 최대 오차는 $3.13\times10^{-17}$ 이하였다. 이 모형에서는 운동량 행렬이 대칭이어서 선형 비교까지 가능하다. 일반 정리의 최악 로그 손실을 포화시키는 예는 아니다.\par
+\par\Needspace{4.3\baselineskip}\addvspace{6pt}\smalltitle{6.3 점별 상계와 적분은 서로 다른 질문이다}
+$0<h\le1$일 때 $L(h)=[h\log(e/h)]^{2/3}$, $L(0)=0$으로 둔다. $L$은 증가하며 $h\le L(h)$이다. 위 단위 갭에서는 $|r-1|\le30 L(h_{\rm test})$를 얻는다. 임계 단면에서도 §4와 §5.2의 하계 때문에 충분히 늦은 시각에 $|r-1|\lesssim L(h_\psi)$이다. 후자는 별도의 단면 추정이다. 원점 정리를 임계 전파함수로 옮겨 쓴 것은 아니다. 전체 비등속 표본의 $|r-1|/L$ 최댓값은 단위 갭 시험에서 1.83509, 운동항 단면에서 0.96860 이하였다. 두 가지 자기 에너지 처방의 유한 압축에서도 0.96860 이하였다.\par
+$t$에 대한 누적량 $I(T)=\int_0^T L(h)\,dt$와 $J(T)=\int_0^T yL(h)\,dt$를 분리한다. 비등속 초기값과 $h\asymp |r-1|$인 경우에 4차원에서
+\[
+L(h)\asymp t^{-14/45}(\log t)^{2/3},\quad
+I(T)\asymp T^{31/45}(\log T)^{2/3},\quad
+J(\infty)<\infty .
+\]\par
+\strongko{수렴의 원인} $h\asymp\Delta=|r-1|$이고 $d\log\Delta/ds=-G(r)$이므로 $G$가 양의 하한을 갖는 구간에서는 임의의 $a>0$, 유한한 $b\ge0$에 대해
+\[
+\int^\infty y h^a\log^b(e/h)\,dt
+\ \lesssim\ \int^\infty e^{-a G(1)s}(1+s)^b\,ds<\infty .
+\]\par
+여기서 $G(r)-G(1)$의 적분 가능성과 $\Delta\sim c e^{-G(1)s}$를 썼다. $a=b=2/3$은 한 예다. 따라서 가중 적분의 수렴은 RG 시간변수의 구조를 확인한 것이다. 정리 6의 일반 상계가 이 모형에서 포화되는지, 로그 인자를 제거할 수 있는지는 이 수렴만으로 판정할 수 없다.\par
+양의 $\epsilon$에서는 $L\asymp t^{2/3}e^{-14\epsilon t/45}$이고 두 적분 모두 유한하다. $s$로 바꾸면 $J=\int L\,ds$이므로 차이가 선명하다. 예를 들어 공통 속도의 변화 $\int |d\log f/dt|dt$를 이 상계로 제어할 때는 $F=O(r-1)$에 이미 $y$가 곱해져 있어 $J$가 관련된다. 점별 안정성 정리 자체는 누적 오차 방정식을 주지 않는다.\par
+\par\Needspace{15\baselineskip}\begin{center}\includegraphics[width=.89\linewidth]{\FigDir/figures/loss.png}\end{center}
+\strongko{그림 3} 왼쪽은 운동항의 $z=1$ 페르미온 시험, 오른쪽은 두 점별 비교다. $r_0=1.4$, $s=9$에서 $I$는 $D=4,3.9,3$ 순서로 $4.00237\times10^{14},17.02358,2.56097$이다. 같은 $s$의 $J$는 모두 0.3685071이다. $s$에서 속도만의 함수이므로 이 일치는 예상된다. 격자를 두 배로 늘린 적분의 최대 상대 변화는 $2.72\times10^{-8}$ 이하였다. $s=9$의 유한 적분값과 무한 구간의 수렴 판정은 구분했다. 비국소 핵의 더 짧고 성긴 적분은 경향 확인용으로만 보존했다.\par
+\par\Needspace{6\baselineskip}\addvspace{11pt}\pdfbookmark[1]{7 · 반사핵 수치 검증과 판정}{s7}\sectiontitle{7 · 반사핵 수치 검증과 판정}
+\par\Needspace{4.3\baselineskip}\addvspace{6pt}\smalltitle{7.1 Laguerre 압축과 독립 대조}
+$\ell_j(\tau)=\sqrt2 e^{-\tau}L_j(2\tau)$를 사용한다. Laplace 변환은 $\sqrt2(s-1)^j/(s+1)^{j+1}$이므로 $q=\tan(\theta/2)$로 바꾸면 시간핵의 $ij$ 성분은 대각 부호 $(-1)^{i+j}$를 기저에 흡수한 뒤
+\[
+\int_{-\pi}^{\pi} A(\tan(\theta/2))
+e^{\pm i(i+j+1)\theta}\,\frac{d\theta}{2\pi}
+\]\par
+가 된다. $\pm$는 시간 부호이고 음전하에는 바깥의 마이너스도 적용한다. 지표 행렬은 기호의 실수 벡터 계수 적분 뒤 곱한다. 각 압축에서 $H_T$의 최소 고유값과 $K_T$의 양끝 고유값을 따로 계산했다.\par
+운동항 폐식에는 $z$ 257점, 비국소 핵에는 $z=0,0.5,0.85,1$을 사용했다. 주 계산은 시간 기저 10개, 각 반구간 $\theta=\pm\pi(1-x^3)$에 Gauss 점 128개, 내부 Feynman 매개변수에 24개다. 9개 궤적에서 각 89개 스케일을 계산하고 세 처방의 총 9,612개 단면을 보존했다. 유한 기저와 유한 접선 집합에서의 최댓값은 정확한 적분이라면 전체 노름의 하계다. 실제 값에는 구적 오차도 있다.\par
+대표 스케일에서 기저를 고정한 채 적분점을 208개와 48개로 바꿨을 때 결함의 최대 변화는 $7.83\times10^{-14}$ 미만이었다. 기저를 18개로 늘리고 각도 구적점을 240개로 올리면 최대 변화가 $7.67\times10^{-7}$ 미만이었다. 후자의 수치는 무한 행렬 꼬리의 인증 상계로 사용하지 않았다. 별도 35단면에서 기저 16개로 운동항 폐식과 비교한 최대 절대차는 $1.59\times10^{-13}$ 미만이었다. §5.2의 첫 모드 미분을 실축 적분과 중심차분으로 대조한 최대 차이는 $1.77\times10^{-10}$ 미만이다.\par
+\strongko{재현 자료} 동봉한 README에 실행 명령과 표별 단위를 정리했다. 전체 20개 CSV, 18,459행, 4개 그림과 3개 수치 요약을 두 번 생성했다. 27개 파일의 SHA-256이 모두 일치했다. 적분 좌표를 바꾼 독립 검산과 기호 항등식 대조는 동일 코드 재실행과 분리했다.\par
+\par\Needspace{15\baselineskip}\begin{center}\includegraphics[width=.89\linewidth]{\FigDir/figures/defects.png}\end{center}
+\strongko{그림 4} $D=3.9,\ r_0=1.4$에서 실선은 $h$, 점선은 $d$이다. 같은 시간 기저와 접선 표본을 썼다. $10^{-12}$ 이하는 그림에서 숨겼다. 오른쪽 점선이 끝나는 것은 양성 인증을 뜻하지 않는다. 두 전하의 수치 차이는 $10^{-12}$ 미만이다.\par
+\par\Needspace{4.3\baselineskip}\addvspace{6pt}\smalltitle{7.2 같은 시각에서의 비교}
+$t=20$, $r_0=1.4$에서 엄격한 1차 절단의 압축 결과를 적는다. 끝 두 열은 같은 스케일의 보완식과 운동항의 총 결함이다.
+\[
+\begin{array}{c|cc|cc|cc}
+D&d_\phi& h_\phi&d_\psi^+& h_\psi^+&\delta_{\rm pw}&\delta_{\rm kin}\\ \hline
+4&5.91\times10^{-4}&0.03013&1.51\times10^{-3}&0.04719&0.04719&0.04716\\
+3.9&9.84\times10^{-5}&0.02152&4.31\times10^{-4}&0.03120&0.03120&0.03115
+\end{array}
+\]\par
+한편 $D=3.9,\ t=100$에서는 운동항 $d_\psi^+=3.79\times10^{-7}$에 비해 보완식의 압축값은 약 $1.4\times10^{-14}$로 수치 판정 한계 안에 든다. 두 $h_\psi^+$는 각각 $7.0468\times10^{-4},7.0598\times10^{-4}$다. $d$가 0임을 추론하거나 이 자료에 자유장의 2차 지수를 맞추지 않았다. 보완식 $h_\phi,h_\psi$의 꼬리 회귀 감쇠율은 4차원에서 0.466663, 0.466703이고 3.9차원에서 0.0466662, 0.0466703이다.\par
+\par\Needspace{4.3\baselineskip}\addvspace{6pt}\smalltitle{7.3 연구 목표에 대한 결론}
+\strongko{동역학} 공통의 양의 극한 속도는 이 모형의 1-loop 베타 함수가 만든다. $y$의 시간 적분이 무한하고 상대 속도의 고유값이 양의 감쇠율을 준다는 두 조건이 함께 쓰였다. 결합이 처음부터 없거나 임계면을 충분히 따라가지 못하면 같은 결론은 보장되지 않는다.\par
+\strongko{반사 기하} 각 스케일의 공통 좌표로 측정한 $h$는 두 종류의 자기 에너지 처리에 걸쳐 안정적으로 속도 차이를 추적한다. 어느 하나의 초기 속도를 기준으로 고정하면 공통 속도 자체가 이동하는 효과가 남는다. $\sigma_2$는 시험 가족의 조건을, 단면 $B/A$는 비교의 정칙성을 기록한다. 어느 양도 반사 방향의 풍부함을 독립적으로 만들어 내지 않는다.\par
+\strongko{남은 검증} 실제 상호작용 스펙트럼의 $d$와 고차 RP가 남아 있다. 다음 계산에서 먼저 통제할 대상은 등속에서 양의 스펙트럼을 갖는 시간핵과 그 비등방 보정의 균일 오차다. 유한 차수의 로그 절단을 더 깊은 시간까지 시험하는 방식에는 §5.3의 한계가 있다. 이 조건이 없으면 $h$의 수렴과 전체 상태의 양성을 연결할 수 없다.\par\end{document}

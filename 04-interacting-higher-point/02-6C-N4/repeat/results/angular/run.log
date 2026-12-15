@@ -1,0 +1,27 @@
+2026-12-14T21:05:06.315240+00:00 N4-angular seed 614405
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/angular.py work/n4/ad2/results/angular
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+angular.py 50df108048569a07c01788f2f24800c60740d250404fe81e580a5f5b0282528f
+CSV laguerre 154 rows 22d5627dcff59d07a581912106b91e9f41830391f127e3a23af3190569ef1dc8
+CSV min_vector 32 rows a49741da0f3cb9fe01a1f285afb134bb215b24d73f5879b271b40db2800f7961
+CSV hankel 144 rows 1a1b597b37db2ef15650118d5b7b3f57fcaf6224c77a89cf705d3bec57b56fe4
+CSV independent 22 rows 4fb7bc81b45a921565340de51cac2a029cb0763c51259cc34cb46b6c00efea65
+convolution_error = 1.0824674490095276e-15
+PASS Laguerre_convolution
+KL_error = 2.220446049250313e-16
+PASS Cayley_coefficients
+PASS exterior_identity
+PASS inner_failure
+CSV modes 1089 rows 475dd1fd23a7340373e1b421a8d0ee0d1869ecb695b74c8d8c8c11b5d2c27d24
+CSV angles 121 rows d7099312fd50161f220333ff9b0b7e8dde92b0938f2f60fe8ba588ee2a46ed3c
+PASS angular_selection
+max_abs_four = 0.0024068247847110085
+PASS angular_four_survives
+CSV shift 9 rows 228ff8e1912676fb2b5d92504132c63cc70c7761eb8c8cf0b360295074d487a3
+class shift n min base diff max 0 0.0 8 -0.006330399716590781 3.399592179840697e-23 0.05733683381731535 0.31459630295705354
+class shift n min base diff max 0 2.0 8 -3.290389100484063e-23 -3.290389100484063e-23 0.0 0.03411985402196616
+class shift n min base diff max 1 0.0 8 -0.005740421328954883 3.399592179840697e-23 0.05704344888317891 0.3141882369195613
+class shift n min base diff max 1 2.0 8 -3.290389100484063e-23 -3.290389100484063e-23 0.0 0.03411985402196616
+ALL CHECKS PASSED 6 elapsed_s 0.1156

@@ -1,0 +1,29 @@
+{
+  "checks": {
+    "Wick_bounds": true,
+    "complex_shoulder": true,
+    "four_point_frames": true,
+    "harmonic_sign": true,
+    "log_border": true,
+    "power_tails": true,
+    "rank_refine": true,
+    "rank_two": true,
+    "rare_sector": true
+  },
+  "metrics": {
+    "no_single_normal": 1820,
+    "quad_spread": 2.0761170560490427e-14
+  },
+  "rows": {
+    "bounds": 144,
+    "frames": 1820,
+    "modes": 9,
+    "nonergodic": 192,
+    "outer": 27,
+    "power": 6,
+    "two_ranks": 15,
+    "vertical": 26
+  },
+  "seed": 614410,
+  "tag": "N4-insertion"
+}

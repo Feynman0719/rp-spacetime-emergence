@@ -1,0 +1,18 @@
+2026-12-14T10:56:30.334968+00:00 bounds seed 72802
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/bounds.py work/kl/run3/results/bounds
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+bounds.py 9713d9a199e4acce3a8feb9ad67fab48d7d873e8d79c3afbe89e310e8bc9c635
+CSV envelopes 18 rows 1298693e50ebbc22ad75bfc75d50d4661cbdf62c453668e38c9c8da475c5233c
+CSV comparison 24 rows 94a6569066e8b67420543445e438a226c7a567cdf9c6bd7ebffe27f4a08e3001
+PASS bounds_samples
+CSV escape 22 rows 69a60c040abf8779212ce9fb0a088dd4235111ef2d334b118c5268021c083e5b
+CSV two_metrics 11 rows 09d457b91493ba52b26c4bbedecd350f094c36aea42aa3fcde0b11d50c15bb42
+PASS escape
+PASS two_metrics
+CSV spread 18 rows 6b7136fe3ac5671fcb71921957358ef6c065ed7459371986bd55939334046a76
+PASS bands
+CSV critical_shell 48 rows cec00e5672f8983e855c1edf2d401f4f0fe042094cea5f0151a48577a347fe1c
+PASS critical_boundary
+ALL CHECKS PASSED 5 elapsed_s 0.4109

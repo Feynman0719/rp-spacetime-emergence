@@ -1,0 +1,26 @@
+2026-12-14T21:06:26.412306+00:00 N4-remote seed 559813
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/remote.py work/n4/ad2/results/remote
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+remote.py f7dd64dcfe499146a3679cf339aeee0cd604e45c3a3f62d88fc1f9c85e5b5f82
+CSV frames 625 rows 8c30e9f1a43e9354867031cce16287ce2e24a4ecff20990642be5c5289ef1016
+frames = 10
+PASS basis
+CSV depth 19 rows 46ecebb98096502503e5c8943620959cdf1c8126de54f46567eb13ef0b15f87c
+PASS support
+PASS depth_tail
+CSV tree 699 rows 7237acef81ecfcb9075ffcb87afb48e34c823e27102bb1eac9a1b71c75feb912
+max_tree_depth = 7
+tree_max_error = 4.440892098500626e-16
+PASS tree
+CSV young 60 rows 5182b0fde77e37537e7499a9b073c06ea78a012ddc351816936c12405e65b3a2
+PASS young
+largest_near_to_broad = 0.7312742044614904
+CSV sign 38 rows 499d5b4236a7b8219de69f524fc04563b27f87283f080eadd1b6aceb2b724384
+PASS atom
+CSV spectral 42 rows 7584f5dbd83692d3e64dbbcf63a038119467a2f1cf8564d27765ff8d80222921
+PASS center
+PASS exponential
+worst_multiplier = 0.9859705946763774
+ALL CHECKS PASSED 8 elapsed_s 0.1466

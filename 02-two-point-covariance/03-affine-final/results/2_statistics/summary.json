@@ -1,0 +1,21 @@
+{
+  "checks": {
+    "Q_changes_sign": true,
+    "antilinear_commutes": true,
+    "bosonic_B": true,
+    "complex_full_counterexample": true,
+    "constant_fibre_B": true,
+    "indefinite": true,
+    "ordinary_anticommutator": true,
+    "positive_pullback": true,
+    "real_involutions": true
+  },
+  "metrics": {
+    "max_sign_error": 1.006272843167656e-15
+  },
+  "rows": {
+    "orthogonal": 128
+  },
+  "seed": 614212,
+  "tag": "2-boson"
+}

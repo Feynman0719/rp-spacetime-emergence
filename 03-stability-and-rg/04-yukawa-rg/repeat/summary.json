@@ -1,0 +1,24 @@
+{
+  "suites": {
+    "check": {
+      "checks": 5,
+      "rows": 2417,
+      "tables": 4
+    },
+    "flow": {
+      "checks": 10,
+      "rows": 3632,
+      "tables": 8
+    },
+    "kernel": {
+      "checks": 7,
+      "rows": 12410,
+      "tables": 8
+    }
+  },
+  "total": {
+    "checks": 22,
+    "rows": 18459,
+    "tables": 20
+  }
+}

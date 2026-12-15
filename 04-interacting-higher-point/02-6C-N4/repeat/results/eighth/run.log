@@ -1,0 +1,24 @@
+2026-12-14T21:05:11.333587+00:00 N4-eighth seed 614412
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/eighth.py work/n4/ad2/results/eighth
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+eighth.py 5fbfca0e84540990b7412c86c191075e7e69b145562a017fc13fc0eba81a7b2c
+PASS valid_covariance
+asymptotic_tensor = 0.6920988129338077
+PASS leader_sign
+CSV harmonic 11 rows d869d35d2b2265e3ae1d2dea099f29e8cbdca71c6c2a74946f5f86b1f6156d8f
+CSV gram 110 rows 2c589be3a3b34a9b240ef8b63555c735e431ed913c2142e6db36cacc9bd5dbea
+CSV components 22 rows bd487d34085eaa541d7ce76b5091e61740e241fd616e6f0daf739352fa951b82
+CSV angle_scan 128 rows bed20fc0223bd95510b6ce601113d8de7e6798929587e61b71ee0fb8d29ff773
+PASS high_harmonic_negative
+factor_err = 3.8191672047105385e-13
+PASS phase_factor
+independent_polar = 5.275246905966924e-11
+PASS angular_cross
+refinement = 1.2249669834041299e-08
+PASS quadrature_refine
+PASS asymptote
+PASS free_control
+PASS eventual_violation
+ALL CHECKS PASSED 9 elapsed_s 3.1592

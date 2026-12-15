@@ -1,0 +1,24 @@
+2026-12-14T07:43:35.064515+00:00 T seed 614101
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/tensor.py work/mnr/j1/results/T
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+tensor.py cb57f823f5c8ca205f0ea0063ced7b3e53e82f5c674f1959e733bd007c4c435e
+PASS positive_traceless_contact
+PASS B4_exact
+PASS continuous_defect_squared_two
+CSV planes 6 rows 23b708ee9af6fe9b09308c28d161af3c1e4e5a01c75ce3b68a8fef31451e8230
+PASS Jm_equals_minus_Jn_six_planes
+PASS planes_span_Sym0
+CSV jzero 6 rows 649bf6db0d575d80cccd21373d55932173bc540510c7e2918e24865b7629259a
+PASS both_resonances_nonzero
+CSV white_Wick 5 rows b09c50d1c7be1ce09bdd6122e0477f03d2bd702ef07677e854cfee6611f0058d
+PASS full_B4_cross_gram_control
+CSV opposite 32 rows 89e3f7dfecb7af343d19c46c46e527c1b46eccb06f3f52896401f1c466655155
+PASS opposite_nonzero_residue_fails
+CSV resonances 84 rows c7dbf2112b521300f194b218682822a55070aafefe1c6e63541c887128e9a2e2
+PASS low_spin_full_alias_set
+PASS spin2_j0_alias_set
+CSV pin 96 rows 0f1112e7f4338495fd78ab33fc426363fd46c93c6cd1c8107cd8edc96ec96913
+PASS Pin_96_exact
+ALL CHECKS PASSED 11 elapsed_s 0.4099

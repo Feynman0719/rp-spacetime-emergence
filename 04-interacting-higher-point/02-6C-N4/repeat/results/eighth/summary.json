@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "angular_cross": true,
+    "asymptote": true,
+    "eventual_violation": true,
+    "free_control": true,
+    "high_harmonic_negative": true,
+    "leader_sign": true,
+    "phase_factor": true,
+    "quadrature_refine": true,
+    "valid_covariance": true
+  },
+  "metrics": {
+    "asymptotic_tensor": 0.6920988129338077,
+    "factor_err": 3.8191672047105385e-13,
+    "independent_polar": 5.275246905966924e-11,
+    "refinement": 1.2249669834041299e-08
+  },
+  "rows": {
+    "angle_scan": 128,
+    "components": 22,
+    "gram": 110,
+    "harmonic": 11
+  },
+  "seed": 614412,
+  "tag": "N4-eighth"
+}

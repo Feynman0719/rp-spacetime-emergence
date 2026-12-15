@@ -1,0 +1,27 @@
+2026-12-14T21:03:58.697392+00:00 N4-critical seed 614425
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/critical.py work/n4/ad1/results/critical
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+critical.py beeca8be247b325102184d932f01ecd1c6b9c32ab2ecb65a321dccda8af5e0aa
+CSV shrink 76 rows 45c0f2910f5a359ea5e1ea1def72f81b56943c80cf878bb5d0fd1fd93b4f36ac
+CSV slopes 4 rows 1664b7a860ec9796dde266ec40d077616728b049a6f3bfb597037611a172c325
+limit_error = 1.9099610781836418e-11
+PASS Gaussian_beta_limit
+PASS variance
+PASS fourth_rate
+refinement = 2.7873592323146568e-11
+PASS second_grid
+CSV top 120 rows d7f3d9d4190c3e8cf76ff69c5167e52733decdc351f526cc662c9cb078ba8437
+CSV independent 32 rows 5cc24c04ae9b85ad45d380bebf69bf7caaf75b64de1d1071bbe139276cf5a5de
+PASS pair_and_square_slope
+angular_relative = 3.2862601528904634e-14
+PASS independent_harmonic
+CSV gram 1056 rows 625ea8173a1669c5666f3b0e7cfa1072947d490398df54ff5a6437fed63524ba
+CSV quadrature 144 rows bfba4224dfa45214e6ea27fa3a44795d23fbeb2aa321851a554ac56a74199efe
+CSV first 16 rows 6a8fdeb87524847714c7822e578716a7dd87358299a579dc8d3f15afb2c7a866
+shell_log_error = 9.094947017729282e-13
+PASS shell_refinement
+PASS all_negative
+PASS asymptotic
+ALL CHECKS PASSED 9 elapsed_s 1.6634

@@ -1,0 +1,22 @@
+2026-12-14T21:05:10.828150+00:00 N4-tube seed 614411
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/tube.py work/n4/ad2/results/tube
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+tube.py 1df0b7353948b6b4a070b2109904e4b9913304f4fc32246e3d295a1d42510ea4
+CSV chart 121 rows 6b9e2dbb62dea32fa6f7b479f9d503db1a07226f91ea5fa1684b1c644d76c646
+PASS strip_constraint
+long_chart_relative = 4.0998981987172556e-11
+PASS chart_identity
+CSV doubling 192 rows e2418b5c76dc4b44492e0c2d2cae2efaf20c434898bcfd55fb8b943b757fb543
+CSV depth 216 rows 6915d8cf319902fc9bd5054e27373742f2175e547d7ac678c7880367bf3dd832
+PASS exact_widths
+PASS binary_cover
+CSV tree 17 rows 0dd529f7860857cf61a77d4615187f7b6f689d684004fd2cd4dc92e27ff168ad
+PASS max_tree
+CSV wick 8 rows af68d24fa02a84bc8aac0c65236587e740723f5d5d00dcbbb03ae4ad06a3f448
+CSV cover 256 rows 0cd2fa3ec570085e55e0cae7356d8e0d510c64d3e6e780411261860d85a3e5d1
+wick_complex_error = 3.7794406824972263e-11
+PASS joint_rotation
+PASS four_chart_cover
+ALL CHECKS PASSED 7 elapsed_s 0.2633

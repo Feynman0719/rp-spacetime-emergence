@@ -1,0 +1,32 @@
+{
+  "command": [
+    "outputs/6C-N3/code/reproduce.py",
+    "work/n3/run1"
+  ],
+  "cpu": "arm64",
+  "interpreter": "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+  "os": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "packages": {
+    "matplotlib": "3.10.8",
+    "mpmath": "1.3.0",
+    "numpy": "2.2.4",
+    "scipy": "1.15.2",
+    "sympy": "1.13.3"
+  },
+  "python": "3.13.2",
+  "seed_hash": 0,
+  "sources": {
+    "algebra.py": "278b347be2d09ab15256eb2b60a18b14c519d764fa1e80d99dbce9f473188bba",
+    "bench.py": "cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b",
+    "channels.py": "9fea2ff776a5ba9616852af1fea9ca9ed5c4119219ba27fba1777656aa0480d8",
+    "contact.py": "ec4cf4d318ff7caeb41bb12df0888ba3c9cbfa84997d5730e116b8addc280143",
+    "continuous.py": "8081aa4808d6148c95bf071446cda7a316b82b07d7a0754d8e141b552c4711a8",
+    "escape.py": "c02007fd0eee8177053d7162ed6e783f0144ee348f7a1bafc8629afc121d79de",
+    "moment.py": "7a2477ef8b32121a58be8efdb4e095a6e02dbf42455604eb193a86d1c093eb49",
+    "plots.py": "9066712cd163f2aee76ecb518d931f226d6d436e74861377ee704cd86578fca9",
+    "reproduce.py": "93faaa6617d22fda76501b3b619e14a9e74305f859308de1cd0a5e84067f259d",
+    "vertex.py": "b2567de2e5a8dbe5baf5d4c2ab3be67f598ba6ad2dce1745eed4955166265b1b"
+  },
+  "start_utc": "2026-12-14T12:13:30.518403+00:00",
+  "threads": 1
+}

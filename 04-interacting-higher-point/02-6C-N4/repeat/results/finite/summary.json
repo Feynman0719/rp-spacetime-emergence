@@ -1,0 +1,24 @@
+{
+  "checks": {
+    "continued_margin": true,
+    "degree": true,
+    "geometry": true,
+    "positive": true,
+    "two_cuts": true
+  },
+  "metrics": {
+    "max_error": 2.385088261370574e-14,
+    "min_gap": 0.275426191466568,
+    "min_gram": 0.026947605299601454
+  },
+  "rows": {
+    "columns": 112,
+    "coordinates": 625,
+    "count": 2,
+    "gram": 28,
+    "paths": 56,
+    "points": 35
+  },
+  "seed": 274318,
+  "tag": "N4-finite"
+}

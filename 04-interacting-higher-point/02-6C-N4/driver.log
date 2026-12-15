@@ -1,0 +1,1271 @@
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/distance.py work/n4/ad1/results/distance
+2026-12-14T21:02:10.531057+00:00 N4-distance seed 614401
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/distance.py work/n4/ad1/results/distance
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+distance.py d97ee62ecf8db88309483ebb600ddf39109f899178bf6d98ec6fddae12e2ae36
+form_error = 1.3322676295501878e-15
+PASS Bessel_normalization
+unit_form = 0.25599736497939807
+variance_Y = 0.008407692549499263
+variance_X = 6.794955311663871
+CSV two_point 39 rows 201a723f068f3e2f443352471fdf0275cf681f3437186d6159861288029e7d8a
+CSV degree2 156 rows 02bd2e20d7d775ad4683019d4676dc5b4c490ca675897b95e12c65eb2f698674
+CSV competition 624 rows 0da70a52f50c156cedf1b3f344715305e4526323d7dd0869d90295342377f28a
+PASS strict_linear_norm
+PASS cubic_diagonal_positive
+PASS quadratic_violation_all_sampled
+PASS long_gap_signs
+PASS sixth_changes_result
+CSV fit 64 rows 29df24467752f768b23047746cf9fa7a109310cc6efdd659df1a8691a10cdeac
+slope_error = 0.0006842060732884198
+PASS leading_exponents
+subleading_error = 0.08883268635951991
+CSV crossings 12 rows 706ffb2ee3eea8eb17875ffd01c59fb31c858df7bfb047f6c7cfc70d95f5cfc0
+PASS transition
+CSV convergence 48 rows fb422ef6148e475a81d43de34c455f0e6302d97a53936c85c6f01380266fe917
+relative_spread = 3.189229014211037e-08
+PASS grid_refinement
+polar_spread = 1.5131229602616258e-12
+PASS independent_pole_parts
+full 0 L 1.0 Q11,13,33 9.606210330911731e-05 -3.562148181691667e-11 1.1597821711664917e-11 ratio 1.1389258331753926e-06
+full 0 L 3.0 Q11,13,33 3.720324213958564e-09 -1.617659779539055e-19 3.1088574162663375e-19 ratio 2.26252185089377e-11
+full 0 L 5.0 Q11,13,33 3.892148341513891e-13 -6.177025847329209e-26 1.7875476207448776e-25 ratio 5.484181667803261e-14
+full 0 L 10.0 Q11,13,33 1.3888111368747996e-22 -1.7687826832045826e-40 7.0095337734727365e-40 ratio 3.2137836164337534e-19
+full 0 L 40.0 Q11,13,33 2.9157561501025726e-76 -1.75313027374563e-121 8.81926741651529e-121 ratio 1.195211235371941e-46
+full 1 L 1.0 Q11,13,33 9.606210330911731e-05 5.154800151666606e-10 1.1798049317052058e-11 ratio 0.0002344560082511007
+full 1 L 3.0 Q11,13,33 3.720324213958564e-09 1.8273940405950843e-14 3.118495201672554e-19 ratio 0.28783164486341356
+full 1 L 5.0 Q11,13,33 3.892148341513891e-13 1.8759990588204435e-18 1.791603533308319e-25 ratio 50.470073577538486
+full 1 L 10.0 Q11,13,33 1.3888111368747996e-22 6.654960876168164e-28 7.0223932786574426e-40 ratio 4541116.827995698
+full 1 L 40.0 Q11,13,33 2.9157561501025726e-76 1.4003764629553398e-81 8.833141816876198e-121 ratio 7.614181096269074e+33
+ALL CHECKS PASSED 10 elapsed_s 13.4916
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/pade.py work/n4/ad1/results/pade
+2026-12-14T21:02:24.265462+00:00 N4-pade seed 614402
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/pade.py work/n4/ad1/results/pade
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+pade.py 95b6d3b614381910ea6913393e88b402ba931c4f78c2dbe719a8efda3f311191
+CSV nodes 78 rows 2ae132af3f0b6f32fff2279c9e88d727edb3030596cbed629a831fbe4d4484b5
+CSV pade 39 rows 69a758d0ed5e82c3f1b7347015d6573570abcf574aae6ba0e2df23f4116052ac
+CSV moments 156 rows 4123d6f131c1cc3ec835b44a918b502f2d9477afc01c654becd9d7524894662c
+CSV filtered 52 rows 5713f53a11d81349e72a0042be7dfae5ba0940196570f19a39ca047ef8b4e4dc
+CSV refine 52 rows ce81baef905ad5c635cd48c3183c3f999d739d6d521d99e57adf23da61914a85
+max_moment_error = 4.440892098500626e-16
+PASS Pade_moments
+mass_integral_difference = 6.870060076380469e-13
+PASS Legendre_filter
+parts_refinement = 8.881784197001252e-16
+PASS radial_derivatives
+base_check = 3.778610091487167e-09
+PASS direct_vertex
+PASS no_exact_null
+PASS spectral_lower_bound
+PASS filter_reversal
+distance 1.5 first sampled failure 1 first lower-bound failure 3
+distance 2.0 first sampled failure 2 first lower-bound failure 3
+distance 4.0 first sampled failure 3 first lower-bound failure 4
+distance 10.0 first sampled failure 5 first lower-bound failure 6
+ALL CHECKS PASSED 7 elapsed_s 2.1894
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/gram.py work/n4/ad1/results/gram
+2026-12-14T21:02:26.756294+00:00 N4-gram seed 614403
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/gram.py work/n4/ad1/results/gram
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+gram.py eec3cc0ca917d2debdb69fe893ff62b0eb70fd5ea84684737d8dca7da0521be8
+PASS ordinary_density_positive
+CSV angles 32 rows e2fc9d77a044ad82dbabee007da5d7d8a8d465d89029db0906593872bef4fb83
+angle_error = 5.551115123125783e-16
+PASS angular_order_8
+CSV quadratic 324 rows a717bc395773903a3b02eed1bef3c9519cd41dd9937dcfd829370c960d6df5e1
+CSV harmonic 108 rows cf4f89ed7f87fe39a0c4e04779a732ffc02ec4b297941fa6d5ad20f43904f9ee
+CSV degrees 192 rows da05dc193bb47e6edcd26d31a0e5758bd0a176031b474ebbf8fef0be36ce9228
+CSV baseline 24 rows b35590ea0502ac4c0bec4034341be4c717092c1c90edf3dbfd35873c3a599e7a
+CSV selected_matrices 960 rows b5841cdd71159b3b30fc88f6f461324c0a292a63cdf6c1973c84dbc7b986d49a
+CSV optimizers 240 rows 47062535b30c07609d485e362ddc7c0b8631cfe3fae519825bfe4ec4346738b2
+CSV cumulant_check 8 rows a1f81bbb2abf287051b4cd212c8dc1a36c4baeac5f7e477135be0580e29bd506
+CSV basis 15 rows 809308cfd77fb779275488a5a97605753e1f90a0e7ee70a0737a7edff4607477
+other_moment_error = 1.2140550167214585e-14
+PASS independent_moment_recursion
+PASS free_control
+PASS strict_Q11
+PASS strict_leading
+PASS optimized_violations
+PASS quadratic_both_signs
+PASS harmonic_both_signs
+gen_eigen_residual = 3.596811089669367e-18
+PASS residual
+ordinary_min = 0.0018814971505527287
+full/normal/law/nu/L/degree/min 0 0 0 0.0 0.75 1 5.664786307443751e-05
+full/normal/law/nu/L/degree/min 0 0 0 0.0 0.75 2 -1.0490610779645404e-08
+full/normal/law/nu/L/degree/min 0 0 0 0.0 0.75 3 -1.0490610780106645e-08
+full/normal/law/nu/L/degree/min 0 0 0 0.0 0.75 4 -1.1110687277275222e-08
+full/normal/law/nu/L/degree/min 0 0 1 0.0 0.75 1 5.664786307443751e-05
+full/normal/law/nu/L/degree/min 0 0 1 0.0 0.75 2 -1.0490610779645404e-08
+full/normal/law/nu/L/degree/min 0 0 1 0.0 0.75 3 -1.0490610780563091e-08
+full/normal/law/nu/L/degree/min 0 0 1 0.0 0.75 4 -1.1140629312278356e-08
+full/normal/law/nu/L/degree/min 1 0 0 0.0 0.75 1 5.664786307443751e-05
+full/normal/law/nu/L/degree/min 1 0 0 0.0 0.75 2 -1.0558824674004073e-07
+full/normal/law/nu/L/degree/min 1 0 0 0.0 0.75 3 -1.0558824674027454e-07
+full/normal/law/nu/L/degree/min 1 0 0 0.0 0.75 4 -1.1242436117991239e-07
+full/normal/law/nu/L/degree/min 1 0 1 0.0 0.75 1 5.664786307443751e-05
+full/normal/law/nu/L/degree/min 1 0 1 0.0 0.75 2 -1.0558824674004073e-07
+full/normal/law/nu/L/degree/min 1 0 1 0.0 0.75 3 -1.0558824674049015e-07
+full/normal/law/nu/L/degree/min 1 0 1 0.0 0.75 4 -1.127961243176841e-07
+ALL CHECKS PASSED 10 elapsed_s 7.7681
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/spectrum.py work/n4/ad1/results/spectrum
+2026-12-14T21:02:34.766960+00:00 N4-spectrum seed 614407
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/spectrum.py work/n4/ad1/results/spectrum
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+spectrum.py 1f9b2043699f348c3bfd7b01352dbe3755a7c9fb38c8709789f1e9b36b7f215c
+PASS one_particle_coefficients
+pole_value = -3.725056201114362e-07
+pole_angular = -5.8113653743605564e-09
+PASS three_body_positive
+CSV pole 20 rows 4abc0915ed23905a67980027af842cb336e8bd7a57fb010acfc064f7964c97b9
+CSV optimal 80 rows c204b7185119a322da495b9d45b7eb9da3924174df439e40b0f15f080d8d1749
+unfiltered_recheck = 3.3011371414204405e-12
+PASS pole_plus_continuum
+PASS Cauchy_upper
+PASS ordinary_one_three_failure
+CSV projection 80 rows bc480e7bf2c93b6e303e697be06e56a28c25d0814f64f7442134d25ddbc52019
+CSV compact_check 20 rows e3e7f66c8b2f5856556102482afc28bca7abf8fc5c9b674c7c3e44fbabf48615
+CSV phase_space 20 rows 386b8e03b8db4adf5d24a4a83676b032dcdf62e93c297099d0242c77792b210d
+CSV polynomial 184 rows 59881528dd0b391f065e82fa60c07d885719428647731e6e51cd86690ca16b83
+CSV noncompact_quadratic 80 rows e1c44b5fee4a2cb61afa54cdfc9dcb9c4834ff71f533415b859c317666907325
+CSV fast_cut 10 rows 508c09502bd7ba0add37e8bb3a4cdff6804ff68563316e9ed391e33516ac0dec
+C_recheck = 2.9976021664879227e-14
+PASS compact_limit
+Q13_recheck = 1.3322676295501878e-14
+PASS position_vs_Lorentz_phase
+PASS all_vs_radial
+refine_error = 2.353672812205332e-14
+PASS refine
+PASS noncompact_failure
+PASS no_pole_law
+PASS tail_contrast
+PASS exponential_tail
+PASS polynomial_failure
+PASS continuum_budget_small
+CSV threshold_fit 4 rows 701e19a6bc89970eae032f65c9236c43dc5958f201b6a20ceddbf48174b5bb53
+power_spread = 0.02010920459693133
+PASS threshold_fit
+R, L, cost, radial, cubic, ratio 1.5 0.75 2.6522752584456156e-13 2.348072768574229e-13 2.286496719283057e-10 0.0011599733496566093
+R, L, cost, radial, cubic, ratio 2.0 1.0 1.6719702168403628e-15 1.5035798884885858e-15 1.100349427422089e-11 0.00015194902411659115
+R, L, cost, radial, cubic, ratio 4.0 2.0 1.8047207243996724e-21 1.6981062912856416e-21 8.530210794652867e-16 2.115681274290379e-06
+R, L, cost, radial, cubic, ratio 10.0 5.0 5.696564136098148e-33 5.595477540879772e-33 1.7875265960028721e-25 3.186841610545187e-08
+R, L, cost, radial, cubic, ratio 40.0 20.0 1.314152677572999e-76 1.312156612648327e-76 2.63916352507234e-67 4.97942876630571e-10
+R, L, cost, radial, cubic, ratio 100.0 50.0 1.6802065752528663e-157 1.67977433059424e-157 2.821291277415042e-147 5.955452344475136e-11
+ALL CHECKS PASSED 16 elapsed_s 2.5073
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/exchange.py work/n4/ad1/results/exchange
+2026-12-14T21:02:37.651878+00:00 N4-exchange seed 614406
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/exchange.py work/n4/ad1/results/exchange
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+exchange.py ca2c4ec0cacfe24bddeb568e43eedf585bd29d9d5d594a094595f1490f0ac9df
+PASS jet_0
+PASS jet_2
+CSV exchange 420 rows b2ca36ba8393c2b65a0392cc61bff2f2d57065c7af7b175a25beff2fed5e264c
+CSV two_by_two 6 rows f41758e28839c691c9e7f46503a3dc640971c3117f5393e9dce09615230ce203
+CSV linear 90 rows ff20a8e7edb19094a8dc2e14adf0853efd62b5636c33649284636cf9c865b9a0
+CSV refinement 84 rows e414286ad4e44fce54048bdc4568de59f0b2e2727f9668bc3e8d578b929f8aec
+other_quadrature_max = 1.4907779871675686e-18
+PASS cross_convergence
+PASS linear_positive_roundoff
+grid_shift = 7.962109704190423e-20
+PASS quadrature_refinement
+PASS axis_swap_exact_sign
+PASS free_control
+PASS positive_axis
+PASS negative_swap
+PASS opposite_coupling
+test 0.0 0 2.135285948681022e-10 3.608241485083121e-11 3.608241485083121e-11 2.1422614764612564e-10 1.7779327079116057e-10
+test 0.0 1 3.6237896612939906e-11 2.1372188949500508e-10 2.1372188949500508e-10 3.6237896612939906e-11 -1.7748399288206515e-10
+test 12.0 0 4.342543270039752e-11 -4.689540295838308e-16 -4.689540295838308e-16 4.34296578259047e-11 4.342538127625889e-11
+test 12.0 1 1.7335571671123914e-15 4.3425342751954415e-11 4.3425342751954415e-11 1.7335571671123914e-15 -4.34236091947873e-11
+test 48.0 0 4.4402045854803586e-11 4.481937359276548e-21 4.481937359276548e-21 4.440204585709991e-11 4.4402045851325085e-11
+test 48.0 1 4.676316544858544e-21 4.440204585575737e-11 4.440204585575737e-11 4.676316544858544e-21 -4.4402045851081054e-11
+ALL CHECKS PASSED 10 elapsed_s 3.253
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/nonlinear.py work/n4/ad1/results/nonlinear
+2026-12-14T21:02:41.281103+00:00 N4-nonlinear seed 614404
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/nonlinear.py work/n4/ad1/results/nonlinear
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+nonlinear.py 43d6212ce4421f32d4e666c33c24405693e856bea9fd4b3ff494a45df8112725
+PASS positive_Gaussian_remainder
+CSV traces 8 rows f38a25d6046a5c6b25f406d478f50302e7e1869b619ace6b02488096a0fbcbf3
+PASS spatial_square_norm
+CSV hankel 160 rows 75d087d723b142d18b2cc5b5db97610e23824d70b660cb734cd4366ed695d562
+CSV difference 40 rows f23a7dcf9a6ed2ea4060647404a0143296884b560cd1e4463ccdd23cfa6c0ebd
+CSV selected_matrix 78 rows 961898e22dc5f4cdb23258ed987c9a557c4059c4423e7d13fafd4f52d9e9a5f2
+CSV selected_eigenvectors 30 rows 185a2cbdce0be5305b426fccf1a0f8bc47a47fef48586ea3673ca289ce9d8bc6
+CSV heat_integral 5 rows 76f4d84a42c1bc05f8423a237358d92a950a5ac2e24fd82e5bf92e376f1bb4e2
+max_heat_error = 5.204170427930421e-18
+PASS independent_heat
+difference_error = 2.3415167035661065e-19
+PASS coefficient_identity
+PASS negative_all_positive_amplitudes
+PASS free_control
+CSV precise_difference 4 rows 7222054ae4a98f3d568ecac5d87eea4712f68081ed92b33e099a2205295f0105
+PASS high_precision_negative
+limiting_scaled = -0.00029971632855523163
+ALL CHECKS PASSED 7 elapsed_s 3.6269
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/angular.py work/n4/ad1/results/angular
+2026-12-14T21:02:45.186930+00:00 N4-angular seed 614405
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/angular.py work/n4/ad1/results/angular
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+angular.py 50df108048569a07c01788f2f24800c60740d250404fe81e580a5f5b0282528f
+CSV laguerre 154 rows 22d5627dcff59d07a581912106b91e9f41830391f127e3a23af3190569ef1dc8
+CSV min_vector 32 rows a49741da0f3cb9fe01a1f285afb134bb215b24d73f5879b271b40db2800f7961
+CSV hankel 144 rows 1a1b597b37db2ef15650118d5b7b3f57fcaf6224c77a89cf705d3bec57b56fe4
+CSV independent 22 rows 4fb7bc81b45a921565340de51cac2a029cb0763c51259cc34cb46b6c00efea65
+convolution_error = 1.0824674490095276e-15
+PASS Laguerre_convolution
+KL_error = 2.220446049250313e-16
+PASS Cayley_coefficients
+PASS exterior_identity
+PASS inner_failure
+CSV modes 1089 rows 475dd1fd23a7340373e1b421a8d0ee0d1869ecb695b74c8d8c8c11b5d2c27d24
+CSV angles 121 rows d7099312fd50161f220333ff9b0b7e8dde92b0938f2f60fe8ba588ee2a46ed3c
+PASS angular_selection
+max_abs_four = 0.0024068247847110085
+PASS angular_four_survives
+CSV shift 9 rows 228ff8e1912676fb2b5d92504132c63cc70c7761eb8c8cf0b360295074d487a3
+class shift n min base diff max 0 0.0 8 -0.006330399716590781 3.399592179840697e-23 0.05733683381731535 0.31459630295705354
+class shift n min base diff max 0 2.0 8 -3.290389100484063e-23 -3.290389100484063e-23 0.0 0.03411985402196616
+class shift n min base diff max 1 0.0 8 -0.005740421328954883 3.399592179840697e-23 0.05704344888317891 0.3141882369195613
+class shift n min base diff max 1 2.0 8 -3.290389100484063e-23 -3.290389100484063e-23 0.0 0.03411985402196616
+ALL CHECKS PASSED 6 elapsed_s 0.1147
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/logic.py work/n4/ad1/results/logic
+2026-12-14T21:02:45.657540+00:00 N4-logic seed 614408
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/logic.py work/n4/ad1/results/logic
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+logic.py 05193eed5fa7798625d94ff32bd4b7af0023d9ae08e0063488549c14ab4021f1
+CSV projector 8 rows 2df3f510b2696613f0a427c4694d780f72bb01a08f3f7d0a6f823d11730eda13
+CSV bezout 13 rows 7fc8114b5244f3b62f232247741c8824e523277006c24c9924f13186dd4bf19a
+PASS projector_zeros
+PASS bezout
+CSV laurent 24 rows 0f143a32372c10e2658a92cc39c63cb38863cfd054083e8b1acb9f4daaca300a
+PASS laurent_signs
+CSV gaps 152 rows 9f48007d4d4035edaedf31fb7867f7134c487395e986d3878ddff5de8ddbd80d
+PASS all_adjacent
+CSV paths 1440 rows 26079a476ffc1b27a62b87f145356c7cdeee7f2f7451f63e43e9842270434412
+smallest_separation = 2.1875e-20
+PASS tilted_paths
+CSV signs 24 rows 9198e8bcb4dff2ef472d83e2f636dca7a5819187dc3e5a5c108026ecd7fd9b4a
+PASS tensor_signs
+CSV jets 3 rows 533562e594e510e65ebc9d1f4ba3272a646e1f6ea3cd4de0e13b4d7648c618ea
+PASS jet_separation
+ALL CHECKS PASSED 7 elapsed_s 2.1928
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/cone.py work/n4/ad1/results/cone
+2026-12-14T21:02:48.105321+00:00 N4-cone seed 614409
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/cone.py work/n4/ad1/results/cone
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+cone.py f1ad653a6b75d8c698b05e9d872837fcb5cf9bcfffce0edc2cf0004d10e924fa
+CSV resolvent 20 rows 68c6e1d63eb772ea432e8dab6e2b23063d2ffbf59df86a6fdf9510715ed18f68
+chart_error = 5.144773711103925e-13
+PASS two_charts
+grid_error = 1.7344792270744488e-11
+PASS resolution
+CSV quadrant 50 rows 2948296c1d63455a2c39f39501fa391e9bc4672092317a5bf37b716a99304b42
+CSV states 5 rows 4e0f47141ea51a8d0fd7fc6823b3d245eab176f511c61d1d069b3750f98df9bb
+angle_error = 1.8164358942971755e-12
+PASS quadrant_rotations
+min_quadrant = 9.651833051960852e-07
+PASS quadrant_positive
+CSV rapidity 15 rows 0521c697969e34b7f1eb953864e8a6660f1e180e4646cc116da154cd9aac8c34
+modular_error = 1.4210854715202004e-14
+PASS boost_scaling
+CSV edges 2 rows 311b09b420cc695588ea2185615618166d2b2b5dea543e8da9b8dfa941c4c44e
+PASS graph_boundary
+CSV boost 16 rows 4ce5fbfbaf967b0a1c6d062a5e161fb0942847f5b9a807ee46975c79fc217151
+PASS spacelike_countertest
+PASS box_insufficient
+CSV obstruction 12 rows 21436f3d08b05fbf56231d69c98bdacf56aa9fad653216859b7b63bd682d4216
+PASS interior_pole
+ALL CHECKS PASSED 9 elapsed_s 0.6953
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/insertion.py work/n4/ad1/results/insertion
+2026-12-14T21:02:49.159649+00:00 N4-insertion seed 614410
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/insertion.py work/n4/ad1/results/insertion
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+insertion.py c03902ef155e330ad6efcc13914d046f46017eb851aff0791dbe7e76e8f5dea9
+CSV bounds 144 rows e0dfb4efdce111e6171dfa7d87d872bbeae9eb8fa53580273a961dda5d554613
+CSV power 6 rows 1ec11c790763e4ace2aceb83c0adadc0e4b1e64963326eb4ea5ec308e023bab2
+PASS Wick_bounds
+PASS power_tails
+PASS log_border
+CSV two_ranks 15 rows 2e37be03365b85d10303fbab6d2bbff92edb2500f5316ec334696c8afee3017a
+PASS rank_two
+quad_spread = 2.0761170560490427e-14
+PASS rank_refine
+CSV nonergodic 192 rows 53d6bc1459efc3eb6beb1baa34b26b4a02e2f0f99fba8becc1af6e168f704650
+PASS rare_sector
+CSV modes 9 rows 98b0c004fa81acf55bd60b41c3135d698ea658d7a6575f5f3febce35637912c6
+PASS harmonic_sign
+CSV frames 1820 rows 9c999985d3766a9489ef49dd6e84396b74dd86f69cceca60f55940d7b5e4e08b
+PASS four_point_frames
+no_single_normal = 1820
+CSV vertical 26 rows 5a249810c4160b5a28c7aae7728d45ef466f8c86f08afadaa6e12e40ff2b22ac
+CSV outer 27 rows e9aa64004ccbfd4706b83f00219274816ac9c3066444e8cd399112a3b2ed35fd
+PASS complex_shoulder
+ALL CHECKS PASSED 9 elapsed_s 0.2285
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/tube.py work/n4/ad1/results/tube
+2026-12-14T21:02:49.628386+00:00 N4-tube seed 614411
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/tube.py work/n4/ad1/results/tube
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+tube.py 1df0b7353948b6b4a070b2109904e4b9913304f4fc32246e3d295a1d42510ea4
+CSV chart 121 rows 6b9e2dbb62dea32fa6f7b479f9d503db1a07226f91ea5fa1684b1c644d76c646
+PASS strip_constraint
+long_chart_relative = 4.0998981987172556e-11
+PASS chart_identity
+CSV doubling 192 rows e2418b5c76dc4b44492e0c2d2cae2efaf20c434898bcfd55fb8b943b757fb543
+CSV depth 216 rows 6915d8cf319902fc9bd5054e27373742f2175e547d7ac678c7880367bf3dd832
+PASS exact_widths
+PASS binary_cover
+CSV tree 17 rows 0dd529f7860857cf61a77d4615187f7b6f689d684004fd2cd4dc92e27ff168ad
+PASS max_tree
+CSV wick 8 rows af68d24fa02a84bc8aac0c65236587e740723f5d5d00dcbbb03ae4ad06a3f448
+CSV cover 256 rows 0cd2fa3ec570085e55e0cae7356d8e0d510c64d3e6e780411261860d85a3e5d1
+wick_complex_error = 3.7794406824972263e-11
+PASS joint_rotation
+PASS four_chart_cover
+ALL CHECKS PASSED 7 elapsed_s 0.258
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/eighth.py work/n4/ad1/results/eighth
+2026-12-14T21:02:50.121284+00:00 N4-eighth seed 614412
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/eighth.py work/n4/ad1/results/eighth
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+eighth.py 5fbfca0e84540990b7412c86c191075e7e69b145562a017fc13fc0eba81a7b2c
+PASS valid_covariance
+asymptotic_tensor = 0.6920988129338077
+PASS leader_sign
+CSV harmonic 11 rows d869d35d2b2265e3ae1d2dea099f29e8cbdca71c6c2a74946f5f86b1f6156d8f
+CSV gram 110 rows 2c589be3a3b34a9b240ef8b63555c735e431ed913c2142e6db36cacc9bd5dbea
+CSV components 22 rows bd487d34085eaa541d7ce76b5091e61740e241fd616e6f0daf739352fa951b82
+CSV angle_scan 128 rows bed20fc0223bd95510b6ce601113d8de7e6798929587e61b71ee0fb8d29ff773
+PASS high_harmonic_negative
+factor_err = 3.8191672047105385e-13
+PASS phase_factor
+independent_polar = 5.275246905966924e-11
+PASS angular_cross
+refinement = 1.2249669834041299e-08
+PASS quadrature_refine
+PASS asymptote
+PASS free_control
+PASS eventual_violation
+ALL CHECKS PASSED 9 elapsed_s 3.0974
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/strings.py work/n4/ad1/results/strings
+2026-12-14T21:02:53.580162+00:00 N4-strings seed 614413
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/strings.py work/n4/ad1/results/strings
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+strings.py d721a7f1a72be909b937b634caefa820502532d000001ff7a59d0304973769e6
+CSV width 9 rows 9eaf93c34df4d36c2067ebb8c2d5cd79e01eed7c2adbbc568b06d4e3d8d410bc
+PASS exact_dyadic_growth
+PASS bounded_outer_loss
+CSV strip 20 rows f747a4bcba33f2cd4f19282d525889da09714a35b9e116ba6cb7ca155e5bbf1b
+max_strip_error = 6.661338147750939e-16
+PASS harmonic_measure
+CSV curve 75 rows 1b7aaade7c1c3565fcc672a37bff5256a8703ebdc0e3b8b527a45f77324370fa
+CSV walk 1470 rows 4a045223ccf798e0361f1ea620b2306431c595ee72bd590145e210875801770b
+shift_error = 2.151059235203718e-13
+PASS shift_identity
+log_loss_envelope = 12.288263630210555
+PASS angle_cost
+CSV leg 75 rows 7381a464721633cc54588683835b42a35644a6ae4875936225a0faf119cadb07
+PASS outer_KL
+CSV reproduce 10 rows e9c91b28f7f7189f31c2ef1cc8e0790078a41bead3b140673b2f117633914cf6
+CSV two_formulas 50 rows 58406b401f48f81b2f618c129ec104a84c4cd91d145cd26bd793ab1068710a4b
+moment_error = 2.6201263381153694e-14
+PASS moments
+PASS filter
+CSV budget 240 rows 785815ee92259c5498061a1d6bd2ebf16a33b52c40de5212a8d7b3d960b056b8
+PASS telescoping_margin
+CSV gaussian 12 rows ae8c92eb503f931203d0eb938d52ea3415ff57aa46170adef732cbb174e17366
+PASS positive_strings
+CSV rare 15 rows 071bab1c5daba39ba638935308a5f2827bf07a463affb504ad47c8bdc5d004d7
+PASS adverse_control
+CSV cuts 36 rows cc5ca812263c62acb56a16fa468d93bf00ad4873fa4718c5aff6b5ce74af33b0
+recut_error = 3.02931792207201e-15
+PASS Wick_recut
+PASS Wick_complex_cauchy
+CSV thin 11 rows 109e7b770fe0890b3e2abb52e67eedea242295cf89c6a3462c424b9b743d3c07
+PASS thin_tails
+ALL CHECKS PASSED 14 elapsed_s 0.2511
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/limits.py work/n4/ad1/results/limits
+2026-12-14T21:02:54.077273+00:00 N4-limits seed 614414
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/limits.py work/n4/ad1/results/limits
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+limits.py b2dc56a164dbc3d88c3fe253e0f3352aa376c869d10e671b994b7a750ca0d091
+CSV planar 174 rows c3734bdc55d9a116234b3aa52e83382e3e1729c0a526917976ca01439b9a371a
+CSV planar_check 36 rows 99a87501d9bf05b0ca506d156ecb30011b824f3f260e2b1cc44825ff52bcebc2
+planar_error = 8.881784197001252e-16
+PASS incomplete_gamma
+PASS planar_rate
+CSV chaos 576 rows fb67727de8aba544ddcfbaa4b70f1080d9aafe1fa4f0fc01990a40bbcc8e8855
+PASS pair_contractions
+CSV charts 50 rows a21f834f28b15b653cc0e135c7e8007c197a44c87beb4ac7fbb1b954afa1bcb6
+PASS all_charts
+CSV ends 171 rows 06b1c314251ad2748a9a0b5fa3e41018abb3efd27381f32f1ae45d42520dbd4c
+PASS end_leg
+PASS exact_exponents
+CSV tail 116 rows ce17cbea28d5f8fe7588ede808930efb1a463ca34d6701a83670a3bf182ae28d
+PASS tail
+CSV hidden 13 rows aca1092beb28b774782a5386402e934f05a27c58c30e8a870fbcd8779a8eaf9c
+PASS hidden_integers
+CSV sinh 13 rows 461e683c176e909760f5bf5abe01d55a1dc0680dde640f94473c40a7c1fa77e9
+CSV cubature 5 rows 3fd6628e6697bd0c6b35504c3de0ca204a2c08903a293d79a60b0677b9a8b630
+bounded_Q = -1.2445850860843937e-09
+PASS strict_negative
+PASS product_vs_direct
+CSV contact 160 rows 061dee2568a8e65bbde959c7c195a577f3fa41cc8b0129489f95ef7351dde23b
+PASS separation_of_atoms
+CSV all_orders 99 rows 37f1fa3e7b4148b2eca46fb3cc19ba6175bef5447bcd13ba68b15a6f2ee263be
+PASS higher_exponents
+CSV ties 300 rows 71de969e3f1be96574bae09b202e2bba78255bc1294e421b9f98ee53d28b067e
+PASS exceptional_codim
+CSV clip 24 rows 0b8453cacb9bf5b668b20a5d7e24eef18244fcb7d504e779c8701c8e4b119aee
+clipping_error = 1.731330674527684e-16
+PASS gaussian_clip
+CSV rotated_clusters 144 rows 6c6c7bcbb8652a7eff542311bffede6ecdc09abda483907e6216444619ebc4bb
+rotation_wick_error = 7.663538692526117e-10
+PASS boosted_outer_clusters
+PASS uniform_displacement
+CSV induction 100 rows eabef69f4d122f695f00dba31d9d7cec42769ba4b08cba97d99e477e03bf7b4a
+PASS induction_closes
+ALL CHECKS PASSED 17 elapsed_s 0.5967
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/heat.py work/n4/ad1/results/heat
+2026-12-14T21:02:55.052802+00:00 N4-heat seed 614415
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/heat.py work/n4/ad1/results/heat
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+heat.py 6f9ed373eb74f9b448772f58890a671d80a44bf573bd16be2059ba539a91580a
+CSV perpendicular 9 rows 7fd848902cf2bad5c3d432615d1b7103c8d2bd499fe06e24af5ebe07989b95ce
+CSV independent 54 rows 437b81f8b75c1fc97b85b26658f33fc6e8e989a560d7db3b9ac7f0f31a941ee0
+max_Bessel_log_error = 1.8189894035458565e-12
+PASS axis_exact_gaussian
+max_refinement_log_error = 1.8189894035458565e-12
+PASS refined_grids
+CSV sphere 96 rows ac92dd28afb8e2c474ab0f091469f21fbe575286b9618613297dec1f1b2acc3b
+sphere_scaled = 1.2615925340817259e-15
+PASS sphere_25
+CSV kl 45 rows f3ff5e811da8a8c73771fbb0fbe6a2d3b1d7eee30da1b5ed31e2c3b9837d0480
+KL_relative = 1.865174681370263e-14
+PASS KL_cov
+CSV two 15 rows b7df849290d60a63ffdcb1f047e2bc7c415a5961fdd25ddeff04c84e8252409a
+PASS heat_mixture
+CSV marks 42 rows 79018773a70c84c06a340e92a7a02ec5fc8ab2cf697e211778f8f781759234ce
+PASS same_low_moments
+CSV modes 4 rows c3e807cc25b02362c7f778a93579228d11b165f2bf2565eb99386878f9921a8d
+PASS mode8
+CSV integrals 1940 rows b7dbba121bf56568416abd333c4d3fb881da09aeb970711faef36a5c2f606306
+CSV gram 5820 rows 89092bb9e360dfc392a8beae48160644efd4b57be63a1148d3d947d2ceb4371d
+CSV first 60 rows bb5b6135eac8d6014ac90aef2166119cb30c857a6a7b18c2e788a9a42945b910
+CSV witness 612 rows 977dcf583896bdd3f2a9b0281d3cb229ed862b1a5d14cb690453f891623f2183
+CSV scaling 20 rows c1b64ec44dcecdaef391b6e143b0d06a4192c3690000442673ebd63fd0e8d528
+PASS all_matched
+PASS large_opposite
+max_slope_error = 8.113318390046679e-12
+PASS linear_rate
+max_power_error = 1.9476166457366162e-08
+PASS common_power
+CSV certified 24 rows 13f7fd07d566a707b51f258ecd1a79e1f7587d3fbd82b39c363e55d64b517bc7
+PASS integer_certificate
+CSV late_check 108 rows 744fb8fda9cd7eb6d75ebfac7a937e380b1165228fd4210df38b52d78a875d0e
+late_error = 1.0913936421275139e-11
+PASS late_quadrature
+CSV edge 6 rows 3b50cb55bb34a6c4503d341d53efab6094589392740ffd5522a0959760b7f030
+CSV delayed 1212 rows c3c204fe34b259f80215f0909aa4f6524d830fc8ca3da840e54f513941f94c64
+CSV delayed_first 12 rows 5a90cadcdabc00c5a8c7d6a29dba86b75f79b8c91ab1ae3c77b83d526396dd69
+edge_rate_error = 2.486510416860678e-12
+edge_power_error = 1.0911949455127967e-08
+PASS edge
+PASS all_delayed
+CSV hankel 88 rows 7b4bd32f73f691018d1446491955e082b5cc4905c6ce30b1afc8dbf024fe8fe7
+PASS fixed_band_threshold
+ALL CHECKS PASSED 16 elapsed_s 2.1673
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/outer.py work/n4/ad1/results/outer
+2026-12-14T21:02:57.473688+00:00 N4-outer seed 614416
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/outer.py work/n4/ad1/results/outer
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+outer.py 28bd3b40aa659b6bc1358d81508493c1edd9a41730b78472f192321442738b74
+CSV strip 250 rows 19c74cf2c6915e4fb2ffa5459a717cdd80acc471daf09e3c113bd6f72c25bf36
+CSV uniform 2207 rows 7116628bf8a2f323d5446bb0c932b84b38f281f99888b492a28207fd8c462487
+angle_error = 2.6026030976584626e-11
+PASS real_chart
+PASS width_floor
+extra_height = 2.2450009214305453
+PASS height
+max_length_factor = 26.194051249435606
+PASS anchor_cost
+CSV powers 120 rows 590145595354a5631533258abf947219c4a7f465f7957cbaaee981f04f2a2150
+PASS powers
+CSV hermite 512 rows 4e9c983601c35d245997299ea81c0a6cc81856cf439fc5d636d43f0e4f7b078f
+PASS chaos_moment
+CSV recut 81 rows c4537788287002d87496103bd7a4b2b5fc785a73c0bf5ad95b57dbfc4c51da1e
+cut_discrepancy = 1.3836469820155514e-12
+PASS averaged_anchors
+PASS positive_after_move
+ALL CHECKS PASSED 8 elapsed_s 1.0838
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/highest.py work/n4/ad1/results/highest
+2026-12-14T21:02:58.917835+00:00 N4-highest seed 614417
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/highest.py work/n4/ad1/results/highest
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+highest.py d65b8654d53ef16e04699c79b3cda6a80461c3b6c2860619a0902bfe66849918
+CSV ranks 408 rows 51f3a51182dd3e50ca762571a7ff6c28d2ae4b4c18e69495d08698a6ee4d0d99
+PASS weight_cap
+PASS equality_only
+PASS direct_rank
+PASS four_graphs
+CSV degree 64 rows f2b70d9a2ce1aa81f1db965c2f44624c32693b4a8eed47e062ba8200a718e67c
+PASS degree_cost
+CSV derivative 2128 rows 1f909960f5a8b4513a5a533869dde090c8369befc560595455cd2a4eb1e154c1
+PASS jet_cost
+CSV majorant 168 rows 30f65bc4d997a2cfe31e9542fb5c2dbdf17e203e2cd1331382eaa012278f50e9
+PASS cone_inequality
+boost_error = 4.7017723048270454e-11
+PASS boost
+phase_error = 4.668708933831575e-14
+PASS spin_phase
+CSV boxes 65 rows d854ee508e8512adff13916299aa18233902eeed79d96e57ec00c2fdf046ebcc
+PASS localized_sum
+CSV kernels 75 rows 4b16e4b4aa3095e0ab6c4593375af5d37aa0934ccea0fe1cbe0e8f6368d20659
+PASS matrix_norm
+ALL CHECKS PASSED 11 elapsed_s 12.5483
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/product.py work/n4/ad1/results/product
+2026-12-14T21:03:11.718665+00:00 N4-product seed 614418
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/product.py work/n4/ad1/results/product
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+product.py 82bcb1384f48d21f6935d1299dcf05fadf41853ca5a3b42618375583b2bb41f9
+CSV radial 9 rows 07a59ccb152adbcfc72ee76c916b5f7d1047f9a992e4d20553491ec6460385e8
+radial_error = 4.440892098500626e-16
+PASS K
+CSV gram 9744 rows b7e461b55a13d8e8cbe17c7362616cad5d60d9e334a26731d629ac9211690551
+CSV first 16 rows 15eba1cf52872dde3f952e65b57204f70fc8fd218948ce8925a634f9fda53bd4
+CSV asymptotic 16 rows c0418822345db88b842a7ed68f83af90b6ebd32474ba65c2dd0307ea104083bc
+PASS failure
+asymptotic_error = 9.338173549622297e-05
+PASS large_T
+CSV modes 2 rows b480fd926a63e176a026d780b0f62f30a53a28725f937ee874c823cee826bb30
+PASS top
+CSV compare 12 rows 46ea2018877aae386ee6926f631497562ca9da1665cd63a41ef5291dcc19b545
+raw_error = 9.880984919163893e-15
+PASS unscaled
+ALL CHECKS PASSED 5 elapsed_s 18.276
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/hidden.py work/n4/ad1/results/hidden
+2026-12-14T21:03:30.281925+00:00 N4-hidden seed 614419
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/hidden.py work/n4/ad1/results/hidden
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+hidden.py d81b917e2c68f70083617e93d9d2f5114f9a84444451c201d8649dc52a3c8a39
+python-flint 0.9.0 dps 640
+CSV gram 728 rows 7a5db3be2610a048e6df7d5ee8a7d3b3d0f494b91784c5eff04e55b87a1843de
+CSV pivots 1227 rows d3b42fe2ef8057f6f957498c6107592c2146f0017f9b6b568f218362a21e63d7
+CSV minors 1800 rows 4312a721b8a6d2f415deaeacb454f6803c814ba35c4bbc47605f79dafe72b8d5
+CSV first 40 rows 3e61a5484ef92b23150cd6500297dd99acbda5d587eb74044210b4f082699609
+CSV witness 595 rows b636284d6049a517379084439c0b2770c023d00743e9ca1053b63d2eb2206ab1
+PASS wick
+PASS detected
+PASS two_slices
+PASS pivots
+CSV other 8 rows 26c212d330de3cf6fc2a31c97604201936bea6dd896e645ea0381dd6476f609b
+PASS product_interval
+PASS smooth_input
+ALL CHECKS PASSED 6 elapsed_s 7.5402
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/jet.py work/n4/ad1/results/jet
+2026-12-14T21:03:38.047454+00:00 N4-jet seed 614421
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/jet.py work/n4/ad1/results/jet
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+jet.py 292d8a1a842cd1dc9d67469f3b860bfe115430c42d1b32d8dc4ea81412235d11
+CSV six_points 210 rows 8979780f6fadb03ba25f259e8eb8048a259b48e56bce530e6e47f337752390a7
+PASS six
+CSV lines 240 rows d21ed4871b0798704646a9829cebebca14081c33c56a3c07a9f2a85bca9b4e23
+PASS three_lines
+PASS SO3_strict
+PASS SO3_weak
+CSV orders 2520 rows f0758fc401ba6165db771751e01390070186c88c2fddde300b0cfe75cd60f726
+PASS band
+PASS critical
+CSV wick 36 rows 5be1a1cb6b816f944684d85cc41ccc4dcd0f2a4542a24e0c01f4c777abe6ca6c
+maximum_mode = 3.335805035405601e-17
+PASS Wick
+CSV flat 21 rows 67128936279742ec3c44638c375cd3556e92448fc16c6a40f083afdb1ad2728a
+maximum_band_error = 1.5543122344752192e-15
+PASS flat
+ALL CHECKS PASSED 8 elapsed_s 0.9949
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/resolved.py work/n4/ad1/results/resolved
+2026-12-14T21:03:39.337752+00:00 N4-resolved seed 614420
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/resolved.py work/n4/ad1/results/resolved
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+resolved.py 742605ced1713e4388440b77a158b15fb51d3fede5f7b62adacfcfa1d31b67c4
+CSV gram 7040 rows 158e0021099b508f2d99823e94529096e4200575300ba86021b22915a74842ca
+CSV first 40 rows b87f56002995084ac8cc234ac5aeeb93d6b12ee3719364adc6c01b30ac941d47
+PASS all_square_and_free
+CSV wick 12 rows f86b92cc554ebadb414081a2b2b5d031eff3e31577b3ae181403b84b9abd878b
+max_wick_error = 6.661338147750939e-16
+PASS independent_position
+CSV connection 15 rows 89add1c18d4153556ac78cfb706bbed51cb4e48b2ad4ca693648ebb18c110bba
+max_heat_error = 4.440892098500626e-16
+PASS independent_heat
+CSV cert 36 rows ceef55dc11b44b5ce25baba8e11771707fd6322da46fb1d342959613a6dd9a6b
+CSV bounds 108 rows 34b0582201c0208aa2e0d7e322a03918d047441e02a5887b5adabcf8fb1cde50
+PASS certified
+certificates = 34
+CSV limit 20 rows 2f3ed452fe40f53a0284a27899eed205500d96785a1b0e3e975b040057668690
+PASS limit
+CSV tilt 5 rows de81f7d2cf154033ceda7a8e0d5ff3190e263fbf346339b9c6910153d37fef9a
+PASS tilt
+CSV angles 97 rows b3d89fc1d0eeec8c44d25174fb89f1f36ccd4b4aa03de186882ff4420ab53794
+max_scaled_jet = 2.500027714775802e-13
+PASS jet
+PASS separated_axis
+angle values [0, 0.0, np.float64(2688.0), np.float64(0.07657714515761806), 0.0, np.float64(-1.1146980852334138e-10), np.float64(1.1146980852334138e-10)] [48, 0.7853981633974483, np.float64(2.8398992587956414e-29), np.float64(8.090453024025761e-34), 445.8742911709593, np.float64(445.87429117087487), np.float64(8.44124770082999e-11)]
+CSV angular_modes 18 rows 34b500a999c4c729fd4b447c02c80c751f089189606d3f4bcb75b25b298d32a5
+Eighth harmonic 27.866971615186145 lower bound 24.343372626983744
+PASS jet_mode8
+CSV binary 42 rows 8f0d956e2d73bb67d69d9c07cd94268a3da305f987e961aae4b20df0747f54d8
+PASS projected_zeros
+PASS B4
+PASS permutations
+ALL CHECKS PASSED 12 elapsed_s 1.4776
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/order.py work/n4/ad1/results/order
+2026-12-14T21:03:41.043393+00:00 N4-order seed 614422
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/order.py work/n4/ad1/results/order
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+order.py 5e3fba5ade0cd2fb88e16455b9d156035c0df5ad30358d787fae3445801c44d1
+leading_III = 0.018438166994528785
+leading_IV = 0.000390625
+CSV order 65 rows 504c482c72b6a93534c43ac6e50be36e6ad239d4519d5931c4236322e4fbb7bd
+III_slope = 3.9999999999999964
+IV_slope = 1.9999999999536187
+PASS rates
+PASS constants
+CSV saddle 4 rows 2c79e7833de6f60f89a93a51c05a2a3408617b289ea7dbcccc9faa627126f1db
+shift_error = 2.2093438190040615e-14
+PASS shift
+CSV fourier 9 rows d259ac255d1791d9c8dc8b3a630c2f9fabd42d20078f434fea361bc5a773bb7b
+max_dft_error = 5.279919590784942e-43
+PASS DFT
+CSV continuation 12 rows b3660dbc29f2a5f88760b6ff87db8ef1b8625484dd36e1bc0838264d129ec3a9
+PASS slit
+ALL CHECKS PASSED 5 elapsed_s 0.5324
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/contrast.py work/n4/ad1/results/contrast
+2026-12-14T21:03:41.861761+00:00 N4-contrast seed 614423
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/contrast.py work/n4/ad1/results/contrast
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+contrast.py 7711660b5fefd966c3b54d74241267d10f9022bc5e204eb191d650b5a0c92503
+Arb dps 90
+CSV design 70 rows b8cc9c42fc47133f2a39c07c29eb25af8de45a55ba974025dd4ea201becd912f
+PASS degree7
+bound frame [13777457063743.7082975149554960330 +/- 4.22e-20] tilt [3008003391674239.88381339963613680 +/- 4.61e-18] after scaling [1.37774570637437082975149554960330e-5 +/- 4.22e-38] [0.00425731272322026129381910241707034 +/- 3.49e-36]
+PASS bounds
+mass_u [11186784825622.8209651034786858288 +/- 2.28e-20] mass_t 1.13671875000000000000000000000000 coefficient [3.86472897437547096617008495383150e-71 +/- 2.96e-104]
+coefficient = 3.864728974375471e-71
+first negative 0 0 1 44.0
+first negative 0 0 -1 45.5
+first negative 0 0 1e-12 53.0
+first negative 0 0 -1e-12 54.5
+first negative 0 0 0 0.0
+first negative 0 1 1 129.5
+first negative 0 1 -1 135.0
+first negative 0 1 1e-12 156.0
+first negative 0 1 -1e-12 162.0
+first negative 0 1 0 0.0
+first negative 1 0 1 44.0
+first negative 1 0 -1 45.5
+first negative 1 0 1e-12 53.0
+first negative 1 0 -1e-12 54.5
+first negative 1 0 0 0.0
+first negative 1 1 1 129.5
+first negative 1 1 -1 135.0
+first negative 1 1 1e-12 156.0
+first negative 1 1 -1e-12 162.0
+first negative 1 1 0 0.0
+CSV scan 7980 rows bde0685b3e102d0dd19cf94e2c158332231bb39e61bacc9fc886f399ae6fce3d
+CSV first 16 rows 77fc70eeec4853b5a927ce43dd8e37761727f707a27a2d6ac9e34df6901e653d
+CSV cert 156 rows a50d41e6abcc2ad40c529b4d6b82128c9f2eea72570911e721eff6108348a2d6
+CSV smooth 16 rows a1ee589ebb236e855e3442c5b08b8eb15ed1a42f461253d95f763444b2afaf2d
+PASS Gram
+PASS smooth
+CSV control 144 rows 9d9b58f57c2ee962a57dfda56e46d47dc50bfd159540e401ae2b78148695bc4d
+CSV geometry 10 rows 45c4856de456b80880322b0d46aa647a11af77d5b61d623eb0c231c2e554c438
+PASS geometry
+CSV angles 384 rows b6405329f83ed287d21a8e3d2001247a0db9b7709586f991caba62e932514ca4
+CSV harmonics 68 rows 895820e4e1f753a6e1d4474329fb142da4415b37e77d5be4887c35c9bd842ffa
+PASS B4_fourier
+CSV integrals 8 rows 2ba41739f08a8b2626814516d3460c6ea3d10a08cf89d59f2cc02b86de137a3b
+PASS quadrature
+separation_max = 162.0
+CSV tails 19 rows 7a2b49b1a481d778320918be10945fb19314b3c4530d4a09281400a37c98e13e
+PASS tails
+ALL CHECKS PASSED 8 elapsed_s 14.3181
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/square.py work/n4/ad1/results/square
+2026-12-14T21:03:56.407008+00:00 N4-square seed 614424
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/square.py work/n4/ad1/results/square
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+square.py 3b8f59ffb923896563b7771466c94c256864e8a00bfe1452d4ac521e491f15da
+CSV symbol 98 rows 1dbad841b6c3276dc0e37e3189a175351eed9c10e7a2ef9b47c931f191497614
+PASS symbol
+CSV identity 120 rows 7df349825ab94a6cf122926f5f876b1f41a00e529a982a932d20336f38109d3c
+CSV shifts 120 rows 44803693c109cea0e483d2f1d1f428160870c8c0b13fdc093cdd85f169325053
+PASS orthogonal
+CSV modes 36 rows 38b49e8ece2575ff37c1bf1ed17f4fa1a72250475aba444e96330b3ffb46ff98
+CSV monotone 228 rows be973366a563dece780abaea550a03afa469ebe7e45525e8cffd611377e24e46
+PASS modes
+PASS square
+integer obliqueness margin 2 fixed half side 0.019230769230769230769230769230769230769230769230769230769230769230769230769230769
+CSV cuts 576 rows d616e4527966c610aa4caf08dd6758d46ca4e7d1e40d9eb3be9b917ea718af36
+PASS two_CS
+PASS overlap
+ALL CHECKS PASSED 6 elapsed_s 1.9091
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/critical.py work/n4/ad1/results/critical
+2026-12-14T21:03:58.697392+00:00 N4-critical seed 614425
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/critical.py work/n4/ad1/results/critical
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+critical.py beeca8be247b325102184d932f01ecd1c6b9c32ab2ecb65a321dccda8af5e0aa
+CSV shrink 76 rows 45c0f2910f5a359ea5e1ea1def72f81b56943c80cf878bb5d0fd1fd93b4f36ac
+CSV slopes 4 rows 1664b7a860ec9796dde266ec40d077616728b049a6f3bfb597037611a172c325
+limit_error = 1.9099610781836418e-11
+PASS Gaussian_beta_limit
+PASS variance
+PASS fourth_rate
+refinement = 2.7873592323146568e-11
+PASS second_grid
+CSV top 120 rows d7f3d9d4190c3e8cf76ff69c5167e52733decdc351f526cc662c9cb078ba8437
+CSV independent 32 rows 5cc24c04ae9b85ad45d380bebf69bf7caaf75b64de1d1071bbe139276cf5a5de
+PASS pair_and_square_slope
+angular_relative = 3.2862601528904634e-14
+PASS independent_harmonic
+CSV gram 1056 rows 625ea8173a1669c5666f3b0e7cfa1072947d490398df54ff5a6437fed63524ba
+CSV quadrature 144 rows bfba4224dfa45214e6ea27fa3a44795d23fbeb2aa321851a554ac56a74199efe
+CSV first 16 rows 6a8fdeb87524847714c7822e578716a7dd87358299a579dc8d3f15afb2c7a866
+shell_log_error = 9.094947017729282e-13
+PASS shell_refinement
+PASS all_negative
+PASS asymptotic
+ALL CHECKS PASSED 9 elapsed_s 1.6634
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/twins.py work/n4/ad1/results/twins
+2026-12-14T21:04:00.612580+00:00 N4-twins seed 614426
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/twins.py work/n4/ad1/results/twins
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+twins.py 50a3fa7081a738171e9e04d60f3a1f6f18bb42206df31e8db2e168327fa96d06
+CSV ratios 18 rows 230a9a7e8c79374bbd26b8dcc8603d600f191733098bd87ee9989fa30c118357
+PASS all_exact
+CSV polynomials 18 rows 5b7e7b8d803aefbac2093935195c3f7d13064cfffa51ac9ac635aa6fab88adae
+CSV audit 72 rows 5dbe371c7cea79bce11c9ddc208363810e60491dac3029f6e31ffc06eb90362a
+hermite_error = 9.71695650000369e-16
+PASS independent
+integration_error = 4.4189298490719284e-10
+PASS refinement
+CSV integrals 342 rows 238f0e6876ea19ce7b8203903f640bd1d119a211437186f93ba6e676a66a1b4d
+CSV gram 456 rows 3ebd04a6d8a64872fec74568d470f41181f47f2f540b96fe51cab39cd7a154b1
+CSV first 24 rows 598ad186406b528b3cfbcc781f6881e168fc60feb235e64d3d6c90d5e93efe22
+PASS all_detected
+PASS diagonalization
+entry_limit = 4.487310523160204e-11
+PASS limit
+gram_limit = 1.770185423155546e-05
+PASS finite_gram
+CSV modes 18 rows 8096a3a2743c98f2545c9f8259045f3574d7c400ee5529606e78eb49f7bb8b90
+PASS spin8
+mode_limit = 3.9915426519598896e-10
+PASS mode_limit
+ALL CHECKS PASSED 9 elapsed_s 0.2882
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/faces.py work/n4/ad1/results/faces
+2026-12-14T21:04:01.129962+00:00 N4-faces seed 614427
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/faces.py work/n4/ad1/results/faces
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+faces.py 6457460c02a99b322f89286fdd25f6160bace1cfac83a220b20a8d8db2ceb3f5
+fraction_bound = 0.48041995157241424
+PASS compensation
+CSV budget 12 rows edb924117bace6a2d4d455c5fe7254e40fcf7141f88d2317644b4428016eb126
+PASS multiplier
+CSV audit 8 rows bafcacf2cf6ba3a9961bbbd23834af52e0447da502ceb60ee6fbfbfe7c63cc28
+max_Bessel_error = 6.3815619455454e-13
+PASS independent_Bessel
+double_limit = 0.060789844340162325
+PASS positive_limit2
+CSV mixed 9 rows 62fd8674fa4e899caa0791b6ca8d587d68c2a019ae08ed80851c6200f5211efe
+CSV edge 18 rows 24d7fa9c5762e375b3156b2167df51067aa6242b04445d3c253de737ba1d6ca8
+PASS large_test
+PASS edge
+CSV integrals 600 rows ba72a8e595531221eaaa22c20af11bc7dcc558e207aebe7bd9e97c40a4159984
+CSV gram 800 rows 5c3f825134a80f3ed58d2a30b80dbdba226b8ef3d3af71d857df1e229c8f042e
+CSV final 32 rows 288c65ec8c7cf81fd9ca8d29e46c8eed2d11fb3c29d426038a43b4a4793ee652
+CSV first 32 rows b0a9e886c26e5a19ef679e18c7030c76c9a19fa9f8dfaa1c5046269747925f15
+CSV bound 2 rows 413c596dc5e8d26c7ca057b59a2eb2fb4029aef5ae36c26ec37c4a813d70ebc2
+PASS rational_witness
+PASS internal_negative
+PASS limit_signs
+envelope = 6.661338147750939e-16
+PASS gaussian_formula
+convergence = 0.00011438959844478624
+PASS asymptotic_conn
+PASS diagonal
+CSV top 18 rows bf1c997efb681d84844bf4960daeda832afac0dd35bc085ee3864161d84cbc84
+PASS angular
+CSV precise 18 rows edabec428df76d60c7321032068492a38a3f99cdf5b434dd25c6d57e4ff99a0c
+mp_angular = 8.918641891481645e-48
+PASS high_precision
+CSV caps 30 rows 3fa72d887cc4c92183702bf021d04549ac1043c6266893a593be147ea91f618f
+PASS projection
+CSV dyadic 192 rows cc5dad8b8d6abbfca4d649a0e268e78251b3619111578dd6d08b4ecb44f05fe4
+PASS dyadic
+ALL CHECKS PASSED 16 elapsed_s 0.2103
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/masked.py work/n4/ad1/results/masked
+2026-12-14T21:04:01.568588+00:00 N4-masked seed 614428
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/masked.py work/n4/ad1/results/masked
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+masked.py 91f0042478d3cdb14c953f8b43b41758e88b6b8568aecf4a4971535e0cc40f03
+Bmax = 0.44003527999435
+mark = 0.5109138532449826
+PASS budgets
+CSV positive 388 rows 08887cf7543e6c5262b223b472420711708928d4848b65e6f2d8d35463c9fb6c
+PASS mark_scan
+CSV inversion 21 rows 197c167dac65efb0de7e7562f5eeda78b96aee1f6922e6792c94dbf6d6a4d2f6
+Bessel = 8.992806499463768e-15
+PASS independent_B
+exact_squared_correlation = 6975757441/1358954496
+PASS limits
+CSV limits 3 rows e96a453667a67141d19dc7603f090958132b7397de3947a246ab6a01c70f97d9
+CSV field 270 rows 04cfd6af48228308ff4a9f250cdf751f7f85dc5d6b663a7d442b5bd69a6ce5b2
+CSV probes 1440 rows 56e1cb92fd12a8260ce5a08ff99beeb5ce61ce8e9c4b23bd51b2ab83d9a7e6a9
+CSV analytic 7120 rows 4861bc0848c58a285a9ad55eb2acca55c2970ae5889532628249594b429204df
+CSV first 80 rows a2dfd9c0c4c1cc1e7f004bd48cf92c892cea1afbee8bc3cbaf26fd9b7f4c682e
+CSV eighth 90 rows c744956e13ba6f3f35c6e817c4fc95952fba1d46edb780e1defb125fc2e92923
+PASS ordinary_positive_selection
+PASS two_leading
+PASS projected
+CSV DFT 36 rows a30d65aaad078fd1c22ccc0f0e88455724d3a1bc858d0ef1bb43b446b0c9fc71
+err_dft = 5.350413086716156e-13
+PASS DFT
+mixed_constant = 0.0008603366123583866
+wick_factor = 0.010782426891129421
+CSV diagonal 576 rows 97f4fc1d5a935419f81c2959580338fc48f21b83f3ef1d875c040be18c4b6c0e
+CSV detected 16 rows b4b969eea835ff57ece9e1765f24268955aa165278318e3a7a11379d67b39e3e
+CSV adaptive 36 rows f30a617c7c32fef58a6a48136092785e20d35cb4480b2b4bb64619fe4e2ec466
+PASS real_convergence
+independent_mass = 2.696842858702385e-14
+PASS mixed_audit
+PASS direct_failure
+ALL CHECKS PASSED 11 elapsed_s 0.2264
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/ward.py work/n4/ad1/results/ward
+2026-12-14T21:04:02.163236+00:00 N4-ward seed 614429
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/ward.py work/n4/ad1/results/ward
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+ward.py 830a0223472e1d08e375555f2c2305fd04719c3a0a1d8c304cb4aa4f6b65fa98
+CSV coefficients 231 rows 4788a1a06c7ffe5cdeb1a92d277c6ebe6592d59e9621b8fb79472acc68e2117a
+CSV interpolate 231 rows 729febce0107b430226471ecc80dc62b8d3132af51cdd9a2ee9e61252ea849c9
+PASS interpolation
+CSV adjoint 135 rows 661f13334364bbf9d30d13598f302359cb9d94a0722e7c7ba914b91a86bd9cba
+PASS scaled_adjoint
+CSV powers 770 rows da6e1915b2509c0169de93869fde15089bfee74d50659dc6ab02db9b7d0edd39
+PASS jet_lower
+CSV time 360 rows 405ba890591049b7803955570315258d0d941a62ad7dda7920325433a6681e61
+max_time_error = 4.6629367034256575e-15
+PASS mass_time
+PASS comparison
+PASS asymptotic
+CSV slow 124 rows 397452c62304d9b51c34c2d63918b7921b5813e8b059c39cd0a2681ef3397bd4
+PASS slow_boundary
+CSV band 101 rows 04db4c674b78dfb5924907c15a454d7500b8332027d2b0b1f9c6b53f345a1614
+PASS bands
+CSV gap 16 rows 9d66ba124d00e824aeff1ea6d147af9c747b89e19326600d101ddfb55e6cb5d8
+PASS subsequence
+CSV contact 31 rows 6a64e3f934d974b55370f1040babca4aae3860e419f9ca6858581ad73dc832b4
+PASS contact
+ALL CHECKS PASSED 10 elapsed_s 1.271
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/remote.py work/n4/ad1/results/remote
+2026-12-14T21:04:03.688600+00:00 N4-remote seed 559813
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/remote.py work/n4/ad1/results/remote
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+remote.py f7dd64dcfe499146a3679cf339aeee0cd604e45c3a3f62d88fc1f9c85e5b5f82
+CSV frames 625 rows 8c30e9f1a43e9354867031cce16287ce2e24a4ecff20990642be5c5289ef1016
+frames = 10
+PASS basis
+CSV depth 19 rows 46ecebb98096502503e5c8943620959cdf1c8126de54f46567eb13ef0b15f87c
+PASS support
+PASS depth_tail
+CSV tree 699 rows 7237acef81ecfcb9075ffcb87afb48e34c823e27102bb1eac9a1b71c75feb912
+max_tree_depth = 7
+tree_max_error = 4.440892098500626e-16
+PASS tree
+CSV young 60 rows 5182b0fde77e37537e7499a9b073c06ea78a012ddc351816936c12405e65b3a2
+PASS young
+largest_near_to_broad = 0.7312742044614904
+CSV sign 38 rows 499d5b4236a7b8219de69f524fc04563b27f87283f080eadd1b6aceb2b724384
+PASS atom
+CSV spectral 42 rows 7584f5dbd83692d3e64dbbcf63a038119467a2f1cf8564d27765ff8d80222921
+PASS center
+PASS exponential
+worst_multiplier = 0.9859705946763774
+ALL CHECKS PASSED 8 elapsed_s 0.1388
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/mark.py work/n4/ad1/results/mark
+2026-12-14T21:04:04.052722+00:00 N4-mark seed 511099
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/mark.py work/n4/ad1/results/mark
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+mark.py 9a61378c5639160e2abb4a8fd1f15b430626dd51ed61638b96b4ab7535cd80eb
+CSV density 320 rows cf46b3a448e655dfa2bc28f65f48e7dc821df131f336253dd4278eb04ee4f17b
+KL_max_relative = 4.440892098500626e-16
+PASS density
+PASS asymptote
+CSV rare 160 rows 0ae84ce86d2ddde11c973876f0aa23a3195b5502efded29d1d468820e18c5a27
+CSV powers 1120 rows 1c4a7fbe324c8e01347ac6f863eae0cc1942594679d16f1967bf9938cf0e2702
+quad_max_abs = 2.220446049250313e-14
+mark_max_relative = 3.219646771412954e-14
+max_weighted_ratio = 2.2495485082920386
+PASS rare
+PASS remote_powers
+PASS contrast
+PASS asymptotic_height
+CSV cost 576 rows a299c6a961b4b64a07f36d8a6ea8a65f752570908d611307f85e8f75a90b606c
+PASS cost
+ALL CHECKS PASSED 7 elapsed_s 0.1622
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/sharp.py work/n4/ad1/results/sharp
+2026-12-14T21:04:04.575819+00:00 N4-sharp seed 853216
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/sharp.py work/n4/ad1/results/sharp
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+sharp.py 8255fdda3f82c2b112e46ac4c1966e92a49eded4610f3d6f764b819a8193f25f
+CSV generator 6 rows e3d4e46dafe1493b694307f68a39b29eed19ff3da5f2ba31539c328d69930782
+CSV kl 90 rows d1c84713c0cdcfdf5c89b2c62902cd7a50822fc1cb6bdf890850dbac419acd08
+PASS reversible
+max_kl_error = 9.992007221626409e-16
+PASS continuous_KL
+CSV energy 324 rows 18608e4d3406d0404696be62bef99f1456f1d014cb04f5ce7d733d5189188e63
+CSV matrix 4 rows da190f47143fd09e3c405c25d1adaa76ed96719e9ecdc8b0f659ce506efd6dd4
+CSV forms 68 rows 3e30c4d027c5757846b8426bd17fa05f2f057e54ab3a0a6bebe6e0e4b890d665
+energy_max_error = 3.122502256758253e-16
+PASS energy
+PASS semigroup
+PASS identity
+CSV polynomial 15 rows 37e36a3b8cb86fc68958c78c736625ef395661e9c6ce838586ccfaf47158ded1
+CSV sylvester 3 rows bdc7a4006897db23f192a037e0f40bd11c674b3ea9524a642bd741d4914ff891
+PASS quadratic_bound
+CSV increments 39 rows 6c84b333a645fe5a2b4ee10883e04fdf4498eac53af44d58c694394ba017065d
+CSV bounds 39 rows abfad4b2442b889ae0eebb5c23e5719f12d2236205c9f3a37c50ead806fc1a5b
+CSV nonGaussian 3 rows 8496fa6427efbfe53db622aaa9152f6f460c963a6da6b7034c288581660afaba
+max_triangle_residual = 2.220446049250313e-16
+max_increment_error = 4.474198789239381e-14
+k4 = -0.6743149026912434
+PASS nonGaussian
+PASS increments
+PASS triangle
+PASS convergence
+ALL CHECKS PASSED 10 elapsed_s 0.1451
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/median.py work/n4/ad1/results/median
+2026-12-14T21:04:04.973080+00:00 N4-median seed 853217
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/median.py work/n4/ad1/results/median
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+median.py d15340bdabac9759373bebf4e2d8c38cbdcf08ebd26c886408caedd8891f8b2f
+CSV words 7 rows 97c3dfd44e1a0fe595e4fd85247fa765e191bc24bb82501691688906d8cc32f7
+word costs {1: 96, 2: 270, 3: 120}
+PASS simplex
+CSV resolvent 75 rows 0914d8b588a9c3845f83c80c317de7a2c6fd5965d6d8eee67847f5a4fea5456a
+CSV diff 75 rows cf71462b73c471e95002ce280c8e0c43f743f65d16f235faa33ff71e90a6f819
+CSV copies 75 rows 0dcdc153e7a8cb07826246d913c9df7f46e85df5a114fd95afd8123492ae2d23
+CSV cost 525 rows 7be82eec1dc2e4de974f44748eaf6ca035398d59057661be6f999031355a85a2
+d6_err = 1.4093168880228694e-15
+b_err = 1.7824705161121277e-15
+exp_err = 1.8692584085592254e-15
+max_word_fraction = 0.3797619571638092
+PASS two_methods
+PASS long_gap_minus_rp
+PASS substitution
+PASS two_copy_inequality
+CSV fraction 8 rows c36871f3cf51bbf873b9b72baa8e56d63a7f9f8bac0f4c85a4f57f14801b4c67
+PASS exact
+ALL CHECKS PASSED 6 elapsed_s 0.0849
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/infra.py work/n4/ad1/results/infra
+2026-12-14T21:04:05.281863+00:00 N4-infra seed 853218
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/infra.py work/n4/ad1/results/infra
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+infra.py 3ebfac09216b1c62f3945363ffd373b806fcb0bda82d55c3b6f00c959b6eac56
+CSV window 448 rows 57a1f8c68c91784d840224b69b3bc1cff6f350de1081fef1be664c9fc44bbaaf
+CSV slope 440 rows 6b0ab6f338a08d901c015914c9707a1a579a0becca2e2de709d977e462c8ed2b
+max_window_difference = 3.901781952239732e-15
+PASS two_integrals
+PASS shrinking
+last [(0.125, 0.2499999999999641, 0.9999999999999636), (0.25, 0.49999999917236737, 0.9999999986150337), (0.375, 0.7499892373390371, 0.9999605734374659), (0.5, 0.9750414036711055, 1.0411602577108225), (0.625, 0.9999885070068155, 0.9999578981546414), (0.75, 0.9999999988902419, 0.9999999981429205), (0.875, 0.9999999999999185, 0.9999999999999147), (1.0, 1.0000000000000027, 1.0000000000000002)]
+PASS law
+ALL CHECKS PASSED 3 elapsed_s 0.3379
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/finite.py work/n4/ad1/results/finite
+2026-12-14T21:04:05.844914+00:00 N4-finite seed 274318
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/finite.py work/n4/ad1/results/finite
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+finite.py fe784ad671846e1b09d236b05c83c17ead8aa6007488f6cc4e21fe8d6f024685
+CSV points 35 rows d3c72facf6c7f596450b6c838ef8f615528fe2548978b5b26f410becb1c65b4b
+CSV columns 112 rows 861aa7261bfa65e6c156cc11edbf12130e9c68b7f6815c0295e450f6d2252efe
+CSV gram 28 rows 1798bc8a8a2af7a40ab555110cb3632f736c6673f68253a556e6fbd6916fcc3f
+CSV paths 56 rows 5f05614053b4b3d59401295f3f8a39201826454655112f612dd82719a11b85d2
+max_error = 2.385088261370574e-14
+min_gap = 0.275426191466568
+min_gram = 0.026947605299601454
+PASS two_cuts
+PASS positive
+PASS continued_margin
+CSV count 2 rows a7edb4e8070d97bfa5173318033e2a1db96cae0a979a28e477d72b5c58f5d5e9
+PASS degree
+CSV coordinates 625 rows 9615efd3fa96124527d8c063560a881c44f9618b0b32a616fe3d467997dda5c1
+PASS geometry
+ALL CHECKS PASSED 5 elapsed_s 0.3568
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/pairs.py work/n4/ad1/results/pairs
+2026-12-14T21:04:06.426214+00:00 N4-pairs seed 432171
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/pairs.py work/n4/ad1/results/pairs
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+pairs.py 8e04ccbf51dba59ce63e79d5414f985ae77fc7057e70025bb03e8af21fed99a1
+CSV rows 65 rows 20fb9e891a85a3facb35ba7f988e48fffb343bdef3b6674bd4201e4f8bd726e1
+row_pairs = 2880
+PASS row_cover
+CSV vectors 89 rows bb813aebfa198c578915466f809a8b1fe7ee2c897f8e4a2a30328fbaf6ce5748
+CSV triples 89 rows 1b2ec7240e43fe170d796f0fe0e080878c03a3f9d562e620c5d00face7a9b245
+PASS separation
+all_distinct = 658416
+counts = [542528, 43072, 1344, 15104]
+PASS all_routes_visited
+CSV paths 4784 rows a87e88a1e2a97417d2f5a18e49986416e2cc4b2a38f78dddf09163750c1ee122
+PASS paths_and_diagonals
+path_min = 1
+ALL CHECKS PASSED 4 elapsed_s 0.8217
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/vieta.py work/n4/ad1/results/vieta
+2026-12-14T21:04:07.501725+00:00 N4-vieta seed 518690
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/vieta.py work/n4/ad1/results/vieta
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+vieta.py aea3363a3e40516d46fbb2efdb431c2133c8fbb8e844ff308383782f6ddb71f1
+CSV identity 60 rows d6483cd446d7b91394d7e442f1ee4f146a036d35ab565f51c2c01ba91f58d9f3
+CSV kernel 108 rows 01ce460cf3fbed036eae8d2b509792b6d58586579344881657fa388ea19cc1b2
+vieta_ratio = 0.5870797122012035
+young_ratio = 0.7383095111108361
+PASS vieta_transfer
+PASS mark_transfer
+CSV slow 12 rows 2ab39e538d7d3e5b26c4282e5acd822f3ef7b94d4618b46b36ee121fc5e93bdb
+CSV centers 84 rows 78f3c41d85e297aaf7e57b8617bc1a50da994124621d00d020ecc11de7e0e044
+area_error = 2.645422251214904e-13
+center_error = 5.269081092855033e-16
+last_scaled = 1.0193064824305287
+PASS two_areas
+PASS two_orders
+PASS center_bound
+ALL CHECKS PASSED 5 elapsed_s 0.8585
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/source.py work/n4/ad1/results/source
+2026-12-14T21:04:08.602645+00:00 N4-source seed 614427
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/source.py work/n4/ad1/results/source
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+source.py a6b3846709b256c9d00dad0db5a40d8d3202828595ca963ab3be2f65ed2fed19
+CSV sphere 20 rows 2b2d8ea2cb39adf592e306f03de8d2ec7eb5398c4d6a0881cf83212d92f8b335
+PASS real_H4_and_square
+PASS axis_leading_coefficient
+CSV kernel 44 rows 337a7822f2dad79f172408543fa4968ff9e6f58e3262d1d03528093a42f5de19
+CSV ordinary 792 rows 5dd48dae4c71bfef368bf24b4b1252ff956659d40ef7fcacbbeddeb8d285836a
+CSV gram 2376 rows 84586eb24d86e9c99e11ea856a10d5a8817ec737975a702274bf6e118a5ad4cd
+CSV bounds 11 rows fe702e7d4127b423a82fcd59edbf167e7bda4a627892a4b4a5f3046892e16545
+CSV converge 11 rows 384d576b0a7f22966fc30cafe96db096657b0a6cd273de078212552079a3d7a6
+variance_change = 1.887379141862766e-15
+PASS variance_refined
+kernel_refine = 7.771561172376096e-15
+PASS independent_kernel_mesh
+direct = 2.693837706235769e-07
+PASS balanced_weight_by_parts
+PASS kernel_psd
+eigen_error = 4.1290300494404384e-16
+PASS eigen_formula
+coefficient_error = 3.7040539032494584e-16
+PASS gram_formula
+min_full = 0.9997985508535563
+PASS complete_rp
+PASS incomplete_rp_fails
+PASS ordinary_order4_fails
+PASS gaussian_control
+PASS quartic_ratio_limit
+ALL CHECKS PASSED 13 elapsed_s 4.6969
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/project.py work/n4/ad1/results/project
+2026-12-14T21:04:13.532002+00:00 N4-project seed 614428
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/project.py work/n4/ad1/results/project
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+project.py 16ed8ba34295f823adaad6827cb32729ff6886dfa84c736a361232cdd5e45660
+CSV ball 51 rows f315ce4fb28d9f8a0e2fa829a6627214cb942d346dac0787eaf4458f13f20367
+independent_overlap = 8.881784197001252e-16
+PASS same_ball
+independent_angle = 1.1102230246251565e-15
+PASS two_balls
+CSV remove 16 rows 2da32c04045b1a39fae10d83fba5dc9358941efc97892bbf36f0b4d0d8b2c3c1
+CSV precision 16 rows 25f3f5ae02de59069e2a1aa354cbbf5b25938c7b5cdc23fa2d4fb570a3525062
+CSV orthogonal 64 rows 212e36fd57708aedbd8fe9103207cbac37d9245900eb5634c2e143d488fcbc1a
+CSV schur 64 rows ae0c1863e510bd0933e1cfcbd335cae337095eceab3b86ceefc6d22e9d1cf53f
+max_mesh = 1.5543122344752192e-15
+PASS mesh_stability
+PASS positive_items
+PASS increasing
+PASS norm_recovered
+tail_ratio_2m50 = 0.9999999421337454
+PASS slope
+PASS psd_scale
+max_schur = 1.6749188841425067e-14
+PASS schur_formula
+PASS residual_not_zero
+CSV pair 42 rows e308e634b73582f8e49c081dc49d22c6ae7558b97fd2a664ec59cd3e95e07286
+CSV shells 4 rows da9710bb63d575a9e1cb2dcc57833a3b42f8611a9ddec47050be6d04fbe24d9d
+CSV entries 64 rows 24dae923025c1bd7c99b019f4de6a9ae92753acd1e34ecc657d509db695bee76
+PASS shift_limit
+max_matrix = 2.283090770087791e-15
+PASS matrix_refined
+max_refine = 6.014494958939401e-41
+PASS shell_precision
+PASS shell_positivity
+PASS uniform_taylor_tail
+CSV integer 64 rows aa36e141836104e6d12107bfe41ce6dd5c87229ee5b2960b0c6ef83926eb08f3
+PASS enclosed_symmetric
+CSV pivots 40 rows 50fda15970a36d2a223b6364d11324144b39eea170aca2d83211f8635314e786
+PASS positive_min_brackets
+ALL CHECKS PASSED 17 elapsed_s 1.1912
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/cyclic.py work/n4/ad1/results/cyclic
+2026-12-14T21:04:14.967911+00:00 N4-cyclic seed 614429
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/cyclic.py work/n4/ad1/results/cyclic
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+cyclic.py d6acbd0672404fdf2f4ebe7f10ac592480d9bd599c2d3fb696087bd42d84f87c
+CSV moments 18 rows a687595b41fd8817b1e11a265cb9a82ed09a96fd1e7f4d844d15fefcbc9e98bd
+max_moment = 2.220446049250313e-16
+PASS two_moment_methods
+PASS analytic_bounds
+PASS lower_bracket_event
+k4 = 327.0985880225711
+PASS fourth_cumulant
+variance = 5.9551290571266335
+CSV spectral 11 rows e76053bb70e04ff3adcd7cdfd46729dd0da17e3ff778f93cc42fa5551ce0e5d2
+PASS kl
+CSV inverse 48 rows 174b968a4d6290527f45282d447f0935488b28888ddc31759b23c05d48b6a7d7
+CSV support 16 rows a5d6b6fe8283a4394c1d621ff1bd4ff4c118b63b6d86919da28cbd2d97640d2b
+CSV probes 48 rows b39885d1cecb5402fb54a4d6829384ecc3f467a89db89db2485617a05f15721d
+PASS positive_shifts
+max_inverse = 1.3019791076199177e-14
+PASS identity
+PASS analytic_bound
+PASS tends_to_identity
+CSV direct 48 rows 6f3fe1b8eab19fd2fbedba40015929c4bf4efde3a05e0592dff885d4dfa8307a
+PASS direct_recursion
+CSV tilt 12 rows f7acdccf449594a4326ced2b5d97f3c9499c93851f8be825a2dc45be82e25049
+PASS wrong_support_inverse_fails
+ALL CHECKS PASSED 11 elapsed_s 0.0848
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/degree.py work/n4/ad1/results/degree
+2026-12-14T21:04:15.294013+00:00 N4-degree seed 614431
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/degree.py work/n4/ad1/results/degree
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+degree.py ae25eaab616cf61ca7807ad91190031472d3e04633b6a4466d5ba2d1278e897d
+CSV constants 1 rows 1fcf214f5fca6bdae4f09cc2df92100c28a72eecbdc74ae36ed8ecb8dcc9eec1
+PASS positive_costs
+PASS outer_factor
+PASS six_moment_limit
+thresholds 0.17317391010291897 0.15131089107720688 costs 4.1330827184264575e-07 2.498949873570952e-07 six-point leading coefficient 5.418528213695773e-08
+4 P O 3 3 diff -1.2675550767399058 -1.3881222460155715 adj 8.48368907432697 9.181895003154096 orth 1.1102230246251565e-15 refine 2.9956037650435974e-12 Q33 ratio 1.3222161395634826
+10 P O 5 5 diff -0.6966759043629613 -0.7931298998790668 adj -0.5403154739893221 -0.12796171338966733 orth 1.3322676295501878e-15 refine 1.1877165917439925e-12 Q33 ratio 1.1148353685595658
+20 P O 7 7 diff -0.4072966359526786 -0.4636650867567349 adj 0.19394268685502958 0.3972593780991365 orth 1.3322676295501878e-15 refine 7.776002064474596e-13 Q33 ratio 1.057089327742816
+40 P O 11 11 diff -0.22724900329695252 -0.2559326695772768 adj 0.1817474620061148 0.27212102710736374 orth 1.2212453270876722e-15 refine 6.230571614196379e-13 Q33 ratio 1.0284726585693396
+64 P O 16 15 diff -0.14974891079293506 -0.16824178229837372 adj 0.12777502086911796 0.19168760123175954 orth 2.114241243302392e-15 refine 5.748734821509061e-13 Q33 ratio 1.0177791675414796
+100 P O 22 21 diff -0.09993155300744405 -0.11224677911816627 adj 0.09158035392824582 0.13020354494242437 orth 2.044576878640858e-15 refine 5.482281295599023e-13 Q33 ratio 1.0113725406274767
+160 P O 33 30 diff -0.0649632841274439 -0.07304709887804961 adj 0.059693243101386184 0.08560750441173615 orth 2.6889678090139483e-15 refine 5.3179682879545e-13 Q33 ratio 1.007105314779561
+256 P O 50 45 diff -0.042099137228568395 -0.04739318195798603 adj 0.03845473576419109 0.05488177841183123 orth 3.0110018077401303e-15 refine 5.224709553885987e-13 Q33 ratio 1.0044398437880069
+400 P O 75 67 diff -0.027835569537032256 -0.03137060788844792 adj 0.02510698528709812 0.03576244695275871 orth 2.4588716561018748e-15 refine 5.166977956605479e-13 Q33 ratio 1.0028411263158894
+640 P O 117 103 diff -0.0179771924801031 -0.020282082412265368 adj 0.015870341311926217 0.022676195273224925 orth 6.126972371985147e-15 refine 5.133671265866724e-13 Q33 ratio 1.0017755487136792
+1000 P O 179 158 diff -0.01185653336065684 -0.01338811127627082 adj 0.010247391224811407 0.014608902905971138 orth 1.2006147419108024e-14 refine 5.10702591327572e-13 Q33 ratio 1.0011362916849822
+1600 P O 283 249 diff -0.007640803493643489 -0.008634447111177224 adj 0.006435442986106439 0.009179771884542616 orth 3.299701216814601e-14 refine 5.093703236980218e-13 Q33 ratio 1.0007101575456925
+2560 P O 450 395 diff -0.004919495371268567 -0.005562814483255352 adj 0.0040319582482746565 0.005754855133147673 orth 9.31563118216669e-14 refine 6.963318810448982e-13 Q33 ratio 1.0004438388030321
+3200 P O 561 492 diff -0.00399027525963902 -0.004513346064129564 adj 0.0032289096161327996 0.004609652925162404 orth 7.501267466100073e-14 refine 5.684341886080801e-13 Q33 ratio 1.000355068466693
+4000 P O 699 613 diff -0.0032359731567339622 -0.0036611420417784757 adj 0.002586323219844793 0.0036919435360821436 orth 2.121358175051955e-14 refine 1.8189894035458565e-12 Q33 ratio 1.000284053125196
+4608 P O 805 705 diff -0.0028330927443676046 -0.0032058383332014273 adj 0.0022453384392344157 0.0032066894626586323 orth 1.523788563105723e-13 refine 1.3642420526593924e-12 Q33 ratio 1.0002465731384076
+CSV all 3384 rows f449a0f3fe86ba9819613c947d8898c3352554c8eb53f8da2a14ca417cf6fb1d
+CSV six 16 rows f7b39ce921a683f28438ccdc78ffa8f85bf5ed1b983c5eb18b12ba00ca8265f1
+CSV critical 32 rows c75317a9ba8497768bec0e2880d72d0ff25039279ac65fdeda363bb96e973f9a
+CSV refine 16 rows f1943b3700f0e2096bdf2869dfcc4a3d76f656e8bec4237477cefef3b51f40e6
+refinement = 2.9956037650435974e-12
+PASS split_mesh
+orth = 1.523788563105723e-13
+PASS orthonormal_stieltjes
+PASS positive_six
+PASS optimization_dominates
+PASS normalized_boundary
+PASS threshold_limit
+PASS constant_prefactor
+PASS kinematic_limit
+CSV fit 2 rows d6569d28c32f5b599e8dc7d4825eb7a91612c61a5ba7b34a9f36ba6f8e23ad5c
+CSV modes 5854 rows 01104704749a1607d0fdb938efc2a38bbd1806de558ee378bbd67a8402dae28c
+CSV gram 64 rows a5f70279d85f3f08d8049d82fc7945ba030bc15452a079fb21a6b7493c991f44
+PASS slope
+PASS log_correction
+PASS coefficients_normalized
+ALL CHECKS PASSED 14 elapsed_s 3.1846
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/plots.py work/n4/ad1
+Matplotlib is building the font cache; this may take a moment.
+Validated plot inputs. Saved ['contrast.png', 'degree.png', 'distance.png', 'eighth.png', 'exchange.png', 'exterior.png', 'faces.png', 'growth.png', 'heat.png', 'mark.png', 'masked.png', 'product.png', 'resolved.png', 'spectrum.png', 'square.png', 'strings.png', 'twins.png', 'ward.png']
+{'distance': {'checks': 10, 'tables': 6, 'rows': 943}, 'pade': {'checks': 7, 'tables': 5, 'rows': 377}, 'gram': {'checks': 10, 'tables': 9, 'rows': 1903}, 'spectrum': {'checks': 16, 'tables': 9, 'rows': 498}, 'exchange': {'checks': 10, 'tables': 4, 'rows': 600}, 'nonlinear': {'checks': 7, 'tables': 7, 'rows': 325}, 'angular': {'checks': 6, 'tables': 7, 'rows': 1571}, 'logic': {'checks': 7, 'tables': 7, 'rows': 1664}, 'cone': {'checks': 9, 'tables': 7, 'rows': 120}, 'insertion': {'checks': 9, 'tables': 8, 'rows': 2239}, 'tube': {'checks': 7, 'tables': 6, 'rows': 810}, 'eighth': {'checks': 9, 'tables': 4, 'rows': 271}, 'strings': {'checks': 14, 'tables': 12, 'rows': 2023}, 'limits': {'checks': 17, 'tables': 15, 'rows': 1981}, 'heat': {'checks': 16, 'tables': 18, 'rows': 10167}, 'outer': {'checks': 8, 'tables': 5, 'rows': 3170}, 'highest': {'checks': 11, 'tables': 6, 'rows': 2908}, 'product': {'checks': 5, 'tables': 6, 'rows': 9799}, 'hidden': {'checks': 6, 'tables': 6, 'rows': 4398}, 'jet': {'checks': 8, 'tables': 5, 'rows': 3027}, 'resolved': {'checks': 12, 'tables': 11, 'rows': 7433}, 'order': {'checks': 5, 'tables': 4, 'rows': 90}, 'contrast': {'checks': 8, 'tables': 11, 'rows': 8871}, 'square': {'checks': 6, 'tables': 6, 'rows': 1178}, 'critical': {'checks': 9, 'tables': 7, 'rows': 1448}, 'twins': {'checks': 9, 'tables': 7, 'rows': 948}, 'faces': {'checks': 16, 'tables': 13, 'rows': 1771}, 'masked': {'checks': 11, 'tables': 12, 'rows': 10076}, 'ward': {'checks': 10, 'tables': 9, 'rows': 1999}, 'remote': {'checks': 8, 'tables': 6, 'rows': 1483}, 'mark': {'checks': 7, 'tables': 4, 'rows': 2176}, 'sharp': {'checks': 10, 'tables': 10, 'rows': 591}, 'median': {'checks': 6, 'tables': 6, 'rows': 765}, 'infra': {'checks': 3, 'tables': 2, 'rows': 888}, 'finite': {'checks': 5, 'tables': 6, 'rows': 858}, 'pairs': {'checks': 4, 'tables': 4, 'rows': 5027}, 'vieta': {'checks': 5, 'tables': 4, 'rows': 264}, 'source': {'checks': 13, 'tables': 6, 'rows': 3254}, 'project': {'checks': 17, 'tables': 10, 'rows': 425}, 'cyclic': {'checks': 11, 'tables': 7, 'rows': 201}, 'degree': {'checks': 14, 'tables': 8, 'rows': 9369}} {'checks': 381, 'tables': 305, 'rows': 107909}
+Completed 2026-12-14T21:04:30.395883+00:00 elapsed_s 140.104

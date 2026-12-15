@@ -1,0 +1,38 @@
+2026-12-14T21:06:24.233317+00:00 N4-masked seed 614428
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/masked.py work/n4/ad2/results/masked
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+masked.py 91f0042478d3cdb14c953f8b43b41758e88b6b8568aecf4a4971535e0cc40f03
+Bmax = 0.44003527999435
+mark = 0.5109138532449826
+PASS budgets
+CSV positive 388 rows 08887cf7543e6c5262b223b472420711708928d4848b65e6f2d8d35463c9fb6c
+PASS mark_scan
+CSV inversion 21 rows 197c167dac65efb0de7e7562f5eeda78b96aee1f6922e6792c94dbf6d6a4d2f6
+Bessel = 8.992806499463768e-15
+PASS independent_B
+exact_squared_correlation = 6975757441/1358954496
+PASS limits
+CSV limits 3 rows e96a453667a67141d19dc7603f090958132b7397de3947a246ab6a01c70f97d9
+CSV field 270 rows 04cfd6af48228308ff4a9f250cdf751f7f85dc5d6b663a7d442b5bd69a6ce5b2
+CSV probes 1440 rows 56e1cb92fd12a8260ce5a08ff99beeb5ce61ce8e9c4b23bd51b2ab83d9a7e6a9
+CSV analytic 7120 rows 4861bc0848c58a285a9ad55eb2acca55c2970ae5889532628249594b429204df
+CSV first 80 rows a2dfd9c0c4c1cc1e7f004bd48cf92c892cea1afbee8bc3cbaf26fd9b7f4c682e
+CSV eighth 90 rows c744956e13ba6f3f35c6e817c4fc95952fba1d46edb780e1defb125fc2e92923
+PASS ordinary_positive_selection
+PASS two_leading
+PASS projected
+CSV DFT 36 rows a30d65aaad078fd1c22ccc0f0e88455724d3a1bc858d0ef1bb43b446b0c9fc71
+err_dft = 5.350413086716156e-13
+PASS DFT
+mixed_constant = 0.0008603366123583866
+wick_factor = 0.010782426891129421
+CSV diagonal 576 rows 97f4fc1d5a935419f81c2959580338fc48f21b83f3ef1d875c040be18c4b6c0e
+CSV detected 16 rows b4b969eea835ff57ece9e1765f24268955aa165278318e3a7a11379d67b39e3e
+CSV adaptive 36 rows f30a617c7c32fef58a6a48136092785e20d35cb4480b2b4bb64619fe4e2ec466
+PASS real_convergence
+independent_mass = 2.696842858702385e-14
+PASS mixed_audit
+PASS direct_failure
+ALL CHECKS PASSED 11 elapsed_s 0.2314

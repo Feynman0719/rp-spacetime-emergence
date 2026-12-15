@@ -1,0 +1,29 @@
+{
+  "suites": {
+    "free": {
+      "checks": 6,
+      "rows": 340,
+      "tables": 5
+    },
+    "light": {
+      "checks": 3,
+      "rows": 25,
+      "tables": 1
+    },
+    "mix": {
+      "checks": 7,
+      "rows": 72,
+      "tables": 4
+    },
+    "tubes": {
+      "checks": 7,
+      "rows": 75,
+      "tables": 3
+    }
+  },
+  "total": {
+    "checks": 23,
+    "rows": 512,
+    "tables": 13
+  }
+}

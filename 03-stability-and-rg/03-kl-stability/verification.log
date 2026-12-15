@@ -1,0 +1,15 @@
+python 3.13.2 sympy 1.13.3
+PASS source file hashes
+PASS two runs and archived results, 27 entries
+PASS second run source files
+PASS all suite summaries and empirical CSV counts
+PASS 20 suite checks, 1695 observations in 20 tables
+PASS independent regression (36 h and 6 atomic d slopes)
+PASS 468 compressed h/tau values within dyadic and moment bounds
+PASS 102 negative translated scalar, spin-average and transverse tests
+PASS exact squared-denominator pulse moment q^2
+PASS exact squared-denominator pulse moment q^4
+PASS Euclidean Clifford relations
+PASS Dirac residue involution at saturation, contraction otherwise
+PASS index-frame mismatch analytic block
+PASS all post-run checks

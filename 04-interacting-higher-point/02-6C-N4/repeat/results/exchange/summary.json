@@ -1,0 +1,26 @@
+{
+  "checks": {
+    "axis_swap_exact_sign": true,
+    "cross_convergence": true,
+    "free_control": true,
+    "jet_0": true,
+    "jet_2": true,
+    "linear_positive_roundoff": true,
+    "negative_swap": true,
+    "opposite_coupling": true,
+    "positive_axis": true,
+    "quadrature_refinement": true
+  },
+  "metrics": {
+    "grid_shift": 7.962109704190423e-20,
+    "other_quadrature_max": 1.4907779871675686e-18
+  },
+  "rows": {
+    "exchange": 420,
+    "linear": 90,
+    "refinement": 84,
+    "two_by_two": 6
+  },
+  "seed": 614406,
+  "tag": "N4-exchange"
+}

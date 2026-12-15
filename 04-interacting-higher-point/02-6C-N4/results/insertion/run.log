@@ -1,0 +1,26 @@
+2026-12-14T21:02:49.159649+00:00 N4-insertion seed 614410
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/insertion.py work/n4/ad1/results/insertion
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+insertion.py c03902ef155e330ad6efcc13914d046f46017eb851aff0791dbe7e76e8f5dea9
+CSV bounds 144 rows e0dfb4efdce111e6171dfa7d87d872bbeae9eb8fa53580273a961dda5d554613
+CSV power 6 rows 1ec11c790763e4ace2aceb83c0adadc0e4b1e64963326eb4ea5ec308e023bab2
+PASS Wick_bounds
+PASS power_tails
+PASS log_border
+CSV two_ranks 15 rows 2e37be03365b85d10303fbab6d2bbff92edb2500f5316ec334696c8afee3017a
+PASS rank_two
+quad_spread = 2.0761170560490427e-14
+PASS rank_refine
+CSV nonergodic 192 rows 53d6bc1459efc3eb6beb1baa34b26b4a02e2f0f99fba8becc1af6e168f704650
+PASS rare_sector
+CSV modes 9 rows 98b0c004fa81acf55bd60b41c3135d698ea658d7a6575f5f3febce35637912c6
+PASS harmonic_sign
+CSV frames 1820 rows 9c999985d3766a9489ef49dd6e84396b74dd86f69cceca60f55940d7b5e4e08b
+PASS four_point_frames
+no_single_normal = 1820
+CSV vertical 26 rows 5a249810c4160b5a28c7aae7728d45ef466f8c86f08afadaa6e12e40ff2b22ac
+CSV outer 27 rows e9aa64004ccbfd4706b83f00219274816ac9c3066444e8cd399112a3b2ed35fd
+PASS complex_shoulder
+ALL CHECKS PASSED 9 elapsed_s 0.2285

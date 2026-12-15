@@ -1,0 +1,4 @@
+# Preserve archived CSV line endings and SHA-256 checksums across platforms.
+* -text
+*.png binary
+*.pdf binary

@@ -1,0 +1,28 @@
+{
+  "checks": {
+    "B4_not_contact": true,
+    "anisotropy_A4": true,
+    "anisotropy_B4": true,
+    "anisotropy_D4": true,
+    "anisotropy_F4": true,
+    "anisotropy_H4": true,
+    "degrees_A4": true,
+    "degrees_B4": true,
+    "degrees_D4": true,
+    "degrees_F4": true,
+    "degrees_H4": true,
+    "fourth_mode": true,
+    "growth_power": true,
+    "pole_psd": true
+  },
+  "metrics": {},
+  "rows": {
+    "B4_fourier": 65,
+    "growth": 20,
+    "multiplicities": 70,
+    "pole": 20,
+    "systems": 5
+  },
+  "seed": 614213,
+  "tag": "3-growth"
+}

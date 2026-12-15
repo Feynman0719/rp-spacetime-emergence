@@ -1,0 +1,113 @@
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/affine.py work/mnr/r1/results/1_affine
+2026-12-14T07:58:22.086801+00:00 1A-1C seed 614211
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/affine.py work/mnr/r1/results/1_affine
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+affine.py 26627c29785c554a1e1e4efcc7180dddf20ea0dfb629bf32ce5b39306dc28f8c
+CSV adapted 112 rows 21f93301c651b2ffd13c392a91f87e5585a7048d3858298d70bc998145ad726b
+CSV fourier 112 rows 50404cd74459d1057bdb9e2e3030c2d2fe56afe25afff5211d3e379879799b22
+PASS oblique_iff
+cross_error = 4.440892098500626e-16
+PASS cross_exact
+max_fourier_error = 2.6631481639488076e-15
+PASS direct_integral
+CSV realpacket 7 rows 46dd508e10efcfc136baf9f20dc3d8632a88e0535a734b1f429045795294a45b
+PASS finite_real_test
+PASS real_packet_refinement
+PASS support_negative
+PASS finite_384
+PASS two_reference_metrics
+CSV invariant 16 rows 47c663010580610d50f0d755e1b2fdb34f6ca221631d45e98dae62bba9df139e
+PASS ellipsoid_second_moment
+PASS noncompact_constant_control
+CSV joint 8 rows 9ed3cde64e621ae26fc8cb9a334a5b309c390a18d6b628b21d04f88d9a2d85f3
+PASS different_speeds
+ALL CHECKS PASSED 11 elapsed_s 0.2302
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/statistics.py work/mnr/r1/results/2_statistics
+2026-12-14T07:58:22.688461+00:00 2-boson seed 614212
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/statistics.py work/mnr/r1/results/2_statistics
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+statistics.py a28b5920986a3634ddb181f2df031825b85dbbf941e62c8ab32147d3889d5b68
+PASS real_involutions
+PASS constant_fibre_B
+PASS ordinary_anticommutator
+PASS antilinear_commutes
+PASS bosonic_B
+PASS positive_pullback
+PASS complex_full_counterexample
+CSV orthogonal 128 rows 7a63e8b25118c0d93783bbb50fc3ff66baa8473474a9d57d2da81d5c1e839abe
+max_sign_error = 1.006272843167656e-15
+PASS Q_changes_sign
+PASS indefinite
+Complex symmetric B= Matrix([[(1 - I)**2, (1 - I)*(1 + I)], [(1 - I)*(1 + I), (1 + I)**2]]) V= Matrix([[0, 1], [1, 0]]) W= Matrix([[I, 0], [0, -I]]) G= Matrix([[2, 2*I], [(1 - I)**2, 2]])
+ALL CHECKS PASSED 9 elapsed_s 0.092
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/growth.py work/mnr/r1/results/3_growth
+2026-12-14T07:58:23.135202+00:00 3-growth seed 614213
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/growth.py work/mnr/r1/results/3_growth
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+growth.py 4ff3ad443ebd487ccd667619f555ae9d6763702a9666665df59e32fcb0d136d0
+PASS degrees_A4
+PASS anisotropy_A4
+PASS degrees_B4
+PASS anisotropy_B4
+PASS degrees_D4
+PASS anisotropy_D4
+PASS degrees_F4
+PASS anisotropy_F4
+PASS degrees_H4
+PASS anisotropy_H4
+CSV systems 5 rows 72c3208c8c93651bcb6d06c55d2c663fc1b444ea2a6dc1977258e76578f0ab1c
+CSV multiplicities 70 rows 170e77be988c1569d7166803413bd0e0b6b66e22c6a9e7d04d80e22c8f9a96b1
+CSV pole 20 rows 4b8bb42fc2fd881407c1c7ece243bbf8ce57671a4004971da05096800871c557
+CSV growth 20 rows 8ba224af0605815c80c5d54ff3ebbf43063b3b0da71850b7eac71c29ff2d4b95
+PASS pole_psd
+PASS growth_power
+PASS B4_not_contact
+CSV B4_fourier 65 rows c05301c4f819a27af198e702692078274c67b0de4a805f9517be2e38572dc1c6
+PASS fourth_mode
+ALL CHECKS PASSED 14 elapsed_s 0.2726
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/cluster.py work/mnr/r1/results/4_cluster
+2026-12-14T07:58:23.738692+00:00 4-range-tree seed 614214
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/cluster.py work/mnr/r1/results/4_cluster
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+cluster.py 3bd45a5c96ddafd1deb3d64c72d4a27343c1f18f4ffa08aec0605df54da1b390
+CSV range 2 rows 17218f2fa8a1ef8d878e7328c70046b189cd2fd46c9be438237f0c7235e1f9ff
+PASS full_fails_far_pass
+CSV symbol 6 rows f4abf290a179ea7a0a57a0116d2c6c2fb882ac0a1884f8a8802aed5357c9c8f6
+PASS entire_core
+PASS shifted_unbounded_spectrum
+CSV cluster 5 rows 1effa21affa1917800e1ba5a42e4c342803a7af3afcb67c15cc3a8911b684f78
+PASS bilocal_threshold
+CSV vertex 32 rows 53830e1937e68905922f8fbce2499be3e7c64b169a0b09b0478e58fa25abb2b5
+CSV firstorder 6 rows e27f412a5616a160a4f76ddecf4a70cbf48b7b0e6073e0b294db3870b2caa3b2
+PASS tree_integral
+PASS tree_null
+PASS second_order_warning
+PASS truncation_determinant
+PASS same_r_different_quartic
+CSV FILS 6 rows d7ec7402707f29cfb6006af82b0e1379ca8161f434b844a4ba51ecc2bd84e930
+PASS cross_coupling
+ALL CHECKS PASSED 10 elapsed_s 0.0335
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/schur.py work/mnr/r1/results/4_schur
+2026-12-14T07:58:24.098337+00:00 4B-Schur seed 614215
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/schur.py work/mnr/r1/results/4_schur
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+schur.py a447412465a79befa7824d3e4ccc5c0c7703255d27d6c3bc0a90099936b2c758
+PASS Q0_rank1
+PASS first_order_null
+PASS strict_schur
+CSV coefficients 12 rows b7a4dc4b69762fb018e73cd8a0cd3b9e3ed8f92f9be7a00522e8aba8edd7a7f4
+n Matrix([[1/9], [-1/4]]) nQ2n 50/19683 nQ1Q0plusQ1n 25/13122 schur 25/39366
+schur_exact = 25/39366
+ALL CHECKS PASSED 3 elapsed_s 0.1906
+{'1_affine': {'checks': 11, 'tables': 5, 'rows': 255}, '2_statistics': {'checks': 9, 'tables': 1, 'rows': 128}, '3_growth': {'checks': 14, 'tables': 5, 'rows': 180}, '4_cluster': {'checks': 10, 'tables': 6, 'rows': 57}, '4_schur': {'checks': 3, 'tables': 1, 'rows': 12}} {'checks': 47, 'tables': 18, 'rows': 632}
+Completed 2026-12-14T07:58:24.342022+00:00 elapsed_s 2.572

@@ -1,0 +1,22 @@
+{
+  "checks": {
+    "exponents": true,
+    "galerkin_lower_bound": true,
+    "group_and_tau": true,
+    "level_shell": true,
+    "real_axis_laguerre": true,
+    "small_e_limits": true
+  },
+  "metrics": {
+    "max_error_N32": 1.680513367352532e-17
+  },
+  "rows": {
+    "fits": 16,
+    "free": 72,
+    "laguerre": 120,
+    "levels": 12,
+    "metric": 120
+  },
+  "seed": 614241,
+  "tag": "quadratic"
+}

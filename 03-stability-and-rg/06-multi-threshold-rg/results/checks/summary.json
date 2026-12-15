@@ -1,0 +1,33 @@
+{
+  "checks": {
+    "hankel_integrals": true,
+    "legacy_direct": true,
+    "metric_derivative": true,
+    "nested": true,
+    "no_metric_fit": true,
+    "optimized_asymptotics": true,
+    "quadrature": true,
+    "transient": true,
+    "ward_gauge": true
+  },
+  "metrics": {
+    "angle_change": 0.0,
+    "gauge_error": 1.4209384253029079e-15,
+    "legacy_error": 5.768150761819653e-14,
+    "mode_change": 0.0012307027268670945,
+    "mom_error": 1.3933298959045715e-14,
+    "quad": 2.864375403532904e-14,
+    "refit_rel": 0.00015257292613346518,
+    "tangent_error": 2.2742308036782788e-11
+  },
+  "rows": {
+    "identities": 16,
+    "legacy": 96,
+    "moments": 24,
+    "refit": 36,
+    "resolution": 24,
+    "transient": 26
+  },
+  "seed": 90102,
+  "tag": "checks"
+}

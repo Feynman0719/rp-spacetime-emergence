@@ -1,0 +1,21 @@
+{
+  "checks": {
+    "energy": true,
+    "identifiability": true,
+    "mixture": true,
+    "opposite": true,
+    "orbit": true
+  },
+  "metrics": {
+    "band_fit_error": 0.0005546486306191589
+  },
+  "rows": {
+    "mixture": 168,
+    "orbit": 3,
+    "singular": 51,
+    "slope": 12,
+    "threshold": 24
+  },
+  "seed": 90103,
+  "tag": "bands"
+}

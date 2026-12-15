@@ -1,0 +1,32 @@
+{
+  "command": [
+    "outputs/spin-stability/code/reproduce.py",
+    "work/spin/final2",
+    "--against",
+    "work/spin/final1"
+  ],
+  "cpu": "arm64",
+  "interpreter": "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+  "os": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "packages": {
+    "matplotlib": "3.10.8",
+    "mpmath": "1.3.0",
+    "numpy": "2.2.4",
+    "scipy": "1.15.2",
+    "sympy": "1.13.3"
+  },
+  "python": "3.13.2",
+  "seed_hash": 0,
+  "sources": {
+    "bench.py": "cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b",
+    "exact.py": "5f18431971dfd99eb737c1ad375d2c52840630784a0712329376327c50a61b97",
+    "infrared.py": "0baae357da56375ed51c56500baac478966a0906101bdc904d43f4cce2fc2d48",
+    "model.py": "9062180b37d1c60d53ff25b77ccb305d44ee84b5bfec458b2fe593f30dbf5f8f",
+    "obstructions.py": "cdd525534ba8bcd6919dd5d0e02c4e41b48380eb3ec7114d18cae36bb24ef393",
+    "plots.py": "33083a2612270c457028fc75297878f1950313181ffc5dc150e15a982fe16d5c",
+    "reproduce.py": "e8246706fe81d06f37e015e54a354ce5d44e1b9ccc4a900254c1735ed18a9397",
+    "scaling.py": "ec2398442fb5505ae9e32f50e9fdb58474eb094988ae0002ce7e5057a34a10d3"
+  },
+  "start_utc": "2026-12-14T09:11:06.822480+00:00",
+  "threads": 1
+}

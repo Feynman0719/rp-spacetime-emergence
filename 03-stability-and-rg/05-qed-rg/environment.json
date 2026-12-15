@@ -1,0 +1,30 @@
+{
+  "command": [
+    "outputs/qed-rg/code/reproduce.py",
+    "work/qed/run1"
+  ],
+  "cpu": "arm64",
+  "interpreter": "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+  "os": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "packages": {
+    "matplotlib": "3.10.8",
+    "mpmath": "1.3.0",
+    "numpy": "2.2.4",
+    "scipy": "1.15.2",
+    "sympy": "1.13.3"
+  },
+  "python": "3.13.2",
+  "seed_hash": 0,
+  "sources": {
+    "bench.py": "cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b",
+    "diagnostics.py": "e448b3d2469522d930df29a5bceb167befda8037a46d270ce00fbe0c0c720482",
+    "flow.py": "ac8c401db8659dacb09a97636681a731de8ca6bab4e85ea5983dd8855f6cc0ee",
+    "kernels.py": "0205736ebd95b31c68cc5808c80031007bef145dd63826b5dd075483375c0926",
+    "model.py": "ec114c33fc542e58a3cce3bebbe1ff391b1e3998f7d438df0dc8a22d70293b6c",
+    "moments.py": "28d743b1fefcf12ef2f10430b857e774faaffff03a9a497a9afec581e2e5ed87",
+    "plots.py": "79d74a275b32b49e960de35652caa83454b44f93e5e7b832ca6b3994f6bb1786",
+    "reproduce.py": "f24fd7de1d62ca3ea4e460475d0054c86dc927bcaa0bfa8b15d2e9eb1685a79e"
+  },
+  "start_utc": "2026-12-14T10:26:32.679200+00:00",
+  "threads": 1
+}

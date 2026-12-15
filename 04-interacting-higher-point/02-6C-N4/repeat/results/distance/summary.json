@@ -1,0 +1,34 @@
+{
+  "checks": {
+    "Bessel_normalization": true,
+    "cubic_diagonal_positive": true,
+    "grid_refinement": true,
+    "independent_pole_parts": true,
+    "leading_exponents": true,
+    "long_gap_signs": true,
+    "quadratic_violation_all_sampled": true,
+    "sixth_changes_result": true,
+    "strict_linear_norm": true,
+    "transition": true
+  },
+  "metrics": {
+    "form_error": 1.3322676295501878e-15,
+    "polar_spread": 1.5131229602616258e-12,
+    "relative_spread": 3.189229014211037e-08,
+    "slope_error": 0.0006842060732884198,
+    "subleading_error": 0.08883268635951991,
+    "unit_form": 0.25599736497939807,
+    "variance_X": 6.794955311663871,
+    "variance_Y": 0.008407692549499263
+  },
+  "rows": {
+    "competition": 624,
+    "convergence": 48,
+    "crossings": 12,
+    "degree2": 156,
+    "fit": 64,
+    "two_point": 39
+  },
+  "seed": 614401,
+  "tag": "N4-distance"
+}

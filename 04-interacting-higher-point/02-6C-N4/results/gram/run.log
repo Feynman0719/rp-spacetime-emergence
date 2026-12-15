@@ -1,0 +1,46 @@
+2026-12-14T21:02:26.756294+00:00 N4-gram seed 614403
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/gram.py work/n4/ad1/results/gram
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+gram.py eec3cc0ca917d2debdb69fe893ff62b0eb70fd5ea84684737d8dca7da0521be8
+PASS ordinary_density_positive
+CSV angles 32 rows e2fc9d77a044ad82dbabee007da5d7d8a8d465d89029db0906593872bef4fb83
+angle_error = 5.551115123125783e-16
+PASS angular_order_8
+CSV quadratic 324 rows a717bc395773903a3b02eed1bef3c9519cd41dd9937dcfd829370c960d6df5e1
+CSV harmonic 108 rows cf4f89ed7f87fe39a0c4e04779a732ffc02ec4b297941fa6d5ad20f43904f9ee
+CSV degrees 192 rows da05dc193bb47e6edcd26d31a0e5758bd0a176031b474ebbf8fef0be36ce9228
+CSV baseline 24 rows b35590ea0502ac4c0bec4034341be4c717092c1c90edf3dbfd35873c3a599e7a
+CSV selected_matrices 960 rows b5841cdd71159b3b30fc88f6f461324c0a292a63cdf6c1973c84dbc7b986d49a
+CSV optimizers 240 rows 47062535b30c07609d485e362ddc7c0b8631cfe3fae519825bfe4ec4346738b2
+CSV cumulant_check 8 rows a1f81bbb2abf287051b4cd212c8dc1a36c4baeac5f7e477135be0580e29bd506
+CSV basis 15 rows 809308cfd77fb779275488a5a97605753e1f90a0e7ee70a0737a7edff4607477
+other_moment_error = 1.2140550167214585e-14
+PASS independent_moment_recursion
+PASS free_control
+PASS strict_Q11
+PASS strict_leading
+PASS optimized_violations
+PASS quadratic_both_signs
+PASS harmonic_both_signs
+gen_eigen_residual = 3.596811089669367e-18
+PASS residual
+ordinary_min = 0.0018814971505527287
+full/normal/law/nu/L/degree/min 0 0 0 0.0 0.75 1 5.664786307443751e-05
+full/normal/law/nu/L/degree/min 0 0 0 0.0 0.75 2 -1.0490610779645404e-08
+full/normal/law/nu/L/degree/min 0 0 0 0.0 0.75 3 -1.0490610780106645e-08
+full/normal/law/nu/L/degree/min 0 0 0 0.0 0.75 4 -1.1110687277275222e-08
+full/normal/law/nu/L/degree/min 0 0 1 0.0 0.75 1 5.664786307443751e-05
+full/normal/law/nu/L/degree/min 0 0 1 0.0 0.75 2 -1.0490610779645404e-08
+full/normal/law/nu/L/degree/min 0 0 1 0.0 0.75 3 -1.0490610780563091e-08
+full/normal/law/nu/L/degree/min 0 0 1 0.0 0.75 4 -1.1140629312278356e-08
+full/normal/law/nu/L/degree/min 1 0 0 0.0 0.75 1 5.664786307443751e-05
+full/normal/law/nu/L/degree/min 1 0 0 0.0 0.75 2 -1.0558824674004073e-07
+full/normal/law/nu/L/degree/min 1 0 0 0.0 0.75 3 -1.0558824674027454e-07
+full/normal/law/nu/L/degree/min 1 0 0 0.0 0.75 4 -1.1242436117991239e-07
+full/normal/law/nu/L/degree/min 1 0 1 0.0 0.75 1 5.664786307443751e-05
+full/normal/law/nu/L/degree/min 1 0 1 0.0 0.75 2 -1.0558824674004073e-07
+full/normal/law/nu/L/degree/min 1 0 1 0.0 0.75 3 -1.0558824674049015e-07
+full/normal/law/nu/L/degree/min 1 0 1 0.0 0.75 4 -1.127961243176841e-07
+ALL CHECKS PASSED 10 elapsed_s 7.7681

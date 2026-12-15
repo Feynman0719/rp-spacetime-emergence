@@ -1,0 +1,92 @@
+UTC 2026-12-14T04:01:13.465874+00:00
+command /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -W error::RuntimeWarning outputs/euclidean-6/experiment.py work/euclidean6/replay
+script_sha256 4819c7da57241cb8717c01155baf28e7d6f286900c53ac16d9b46b925e1e21d6
+platform macOS-27.2.1-arm64-arm-64bit-Mach-O Python 3.13.2
+versions numpy=2.2.4 scipy=1.15.2 sympy=1.13.3 mpmath=1.3.0 matplotlib=3.10.8
+seed 6204614 mp.dps 85 float64 and complex128, requested 1 BLAS thread
+--- A | mixing, projection, reflection form ---
+exact projected difference (bm - bp)*(a*v2 + eps*v1)**2/((a*bm - eps**2)*(a*bp - eps**2))
+PASS A1 projected inverse identity
+PASS A2 exact change from 5B
+A_fourier_residue_max 4.193562967167001e-15
+A_even_kernel_max 1.2775761030943714e-14
+PASS A3 all 105 direct Fourier vs pole tests
+PASS A4 tilted mixed h!=0, imaginary witnesses vs controls
+A minima of real parts for active tests -0.0006557634865672171 -7.110366655308883e-11
+A real pulse times 0.07 0.23 0.59 1.1 1.77 coefficients 0.2959315110393627 -0.33637286918337306 -0.35732348692738697 0.341964474333452 0.7447536892390695
+A quadratic residue -3.7245654499333e-05 direct +k (-3.724565449915148e-05+2.7094400853822597e-05j) real paired -3.724565449915148e-05
+A_negative_pulse -3.7245654499333e-05
+PASS A5 finite real paired witness
+A 3D symmetric momentum box averages -3.7114156667137865e-05 -3.7114156667137316e-05 -3.711415666713743e-05
+PASS A6 3D packet convergence
+PASS A7 epsilon^2 signal to 1e-32
+A scaled limit, last row 1e-32 5.16420559993544743e-67 0.0051642055999354475 0.0 1.3445066465180792e-21 0.0005336145029158166
+A real time Fourier refinement 5.955700410381799e-22 6.352747104407253e-22
+A radial PDE errors in scaled units 1.67752760703421e-13 1.0486331494715802e-14 6.555609435594932e-16
+A_e2_limit_at_r1.7 1.2760038984619722e-09
+A_full_response_r1.7 2.8710235760904306e-09
+A_exterior_noise 3.1814158188020855e-22
+PASS A8 independent 3D scaled propagation
+A chain ranks 1 2 3 3 delta v, hidden -1/27948 0
+PASS A9 length-two mixing path and dark direction
+A balanced indefinite shift, derivatives 0 1/27
+PASS A10 first derivative insufficient
+--- B | fourth spatial derivatives ---
+B representative 1e-16 3.046174197867086e-36 real -4.118182708936329e-38 -37.385294389208376 -0.013519196347404746 1.9703682915617498e-51 -8.554228097802333e+34 -6.938893903907228e-18 -0.0037071788750927138 -0.003707178875092777 6.331740687315346e-17
+B representative 0.1 3.046171104809261e-06 real -4.1181137478891706e-08 -7.385301661749474 -0.01351898368869542 3.029796095749747e-81 -85549.00729565114 0.0 -0.0037071636443078383 -0.003707163644307878 3.9898639947466563e-17
+B representative 1 0.000304586490452135 real -4.111294283297657e-06 -5.3860214356404565 -0.013497953494899791 7.085934744252084e-84 -860.1491368803197 0.0 -0.0037056566486314375 -0.0037056566486314904 5.2909066017292616e-17
+B representative 10 0.030153689607045807 real -0.00034994500707325783 -3.456000198510051 -0.011605379362646506 6.112724637493284e-84 -11.280269683532726 -5.244825407313414e-12 -0.003563001691494563 -0.0035630016914946078 4.466912950640278e-17
+B representative 45 0.5 double -0.0008980997556524427 -3.046675421770051 -0.0017961995113048854 1.1260282226961313e-85 -2.753350745357113 -0.0017646121071967086 -0.0022564239508848652 -0.002256423950884679 1.8604909279851256e-16
+B representative 90 1.0 complex -0.00042428800164903593 -3.372339249381847 -0.00042428800164903593 7.238752860189416e-86 -2.8051964889177126 -0.0015660423814074578 -0.0016287000753097511 -0.0016287000753096126 1.3856103764364747e-16
+B_max_det_relerr 1.9703682915617498e-51
+B_max_scaled_quad_error 6.58501031480796e-15
+PASS B1 determinant all three pole cases
+PASS B2 scaled direct integral is negative
+B_det_alpha_limit -0.013519196347404746
+PASS B3 exact zero angle and shrinking-time limit
+B_kernel_max_direct_error 1.1102230246251565e-16
+PASS B4 unscaled independent integral
+PASS B5 complex ray quadratic vs linear
+--- C | general finite N, reflection graph, spectral representation ---
+C exact direction tests [['four_axes', 4, 4], ['time_and_space', 4, 2], ['chain_of_three', 3, 2], ['four_connected', 4, 1], ['four_in_two_pairs', 4, 2], ['axes_and_diagonal', 4, 1]]
+PASS C1 connected spanning vs disconnected or nonspanning
+C formal quartic passes directional degree [2, 2, 2, 2] opposite signs -15 1
+PASS C2 positivity needed in polynomial leading-term argument
+C_gram_min_roundoff -3.5734914050882774e-16
+C_pencil_max_residual 7.528807601682807e-16
+PASS C3 240 positive anisotropic pencils
+C_largest_negative_ghost_eigen_relative -0.02607302743047826
+PASS C4 O(4) invariant controls, opposite signs
+C_continuum_max_error 1.582067810090848e-15
+PASS C5 continuous mass spectrum independent transforms
+C product inverse degrees on axes [2, 2, 2, 2] tilted t**4 + 2*t**2 + 1
+PASS C6 product control
+C_tail_at_r5 9.0237461091992e-05
+PASS C7 reflection-positive product has exterior tail
+--- D | common coordinates and internal reflections ---
+D_chart_max_error 6.577278000246481e-16
+D_ordinary_max_defect 0.1800188965257016
+PASS D1 single chart vs separate speeds
+D_exchange_invariance_max 5.551115123125783e-17
+D_exchange_at_t0.2 -0.24554507117008603
+D exact exchange congruence True
+PASS D2 exchange is a symmetry but fails OS
+D_involution_largest_witness -1.0252433972246013
+PASS D3 negative dual eigendirection
+D_Proca_spectrum_residual 6.468880097542126e-16
+PASS D4 vector contact exception, positive rank three
+--- C and D | extensions and boundary tests ---
+C_unsplit_error 0.0031087534753582702
+C_real_axis_error 2.1288558400271773e-14
+C_gluing_error 2.2148969836775397e-14
+C_smear_refinement 6.550485874414805e-13
+PASS C8 two complex-angle charts on a continuous spectrum
+C_orthogonal_chart_real_variation 0.04690894886949962
+C_bisector_det -0.009365830100165206
+PASS C9 product on four axes, bisector fails
+C_slow_max_error 7.771561172376096e-15
+PASS C10 infinite time-zero variance control
+D contact finite symmetries [True, True, True, True] generic False
+PASS D5 contact exclusion needed for raw covariance theorem
+checks 30 / 30
+elapsed_seconds 1.7213

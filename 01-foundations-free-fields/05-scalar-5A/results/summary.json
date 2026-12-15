@@ -1,0 +1,26 @@
+{
+  "seed": 510421,
+  "checks": {
+    "recurrence and determinant polynomials in 3 variables": true,
+    "locality incl rational cancellation, shear degree 8 and phi-only control": true,
+    "explicit rational shear is polynomially congruent by a different transform": true,
+    "exact rank-two determinant n=1": true,
+    "exact rank-two determinant n=2": true,
+    "eleven winding classes and invariance under local shears": true,
+    "stable anisotropic dispersion": true,
+    "all random 3D modes, canonical flow and positivity": true,
+    "100 directional slopes": true,
+    "supercritical drift can fail at large momentum": true,
+    "smooth detector, 3D KG, shear, Yukawa and Schrodinger kernels": true,
+    "genuine exterior signals in two negative controls": true,
+    "exact polynomial reconstruction or obstruction": true,
+    "UV power law in a finite box, high cutoff": true,
+    "independent exterior profile": true
+  },
+  "metrics": {
+    "min_G_minus_uu": 0.6523029927710372,
+    "velocity_asymptotic_err": 5.772377020818453e-09,
+    "detector_max_error_smooth": 1.8440021226978802e-15,
+    "detector_shear_rough_max": 5.029751270701458e-07
+  }
+}

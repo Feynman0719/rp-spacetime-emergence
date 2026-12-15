@@ -1,0 +1,296 @@
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/continuous.py work/n3/run2/results/continuous
+2026-12-14T12:13:56.622735+00:00 N3-continuous seed 614301
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/continuous.py work/n3/run2/results/continuous
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+continuous.py 8081aa4808d6148c95bf071446cda7a316b82b07d7a0754d8e141b552c4711a8
+PASS mean_and_D2_contacts
+PASS B4_symmetric
+CSV smooth_gram 8190 rows b15ad31a7b0ed36058a61768db08da3a7fd126c158f5305cf5a61322bf657998
+CSV grid 1750 rows e70ccd678bedf9bed6069c209d0deacd0bac1505c97b310f25eb690ea667452d
+CSV minima 14 rows 0f4bc7736c23c4a06c4571baa0cd08afc777f0dd61f857ec13fd4f835943858f
+CSV coefficients 198 rows 8c910dd9864a73390cbb9e87164fe09adc7932e0592bac472c42969e377dd9a7
+CSV smooth 48 rows 7a0769f91f5579590feebc56b2fd46f0edc4a09b3c2935357f1622cb29b96d7e
+CSV smooth_coefficients 384 rows 25be9e35938123746e30c1d9d1a2ffd9e9f73a9948ea7a131b6f59f9767852d4
+CSV free_control 6 rows ca2e746b88b63a08e41a879bb2f8692722b6bde86aa681cc8835c5967d232c78
+PASS linear_null
+PASS negative_optimized
+PASS negative_smooth
+PASS free_psd
+largest_residual = 2.929642751054232e-14
+PASS eigen_residuals
+smooth_refinement_change = 1.3324970120354163e-09
+CSV cosine 18 rows 4b6eca0ea02e2514ebcfe48d687af8c73e41ef2ed4bf0b56a3157b422835d155
+cosine_error = 2.7113727929517495e-15
+PASS direct_cosine
+CSV quadratic_schur 24 rows a8075f86bb7beb1a81414d2f79cff3cfb614babf9cd1b565f22121b634e2302b
+PASS centered_quadratic
+wick_vs_affine = 1.7763568394002505e-15
+PASS uniform_mean_exact_rule
+CSV refinement 4 rows ddf5d43bb384595eeefc8e6d230cf98d952f1131ea161721f5abba97577c9b72
+third_delta = 2.0627782121307447e-10
+PASS third_rule_fixed_vector
+ALL CHECKS PASSED 11 elapsed_s 3.0374
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/moment.py work/n3/run2/results/moment
+2026-12-14T12:14:00.078775+00:00 N3-moment seed 614302
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/moment.py work/n3/run2/results/moment
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+moment.py 7a2477ef8b32121a58be8efdb4e095a6e02dbf42455604eb193a86d1c093eb49
+PASS truncated_tail_k00
+PASS truncated_tail_k01
+PASS truncated_tail_k02
+PASS truncated_tail_k03
+PASS truncated_tail_k04
+PASS truncated_tail_k05
+PASS truncated_tail_k06
+PASS truncated_tail_k07
+PASS truncated_tail_k08
+PASS truncated_tail_k09
+PASS truncated_tail_k10
+PASS truncated_tail_k11
+PASS truncated_tail_k12
+PASS truncated_tail_k13
+PASS truncated_tail_k14
+PASS truncated_tail_k15
+PASS truncated_tail_k16
+CSV euler 17 rows ebbc39503a9e171cc2c16c23bd7065509e99826f992c33facf629f8d3e113cce
+even_bad_probability = 0.024583741805126704
+cos_witness_even = -0.0027315268672363003
+cos_witness_odd = 1.1093626362705919e-10
+PASS separated_bounded_probe
+CSV bounded_probe 17 rows 79dcd5a3ae16c964497735b0de11ea9bfebda4ce9e378b7b405776c87779a2ab
+PASS exact_reflection_symmetry_free
+PASS inertia_free_1
+PASS inertia_free_2
+PASS inertia_free_3
+PASS inertia_free_4
+PASS exact_reflection_symmetry_even_and_odd
+PASS inertia_even_and_odd_1
+PASS inertia_even_and_odd_2
+PASS inertia_even_and_odd_3
+PASS inertia_even_and_odd_4
+PASS exact_reflection_symmetry_negative_component
+PASS inertia_negative_component_1
+PASS inertia_negative_component_2
+PASS inertia_negative_component_3
+PASS inertia_negative_component_4
+PASS exact_reflection_symmetry_free_mean_symmetric
+PASS inertia_free_mean_symmetric_1
+PASS inertia_free_mean_symmetric_2
+PASS inertia_free_mean_symmetric_3
+PASS inertia_free_mean_symmetric_4
+CSV wick_rational 2520 rows 86a9c90812745889bc57545e0110162f50a12e81874b5c467babe804081e23ac
+CSV inertia 16 rows 2889dea59511f3fec9ed1effe0abae8269fe769071f136e154cdf54b91e6f47b
+ALL CHECKS PASSED 38 elapsed_s 0.2283
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/escape.py work/n3/run2/results/escape
+2026-12-14T12:14:00.638307+00:00 N3-escape seed 614305
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/escape.py work/n3/run2/results/escape
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+escape.py c02007fd0eee8177053d7162ed6e783f0144ee348f7a1bafc8629afc121d79de
+CSV gap_degree 8 rows 0a0c8e30de9541d7e2b43f28984292c834c17e24a4236b06ee44b71fbd6c87c5
+PASS C0_gap_degree_exact
+PASS quadrature_2_1/3
+PASS quadrature_2_1
+PASS quadrature_2_100
+PASS quadrature_2_1073741824
+PASS quadrature_3_1/3
+PASS quadrature_3_1
+PASS quadrature_3_100
+PASS quadrature_3_1073741824
+PASS quadrature_4_1/3
+PASS quadrature_4_1
+PASS quadrature_4_100
+PASS quadrature_4_1073741824
+PASS quadrature_5_1/3
+PASS quadrature_5_1
+PASS quadrature_5_100
+PASS quadrature_5_1073741824
+PASS quadrature_6_1/3
+PASS quadrature_6_1
+PASS quadrature_6_100
+PASS quadrature_6_1073741824
+PASS quadrature_7_1/3
+PASS quadrature_7_1
+PASS quadrature_7_100
+PASS quadrature_7_1073741824
+PASS quadrature_8_1/3
+PASS quadrature_8_1
+PASS quadrature_8_100
+PASS quadrature_8_1073741824
+PASS quadrature_9_1/3
+PASS quadrature_9_1
+PASS quadrature_9_100
+PASS quadrature_9_1073741824
+PASS quadrature_10_1/3
+PASS quadrature_10_1
+PASS quadrature_10_100
+PASS quadrature_10_1073741824
+PASS quadrature_11_1/3
+PASS quadrature_11_1
+PASS quadrature_11_100
+PASS quadrature_11_1073741824
+PASS quadrature_12_1/3
+PASS quadrature_12_1
+PASS quadrature_12_100
+PASS quadrature_12_1073741824
+PASS quadrature_13_1/3
+PASS quadrature_13_1
+PASS quadrature_13_100
+PASS quadrature_13_1073741824
+PASS quadrature_14_1/3
+PASS quadrature_14_1
+PASS quadrature_14_100
+PASS quadrature_14_1073741824
+PASS quadrature_15_1/3
+PASS quadrature_15_1
+PASS quadrature_15_100
+PASS quadrature_15_1073741824
+PASS quadrature_16_1/3
+PASS quadrature_16_1
+PASS quadrature_16_100
+PASS quadrature_16_1073741824
+PASS quadrature_17_1/3
+PASS quadrature_17_1
+PASS quadrature_17_100
+PASS quadrature_17_1073741824
+PASS quadrature_18_1/3
+PASS quadrature_18_1
+PASS quadrature_18_100
+PASS quadrature_18_1073741824
+CSV quadrature 68 rows 93a1a4ab98a7204abb51b2e8a98cc9a4e09001477d14648a9bae2e10a826d3e7
+PASS Y_mean
+CSV moments 35 rows 4af707bea2b0a88ca20e8692d59d7d13c8ba06865a39bda1ce5adf4cf2d226f5
+PASS nonisotropic_S2_S4
+PASS can_have_large_mean
+CSV telescoping 3 rows d545de87a144d208d41e790c995ebb15aa0a8684fc68619a0695dda5c207780f
+PASS finite_boundary_retained
+ALL CHECKS PASSED 73 elapsed_s 0.3679
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/vertex.py work/n3/run2/results/vertex
+2026-12-14T12:14:01.284545+00:00 N3-vertex seed 614303
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/vertex.py work/n3/run2/results/vertex
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+vertex.py b2567de2e5a8dbe5baf5d4c2ab3be67f598ba6ad2dce1745eed4955166265b1b
+CSV spherical 75 rows bb221ab441d4caef12722d5d8c342e69546a3c2687b8dd5b699a1da5a4ac65cf
+angular_error = 1.4210854715202004e-14
+PASS S2_angular_moment_formula
+PASS matched_best_geometry
+radius = 0.45
+centre = 0.46575
+CSV grid 192 rows 484ca1f1e012213b6c6ea77d5e339e359601a9466fa52a4f7ea2ff15307c181e
+PASS whole_grid_negative
+CSV integration 8 rows bf5cd90eae3ed86c3ea775c43467bec17d99fb051f7f68270d5d13d3c712a4d2
+free_error = 7.966188700180229e-15
+PASS Green_identity
+polar_error = 1.734723475976807e-17
+PASS polar_and_parts
+PASS strict_signs
+CSV basis_transform 9 rows 47548d0e87802127dabcaf7c98e88a11ae1fd5c4ae01bc79e4e6e505e8c9a3a0
+CSV vertex_tensor 378 rows 0f30767ebc37077c56d5b4d8271e57348ac7da6d059c3b0e7d9b8003eec4a0df
+CSV selected 32 rows 5a2a296174f0d5fee4cb989f3acc95290daa59a7550f77994d9e223095db115b
+CSV coefficients 568 rows 5c57069aac10a62dda09794ba3c6d13163f283f03fa1344d94bf8c1096563ec5
+CSV gram 5040 rows b511c0d56b76c5b5fcadad01b09a41f3a9fa74b845816bd02dbe6420e764a928
+CSV exact_null_rows 8 rows 8caf153efa05c82738f94f317fd18629ff8ac9b24fea2636498618e3b69fb26a
+CSV free 4 rows a2665244cc6986396ef15ab4e6e9cea237eb59ae5c73a93f35d5ac6991be3ff5
+PASS free_psd_roundoff
+PASS null_and_strict_negative
+PASS optimal_negative
+PASS ordinary_control
+max_residual = 2.4399929719054197e-15
+PASS residual
+CSV tracefree 12 rows 42fa5d9920f391ffc6e8648665a46df62f8da12e7e1b85cd4bb0e4448751316f
+PASS traceless_tilted
+ALL CHECKS PASSED 12 elapsed_s 2.5751
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/contact.py work/n3/run2/results/contact
+2026-12-14T12:14:04.106368+00:00 N3-contact seed 614306
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/contact.py work/n3/run2/results/contact
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+contact.py ec4cf4d318ff7caeb41bb12df0888ba3c9cbfa84997d5730e116b8addc280143
+CSV contact_rp 12 rows 65dadbca23dd3e8c9946af38f5924e2f325b305994d5aa33476ab99ef8598863
+CSV contact_gram 60 rows f565351604136a53d2e7540e3d10d8fc4f1fd9da1eb3fc55b70ed9851891c272
+kernel_err = 2.0816681711721685e-16
+PASS Bessel_vs_spectral
+PASS RP_finite_coefficients
+PASS swap_centred_blind
+CSV ordinary 36 rows 579c6232d30bffb2ce34967cce126cf95ac6dea62b7546a86eeb6d8e854d0cb2
+ordinary_error = 1.7536754964467674e-13
+PASS ordinary_quadrature
+PASS negative_ordinary_both_signs
+min_fourth = -127699449.76022884
+ALL CHECKS PASSED 5 elapsed_s 5.0714
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/channels.py work/n3/run2/results/channels
+2026-12-14T12:14:09.428786+00:00 N3-channels seed 614304
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/channels.py work/n3/run2/results/channels
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+channels.py 9fea2ff776a5ba9616852af1fea9ca9ed5c4119219ba27fba1777656aa0480d8
+CSV axis_average 20 rows 61144cce404d2570128c0d99a5693e726dd8493e8a0e3233889a719cc8fec6d5
+max_cosine_error = 1.1102230246251565e-16
+PASS independent_cosine
+K_2pi = -7.499670732066539e-05
+PASS h0_not_RP
+CSV tilted_kernel 122 rows 496d788218e27bf01cce72f97042caa95259ff0dfc90bce971018ed357d8efd0
+CSV convex 57 rows 0196e1a23fbfc7349096ff6414b5fad0fe89b7ee40c39bddd357993694d68a2a
+PASS strict_convexity
+CSV tags 18 rows 3ad0d0c58f1334370976d5b6e8e53881b54e193e16b924660ec126c6bca355cf
+PASS unresolved_slope_cancels
+PASS visible_rank
+PASS rank_collapse
+max_tag_error = 5.405606963760914e-13
+CSV unresolved 74 rows cade06446b6161863e0071dc65e2adb3e8088163b87cc325496e1ccb92f4c71a
+CSV radial_gram 6 rows e3e73453abec141af3178a6b1f69eb7a4eaac4bfaa8f7d61877a1bf9ea0293d2
+Haar_error = 1.1224354778960333e-13
+PASS Haar_exact_radial
+PASS KL_Gram_roundoff
+CSV tagged_haar 5 rows 94564b1a276d550efdb7d98c970935b2e739e6bcf5b66f828656cde6a2ad8d58
+PASS tagged_nonGaussian
+CSV finite_angles 64 rows c1d8ee8b1e1eaab213e9b0a714cd5d443f35ffc5934afeca9a19a25190dc5b12
+PASS common_recurrence
+first_common_mode = 9
+ALL CHECKS PASSED 10 elapsed_s 0.0407
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/algebra.py work/n3/run2/results/algebra
+2026-12-14T12:14:09.851566+00:00 N3-algebra seed 614307
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/algebra.py work/n3/run2/results/algebra
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+algebra.py 278b347be2d09ab15256eb2b60a18b14c519d764fa1e80d99dbce9f473188bba
+PASS equipartition_pairs_3
+PASS exhaustive_orbits_3
+PASS equipartition_pairs_4
+PASS exhaustive_orbits_4
+PASS equipartition_pairs_5
+PASS exhaustive_orbits_5
+PASS equipartition_pairs_6
+PASS exhaustive_orbits_6
+PASS equipartition_pairs_7
+PASS exhaustive_orbits_7
+PASS equipartition_pairs_8
+PASS exhaustive_orbits_8
+PASS equipartition_pairs_9
+PASS equipartition_pairs_10
+CSV geometry 8 rows 8104dbde7d3a84de0fa8c46e9e6e7ff77a09001ec94a91b698c9f1f0822329ce
+CSV symbol 25 rows 33e924093ac7d38b71fa957ba40c364f43d3f3c0cd777766617685f37c899f1f
+PASS normal_operator_nonzero_injective
+CSV symbol_high 16 rows 6b2df414d836556a93b02f299a95e18274994dfeca1eb91b52cbd40509071cc2
+PASS high_normal_remainders
+CSV quartic_samples 80 rows 09dcd9d51458fae583cc1a75e5a62b3d56d387d724dfbe949bda0d040dd19a6a
+CSV quartic_rank 6 rows 610489b72cf08ea39be8e226f6fd4021e2f210caa80791868d9b328366ead55b
+PASS quartics_no_survivor
+CSV pair_ideal 14 rows b92fa7a77598e9c3049dd355fb8627f92a9554d7c3822685382947903a73e349
+PASS two_shell_comparison
+ALL CHECKS PASSED 18 elapsed_s 1.1816
+/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -B ./code/plots.py work/n3/run2
+Matplotlib is building the font cache; this may take a moment.
+{'continuous': {'checks': 11, 'tables': 10, 'rows': 10636}, 'moment': {'checks': 38, 'tables': 4, 'rows': 2570}, 'escape': {'checks': 73, 'tables': 4, 'rows': 114}, 'vertex': {'checks': 12, 'tables': 11, 'rows': 6326}, 'contact': {'checks': 5, 'tables': 3, 'rows': 108}, 'channels': {'checks': 10, 'tables': 8, 'rows': 366}, 'algebra': {'checks': 18, 'tables': 6, 'rows': 149}} {'checks': 167, 'tables': 46, 'rows': 20269}
+{'reference': 'work/n3/run1', 'entries': 56, 'mismatches': [], 'equal': True, 'filter': 'results/**/*.csv, results/**/*.json, figures/*.png'}
+Completed 2026-12-14T12:14:22.035514+00:00 elapsed_s 25.735

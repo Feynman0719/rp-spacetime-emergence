@@ -1,0 +1,28 @@
+2026-12-14T21:06:23.231373+00:00 N4-twins seed 614426
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/twins.py work/n4/ad2/results/twins
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+twins.py 50a3fa7081a738171e9e04d60f3a1f6f18bb42206df31e8db2e168327fa96d06
+CSV ratios 18 rows 230a9a7e8c79374bbd26b8dcc8603d600f191733098bd87ee9989fa30c118357
+PASS all_exact
+CSV polynomials 18 rows 5b7e7b8d803aefbac2093935195c3f7d13064cfffa51ac9ac635aa6fab88adae
+CSV audit 72 rows 5dbe371c7cea79bce11c9ddc208363810e60491dac3029f6e31ffc06eb90362a
+hermite_error = 9.71695650000369e-16
+PASS independent
+integration_error = 4.4189298490719284e-10
+PASS refinement
+CSV integrals 342 rows 238f0e6876ea19ce7b8203903f640bd1d119a211437186f93ba6e676a66a1b4d
+CSV gram 456 rows 3ebd04a6d8a64872fec74568d470f41181f47f2f540b96fe51cab39cd7a154b1
+CSV first 24 rows 598ad186406b528b3cfbcc781f6881e168fc60feb235e64d3d6c90d5e93efe22
+PASS all_detected
+PASS diagonalization
+entry_limit = 4.487310523160204e-11
+PASS limit
+gram_limit = 1.770185423155546e-05
+PASS finite_gram
+CSV modes 18 rows 8096a3a2743c98f2545c9f8259045f3574d7c400ee5529606e78eb49f7bb8b90
+PASS spin8
+mode_limit = 3.9915426519598896e-10
+PASS mode_limit
+ALL CHECKS PASSED 9 elapsed_s 0.2893

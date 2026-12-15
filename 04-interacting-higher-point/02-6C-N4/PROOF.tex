@@ -1,0 +1,232 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[hmargin=22mm,top=23mm,bottom=23mm]{geometry}
+\usepackage{amsmath,amssymb,mathtools,fix-cm}
+\usepackage{fontspec,kotex,xcolor,graphicx}
+\usepackage[unicode,colorlinks=true,urlcolor=bluegreen,linkcolor=bluegreen]{hyperref}
+\definecolor{navy}{HTML}{172F46}\definecolor{bluegreen}{HTML}{006C65}
+\definecolor{fog}{HTML}{516879}\definecolor{lead}{HTML}{1B2F3F}
+\setmainfont{texgyrepagella-regular.otf}[BoldFont=texgyrepagella-bold.otf]
+\setsansfont{texgyreheros-regular.otf}[BoldFont=texgyreheros-bold.otf]
+\setmainhangulfont{UnBatang.ttf}[BoldFont=UnBatangBold.ttf]
+\setsanshangulfont{UnDotum.ttf}[BoldFont=UnDotumBold.ttf]
+
+\usepackage{needspace,fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\setlength{\headheight}{16pt}
+\setlength{\headsep}{11pt}
+\fancyhead[L]{\color{bluegreen}\sffamily\bfseries\small 6C-N4\quad\textbar\quad 핵심 증명 검토본}
+\fancyhead[R]{\color{fog}\sffamily\small 반사양성성과 4점함수}
+\fancyfoot[L]{\color{fog}\sffamily\footnotesize \hyperlink{part1}{가정}\qquad \hyperlink{part3}{정칙성}\qquad
+\hyperlink{part5}{각도}\qquad \hyperlink{part7}{하한}\qquad \hyperlink{part8}{상한}\qquad \hyperlink{part11}{사영}\qquad \hyperlink{part13}{일치점}\qquad \hyperlink{part14}{검산}}
+\fancyfoot[R]{\color{bluegreen}\sffamily\small \thepage\quad/\quad14}
+
+\hypersetup{pdftitle={네 방향 반사양성성과 4점함수 · 핵심 증명 검토본},pdfauthor={}}
+\ifdefined\Edition\pagestyle{empty}\else\pagestyle{fancy}\fi
+\raggedbottom
+\setlength\parindent{0pt}\setlength\emergencystretch{2em}
+\newcommand{\strongko}[1]{{\sffamily\bfseries\color{navy}#1}}
+\newcommand{\sectiontitle}[1]{{\sffamily\bfseries\color{navy}\fontsize{15}{21}\selectfont #1\par}\nopagebreak}
+\newcommand{\smalltitle}[1]{{\sffamily\bfseries\color{bluegreen}\fontsize{11.6}{16.7}\selectfont #1\par}\nopagebreak}
+\widowpenalty=5500 \clubpenalty=5500 \displaywidowpenalty=5500
+\predisplaypenalty=10000 \postdisplaypenalty=400
+\providecommand{\FigDir}{.}\begin{document}\color{lead}
+\fontsize{12}{19.7}\selectfont\setlength\parskip{6pt plus 1pt minus 1pt}
+\abovedisplayskip=8pt plus 1pt minus 2pt\belowdisplayskip=7pt plus 1pt minus 2pt
+\abovedisplayshortskip=6pt\belowdisplayshortskip=6pt
+\renewcommand{\arraystretch}{1.15}
+
+\hypertarget{part1}{}\pdfbookmark[1]{연속 질량대에서 네 방향 반사양성성이 4점함수에 주는 제약}{p1}
+\sectiontitle{연속 질량대에서 네 방향 반사양성성이 4점함수에 주는 제약}\par\vspace{-4pt}{\color{bluegreen}\rule{\linewidth}{.8pt}}\par
+\strongko{6C-N4 · 핵심 증명 검토본}  /  2026년 12월 15일\par
+\strongko{결론.} 통상적인 확률 모멘트와 아래 정칙성을 가정하면, 서로 다른 네 점의 비등방 상호작용은 배제된다. 네 점이 일치할 수 있는 분포 전체에 대해서는 별도의 판정이 필요하다. 여기서는 완전한 실시간 장의 존재를 가정하지 않는다. 독립 심사나 형식 검증을 거치기 전의 증명이다.\par
+\strongko{입력.} $\phi$는 병진 불변인 중심 실수 확률 초함수다. 고정 차수마다 모든 모멘트 $S_j$가 완만한 분포이다. 열린 양의 반공간의 콤팩트 매끄러운 시험을 쓴다. 같은 쪽의 지지끼리 겹칠 수 있다. $\Theta_n$은 $r_nx=x-2(n\cdot x)n$과 계수의 복소켤레이며
+\[
+Q_n(F,G)=\mathbb E[(\Theta_nF)G],\quad
+n=e_0,\ (e_i-e_{i+1})/\sqrt2,\quad i=0,1,2.
+\]\par
+RP는 임의의 해당 복소 다항식에서 $Q_n(F,F)\ge0$이라는 뜻이다. 축 네 개만 고르는 것과 다르다. 이 기하는 한 공통 계량을 입력한다. 2점 밀도는
+\[
+C(p)=\int_{[0,\infty)}\frac{d\rho(\lambda)}{p^2+\lambda},
+\qquad \rho\ge0,\quad 0<\int(1+\lambda)^{-1}d\rho(\lambda)<\infty . \tag{A}
+\]\par
+\strongko{정리 F3′, F5.} 상수부터 3차까지의 합에서 RP이면 서로 다른 네 점에서 $S_4$와 연결부 $S_4^c$가 $O(4)$ 불변이다. 전체 다항식 RP가 당연히 포함된다. 별도로 에르고딕성, 양의 질량 간극과 UV 지수는 요구하지 않는다.\par
+\strongko{정리 F2.} 어떤 수열 $P_i\to\infty$에서 $C(P_i e_0)=O(P_i^{-2\gamma})$, $\gamma>0$이면, 동차 2차 다항식들 사이의 $Q_{22}$ 양성만으로 $S_4$와 $S_4^c$가 \strongko{분포 전체에서} 불변이다. 5차 RP인 F5에서는 접촉항도 분류한다. F2와 F5의 숫자는 RP 시험 차수에 관한 것이다. 보간에는 더 높은 고정 차수의 통상 확률 모멘트도 쓴다.\par
+\strongko{적용 예.} $C=Z/(p^2+1)+(p^2+4)^{-1/8}$은 $Z\ge0$마다 F2를 쓸 수 있다. 반면 $\lambda\ge e^2$에서 $d\rho=d\lambda/(\log\lambda)^2$이면 $C(p)\sim1/(2\log|p|)$이므로 F5가 적용된다. 유한 질량대에 국한된 결과가 아니다.\par
+\strongko{증명 순서.} 2–5쪽에서 회전각 전개의 상한을 확보한다. 6–7쪽에서 비상수 최고 계수가 있으면 한 반사 내적이 $c r^4$ 이상임을 보인다. 8–10쪽에서 그 값을 $o(r^4)$로 제한한다. 11–12쪽에서 3차로 낮춘다. 13쪽은 접촉항, 14쪽은 거리 시험을 다룬다. 괄호 안 숫자는 전체 보고서의 식 번호다.\par
+\clearpage
+\hypertarget{part2}{}\pdfbookmark[1]{2 · 두 쌍의 이동과 에너지 원뿔}{p2}
+\sectiontitle{2 · 두 쌍의 이동과 에너지 원뿔}\par\vspace{-4pt}{\color{bluegreen}\rule{\linewidth}{.8pt}}\par
+\strongko{필요한 대칭을 먼저 얻는다.} F5에서는 $Q_n(1,F)=\overline{Q_n(F,1)}$와 병진으로 5점까지의 반사 불변성을 얻는다. 모든 시험을 동시에 양의 쪽으로 옮기면 된다. F2에서는 $Q_{22}$의 Hermitian 성질을 쓴다. 두 점씩 갈릴 때 같은 불변성을 얻으므로 $S_4-r_n^* S_4$는 둘째와 셋째 사영 시각이 같은 곳에만 지지된다. 이 차이를 없애는 도구가 반대 변조다.\par
+$X_N(f)=\phi(e^{iNn\cdot x} f)$라 쓰자. (A)에 의해 $C(p)\lesssim1+|p|^{-2}$이고 무한대에서 0이다. 따라서 고정 지지에서 $\|X_N(f)\|_2\le C_K\|f\|_{L^2(dx)}$이고 각 고정 $f$에서 0으로 간다. 작은 운동량에서는 $\|\widehat f\|_\infty\le\|f\|_1$을 쓰면 된다. F2에서는 $2P_i\le|N|\le P_i^3$에서 $O_f(P_i^{-\gamma})$이다. $\widehat f$의 중심에서 반경 $P_i$ 안에는 단조성, 밖에는 급감성을 쓴다. 4차 확률 노름은 $N$의 다항식 이하이다. 두 인자를 $L^{2+\delta}$로 보간하고 나머지 유한 개를 높은 확률 노름에 두면 두 장에 반대 주파수를 준 값은 임의 $\eta>0$에 대해
+\[
+O_\eta((1+|N|)^\eta),\qquad
+\text{F2의 위 대역에서는 }O(P_i^{-\gamma}) .                 \tag{B}
+\]\par
+고정 지지의 유한 반노름 비용만 들어가므로 고정 시험의 Fourier 급수로 일반 시험에도 같다.\par
+시간 일치 묶음 수가 많은 층부터 처리한다. 현재 층의 근방에서 차이는 층의 법선 델타와 그 미분의 유한 합이다. 같은 묶음 두 장의 반대 변조는 다항식이므로 F2의 (B)가 상수항까지 지운다. 이로써 $S_4$의 반사 불변성을 얻는다. F5에서 6점까지 필요한 이유는 8쪽에 있다. $Q_{15},Q_{24},Q_{33}$으로 남는 곳은 여섯 시각이 전부 같은 층이다. (B)의 첫 상계로 미분을 없애면 병진에 의해 공통 시각에는 상수라 반사에 짝이다. 차이는 홀이라 0이다. 이제 $B_4$ 공액으로 F2에서는 동차 2차, F5에서는 3차까지의 RP를 모두 축과 합·차에 옮길 수 있다.\par
+\strongko{반군.} 동차 2차 상태를 반사 영공간으로 나누어 완비화한다. 시간 병진 $T(t)$는 양의 대칭이며 $\|T(kt)v\|$는 로그볼록이다. 통상 확률 Cauchy–Schwarz와 병진으로 유계이므로 비증가이다. 따라서 영공간을 보존하고 $T(t)=e^{-tH}$, $H\ge0$이다. 접선 병진 $e^{ixP}$와 강가환한다.\par
+\clearpage
+\hypertarget{part3}{}\pdfbookmark[1]{3 · 다른 절단으로 옮길 수 있는 배치}{p3}
+\sectiontitle{3 · 다른 절단으로 옮길 수 있는 배치}\par\vspace{-4pt}{\color{bluegreen}\rule{\linewidth}{.8pt}}\par
+\strongko{복소 이동.} 두 법선이 $n$과 $a n+b l$이고 $l\perp n$, $a,b>0$, $a^2+b^2=1$이라고 하자. 양의 시간 방향으로 충분히 민 국소 상태 $v$를 택하면 원래 쌍과 거울상은 두 법선 모두에서 갈린다. $d>0$에 대해
+\[
+\int_0^\infty e^{-dr}\langle v,e^{-rH_n+izrP_l}v\rangle\,dr
+=\int\frac{d\nu_v(E,p)}{d+E-izp}.
+\]\par
+실수 $z$가 0에 가까울 때 다른 절단의 접선 거리 $h=(b-az)r$를 변수로 쓰면 두 지수율은 $d/(b-az),(a+bz)/(b-az)$이고 접선 이동은 실수이다. $z=iu,\ |u|<1$에서 두 실수부가 양수라 작은 근방에 정칙이다. 우변은 $p/(d+E)$에 대한 양의 유한 측도 $d\nu_v/(d+E)$의 Cauchy 변환으로 바뀐다. 양쪽 값이 그 선분에서 접합되므로 실축 $|p/(d+E)|>1$에 질량이 없다. $d\downarrow0$으로 $|P_l|\le H_n$이다. 처음의 시간 이동은 유한 에너지에서 영이 아닌 승수이므로 지지를 바꾸지 않는다. 이 사영들은 각 법선의 모든 접선을 생성한다. 특히 좌표 평면에서 축 쌍과 대각 쌍 모두 정확한 계수 1을 쓴다. 전체 원뿔 $H\ge|\mathbf P|$의 추가 증명은 §§1.4–1.5이고 여기서는 이 성분별 결론으로 충분하다.\par
+\strongko{두 쌍의 세 중점차.} 공통 병진을 빼면
+\[
+(x_1,x_2,x_3,x_4)
+=(A+B+C,A-B-C,-A+B-C,-A-B+C).
+\]\par
+여기서 $C$는 세 번째 벡터다. $|A_n|>\max(|B_n|,|C_n|)$인 법선이 있으면 $12$와 $34$가 분리된다. 이 조건을 만족하는 법선이 하나라도 있는 열린집합을 $\mathcal U_A$라 한다. 이때 $A$는 한 쌍의 전체 병진으로 변한다. 시간 여유가 있어 위 스펙트럼 상계로 $A$에는 복소 근방이, 나머지 변수에는 유한 차수의 분포 상계가 생긴다. 중점은 작은 범프를 쓴 뒤 고정할 수 있다. 예컨대 $\delta=\partial^k h+h_0$에서 $h$를 한쪽 절단 거듭제곱으로 잡아 미분을 해석적 이동으로 보낸다(§2.3).\par
+세 열린집합이 서로 다른 네 점을 덮는다. 축에서 모두 실패하면 각 좌표별 중앙값을 빼면 양수와 음수 라벨이 각각 하나 이하이다. 두 행이 서로 없는 라벨을 하나씩 가지면 그 두 라벨을 양수가 되게 더하거나 빼서 분리된다. 아니면 지지들이 포함관계로 정렬되어 두 라벨의 위치가 같다. $B,C$ 고정 시 $\mathcal U_A$ 단면은 유계 볼록체의 외부라 경로 연결이다.\par
+\clearpage
+\hypertarget{part4}{}\pdfbookmark[1]{4 · 평행사변형과 정사각형에서의 해석적 접속}{p4}
+\sectiontitle{4 · 평행사변형과 정사각형에서의 해석적 접속}\par\vspace{-4pt}{\color{bluegreen}\rule{\linewidth}{.8pt}}\par
+\strongko{해석성 전파.} $\mathcal U_A$ 안에서 $A$만 움직일 때 한 끝 근방의 $B$ 정칙성은 다른 끝 근방까지 간다. $B$의 작은 상자에 끝에서 충분히 높게 사라지는 가중 직교다항식 전개를 쓴다. 최대 지표 $j$의 계수는 $A$의 복소 근방에서 다항 증가 이하이며 한 끝의 실수 근방에서는 직교성과 Taylor 근사로 지수 감소한다. 짧은 실수 선분을 자른 원판의 두 상수 정리를 각 $A$ 좌표와 유한 개의 연결 상자에 적용하면 지수 감소가 남는다. 작은 복소 근방에서 정규화 다항식은 $C_\eta(1+j)^d e^{\eta j}$ 이하이다. 나머지 변수는 분포로 두어도 된다. 각 변수에 이 성질이 있으면 곱 전개의 최대 지표에 적용해 공동 실해석성을 얻는다(§3.1).\par
+$\mathcal U_A$에서 $B,C\ne0$이라고 하자. $|B_n|>|C_n|$인 방향이 있으면 $A_n^*=0$인 큰 $A^*$에서 $\mathcal U_B$와 겹친다. 없으면 $B\ne\pm C$이므로 반대 부등식인 $n$이 있다. $B_m\ne0$인 축을 고르고 $A_n^*=A_m^*=0$인 큰 $A^*$를 택한다. $\mathcal U_C$가 열린다. $C_m^*=0$인 더 큰 $C^*$로 움직이면 $\mathcal U_B$도 열린다. $C$와 $A$를 차례로 복귀시키며 $B$ 정칙성을 옮긴다. 같은 방식으로 $C$도 얻는다.\par
+$B=0$인 평행사변형에서는 $C$에 수직도 평행도 아닌 허용 법선 $n$을 고른다. 큰 $A^*\parallel n$에서 각 쌍의 자기 내적에 나타나는 세 중점차는 양의 두 법선 거리의 합과 두 점 차이의 법선 및 접선 성분에 비례해 모두 비영이다. 이미 얻은 실해석성을 양쪽 대각에 적용하면 각 쌍의 점 벡터가 실해석적이다. 내적의 독립 두 변수 급수에서 $(j,j)$ 계수가 벡터 Taylor 계수의 제곱노름이므로 그렇다. 교차 내적과 $A$ 복귀로 끝난다. 정규화된 상자들에서 이 전파를 쓰면 축소율 $\ell$에 따른 비용은 초기의 유한 분포 차수에 의한 $O(\ell^{-D})$이다(§§1.66–1.67).\par
+\strongko{두 번의 절단.} 평면에서 $W_{d,b}(w)=[(d-w,b),(d+w,-b)]_t$를 쓴다. $w=ik$까지 옮길 때 $\langle W_{d,b}(\bar z),W_{d,b}(w)\rangle$을 $x$ 방향으로 다시 자른다. 두 열의 내부 반간격은 $d\pm(z+w)/2$, 중심차는 $(z-w,2b)$이다. $z=-ik,w=ik$에서 내부 간격은 실수이고 $|k|<b$이면 가운데 이동은 작은 복소 여유가 있다. 독립 두 변수 Taylor 연장으로 이 범위까지 $W$가 존재한다. 반간격 $b$도 양쪽에서 독립적으로 조금씩 바꿀 수 있다(1.60).\par
+\clearpage
+\hypertarget{part5}{}\pdfbookmark[1]{5 · 유한 각도 전개와 최고항의 부호}{p5}
+\sectiontitle{5 · 유한 각도 전개와 최고항의 부호}\par\vspace{-4pt}{\color{bluegreen}\rule{\linewidth}{.8pt}}\par
+\strongko{임의의 두 점으로 확장한다.} $A=((a_i,b_i,\xi_i))_{i=1,2}$, $a_i>0$, $b_1<b_2$로 두고 평면 밖 좌표를 $\xi_i$라 쓴다. $t$ 반사공간의 벡터 $V(R_w A)$를 계속하기 위해 그 내적을 두 독립 변수 $z,w$로 쓴다. $z=-iy,\ w=iy$에서 $c=\cosh y,\ s=\sinh y$이면 각 열은
+\[
+(\pm a_i c-i b_i s,\ b_i c\pm i a_i s,\xi_i).
+\]\par
+$x$ 절단의 여유를 $0<2d<(b_2-b_1)(c-|s|)$로 두면 각 열이 앞쪽의 $W_{d,a_i c}(\pm i a_i s)$이고, 가운데 이동은 축소이다. 두 변수의 독립 근방에도 부등식의 여유가 남는다. 따라서 모든 유한 높이까지 벡터를 연장한다(§1.63). 각 실수 회전각에서 가운데를 자르면 두 쌍의 교차 내적이 된다. 일반적인 평면 사영에서는 두 축 중 어느 하나의 사영이 겹치면 두 대각 사영은 모두 분리된다. 서로 다른 두 차이 벡터의 방향차가 $\pi/4$의 정수배인 경우를 먼저 피한 것이다. 호를 겹쳐 붙이면 $S_4(R_z X)$는 전해석적이다.\par
+\strongko{성장.} 정사각형에 앞서 $(\pm a,\pm b)$ 직사각형을 보자. $D_y(a,b)$는 이를 $iy$로 돌린 값이다. $t$와 $x$에서 두 번 재절단하여
+\[
+0\le D_y(a,b)\le D_0(a e^{-|y|}, b e^{-|y|}).
+\]\par
+실제로 첫 반사 내적에서 $e^{-2(ac-d)H-2asP}\le e^{-2(ae^{-|y|}-d)H}$이다. 새 반간격에서 (1.60)으로 다른 축에도 같은 비교를 한다. $D_y$는 각 변에 비증가한다. 각 변을 늘리면 해당 가운데 지수에서 $cH\pm sP\ge0$인 항이 늘기 때문이다.\par
+일반 배치에서 두 직교 사영 간격이 모두 $2a$ 이상이면 한 축에서 Cauchy–Schwarz를 쓴 두 대각은 각각 한 쌍과 그 거울상이다. 직교축에서 한 번 더 쓰면 두 반변이 $a$ 이상인 직사각형들이 된다. 따라서 각 실수각에서 위 식과 4쪽의 축소 상계로 $O_X(e^{D|y|})$이다. Fourier 적분선 이동과 실해석성으로 비일치점 전부에 공통인 유한 상한이 생긴다. 고정 크기 한 정사각형보다 위의 간격이 큰 열린집합이 있으므로 그 정사각형의 최고 차수가 전체 상한이다. 주기는 $\pi/2$다. 정사각형의 두 실제 방향 $0,\pi/4$에서 허수각 값이 모두 비음이므로 양의 최고 차수 $M$이 있으면 $8\mid M$이고 최고 계수는 양수다. 일반 배치의 최고항 $F(X)=\lim_{y\to\infty}e^{-My}S_4(R_{-iy}X)$도 두 쌍의 반사 Gram 양성을 갖는다.\par
+\clearpage
+\hypertarget{part6}{}\pdfbookmark[1]{6 · 네 점의 여섯 차이가 최고 계수에 주는 제약}{p6}
+\sectiontitle{6 · 네 점의 여섯 차이가 최고 계수에 주는 제약}\par\vspace{-4pt}{\color{bluegreen}\rule{\linewidth}{.8pt}}\par
+평면 좌표 $z=t+i x,\ w=t-i x$를 쓴다. 양의 두 장을 평면에서는 같은 점, 횡단에서는 서로 떨어진 임의의 두 작은 열린 공에 둔다. 첫 장에 $D_{ab}=\partial_z^a\partial_w^b$를 적용한 $F$ 반사 대각을 $K(T)$라고 하자. 양쪽 중심 시간차는 $T>0$이다. 어떤 $a<M/4,\ b\ge0$ 및 실수 횡단 시험 두 개에서 $K(T_0)>0$임을 보인다.\par
+\strongko{전부 0이라고 가정하자.} 양성과 Cauchy–Schwarz로 임의의 반대 쌍과의 교차항도 0이다. 횡단 시험을 편극하고 실해석성을 쓰면 $z_1=z_2$에서 모든 해당 상대 미분이 사라진다. 복소화한 $z_{12},w_{12}$에 대해 모든 $b$를 썼으므로 $z_{12}^{M/4}$가 정칙 인수다. 순열로 여섯 쌍 모두에 성립한다.\par
+\strongko{허용되는 차수.} $S_4(gX)$를 두 단위 사원수 $(u,v)$의 작용 $x\mapsto uxv^{-1}$으로 옮기고 각각의 구면조화 차수를 $d,e$라 한다. $L=(d+e)/2$는 정수다. 여섯 좌표 평면의 상한이 주는 결론은
+\[
+L\le 2M,\qquad
+L=2M\ \Longrightarrow\ (01),(23)\text{ 가중치 }(M,M)
+\text{의 성분이 비영이다}.
+\]\par
+비영 조화 성분에 대한 진술이다. 두 복소 사원수 행렬을 랭크 1에 제한하면 왼쪽 두 스피너의 이중동차 다항식을 얻는다. 비영 성분은 오른쪽 스피너 변수를 잘 고르면 남는다. 조화다항식은 행렬식의 배수가 될 수 없기 때문이다. 세 허수단위 각각의 고유기저에서 두 스피너 가중치가 $h_1,h_2$면 평면 가중치는 $(h_1\pm h_2)/2$이다. 따라서 $|h_1|+|h_2|\le2M$이고 각 모서리에서 사라지는 차수는 최소 $L-M$이다.\par
+사영좌표에서 모서리는 $\{0,\infty\}^2,\{\pm1\}^2,\{\pm i\}^2$다. 네 그래프 $y=\pm x,\ xy=\pm1$이 각각 6점을 지나고 한 점에는 두 그래프가 지난다. 그래프 곱을 $j$번 나눈 뒤 $6(L-M-2j)>2(L-4j)$이면 다시 나눠야 한다. $L>2M$이면 총차수를 초과한다. 등호에서는 $d=e=2M$이고 그래프 곱의 $M/2$제곱만 남는다. $(0,\infty)$의 국소좌표 $x,y^{-1}$에서 $x^0 y^{-M}$ 계수가 비영이며 이것이 위 $(M,M)$을 준다(§1.22).\par
+\strongko{좌표 선택.} 이 계산의 부호는 실수 사원수에 대응하는 행렬
+\[
+\begin{pmatrix} x_0+i x_1 & x_2+i x_3\\ -x_2+i x_3 & x_0-i x_1\end{pmatrix}
+\]\par
+에서 정해진다. 대각 위상을 왼쪽과 오른쪽에서 작용시키면 두 평면의 위상은 각각 차와 합이다. 한 축 쌍의 절단만으로 임의 평면의 차수를 추정하지 않았다.\par
+\clearpage
+\hypertarget{part7}{}\pdfbookmark[1]{7 · 작은 시험에서 비등방성이 요구하는 하한}{p7}
+\sectiontitle{7 · 작은 시험에서 비등방성이 요구하는 하한}\par\vspace{-4pt}{\color{bluegreen}\rule{\linewidth}{.8pt}}\par
+\strongko{차수 모순.} 복소화한 $SL_2(\mathbb C)^2$에서 $Z_{ij}=(u(x_i-x_j)v^{-1})_{11}$이다. $F(gX)$는 $S_4(gX)$의 왼쪽 첫 평면 차수 $M$ 부분이다. 위의 나눗셈이 복소 군의 다항식환에서 성립한다. 실제로 한 차이를 고정 길이로 나누고 그 회전상을 $W$라 하면 $W,v$가 독립 좌표이고 $W_{11}=0$은 $W_{12}\ne0,\ W_{21}=-1/W_{12}$인 기약 매끄러운 초곡면이다. 실수 점에서 얻은 정칙 나눗셈을 복소 열린 부분에서 읽어 차례로 인수를 뽑는다. 일반 위치에서 여섯 인수는 서로 다른 소인수다. 각 인수의 두 평면 가중치는 $(1,0)$이다.\par
+최소 총차수의 절반은 비영 곱에 대해 더해진다. 최고항은 행렬식 0인 두 원뿔에 제한해서 읽으며 이 좌표환에 영인자가 없기 때문이다. 두 번째 평면 가중치 $h$를 고정하면 여섯 인수를 $M/4$번 뽑은 몫의 가중치는 $(-M/2,h)$이다. 따라서
+\[
+2M\ge 6M/4+\max(M/2,|h|)\ge2M .
+\]\par
+그러면 $L=2M$인 조화 성분이 필요하다. 6쪽에 의해 $h=M$인 성분도 비영이고 서로 다른 조화 차수 사이에 상쇄가 없다. 그때 하한은 $5M/2$로 모순이다. 따라서 $K(T_0)>0$인 미분과 시험이 실제로 존재한다.\par
+\strongko{하한의 실현.} 평면에서 적분 1인 매끄러운 단위 원판 방사 범프 $\rho_0$와 위 횡단 시험 $g_1,g_2$를 쓴다. $u=(t,x)$이다. 크기를 정규화하지 않고
+\[
+B_r=\phi((D_{ab}\rho_0)(u/r)\,g_1)\,\phi(\rho_0(u/r)\,g_2)
+\]\par
+로 둔다. 두 중심을 $T/2$만큼 올린 반사 대각을 $Q_r(T)$라 한다. $Q_r(T_0)$의 네 위치 전체를 회전하여 $r^{-8-2a-2b}$를 곱하면 최고 계수가 $K(T_0)$로 수렴하고 다른 계수는 유계이다. 실수각에서 미분을 점 핵에 넘기면 된다. 중심만 돌리면 반사와 켤레가 미분의 $z,w$ 교환을 상쇄하여 두 미분에서 $e^{2i(a-b)\theta}$가 붙는다. $Y=\log(T_0/(4r))$에서 $-iY$로 이어 가고 각 쪽에 $3r/2$씩 남겨 가운데 이동을 비교하면
+\[
+c e^{MY}\le e^{2(a-b)Y}r^{-8-2a-2b}Q_r(4r),\qquad
+Q_r(4r)\ge c' r^{8+4a-M}\ge c' r^4 .              \tag{C}
+\]\par
+\clearpage
+\hypertarget{part8}{}\pdfbookmark[1]{8 · 먼 시험을 곱해도 시간 주파수 비용이 없는 이유}{p8}
+\sectiontitle{8 · 먼 시험을 곱해도 시간 주파수 비용이 없는 이유}\par\vspace{-4pt}{\color{bluegreen}\rule{\linewidth}{.8pt}}\par
+F5의 속도 없는 증명에 필요한 별도 추정이다. F2는 9쪽의 (B) 대역 논증으로 곧장 간다. 작은 시간 상자 주변에서 $X=\phi(f)$, 한쪽 멀리의 실수 $p$차 다항식을 $Y$라 하자. 서로 직교한 $l$개 법선 모두에서 먼 쪽 상자가 한쪽으로 분리된다고 하자. 적용 순서의 $i$번째 법선에서 $1+2^i p$차 RP면
+\[
+\|YX\|_2\le C_Y\,\|f\|_{L^2_{n_1,\ldots,n_l}H^d_\perp}. \tag{D}
+\]\par
+오른쪽에는 남은 좌표의 유한 미분만 들어간다. $l=0$은 완만성이다.\par
+\strongko{여기서만 쓰는 차수.} 한 방향에서 $p=2$인 경우와 두 방향에서 $p=1$인 경우의 최댓값이 모두 5이다. $p$는 임의로 커지는 매개변수가 아니다.\par
+\strongko{표지.} 첫 시간을 $t$로 쓴다. $H(t)=\tau_t W\,\tau_t\Theta W$이고 $W$는 멀리 있는 실수 다항식이다. $Z(t;h)=\phi(t,h)H(t)$는 공간 시험 $h$를 넣은 시간 분포이다. $K(u)=\mathbb E[\overline{Z(t;h)}Z(t+u;h)]$는 작은 $u$에서 양의 측도다. $u>0$은 $\phi(u/2,h)\tau_{u/2} W\,\tau_{-u/2}W$의 RP다. 점장에는 짝 범프를 붙여 양의 구간에서 시험한 뒤 없앤다. $u<0$은 대칭이다. (B)로 원점에서 0인 시험에 폭 $r$의 원점 절단을 곱하면 $O(r^{1-\eta})$다. 양의 짝 범프의 자기상관 $\omega$를 $\omega(0)=1$로 맞추면 통상 확률 양성으로 $K(\omega(\cdot/r))\ge0$이다. 원점에서 1인 양의 고정 절단에서 이를 빼고 Fatou를 쓰면 바깥의 양의 측도는 국소 유한하다. (B)로 남은 원점항은 델타뿐이고 그 계수도 위 극한으로 비음이다.\par
+공간 시험을 편극한 행렬 측도에 $2|\langle a,b\rangle|\le\|a\|^2+\|b\|^2$를 쓰고 겹침이 아래로 유계인 큰 고정 시간 범프 $\chi$를 쓰면
+\[
+\left\|\int\phi(t,f(t,\cdot))H(t)\,dt\right\|_2^2
+\le C\int\left\|\int\chi(s)\phi(s,f(t,\cdot))H(s)\,ds\right\|_2^2dt .
+\]\par
+오른쪽 $H(s)$를 절단해 Fourier 전개한다. 나머지 방향에서 $2p$차 다항식에 귀납을 쓰면 된다. $s$ 미분에 따른 고정 다항 비용은 매끄러운 먼 시험을 더 미분하여 합산한다. 반사와 이동은 나머지 직교 사영들을 보존한다. 따라서 위 왼쪽의 노름이 (D)의 우변으로 제한된다.\par
+\clearpage
+\hypertarget{part9}{}\pdfbookmark[1]{9 · 고주파 상계에서 두 시간축의 순차 제거까지}{p9}
+\sectiontitle{9 · 고주파 상계에서 두 시간축의 순차 제거까지}\par\vspace{-4pt}{\color{bluegreen}\rule{\linewidth}{.8pt}}\par
+\strongko{(D)의 완성.} $W=b+\tau_vY$에 $b=0,1,-1$을 써서 두 변수의 합과 곱을 각각 얻는다. $v$의 두 번 미분까지 같은 상계가 성립한다. 곱의 미분은 대칭곱이라 편극하면 된다. $v$를 절단해 Fourier 급수로 쓴 뒤 $v=-t$를 대입한다. 계수는 $O((1+|j|)^{-2})$이고 $t$ 위상 비용이 없다. 이로써 $R_t=\tau_{2t}\Theta Y$에 대해 $A=\int\phi(t,f_t)(Y+R_t)dt$와 $B=\int\phi(t,f_t)YR_t dt$가 모두 (D)의 우변으로 제한된다. $YA-B=Y^2 X$이므로
+\[
+\|YX\|_2^2\le\|YX\|_2\|A\|_2+\|X\|_2\|B\|_2 .
+\]\par
+2쪽의 $\|X\|_2$ 상계를 써서 (D)를 얻는다.\par
+\strongko{두 장소.} 평면을 $(e_0,e_2)$로 잡고 횡단 두 공을 $n=(e_1+e_3)/\sqrt2$ 방향에서 떼어 둔다. 평면 위치가 가까운 첫 장소의 두 시험에 반대 시간 주파수를 준다. 둘째 장소의 선형 시험 $Y$에 대해 (D)를 $(e_0+e_1)/\sqrt2,(e_0-e_1)/\sqrt2$ 순으로 $p=1$에 적용하면 $\|X_NY\|_2=O(1)$이다. 첫 방향은 3차 RP, 둘째는 5차 RP가 있다. 3차 RP 공액에 필요한 $S_6$ 대칭은 2쪽에서 확인했다. 시간 지지 자체가 갈리면 $e_0$ 하나에서 $p=2$로 $\|X_NY\|_2^2\le\|X_N\|_2\|X_NY^2\|_2=o(1)$이다.\par
+\strongko{시간축 제거.} 두 내부 시간차를 $T,U$, 중점의 시간차를 $c$라 한다. 고정된 나머지 시험에 $\chi(T/r)$를 곱한 4점값을 $D_r(c)$라 하자. $\chi$는 원점 근방에서 1이다. $c$의 주파수를 $\xi$라 할 때 부분적분을 둘째 장소로만 보낸다. 앞 추정에서 첫 장소의 시간 위상 비용은 없고 둘째 장소의 시험 반노름은 $\xi$의 고정 다항 비용만 낸다. 그 차수는 부분적분 횟수와 무관하다. $\|r\widehat\chi(r\,\cdot)\|_1$도 일정하므로 $\sup_r\|D_r\|_{C^1}<\infty$이다.\par
+$c\ne0$인 작은 고정 구간에서는 $c\pm U/2$ 중 적어도 하나가 0에서 떨어진다. 첫 장소의 두 시각은 $\pm T/2$다. 고정 작은 $T$ 절단 안에서 두 쌍 중 하나는 $o(1)$, 나머지는 $O(1)$이다. $rN$을 고정한 지배수렴으로 $D_r\to0$이 분포로 성립한다. $[h,2h]$에서 먼저 평균한 뒤 $C^1$ 상계로 $h\downarrow0$을 취하면 $D_r(0)\to0$이다.\par
+\clearpage
+\hypertarget{part10}{}\pdfbookmark[1]{10 · 두 번째 반사면에서의 상계와 모순}{p10}
+\sectiontitle{10 · 두 번째 반사면에서의 상계와 모순}\par\vspace{-4pt}{\color{bluegreen}\rule{\linewidth}{.8pt}}\par
+\strongko{F2의 대체 추정.} 9쪽의 시간축 제거에는 (B)만으로도 충분한 경우가 있다. $r=P_i^{-2}$로 두고 $r\widehat\chi(rN)$에 대해 $|N|<2P_i$에서 (B)의 작은 다항 비용, 중간 대역에서 거듭제곱 이득, $|N|>P_i^3$에서 급감을 쓰면 $c$까지 시험한 값이 $O(r^\eta)$인 $\eta>0$가 있다. $c$를 고정하려면 폭 $r^\alpha$의 다중 모멘트 소거 범프로 근사한다. 횡단 절단에 고정 시간 여유가 있으므로 $\partial_c^j$는 내부 시험에서 같은 분포 차수 $d$로 제한된다. 근사 오차는 $O_j(r^{\alpha j-d})$이다. 먼저 $\alpha$를 작게 정해 시험 비용을 흡수한 뒤 $j$를 늘린다.\par
+\strongko{양의 적분.} $c=0$에서 두 장소의 공간 시험 $f,k$를 각각 반사 양쪽에 같은 것으로 써 $W_{f,k}(T,U)$라 한다. $T,U>0$에서는 $t$ 반사 대각이므로 비음이고, 순열로 부호를 바꿔도 같다. 고정한 양의 절단에서 한 축을 도려낸 채 다른 축의 절단을 없앤 뒤 첫 절단을 없앤다. 9쪽 또는 위 수열의 소멸과 단조수렴으로 축까지 국소 적분 가능하며 접촉항도 없다. Gram과 적분 Cauchy–Schwarz, 공간 Fourier 전개를 쓰면 임의의 고정 공간 시험에도 시간축 근방의 절대적분은 0으로 간다. 고정 시간 상자의 적분은 유한 공간 반노름으로 제한된다.\par
+\strongko{공간 중점 복원.} 횡단의 $n$으로 자르고 한 장소에서 내부 평면 변위 $(T,x)$에 $\psi_r(T/r)\Omega(x)$를 넣은 쌍의 벡터를 $v_r$라 한다. 평면 중심은 고정하고 지지는 고정 반공간 안이다. $\psi_r$는 고정 지지에서 균일 유계이다. 중점을 $x$ 방향으로 $h(s)e^{-iqs}$로 평균하면 제곱노름은 위 시간 적분이라 고정 $q$에서 0으로 가며 $q$의 고정 다항식 이하이다. $\widehat h(0)=1$이므로 $q$ 근처의 고정폭 운동량 사영도 같다. 남겨 둔 $n$ 시간 여유로 각 사영에 $e^{-a|q|}$를 붙여 합하면 $\|v_r\|\to0$이다. $n$에 접하는 평면 병진에는 균일하다.\par
+\strongko{마지막 회전.} $f_r(x)=f(x/r)$, $k_r(x)=k(x/r)$의 평면 공간 중점을 $ra,rb$로 적분하면 $r^2$이 나온다. $\pi/2$를 돌리면 두 장소의 내부 시험은 각각 방금의 $\psi_r(T/r)\Omega(x)$ 꼴이다. 그러므로 $\int W_{f_r,k_r}\chi(T)\chi(U)=o(r^2)$이다. 시간 $[r,3r]^2$의 두 장 상태를 적분하는 Cauchy–Schwarz로 $r^2$이 더 생긴다. 고정 범프의 시간과 공간을 Fourier 전개해 합하면 $Q_r(4r)=o(r^4)$이고 (C)와 모순이다.\par
+\clearpage
+\hypertarget{part11}{}\pdfbookmark[1]{11 · 감쇠율 없이도 3차 RP만으로 충분한 이유}{p11}
+\sectiontitle{11 · 감쇠율 없이도 3차 RP만으로 충분한 이유}\par\vspace{-4pt}{\color{bluegreen}\rule{\linewidth}{.8pt}}\par
+\strongko{정리 F3′.} 1쪽의 (A)와 확률장 가정에서 3차까지의 RP로 비일치점의 회전 불변성이 성립한다. 접촉항의 분류에는 5차의 결과를 그대로 쓴다. 이 절과 다음 쪽은 8–10쪽을 대체하는 부분만 설명한다(§§1.72–1.74).\par
+\strongko{반사 양쪽에 하나씩 놓는다.} $Q_{13},Q_{22}$의 Hermitian 성질로 $S_4$와 반사상의 차이는 네 시각이 모두 같은 곳에만 지지된다. 2쪽의 (B)와 병진 및 반사 홀성으로 그 항도 0이다. 따라서 2차 RP는 모든 공액 방향에 있고 3차 RP는 $t=e_0$에서만 사용한다. 3–7쪽은 그대로다.\par
+$n=e_1$을 횡단 절단으로 한다. 첫 장소의 두 시각은 $\pm T/2$, 둘째 장소에서는 $c\pm U/2$이다. $c-U/2<-d<0<d<c+U/2$일 때만 첫 장소에서 $\chi(T/r)$를 곱한 4점값이 0으로 간다는 것을 보인다. 우선 $c$도 시험하고 공통 병진을 복원해 첫 시각들을 $s,t'$로 쓴다. 그 중점을 지나는 시간 반사상과 시험을 평균한다. 매끄러운 시험의 $s-t'$를 0으로 놓아도 오차는 $O_\eta(r^{1-\eta})$이다. (B)와 $T\chi(T/r)$의 Fourier 적분이다.\par
+이제 둘째 장소의 시험은 곱 전개에서 먼 미래의 두 실수 선형 시험 $Y,Z$로 만든 $\tau_{t'}(Y\Theta Z+Z\Theta Y)$다. $\chi$를 Fourier 전개하면 한 인자는 $X_N$이고 나머지는
+\[
+\int e^{-iNt'}\phi(t',g_{t'})\,
+\tau_{t'}(Y\Theta Z+Z\Theta Y)\,dt' .
+\]\par
+후자는 8쪽의 표지에서 $W=Y\pm Z$를 써서 $L^2$ 유계다. $X_N$은 0으로 가므로 지배수렴을 얻는다. $c$의 복원에는 각 변조 인자에 먼 선형 시험 하나를 짝지으면 9쪽의 (D)가 $l=p=1$로 충분하다. 두 시간의 절댓값이 모두 $d$ 이상이기 때문이다. 따라서 9쪽의 부분적분으로 등연속성이 나오며 고정된 $c$에도 결론이 성립한다. \strongko{$U$까지 함께 0으로 가는 추정은 얻지 않았다.}\par
+\clearpage
+\hypertarget{part12}{}\pdfbookmark[1]{12 · 분리된 두 장이 생성하는 부분공간}{p12}
+\sectiontitle{12 · 분리된 두 장이 생성하는 부분공간}\par\vspace{-4pt}{\color{bluegreen}\rule{\linewidth}{.8pt}}\par
+$n$ 반사공간에서 서로 다른 위치의 두 장이 생성하는 닫힌 부분공간으로 가는 사영을 $\Pi$라 한다. 두 $t$ 시각이 다른 상태만으로도 조밀하다. 두 위치가 이미 다르면 작은 시간차 근방을 제거한 오차의 제곱노름은 비일치 4점의 매끄러움으로 0에 간다. $\Pi$는 접선 병진, 자기수반인 $n$ 반군 및 $(e_0,e_2)$의 $\pi/2$ 회전과 가환한다.\par
+실수 공간 시험 $f$를 $n$ 양의 쪽에 두고 $v(T)=[\phi(-T/2,f)\phi(T/2,f)]_n$라 쓰자. $\chi$를 비음 짝 범프로 잡고, $v[\chi]$는 시간차에 $\chi$를 시험한 뒤 중점을 고정한 벡터다. $v_\epsilon$은 이 시험에서 $\omega(T/\epsilon)$ 부분을 뺀 벡터다. $\omega$는 0 근처에서 1이며 거리에 비증가하는 비음 범프로 둔다. $TU\ne0$에서 $\langle v(T),v(U)\rangle\ge0$이다. $t$ 반사로 보면 두 장소에 하나씩 둔 두 장의 반사 대각이기 때문이다. 11쪽에서 $U$의 지지를 먼저 고정하면
+\[
+\|v_\epsilon\|^2
+\le\lim_{\delta\downarrow0}\langle v_\delta,v_\epsilon\rangle
+=\langle v[\chi],v_\epsilon\rangle\le\|v[\chi]\|\|v_\epsilon\| .
+\]\par
+따라서 축 밖의 양의 적분은 유한하다. $\delta<\epsilon$에서 $\|v_\delta-v_\epsilon\|^2\le\|v_\delta\|^2-\|v_\epsilon\|^2$이므로 강한 극한이 있다.\par
+전체와 극한의 차이를 $w$라 하자. 두 시각 사이에 간격이 있는 임의의 벡터 $u$를 작은 상자들로 나눈다. 각 상자에서 $\langle w,\tau_c u\rangle=0$인 열린 구간이 있다. 시간 0을 두 시각 사이에 놓으면 11쪽이 적용되기 때문이다. $u$의 $n$ 여유와 $|P_t|\le H_n$으로 $c$에 정칙인 띠가 있어 모든 $c$에서 0이다. 따라서 극한은 $\Pi v[\chi]$이다.\par
+일반 공간 시험에도 두 Cauchy–Schwarz로 축 밖의 절대적분 상계를 얻는다. 10쪽의 공간 중점 복원과 직교 회전을 \strongko{$\Pi$를 끼운 내적에서} 수행하면 같은 모순이 따른다. (C)의 하한은 이미 두 시각의 위치가 다른 곳만 쓴다. 2+2 접촉항이 살아 있는 형식적 대조군과 $10^{-47}$ 단위의 양의 고유값 인증은 §1.75에 있다.\par
+\clearpage
+\hypertarget{part13}{}\pdfbookmark[1]{13 · 비일치점 결론을 분포 전체로 올리는 조건}{p13}
+\sectiontitle{13 · 비일치점 결론을 분포 전체로 올리는 조건}\par\vspace{-4pt}{\color{bluegreen}\rule{\linewidth}{.8pt}}\par
+\strongko{F2.} 임의의 회전 $R$에 대한 차이 $D_R=S_4-R^*S_4$는 이제 점 일치층에 지지된다. 2쪽의 (B)를 같은 점으로 모인 두 장에 적용한다. 반대 주파수의 방향은 회전 전후에 달라도 길이가 같다. 층별로 다항식을 제거하므로 $D_R=0$이다. (A)가 등방이므로 Wick 항을 뺀 뒤에도 성립한다.\par
+\strongko{F5.} 우선 $e_0$를 고정하는 회전을 택한다. (B)의 임의로 작은 증가 상계는 델타 미분을 지운다. 두 점만 일치하면 두 고주파를 각각 먼 두 시험과 짝짓는다. 9쪽의 한 방향 $p=2$ 추정으로 두 확률 노름이 모두 0으로 간다. 두 묶음이 각각 두 점이어도 같다. 서로 다른 중심들의 시간 투영이 같을 때도 중심 실해석성으로 이어진다. 한 묶음이 세 점이어도 한쪽 전체의 병진을 쓰면 된다. 이때 $1+3$ 절단과 3차 반사공간의 성분별 에너지 상계가 필요하다. 임의 회전은 각 축을 고정하는 회전들로 생성되므로 이 검사로 충분하다. 가능한 잔여항은 $x_1=x_2=x_3\ne x_4$에서
+\[
+\delta(x_2-x_1)\delta(x_3-x_1)L_R(x_1-x_4)
+\]\par
+와 그 순열이다. 이를 지우면 완전 일치층의 병진 불변 델타곱은 회전 불변 시험에 대입하여 제거한다. 한 축을 고정한 결과를 $B_4$ 공액으로 모든 평면에 옮긴다.\par
+\strongko{한쪽 6차 조건.} $w$는 0 부근에서 1인 짝 범프, $k$는 실수 공간 시험이다. $U=\phi(\mathbf1_{t>0}wk),\,V=\phi(\mathbf1_{t<0}wk)$가 모든 $k$에서 $L^6$면 충분하다. $Z=U+V$, $B_h=\phi(\mathbf1_{(0,h)}k)$로 두면 (A)로 $\|B_h\|_2=o(\sqrt h)$이다. $f(x)=x+x^3$에 대한 반군 부등식과 $J(v,z)=\int_0^v f(x)f'(z-x)dx$의 병진 불변성을 빼면
+\[
+0\le \mathbb E B_h^2\int_{0\le a\le b\le1}
+f'(V+aB_h) f'(U-bB_h)\,da\,db\le C h .
+\]\par
+괄호는 $cZ^2$ 이상이다. 먼 시험 $Y$에는 $\|B_hY\|_2=o(\sqrt h)$이다. 따라서 $\mathbb E B_h^2 ZY=o(h)$이다. 세 장의 공간 시험을 같은 $k$로 두면 델타항은 길이 $h$에 비례한다. $k^3$을 편극해 소거한다. 한쪽 평균으로 매끄럽게 근사하는 과정과 추가 충분조건은 §§1.54–1.61에 있다. 이 조건들을 모르는 경우의 삼중 일치는 미결이다.\par
+\strongko{통상 확률 양성의 역할.} §8.27에서 Gaussian 원천을 $f+\kappa h(\lambda) H_4(\partial)(f^3)$으로 바꿨다. 반사면 양쪽에서는 원천이 더해져 모든 차수의 RP를 보존한다. 그러나 비등방 삼중 접촉항이 생기며, $\kappa\ne0$이면 서로 겹치는 두 시험의 제곱을 곱한 통상 4점 모멘트가 음수일 수 있어 확률법칙이 없다.\par
+\clearpage
+\hypertarget{part14}{}\pdfbookmark[1]{14 · 거리 시험으로 알 수 있는 것과 검산 위치}{p14}
+\sectiontitle{14 · 거리 시험으로 알 수 있는 것과 검산 위치}\par\vspace{-4pt}{\color{bluegreen}\rule{\linewidth}{.8pt}}\par
+\strongko{동일한 2점, 서로 다른 4점.} $G_m(p)=(p^2+m^2)^{-1}$, $C=G_1+0.4\int_4^5G_{\sqrt\lambda}\,d\lambda$로 둔다. 네 대칭 복합 Poisson 잡음에 $\partial_\mu A$를 적용하고 독립 Gaussian 공분산 $C-b_P p^2 A^2$를 더한다. $A=G_1$ 또는 $C$이다. 잡음 2차와 4차 세기는 $b_P,\kappa$이고 6차 누적량의 계수는 $\kappa^2/b_P$이다. §4.1의 양의 보상 조건으로 실제 병진 혼합 확률장이 된다. 누적량을 4차에서 끊으면 이 법칙의 6점이 아니다.\par
+$D=-\Delta+1$과 거리 $L$을 쓰고 두 쪽을 같이 옮긴다. $Q_{11}$은 연속대의 $(\lambda-1)^2$ 가중 적분이라 양수이다. $Q_{33}$은 선형 수축을 뺀 3차 시험의 반사 대각이다. $L\to\infty$에서 기준 방사 범프의 선도 규모는
+\[
+\begin{array}{c|ccc}
+A& Q_{11}& |Q_{13}|&Q_{33}\\\hline
+G_1 & e^{-4L}L^{-5/2}& e^{-6L}L^{-9/2}&e^{-6L}L^{-9/2}\\
+C   & e^{-4L}L^{-5/2}& e^{-4L}L^{-5/2}&e^{-6L}L^{-9/2}
+\end{array}
+\]\par
+$L=5,\ \kappa=0.02$에서 축 반사의 $|Q_{13}|^2/(Q_{11}Q_{33})$는 각각 $5.48418\times10^{-14},50.4701$이다. 첫 예에서 이 비가 작아도 $Q_{22}$가 실패한다. $2L=2$에서 연속대용 추가 다항식 차수를 0에서 2로 바꾸면 첫 예의 비도 $1.13893\times10^{-6}$에서 $444.149$로 바뀐다. 어느 경우에도 정확한 1차 영벡터를 쓰지 않았다. $Q_{33}$을 모르면 RP가 요구하는 하한은 $|Q_{13}|^2/Q_{11}$이다. 중심이 먼 두 묶음의 상관이 0으로 간다는 진술만으로는 그 하한과의 대소를 정할 수 없다.\par
+\strongko{거리와 필터 차수.} 첫 예에서 $R=2L$이다. $\log\mathcal R_{13}$이 0이 되는 지점을 보간하면 추가 차수는 Padé 마디에서 $0.173174R+0.432935\log R+O(1)$, 같은 범프의 다항식을 최적화하면 $0.151311R+0.519522\log R+O(1)$이다. 계수는 반올림했다. $R=4608$에서 첫 정수 위반은 805차와 705차였다(§§5.6–5.9). 장에 관한 차수는 계속 1과 3이다.\par
+\strongko{검증 순서.} 본문의 (1.60), (1.165)에서 두 변수의 독립 근방, (1.44)–(1.46)의 12개 영점, (1.73)의 부호와 지수, (1.175)–(1.181)의 먼 시험 및 중심 복원, (1.113)–(1.118)의 절단 순서와 (1.183)–(1.190)의 사영이 핵심이다. 직접 공변성에 정리 E의 Gaussian성이나 유계 함수 RP는 필요 없다. F2에는 F5의 먼 표지나 6점 RP도 필요 없다.\par
+수치 자료는 전체 묶음의 README와 verification.log에 정리했다. 두 절단은 서로 다른 운동량 적분으로, 기하는 정수 사영으로, 먼 다항식은 유리수 전이확률로 대조했다. 개별 구적의 일치나 재실행의 해시 비교는 위 일반 명제의 증명과 구별한다. 한 시험의 Carleman 조건이 유계 함수 RP를 보장하는 논증은 §§1.76–1.78에 있다. 참고문헌은 전체 보고서 [1–12], 특히 구면 조화다항식의 분해는 [9]를 참고한다.\par\end{document}

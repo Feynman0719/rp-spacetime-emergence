@@ -1,0 +1,26 @@
+{
+  "checks": {
+    "Cayley_coefficients": true,
+    "Laguerre_convolution": true,
+    "angular_four_survives": true,
+    "angular_selection": true,
+    "exterior_identity": true,
+    "inner_failure": true
+  },
+  "metrics": {
+    "KL_error": 2.220446049250313e-16,
+    "convolution_error": 1.0824674490095276e-15,
+    "max_abs_four": 0.0024068247847110085
+  },
+  "rows": {
+    "angles": 121,
+    "hankel": 144,
+    "independent": 22,
+    "laguerre": 154,
+    "min_vector": 32,
+    "modes": 1089,
+    "shift": 9
+  },
+  "seed": 614405,
+  "tag": "N4-angular"
+}

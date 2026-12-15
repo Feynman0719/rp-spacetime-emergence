@@ -1,0 +1,22 @@
+2026-12-14T21:03:41.043393+00:00 N4-order seed 614422
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/order.py work/n4/ad1/results/order
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+order.py 5e3fba5ade0cd2fb88e16455b9d156035c0df5ad30358d787fae3445801c44d1
+leading_III = 0.018438166994528785
+leading_IV = 0.000390625
+CSV order 65 rows 504c482c72b6a93534c43ac6e50be36e6ad239d4519d5931c4236322e4fbb7bd
+III_slope = 3.9999999999999964
+IV_slope = 1.9999999999536187
+PASS rates
+PASS constants
+CSV saddle 4 rows 2c79e7833de6f60f89a93a51c05a2a3408617b289ea7dbcccc9faa627126f1db
+shift_error = 2.2093438190040615e-14
+PASS shift
+CSV fourier 9 rows d259ac255d1791d9c8dc8b3a630c2f9fabd42d20078f434fea361bc5a773bb7b
+max_dft_error = 5.279919590784942e-43
+PASS DFT
+CSV continuation 12 rows b3660dbc29f2a5f88760b6ff87db8ef1b8625484dd36e1bc0838264d129ec3a9
+PASS slit
+ALL CHECKS PASSED 5 elapsed_s 0.5324

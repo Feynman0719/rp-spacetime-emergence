@@ -1,0 +1,29 @@
+{
+  "checks": {
+    "boost": true,
+    "cone_inequality": true,
+    "degree_cost": true,
+    "direct_rank": true,
+    "equality_only": true,
+    "four_graphs": true,
+    "jet_cost": true,
+    "localized_sum": true,
+    "matrix_norm": true,
+    "spin_phase": true,
+    "weight_cap": true
+  },
+  "metrics": {
+    "boost_error": 4.7017723048270454e-11,
+    "phase_error": 4.668708933831575e-14
+  },
+  "rows": {
+    "boxes": 65,
+    "degree": 64,
+    "derivative": 2128,
+    "kernels": 75,
+    "majorant": 168,
+    "ranks": 408
+  },
+  "seed": 614417,
+  "tag": "N4-highest"
+}

@@ -1,0 +1,23 @@
+{
+  "checks": {
+    "finite_symmetry": true,
+    "first_moment": true,
+    "jet": true,
+    "metric": true,
+    "powers": true,
+    "sum_fft": true
+  },
+  "metrics": {
+    "full_h_error": 3.6117484870923366e-17
+  },
+  "rows": {
+    "finite_group": 48,
+    "fits": 12,
+    "full": 12,
+    "light": 156,
+    "metric": 90,
+    "probe": 7
+  },
+  "seed": 61543,
+  "tag": "infrared"
+}

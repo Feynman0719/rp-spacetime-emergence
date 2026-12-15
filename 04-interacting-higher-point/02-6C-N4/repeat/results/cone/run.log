@@ -1,0 +1,28 @@
+2026-12-14T21:05:09.276375+00:00 N4-cone seed 614409
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/cone.py work/n4/ad2/results/cone
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+cone.py f1ad653a6b75d8c698b05e9d872837fcb5cf9bcfffce0edc2cf0004d10e924fa
+CSV resolvent 20 rows 68c6e1d63eb772ea432e8dab6e2b23063d2ffbf59df86a6fdf9510715ed18f68
+chart_error = 5.144773711103925e-13
+PASS two_charts
+grid_error = 1.7344792270744488e-11
+PASS resolution
+CSV quadrant 50 rows 2948296c1d63455a2c39f39501fa391e9bc4672092317a5bf37b716a99304b42
+CSV states 5 rows 4e0f47141ea51a8d0fd7fc6823b3d245eab176f511c61d1d069b3750f98df9bb
+angle_error = 1.8164358942971755e-12
+PASS quadrant_rotations
+min_quadrant = 9.651833051960852e-07
+PASS quadrant_positive
+CSV rapidity 15 rows 0521c697969e34b7f1eb953864e8a6660f1e180e4646cc116da154cd9aac8c34
+modular_error = 1.4210854715202004e-14
+PASS boost_scaling
+CSV edges 2 rows 311b09b420cc695588ea2185615618166d2b2b5dea543e8da9b8dfa941c4c44e
+PASS graph_boundary
+CSV boost 16 rows 4ce5fbfbaf967b0a1c6d062a5e161fb0942847f5b9a807ee46975c79fc217151
+PASS spacelike_countertest
+PASS box_insufficient
+CSV obstruction 12 rows 21436f3d08b05fbf56231d69c98bdacf56aa9fad653216859b7b63bd682d4216
+PASS interior_pole
+ALL CHECKS PASSED 9 elapsed_s 0.7077

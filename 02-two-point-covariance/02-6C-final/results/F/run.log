@@ -1,0 +1,59 @@
+2026-12-14T07:43:23.339799+00:00 6C-F seed 614002
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/fermion.py work/mnr/j1/results/F
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+fermion.py 0849241f5769d8db70c498222ced92cc686a9fb13a7954027496cff9d46a2068
+CSV charges 192 rows 09f214108476b01657912125260fa2c07e157dc37d99a9e4e82bafdb6898c31f
+CSV Fourier 24 rows fe72f43e8337e804b16d7014cc76cca2968036c74c7c53c11eba8f0b8ceb87ea
+CSV projector 96 rows a09f60d43055ce5ad9ffcdc231878499451603fe047ece88c748435a5f290380
+canonical_max_err = 5.34388664607506e-15
+PASS polar_R_jump_and_real_time
+PASS charge_positivity
+PASS both_charge_ranks
+Fourier_max_err = 1.9817505589088866e-14
+PASS oscillatory_integral
+projector_error = 1.286292052951181e-15
+PASS spin_projectors
+CSV tilt 44 rows 5d36c7289932628c71fe7c52ded5f44dda605308a3bf440c23205d18a0049d8f
+CSV witness 14 rows 5b3ba3b6a3ba80d73c19c6803b06f293d4b418654b3fbdb8a5d6f976cf9aca7c
+CSV dispersion 20 rows 886c0ce2a5d0b3291a4aea8fc68dc47913c6e5428fb4bca8e4b43780422b051e
+PASS P_does_not_give_R
+PASS time_axis_reproduced
+PASS helicity_and_species
+PASS tilted_imaginary_witness
+helicity_tilt_imag_45 = 0.19329653283701625
+twoSpeeds_tilt_imag_45 = 0.11095001071863478
+CSV cubic 1 rows 02cd4be070b24b4fea677c492e329f85028a63b62d884bf7420d8a9777915944
+cubic_min = -0.0644501291030575
+PASS cubic_negative_pole
+CSV Grassmann 16 rows fd012f178c4c15e3c7ff142a40b82aebcc9f5c6c9f7fcd9715b1fa861b33a036
+PASS theta2_and_positive_raw_Gram
+Wick_max_err = 7.116717355795528e-16
+PASS Wick_triangles_vs_all_exterior_powers
+PASS wrong_phase_and_order_controls
+reversal_omission_Herm_error = 1.412115611145671
+CSV nonunitary 256 rows 13c008b3b76526653e632a563dabdad34c01759ff5173a59996eb53b006bfd28
+PASS nonunitary_double_charge
+normalized_error = 4.4799388296606316e-14
+PASS common_normalization
+PASS exchange_not_always_unitary
+CSV graph 12 rows 0e669a25f572483261424ea9f850ae1f80d673328ce04ae6675efd727b63b682
+PASS orthogonal_axes_insufficient
+CSV sign_precision 2 rows b52fb828f2551e3bb4e1ecbdadf2160cdf39796ef6cc8a42755d1056f002862b
+PASS same_mixture_high_precision
+CSV nonlocal_axes 4 rows 4cc57751bcdfe187268481cce0b9bb809a65ba30e11ec704d0b59ecd148781fd
+PASS spectral_mixture_noncommuting
+mixture_sign_error = 4.875789527570975e-11
+PASS unknown_reflection_recovery
+CSV nonlocal_residues 8 rows 474182fa17008f204f9f9de8cb3e64bd8020f06a50efd9c94d89a8b773197e38
+PASS mixture_residue_sign
+mixture_quad_error = 6.172840136353608e-14
+PASS mixture_direct_quadrature
+PASS reflection_positive_nonlocal_inverse
+CSV nonlocal_continuum 36 rows c35689aa08a974a78058163826e78e344ede5f529814d88e727f1b49485a8cbf
+PASS infinite_jump_continuum
+CSV fixed_U_rank 16 rows b9daaab1122a5e279b86b2350d571e3c016f966de2bf5643bf65312a57c24e55
+PASS fixed_U_Dirac
+PASS fixed_U_Weyl
+ALL CHECKS PASSED 26 elapsed_s 2.3987

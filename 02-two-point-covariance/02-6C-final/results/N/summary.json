@@ -1,0 +1,28 @@
+{
+  "checks": {
+    "DCD_polynomials": true,
+    "all_simple_normals_strictly_negative": true,
+    "exact_swap_negative_quadratic": true,
+    "flat_diagonal_blind_for_radial_witness": true,
+    "independent_time_integrals": true,
+    "mean_is_exactly_free": true,
+    "orbit_multiplicities": true,
+    "quadrature_converges": true,
+    "small_mixing_and_zero_control": true,
+    "stable_eigenformula": true
+  },
+  "metrics": {
+    "80_120_delta": 5.377642775528102e-17,
+    "axis_min": -0.010339737861391697,
+    "real_integral_error": 2.6645352591003757e-15,
+    "swap_min": -0.001273197701076754
+  },
+  "rows": {
+    "Fourier": 72,
+    "G2": 20,
+    "kernels": 4,
+    "strength": 28
+  },
+  "seed": 614102,
+  "tag": "N"
+}

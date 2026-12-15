@@ -1,0 +1,22 @@
+2026-12-14T08:42:03.161726+00:00 poles seed 614242
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/rational.py work/stab/all3/results/mix
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+rational.py 882d815eb8a7cecc72d205ff2d50b76e62190c651f9a6e38d3a35bca12acff11
+CSV mix 12 rows e97064ada3fc45c6c1d7e15c664d04e9ead09065854255b03c6d78adfd0ab42b
+CSV opt 48 rows c1f818859cee56d2392c40be12fc060c327da86d3b69d3a51fa9983a6b26b2b4
+CSV fits 4 rows 51bb80722c3d7eb5bda2cd472ad9a1409261631f7bbdc756a4d3757e983b3d79
+max_lag_error = 4.594870950618566e-16
+PASS laguerre_pole_agreement
+PASS slow_quadratic
+PASS full_baseline
+PASS partial_decoupled
+fixed k=1 null compression derivative [[ 7.57541198e-04-9.67021450e-04j  7.80876487e-05+2.37830548e-04j]
+ [ 7.80876487e-05+2.37830548e-04j -4.91373134e-05-1.36937495e-05j]] det(H) -4.332122010590849e-08
+derivative_fft_error = 9.397776154768751e-19
+PASS exact_limit_witness
+CSV quartic 8 rows 7a386a250a61dfa1d308c29cb0c5aeedf837fcfe51e4c6096ed6ca63e2ec764d
+PASS fourth_limit
+PASS fourth_bounds
+ALL CHECKS PASSED 7 elapsed_s 0.4434

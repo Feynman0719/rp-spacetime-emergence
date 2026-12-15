@@ -1,0 +1,214 @@
+{
+  "suites": {
+    "angular": {
+      "checks": 6,
+      "rows": 1571,
+      "tables": 7
+    },
+    "cone": {
+      "checks": 9,
+      "rows": 120,
+      "tables": 7
+    },
+    "contrast": {
+      "checks": 8,
+      "rows": 8871,
+      "tables": 11
+    },
+    "critical": {
+      "checks": 9,
+      "rows": 1448,
+      "tables": 7
+    },
+    "cyclic": {
+      "checks": 11,
+      "rows": 201,
+      "tables": 7
+    },
+    "degree": {
+      "checks": 14,
+      "rows": 9369,
+      "tables": 8
+    },
+    "distance": {
+      "checks": 10,
+      "rows": 943,
+      "tables": 6
+    },
+    "eighth": {
+      "checks": 9,
+      "rows": 271,
+      "tables": 4
+    },
+    "exchange": {
+      "checks": 10,
+      "rows": 600,
+      "tables": 4
+    },
+    "faces": {
+      "checks": 16,
+      "rows": 1771,
+      "tables": 13
+    },
+    "finite": {
+      "checks": 5,
+      "rows": 858,
+      "tables": 6
+    },
+    "gram": {
+      "checks": 10,
+      "rows": 1903,
+      "tables": 9
+    },
+    "heat": {
+      "checks": 16,
+      "rows": 10167,
+      "tables": 18
+    },
+    "hidden": {
+      "checks": 6,
+      "rows": 4398,
+      "tables": 6
+    },
+    "highest": {
+      "checks": 11,
+      "rows": 2908,
+      "tables": 6
+    },
+    "infra": {
+      "checks": 3,
+      "rows": 888,
+      "tables": 2
+    },
+    "insertion": {
+      "checks": 9,
+      "rows": 2239,
+      "tables": 8
+    },
+    "jet": {
+      "checks": 8,
+      "rows": 3027,
+      "tables": 5
+    },
+    "limits": {
+      "checks": 17,
+      "rows": 1981,
+      "tables": 15
+    },
+    "logic": {
+      "checks": 7,
+      "rows": 1664,
+      "tables": 7
+    },
+    "mark": {
+      "checks": 7,
+      "rows": 2176,
+      "tables": 4
+    },
+    "masked": {
+      "checks": 11,
+      "rows": 10076,
+      "tables": 12
+    },
+    "median": {
+      "checks": 6,
+      "rows": 765,
+      "tables": 6
+    },
+    "nonlinear": {
+      "checks": 7,
+      "rows": 325,
+      "tables": 7
+    },
+    "order": {
+      "checks": 5,
+      "rows": 90,
+      "tables": 4
+    },
+    "outer": {
+      "checks": 8,
+      "rows": 3170,
+      "tables": 5
+    },
+    "pade": {
+      "checks": 7,
+      "rows": 377,
+      "tables": 5
+    },
+    "pairs": {
+      "checks": 4,
+      "rows": 5027,
+      "tables": 4
+    },
+    "product": {
+      "checks": 5,
+      "rows": 9799,
+      "tables": 6
+    },
+    "project": {
+      "checks": 17,
+      "rows": 425,
+      "tables": 10
+    },
+    "remote": {
+      "checks": 8,
+      "rows": 1483,
+      "tables": 6
+    },
+    "resolved": {
+      "checks": 12,
+      "rows": 7433,
+      "tables": 11
+    },
+    "sharp": {
+      "checks": 10,
+      "rows": 591,
+      "tables": 10
+    },
+    "source": {
+      "checks": 13,
+      "rows": 3254,
+      "tables": 6
+    },
+    "spectrum": {
+      "checks": 16,
+      "rows": 498,
+      "tables": 9
+    },
+    "square": {
+      "checks": 6,
+      "rows": 1178,
+      "tables": 6
+    },
+    "strings": {
+      "checks": 14,
+      "rows": 2023,
+      "tables": 12
+    },
+    "tube": {
+      "checks": 7,
+      "rows": 810,
+      "tables": 6
+    },
+    "twins": {
+      "checks": 9,
+      "rows": 948,
+      "tables": 7
+    },
+    "vieta": {
+      "checks": 5,
+      "rows": 264,
+      "tables": 4
+    },
+    "ward": {
+      "checks": 10,
+      "rows": 1999,
+      "tables": 9
+    }
+  },
+  "total": {
+    "checks": 381,
+    "rows": 107909,
+    "tables": 305
+  }
+}

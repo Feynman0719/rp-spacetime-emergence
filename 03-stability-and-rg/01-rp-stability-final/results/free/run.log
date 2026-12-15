@@ -1,0 +1,19 @@
+2026-12-14T08:42:02.844382+00:00 quadratic seed 614241
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/free.py work/stab/all3/results/free
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+free.py 43423a3c526f3fe61100c916b654c9fcc71b49eea0cf406acf69319141e294db
+CSV free 72 rows 6b8f19c52ef1933d5a9e0917ea3a1696da61165a73ad45cedf2a0801094b46fc
+CSV fits 16 rows 40c618867ed40f0ed65ee3dee05ee3e176d47770feadc1fb238168406ff3b48f
+PASS small_e_limits
+PASS exponents
+CSV laguerre 120 rows e8bdcbaea02b399d57ac1155a85fbcb5f023d5dfa712270bb74090edd3738ccd
+max_error_N32 = 1.680513367352532e-17
+PASS real_axis_laguerre
+PASS galerkin_lower_bound
+CSV metric 120 rows 7bf95d10e4a0e18e1d8e3a7420c237fe41e555bcaf2beff339a57b6d7d113878
+PASS group_and_tau
+CSV levels 12 rows a17ca5578f39f0f99d5fbcde48156fbc03e32011e537d1d17a651f427b542d09
+PASS level_shell
+ALL CHECKS PASSED 6 elapsed_s 0.0857

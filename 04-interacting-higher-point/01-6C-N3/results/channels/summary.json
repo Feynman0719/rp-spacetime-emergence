@@ -1,0 +1,33 @@
+{
+  "checks": {
+    "Haar_exact_radial": true,
+    "KL_Gram_roundoff": true,
+    "common_recurrence": true,
+    "h0_not_RP": true,
+    "independent_cosine": true,
+    "rank_collapse": true,
+    "strict_convexity": true,
+    "tagged_nonGaussian": true,
+    "unresolved_slope_cancels": true,
+    "visible_rank": true
+  },
+  "metrics": {
+    "Haar_error": 1.1224354778960333e-13,
+    "K_2pi": -7.499670732066539e-05,
+    "first_common_mode": 9,
+    "max_cosine_error": 1.1102230246251565e-16,
+    "max_tag_error": 5.405606963760914e-13
+  },
+  "rows": {
+    "axis_average": 20,
+    "convex": 57,
+    "finite_angles": 64,
+    "radial_gram": 6,
+    "tagged_haar": 5,
+    "tags": 18,
+    "tilted_kernel": 122,
+    "unresolved": 74
+  },
+  "seed": 614304,
+  "tag": "N3-channels"
+}

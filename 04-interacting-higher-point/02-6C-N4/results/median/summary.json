@@ -1,0 +1,26 @@
+{
+  "checks": {
+    "exact": true,
+    "long_gap_minus_rp": true,
+    "simplex": true,
+    "substitution": true,
+    "two_copy_inequality": true,
+    "two_methods": true
+  },
+  "metrics": {
+    "b_err": 1.7824705161121277e-15,
+    "d6_err": 1.4093168880228694e-15,
+    "exp_err": 1.8692584085592254e-15,
+    "max_word_fraction": 0.3797619571638092
+  },
+  "rows": {
+    "copies": 75,
+    "cost": 525,
+    "diff": 75,
+    "fraction": 8,
+    "resolvent": 75,
+    "words": 7
+  },
+  "seed": 853217,
+  "tag": "N4-median"
+}

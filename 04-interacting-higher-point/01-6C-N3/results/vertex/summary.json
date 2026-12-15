@@ -1,0 +1,39 @@
+{
+  "checks": {
+    "Green_identity": true,
+    "S2_angular_moment_formula": true,
+    "free_psd_roundoff": true,
+    "matched_best_geometry": true,
+    "null_and_strict_negative": true,
+    "optimal_negative": true,
+    "ordinary_control": true,
+    "polar_and_parts": true,
+    "residual": true,
+    "strict_signs": true,
+    "traceless_tilted": true,
+    "whole_grid_negative": true
+  },
+  "metrics": {
+    "angular_error": 1.4210854715202004e-14,
+    "centre": 0.46575,
+    "free_error": 7.966188700180229e-15,
+    "max_residual": 2.4399929719054197e-15,
+    "polar_error": 1.734723475976807e-17,
+    "radius": 0.45
+  },
+  "rows": {
+    "basis_transform": 9,
+    "coefficients": 568,
+    "exact_null_rows": 8,
+    "free": 4,
+    "gram": 5040,
+    "grid": 192,
+    "integration": 8,
+    "selected": 32,
+    "spherical": 75,
+    "tracefree": 12,
+    "vertex_tensor": 378
+  },
+  "seed": 614303,
+  "tag": "N3-vertex"
+}

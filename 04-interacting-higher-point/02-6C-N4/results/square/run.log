@@ -1,0 +1,20 @@
+2026-12-14T21:03:56.407008+00:00 N4-square seed 614424
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/square.py work/n4/ad1/results/square
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+square.py 3b8f59ffb923896563b7771466c94c256864e8a00bfe1452d4ac521e491f15da
+CSV symbol 98 rows 1dbad841b6c3276dc0e37e3189a175351eed9c10e7a2ef9b47c931f191497614
+PASS symbol
+CSV identity 120 rows 7df349825ab94a6cf122926f5f876b1f41a00e529a982a932d20336f38109d3c
+CSV shifts 120 rows 44803693c109cea0e483d2f1d1f428160870c8c0b13fdc093cdd85f169325053
+PASS orthogonal
+CSV modes 36 rows 38b49e8ece2575ff37c1bf1ed17f4fa1a72250475aba444e96330b3ffb46ff98
+CSV monotone 228 rows be973366a563dece780abaea550a03afa469ebe7e45525e8cffd611377e24e46
+PASS modes
+PASS square
+integer obliqueness margin 2 fixed half side 0.019230769230769230769230769230769230769230769230769230769230769230769230769230769
+CSV cuts 576 rows d616e4527966c610aa4caf08dd6758d46ca4e7d1e40d9eb3be9b917ea718af36
+PASS two_CS
+PASS overlap
+ALL CHECKS PASSED 6 elapsed_s 1.9091

@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "charge_conjugates": true,
+    "isotropic_power": true,
+    "kinetic_scaling": true,
+    "linear_h": true,
+    "nested": true,
+    "quadrature": true,
+    "residue_vs_laguerre": true
+  },
+  "metrics": {
+    "max_Nchange": 1.3226468019375721e-05,
+    "max_change_13z": 2.4115434312875494e-05,
+    "pole_error": 8.695880016751339e-13,
+    "quad_error": 1.144206394995522e-13
+  },
+  "rows": {
+    "audit": 90,
+    "cutoff": 108,
+    "defects": 1170,
+    "poles": 35,
+    "slices": 4680,
+    "slopes": 68
+  },
+  "seed": 71602,
+  "tag": "kernel"
+}

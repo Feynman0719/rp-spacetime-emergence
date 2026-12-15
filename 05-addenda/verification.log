@@ -1,0 +1,6 @@
+Python 3.13.2
+PASS independent rerun from code/run.py reproduced 6 CSVs and boundary.png byte for byte
+PASS 116 Gram matrices, 85-digit spectrum check and 20 independent polar integrals, max relative difference 1.6943113578804514e-12
+PASS five benchmarks, N4 reference data and E1 mixture control
+Physical-space asymptotic coefficients 4896477.912551928 2258096.3876455952 relative errors at 1/256 [np.float64(1.0920127286428993e-05), np.float64(1.6367870180111765e-05)]
+PASS logarithmic spectrum, 24 boundary moments and 24 six-state Gram matrices

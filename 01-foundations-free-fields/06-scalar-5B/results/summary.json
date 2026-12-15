@@ -1,0 +1,33 @@
+{
+  "seed": 520421,
+  "checks": {
+    "exact characteristic equals Hankel reconstruction": true,
+    "finite propagation criteria vs controls": true,
+    "noncommuting counterexample detected": true,
+    "later moment detects hidden pole": true,
+    "three matching mass shells, first missed q pole at M5": true,
+    "matched anisotropic cone and local projectors": true,
+    "640 positive 3D tests: purity, CCR, flow and Hankel": true,
+    "nonpolynomial L, diagonal K and local q": true,
+    "noncommuting normal flux, 160 directions": true,
+    "distinct speeds and no constant orthogonal diagonalizer": true,
+    "Fourier refinement, KG and exterior Yukawa independent controls": true,
+    "finite mixed front, fast component and exterior shear tail": true,
+    "independent radial PDE converges to Fourier": true
+  },
+  "metrics": {
+    "max_mode_residual": 8.192326519252834e-13,
+    "zero_cross_max_residual": 2.9661312816273038e-15,
+    "fixed_flux_max_error": 2.4424906541753444e-15,
+    "fixed_speed_max_error": 1.1064149596506923e-10,
+    "mass_gradient_commutator": 4.242640687119285,
+    "mixed_slow_high_k": 1.000000000125,
+    "mixed_fast_high_k": 1.7320508076410461,
+    "detector_coarse_refine": 1.0093702236560568e-12,
+    "detector_fine_refine": 7.404461328200818e-16,
+    "detector_kg_max_error": 2.3852447794681098e-18,
+    "detector_yukawa_max_error": 1.041765821828064e-17,
+    "detector_mixed_exterior_max": 2.4038686056066586e-19,
+    "fd_finest_error": 8.451352952968533e-11
+  }
+}

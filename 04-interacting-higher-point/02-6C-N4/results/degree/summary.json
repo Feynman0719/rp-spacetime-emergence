@@ -1,0 +1,34 @@
+{
+  "checks": {
+    "coefficients_normalized": true,
+    "constant_prefactor": true,
+    "kinematic_limit": true,
+    "log_correction": true,
+    "normalized_boundary": true,
+    "optimization_dominates": true,
+    "orthonormal_stieltjes": true,
+    "outer_factor": true,
+    "positive_costs": true,
+    "positive_six": true,
+    "six_moment_limit": true,
+    "slope": true,
+    "split_mesh": true,
+    "threshold_limit": true
+  },
+  "metrics": {
+    "orth": 1.523788563105723e-13,
+    "refinement": 2.9956037650435974e-12
+  },
+  "rows": {
+    "all": 3384,
+    "constants": 1,
+    "critical": 32,
+    "fit": 2,
+    "gram": 64,
+    "modes": 5854,
+    "refine": 16,
+    "six": 16
+  },
+  "seed": 614431,
+  "tag": "N4-degree"
+}

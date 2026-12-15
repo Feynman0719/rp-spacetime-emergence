@@ -1,0 +1,28 @@
+{
+  "checks": {
+    "cross_exact": true,
+    "different_speeds": true,
+    "direct_integral": true,
+    "ellipsoid_second_moment": true,
+    "finite_384": true,
+    "finite_real_test": true,
+    "noncompact_constant_control": true,
+    "oblique_iff": true,
+    "real_packet_refinement": true,
+    "support_negative": true,
+    "two_reference_metrics": true
+  },
+  "metrics": {
+    "cross_error": 4.440892098500626e-16,
+    "max_fourier_error": 2.6631481639488076e-15
+  },
+  "rows": {
+    "adapted": 112,
+    "fourier": 112,
+    "invariant": 16,
+    "joint": 8,
+    "realpacket": 7
+  },
+  "seed": 614211,
+  "tag": "1A-1C"
+}

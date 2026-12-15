@@ -1,0 +1,7 @@
+test,rows,nominal_columns,exact_rank,nullity
+ambient,20,8,7,1
+two_leg_degree,20,8,2,6
+three_shell,20,8,6,2
+two_shell,20,8,7,1
+degree_and_three_shell,40,8,7,1
+degree_and_two_shell,40,8,7,1

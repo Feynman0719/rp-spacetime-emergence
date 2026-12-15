@@ -1,0 +1,41 @@
+{
+  "checks": {
+    "Wick_complex_cauchy": true,
+    "Wick_recut": true,
+    "adverse_control": true,
+    "angle_cost": true,
+    "bounded_outer_loss": true,
+    "exact_dyadic_growth": true,
+    "filter": true,
+    "harmonic_measure": true,
+    "moments": true,
+    "outer_KL": true,
+    "positive_strings": true,
+    "shift_identity": true,
+    "telescoping_margin": true,
+    "thin_tails": true
+  },
+  "metrics": {
+    "log_loss_envelope": 12.288263630210555,
+    "max_strip_error": 6.661338147750939e-16,
+    "moment_error": 2.6201263381153694e-14,
+    "recut_error": 3.02931792207201e-15,
+    "shift_error": 2.151059235203718e-13
+  },
+  "rows": {
+    "budget": 240,
+    "curve": 75,
+    "cuts": 36,
+    "gaussian": 12,
+    "leg": 75,
+    "rare": 15,
+    "reproduce": 10,
+    "strip": 20,
+    "thin": 11,
+    "two_formulas": 50,
+    "walk": 1470,
+    "width": 9
+  },
+  "seed": 614413,
+  "tag": "N4-strings"
+}

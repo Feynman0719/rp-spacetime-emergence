@@ -1,0 +1,41 @@
+{
+  "checks": {
+    "DFT": true,
+    "budgets": true,
+    "direct_failure": true,
+    "independent_B": true,
+    "limits": true,
+    "mark_scan": true,
+    "mixed_audit": true,
+    "ordinary_positive_selection": true,
+    "projected": true,
+    "real_convergence": true,
+    "two_leading": true
+  },
+  "metrics": {
+    "Bessel": 8.992806499463768e-15,
+    "Bmax": 0.44003527999435,
+    "err_dft": 5.350413086716156e-13,
+    "exact_squared_correlation": "6975757441/1358954496",
+    "independent_mass": 2.696842858702385e-14,
+    "mark": 0.5109138532449826,
+    "mixed_constant": 0.0008603366123583866,
+    "wick_factor": 0.010782426891129421
+  },
+  "rows": {
+    "DFT": 36,
+    "adaptive": 36,
+    "analytic": 7120,
+    "detected": 16,
+    "diagonal": 576,
+    "eighth": 90,
+    "field": 270,
+    "first": 80,
+    "inversion": 21,
+    "limits": 3,
+    "positive": 388,
+    "probes": 1440
+  },
+  "seed": 614428,
+  "tag": "N4-masked"
+}

@@ -1,0 +1,51 @@
+2026-12-14T21:03:41.861761+00:00 N4-contrast seed 614423
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/contrast.py work/n4/ad1/results/contrast
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+contrast.py 7711660b5fefd966c3b54d74241267d10f9022bc5e204eb191d650b5a0c92503
+Arb dps 90
+CSV design 70 rows b8cc9c42fc47133f2a39c07c29eb25af8de45a55ba974025dd4ea201becd912f
+PASS degree7
+bound frame [13777457063743.7082975149554960330 +/- 4.22e-20] tilt [3008003391674239.88381339963613680 +/- 4.61e-18] after scaling [1.37774570637437082975149554960330e-5 +/- 4.22e-38] [0.00425731272322026129381910241707034 +/- 3.49e-36]
+PASS bounds
+mass_u [11186784825622.8209651034786858288 +/- 2.28e-20] mass_t 1.13671875000000000000000000000000 coefficient [3.86472897437547096617008495383150e-71 +/- 2.96e-104]
+coefficient = 3.864728974375471e-71
+first negative 0 0 1 44.0
+first negative 0 0 -1 45.5
+first negative 0 0 1e-12 53.0
+first negative 0 0 -1e-12 54.5
+first negative 0 0 0 0.0
+first negative 0 1 1 129.5
+first negative 0 1 -1 135.0
+first negative 0 1 1e-12 156.0
+first negative 0 1 -1e-12 162.0
+first negative 0 1 0 0.0
+first negative 1 0 1 44.0
+first negative 1 0 -1 45.5
+first negative 1 0 1e-12 53.0
+first negative 1 0 -1e-12 54.5
+first negative 1 0 0 0.0
+first negative 1 1 1 129.5
+first negative 1 1 -1 135.0
+first negative 1 1 1e-12 156.0
+first negative 1 1 -1e-12 162.0
+first negative 1 1 0 0.0
+CSV scan 7980 rows bde0685b3e102d0dd19cf94e2c158332231bb39e61bacc9fc886f399ae6fce3d
+CSV first 16 rows 77fc70eeec4853b5a927ce43dd8e37761727f707a27a2d6ac9e34df6901e653d
+CSV cert 156 rows a50d41e6abcc2ad40c529b4d6b82128c9f2eea72570911e721eff6108348a2d6
+CSV smooth 16 rows a1ee589ebb236e855e3442c5b08b8eb15ed1a42f461253d95f763444b2afaf2d
+PASS Gram
+PASS smooth
+CSV control 144 rows 9d9b58f57c2ee962a57dfda56e46d47dc50bfd159540e401ae2b78148695bc4d
+CSV geometry 10 rows 45c4856de456b80880322b0d46aa647a11af77d5b61d623eb0c231c2e554c438
+PASS geometry
+CSV angles 384 rows b6405329f83ed287d21a8e3d2001247a0db9b7709586f991caba62e932514ca4
+CSV harmonics 68 rows 895820e4e1f753a6e1d4474329fb142da4415b37e77d5be4887c35c9bd842ffa
+PASS B4_fourier
+CSV integrals 8 rows 2ba41739f08a8b2626814516d3460c6ea3d10a08cf89d59f2cc02b86de137a3b
+PASS quadrature
+separation_max = 162.0
+CSV tails 19 rows 7a2b49b1a481d778320918be10945fb19314b3c4530d4a09281400a37c98e13e
+PASS tails
+ALL CHECKS PASSED 8 elapsed_s 14.3181

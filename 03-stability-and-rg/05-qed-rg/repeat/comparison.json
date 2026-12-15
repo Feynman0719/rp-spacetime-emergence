@@ -1,0 +1,7 @@
+{
+  "entries": 28,
+  "equal": true,
+  "filter": "results/**/*.csv, results/**/*.json, figures/*.png",
+  "mismatches": [],
+  "reference": "work/qed/run1"
+}

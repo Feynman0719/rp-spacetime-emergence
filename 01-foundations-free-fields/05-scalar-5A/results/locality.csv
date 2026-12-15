@@ -1,0 +1,8 @@
+model,degree_f,degree_g,degree_h,degree_shear,determinant,KG,full_polynomial,predicted
+KG,0,-1,2,-1,1,1,1,1
+swap,2,-1,0,-1,1,1,1,1
+shear_8,0,8,16,8,1,1,1,1
+rational_shear,2,0,0,-2,1,1,1,1
+phi_only,2,-1,-2,-1,1,1,0,0
+bad_shear,0,-2,-2,-2,1,1,0,0
+two_shears,8,6,4,-2,1,1,1,1

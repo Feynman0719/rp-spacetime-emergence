@@ -1,0 +1,30 @@
+{
+  "checks": {
+    "common": true,
+    "frames": true,
+    "frequency_vs_mass": true,
+    "general_metrics": true,
+    "island_separation": true,
+    "negative_translated": true,
+    "nesting": true,
+    "pole_gap": true,
+    "zero_control": true
+  },
+  "metrics": {
+    "matrix_error": 2.5427615183325423e-13,
+    "translated_change": 1.9984014443252818e-14
+  },
+  "rows": {
+    "ac_islands": 10,
+    "common": 6,
+    "fourier": 126,
+    "frames": 4,
+    "isotropic": 42,
+    "pole_gap": 10,
+    "resolution": 80,
+    "spd": 40,
+    "translated": 24
+  },
+  "seed": 72803,
+  "tag": "check"
+}

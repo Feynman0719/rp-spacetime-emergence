@@ -1,0 +1,24 @@
+{
+  "checks": {
+    "center_bound": true,
+    "mark_transfer": true,
+    "two_areas": true,
+    "two_orders": true,
+    "vieta_transfer": true
+  },
+  "metrics": {
+    "area_error": 2.645422251214904e-13,
+    "center_error": 5.269081092855033e-16,
+    "last_scaled": 1.0193064824305287,
+    "vieta_ratio": 0.5870797122012035,
+    "young_ratio": 0.7383095111108361
+  },
+  "rows": {
+    "centers": 84,
+    "identity": 60,
+    "kernel": 108,
+    "slow": 12
+  },
+  "seed": 518690,
+  "tag": "N4-vieta"
+}

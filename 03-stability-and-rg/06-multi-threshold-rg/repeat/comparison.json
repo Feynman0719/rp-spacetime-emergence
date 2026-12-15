@@ -1,0 +1,7 @@
+{
+  "entries": 24,
+  "equal": true,
+  "filter": "results/**/*.csv, results/**/*.json, figures/*.png",
+  "mismatches": [],
+  "reference": "work/mt/main"
+}

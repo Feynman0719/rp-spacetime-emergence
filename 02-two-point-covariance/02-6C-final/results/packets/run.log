@@ -1,0 +1,24 @@
+2026-12-14T07:43:31.019227+00:00 6C-packets seed 614005
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/packets.py work/mnr/j1/results/packets
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+packets.py 6d96bf8b9c1e54cc616ca9aa46218fc4cf92df2a3eba5e57ec0f6a2b915ab403
+CSV M_permutation 9 rows 0970c9e0b33eddd888efe139f7986aa5d400e3810736797e8500ab4bab2282ae
+PASS permutation_bumps
+CSV F_cubic 12 rows 948bc90ebb18a446b48db5f2191ede265f6a4f7c68a12863020954d7bb1ee783
+PASS cubic_bumps
+CSV V_closed 24 rows 5286ff7f432125a18780a0e5b2d64838d151be777f019c440c3c500fc27fa2e2
+PASS tilted_closed_smooth
+CSV F_tilt_integral 4 rows 0f705974a0f400a25ab89efaea09b02a4ffe2e768e7fa66cf6b8e3c17d0288cd
+CSV F_tilt 48 rows 89a406e79f0fcd0719210a5d379fb4177bb1c07a5cf18fff1fae56cb44aefce3
+tilted_complex_error = 3.5331713969937473e-15
+PASS no_reality_shortcut
+PASS smooth_nonreal_fermion_norm
+tilted_delta20_28 = 1.257422532763286e-08
+PASS refined_tilt
+CSV halfspace_support 12 rows 6af4a83710dd06ccf0862c5eb4d9f3c1f7ae1c2bda14ceac07e3d35e69ff5acf
+PASS extra_propagator_invisible_in_one_charge
+CSV one_charge 4 rows a7557c650b6547c9f118deb07c8110cd7a8c4c898d1a2e03b5d573f66f4057a8
+PASS jump_and_one_charge_insufficient
+ALL CHECKS PASSED 8 elapsed_s 3.2369

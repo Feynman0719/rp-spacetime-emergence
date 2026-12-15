@@ -1,0 +1,23 @@
+2026-12-14T09:10:54.961655+00:00 obstructions seed 61542
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/obstructions.py work/spin/final1/results/obstructions
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+obstructions.py cdd525534ba8bcd6919dd5d0e02c4e41b48380eb3ec7114d18cae36bb24ef393
+CSV ridge 48 rows 930b9224d55d71cf0c47a30d2f3987e452e5b89c9e2428a999c19e0194144abd
+CSV spectrum 1008 rows e049e83b0f7cd27139228fcaf836433cd57320e65acc18011b081571bca6a463
+PASS gap
+quadrature = 1.6653345369377348e-16
+PASS box_quadrature
+PASS negative_witness
+CSV orbit 16 rows 28618802b7da5157a62ea4f37f3e573f1a5d70166d8401b69334190b385032a3
+PASS odd
+orbit derivative [[-0.125  0.     0.     0.   ]
+ [ 0.    -0.125 -0.125 -0.125]
+ [ 0.     0.     0.    -0.25 ]
+ [ 0.     0.     0.     0.25 ]]
+PASS jet
+CSV uv 24 rows 1dd9602877b29d00ce8b53bcb2437be9c295918f818f8be5777a575a0f4fd808
+PASS edge_response
+PASS ir_counterexample
+ALL CHECKS PASSED 7 elapsed_s 0.5433

@@ -1,0 +1,361 @@
+2026-12-15 | Python 3.13.2 Darwin arm64
+numpy==2.2.4 scipy==1.15.2 mpmath==1.3.0 sympy==1.13.3
+python -I -B -W error::RuntimeWarning scripts/verify_all.py
+
+--- 01-foundations-free-fields/01-vacuum-time ---
+PASS experiment recorded 17 successful checks
+PASS positive Hessians and uncertainty bound
+PASS spectrum_error covariance_error purity_error stationarity_error flow_error max |error| = 4.703e-13 < 1e-09
+PASS N=24: same half-ring entropy
+PASS N=48: same half-ring entropy
+PASS N=96: same half-ring entropy
+PASS only KG passes both fixed-boost tests
+PASS exterior signals and independent quadrature
+PASS 01-foundations-free-fields/01-vacuum-time (0.03s)
+
+--- 01-foundations-free-fields/02-multi-vacuum ---
+PASS experiment recorded 16 successful checks
+PASS positive quadratic forms
+PASS cov_error purity_error stationary_error energy_error flow_error max |error| = 1.648e-13 < 2e-10
+PASS noncommuting controls and forward spectrum
+PASS real/Fourier agreement and exterior support
+PASS coupled slow field at outer layer
+PASS split slow field at outer layer
+PASS delta1 delta2 max |error| = 2.22e-16 < 1e-12
+PASS third moment detects sheet mixing
+PASS 01-foundations-free-fields/02-multi-vacuum (0.03s)
+
+--- 01-foundations-free-fields/03-fermion-time ---
+PASS experiment recorded 22 successful checks
+PASS exact_rank nullities
+PASS pair_rank nullities
+PASS no unequal mass cross block
+PASS commutator projector hermiticity unitary max |error| = 2.826e-13 < 1e-10
+PASS sampled gap bound
+PASS tilt_stable hole minimum 0.05
+PASS tilt_unstable hole minimum -0.2
+PASS chemical shift violates forward spectrum
+PASS equal_time_err transfer_err reconstruction_err max |error| = 7.105e-14 < 1e-10
+PASS independent compact detector
+PASS 01-foundations-free-fields/03-fermion-time (0.04s)
+
+--- 01-foundations-free-fields/04-vector-time ---
+PASS experiment recorded 20 successful checks
+PASS Maxwell and Proca dimensions
+PASS C3 commute normal_modes propagation covariance CCR energy physical_cov max |error| = 5.745e-12 < 1e-10
+PASS Proca stability bound
+PASS stable gaps, two forward violations
+PASS C2 transversality covariance CCR standard_kernel helicity_spectrum max |error| = 8.012e-14 < 1e-11
+PASS duality shift loses positivity
+PASS exterior tails against analytic controls
+PASS 01-foundations-free-fields/04-vector-time (0.03s)
+
+--- 01-foundations-free-fields/05-scalar-5A ---
+PASS experiment recorded 15 successful checks
+PASS moment recursion and determinant residuals vanish
+PASS local field with nonlocal canonical partner
+PASS purity CCR covariance commutator max |error| = 2.996e-15 < 1e-10
+PASS positive energy
+PASS abs_diff max |error| = 5.772e-09 < 1e-08
+PASS supercritical drift changes sign
+PASS phi_phi max |error| = 2.619e-16 < 1e-11
+PASS nonzero exterior momentum tail
+PASS 01-foundations-free-fields/05-scalar-5A (0.03s)
+
+--- 01-foundations-free-fields/06-scalar-5B ---
+PASS experiment recorded 13 successful checks
+PASS Hankel and full canonical criteria
+PASS positive mode energies
+PASS purity CCR V_stationary modes F_similar qq_rebuilt eig_original max |error| = 8.192e-13 < 1e-09
+PASS flux_error max |error| = 2.442e-15 < 5e-14
+PASS high_k_error max |error| = 1.106e-10 < 1e-08
+PASS two distinct UV speeds
+PASS mixed11 mixed21 max |error| = 2.977e-15 < 1e-10
+PASS exterior shear and fast mixed response
+PASS radial PDE refinement
+PASS 01-foundations-free-fields/06-scalar-5B (0.04s)
+
+--- 02-two-point-covariance/01-euclidean-6 ---
+script hash 4819c7da57241cb8717c01155baf28e7d6f286900c53ac16d9b46b925e1e21d6
+tables 18 rows 1244 all finite, 30 checks logged
+A averaged negative witness -3.711415666713743e-05 radial residuals [1.67752760703421e-13, 1.0486331494715802e-14, 6.555609435594932e-16]
+B 1 degree -4.111294283297657e-06 -860.1491368803197
+C max chart error 2.2148969836775397e-14
+D swap -0.24554507117008603
+PASS saved data checks
+PASS 02-two-point-covariance/01-euclidean-6 (0.04s)
+
+--- 02-two-point-covariance/02-6C-final ---
+python 3.13.2 sympy 1.13.3
+PASS source file hashes
+PASS two runs and archived results, 103 entries
+PASS second run source files
+PASS all suite summaries and empirical CSV counts
+PASS aggregate {'checks': 143, 'rows': 21604, 'tables': 89}
+Post-run symbolic identities, independent of suite count
+PASS F3 unit jump with nonunitary exchange
+V = Matrix([[2, I], [0, 1]]) C(n) = W = Matrix([[1/2, 0], [I/2, 1]])
+PASS F13 direct Pauli determinant on the unit sphere
+det = 625/256 - 21*k**2/16
+PASS spin two exact zero-mode entries
+PASS V1C full signed table, including multiplicities
+PASS N characteristic polynomial and odd determinant, all 20 rows
+PASS D C_i D polynomial for arbitrary epsilon with p=s, q=p_i^2
+PASS 24 smoothed Gram blocks reread from triangular data and diagonalized
+max Rayleigh discrepancy 1.5543122344752192e-15 max eigen discrepancy 2.185751579730777e-16
+PASS both N6 pole numerators
+Post-run checks complete.
+PASS 02-two-point-covariance/02-6C-final (0.44s)
+
+--- 02-two-point-covariance/03-affine-final ---
+python 3.13.2 sympy 1.13.3
+PASS source file hashes
+PASS two runs and archived results, 23 entries
+PASS second run source files
+PASS all suite summaries and empirical CSV counts
+PASS aggregate {'checks': 47, 'rows': 632, 'tables': 18}
+PASS exact Schur difference
+PASS real affine tests
+PASS harmonic multiplicities
+Post-run checks complete.
+PASS 02-two-point-covariance/03-affine-final (0.27s)
+
+--- 03-stability-and-rg/01-rp-stability-final ---
+python 3.13.2 sympy 1.13.3
+PASS source file hashes
+PASS two runs and archived results, 19 entries
+PASS second run source files
+PASS all suite summaries and empirical CSV counts
+PASS aggregate {'checks': 23, 'rows': 512, 'tables': 13}
+PASS rank two determinants and traces
+PASS moment conditioning examples, degrees 2 through 10
+PASS speed fits
+PASS level-set bounds
+PASS 48 independent real-axis checks
+PASS Stieltjes and angular countersequence
+PASS positive sampled defects
+PASS light pole and infrared metric
+PASS exact first moment and tail of three-scale test
+PASS conjugated B4: one invariant line
+PASS singular value comparison, perturbation 1e-06
+PASS singular value comparison, perturbation 0.02
+PASS singular value comparison, perturbation 0.2
+PASS noncompact shear, exact integer power
+Post-run checks complete.
+PASS 03-stability-and-rg/01-rp-stability-final (0.70s)
+
+--- 03-stability-and-rg/02-spin-stability-final ---
+python 3.13.2 sympy 1.13.3
+PASS source file hashes
+PASS two runs and archived results, 25 entries
+PASS second run source files
+PASS all suite summaries and empirical CSV counts
+PASS empirical counts {'checks': 30, 'rows': 1893, 'tables': 19}
+PASS regressions from archived peaks
+PASS contours on 116 slices, max inside 0.1188, min outside 1.9187
+PASS independent contour matrices
+PASS exact signs
+PASS 16 sign vertices and derivative
+PASS all compressed minima
+PASS infrared probe and exponents
+PASS Bianchi: symmetric dimension 10 and antisymmetric dimension 6 over Q
+Post-run checks complete.
+PASS 03-stability-and-rg/02-spin-stability-final (0.55s)
+
+--- 03-stability-and-rg/03-kl-stability ---
+python 3.13.2 sympy 1.13.3
+PASS source file hashes
+PASS two runs and archived results, 27 entries
+PASS second run source files
+PASS all suite summaries and empirical CSV counts
+PASS 20 suite checks, 1695 observations in 20 tables
+PASS independent regression (36 h and 6 atomic d slopes)
+PASS 468 compressed h/tau values within dyadic and moment bounds
+PASS 102 negative translated scalar, spin-average and transverse tests
+PASS exact squared-denominator pulse moment q^2
+PASS exact squared-denominator pulse moment q^4
+PASS Euclidean Clifford relations
+PASS Dirac residue involution at saturation, contraction otherwise
+PASS index-frame mismatch analytic block
+PASS all post-run checks
+PASS 03-stability-and-rg/03-kl-stability (0.29s)
+
+--- 03-stability-and-rg/04-yukawa-rg ---
+python 3.13.2 sympy 1.13.3
+PASS source file hashes
+PASS two runs and archived results, 27 entries
+PASS second run source files
+PASS all suite summaries and empirical CSV counts
+PASS empirical counts {'checks': 22, 'rows': 18459, 'tables': 20}
+PASS velocity and coupling coefficients
+PASS unscaled Yukawa vertex plus legs
+PASS positive isotropic quartic ratio
+PASS all 78 fitted slopes from raw tables
+PASS unit invariants
+PASS Zb and conditioning
+PASS two independently assembled charge sectors
+PASS combined defect
+PASS analytic unit-gap bound and kinetic loss on grid
+PASS integrals at s=9 in the three flows
+PASS large-time sign at isotropy
+ARCHIVE AUDIT COMPLETE
+PASS 03-stability-and-rg/04-yukawa-rg (0.38s)
+
+--- 03-stability-and-rg/05-qed-rg ---
+python 3.13.2 sympy 1.13.3
+PASS source file hashes
+PASS two runs and archived results, 28 entries
+PASS second run source files
+PASS all suite summaries and empirical CSV counts
+PASS empirical counts {'checks': 25, 'rows': 9882, 'tables': 21}
+PASS velocity identity
+PASS charge identity
+PASS exact Landau matrix [5/144, -1/36, 1/60]
+PASS common unit invariants
+PASS refit 76 exponents from archived CSV
+PASS combined F defect
+PASS two charges, all gauges
+PASS negative high precision witnesses
+PASS strict late loss of positivity
+PASS Ward, Bianchi and gauge residuals
+PASS independent integer-interval certificate: 8 negative trials
+ARCHIVE AUDIT COMPLETE
+PASS 03-stability-and-rg/05-qed-rg (1.16s)
+
+--- 03-stability-and-rg/06-multi-threshold-rg ---
+Python 3.13.2 Sympy 1.13.3
+PASS inputs match both run manifests
+PASS sources match both run manifests
+PASS 24 results with identical SHA-256 in both runs
+PASS same suite totals
+PASS bands checks and rows
+PASS checks checks and rows
+PASS flow checks and rows
+PASS archived row and assertion counts
+PASS 112 independent log regressions against analytic exponents
+PASS all 2184 metric shifts and operator triangle bounds
+PASS 12 positive-mixture regressions
+PASS exact speed exponents
+PASS Yukawa fermion logarithm
+PASS QED fermion logarithm
+PASS Yukawa boson odd derivative
+PASS QED field odd derivative
+PASS log moment b=3
+PASS log moment b=4
+PASS all post-run checks
+PASS 03-stability-and-rg/06-multi-threshold-rg (0.42s)
+
+--- 04-interacting-higher-point/01-6C-N3 ---
+Python 3.13.2 Sympy 1.13.3
+PASS exact source digests for both runs
+PASS single-thread manifests and package versions
+PASS all 56 archived CSV, JSON and PNG digests
+PASS run counts match
+PASS algebra assertions and row counts
+PASS channels assertions and row counts
+PASS contact assertions and row counts
+PASS continuous assertions and row counts
+PASS escape assertions and row counts
+PASS moment assertions and row counts
+PASS vertex assertions and row counts
+PASS complete suite totals
+PASS continuous all optimized vectors available
+PASS continuous 24 independent Decimal Rayleigh quotients, max absolute error 2.1372e-15
+PASS vertex all optimized vectors available
+PASS vertex 32 independent Decimal Rayleigh quotients, max absolute error 1.1159e-17
+PASS 16 negative 2x2 determinants with analytic zero rows
+PASS all 16 exact signatures by characteristic polynomials, independent of symmetric elimination
+PASS positive contact feature matrix and parity determinants
+PASS refined support remains strictly positive
+PASS axis ratios 16 and 256
+PASS tag singular value squared = 12 - sqrt(130)
+PASS formal 2/4 coefficient and determinant by differentiation
+PASS formal 1/3 determinant by differentiation
+VERIFIED. Numerical tests do not certify the infinite-dimensional arguments.
+PASS 04-interacting-higher-point/01-6C-N3 (1.24s)
+
+--- 04-interacting-higher-point/02-6C-N4 ---
+Archived and repeat hashes verified 364 programs 47
+Suite checks, row counts {'checks': 381, 'rows': 107909, 'tables': 305}
+KL entries via independent spatial momenta 12 max_abs_or_scaled_error 6.217e-14
+1-3, log ratio 624 max_abs_or_scaled_error 1.013e-13
+2-2, determinants 668 max_abs_or_scaled_error 3.123e-16
+Radial vs phase-space Legendre series 208 max_abs_or_scaled_error 3.307e-11
+Spectral projection constraints verified
+Ordinary normalization 32 max_abs_or_scaled_error 1.959e-15
+Appell Rayleigh quotients 32 max_abs_or_scaled_error 1.085e-18
+High-precision eigenvalues from saved inputs 14 max_abs_or_scaled_error 8.235e-18
+Finite differences verified over rational numbers
+Saved tilted separation margins and jet ranks verified
+Light-cone coordinates over rationals 16
+Insertion norms, direct lambda integral 39 max_abs_or_scaled_error 9.104e-15
+Strip widths and duplication depths verified
+Eighth-order Gram eigenvalues 110 max_abs_or_scaled_error 2.772e-13
+32-angle Fourier coefficients 8 max_abs_or_scaled_error 4.279e-13
+Adaptive strip variance and exact stopping depth 1470
+Complex Wick split and Hermite pair counts 36 576
+Transverse estimate via mpmath 18 max_abs_or_scaled_error 4.613e-16
+Hidden mark bound for Q -4.12102995e-9 -6.920269224e-10
+Complex rotations of outer clusters 144 max_abs_or_scaled_error 7.664e-10
+Cluster induction 100
+Nonlocal heat pair tests 5820 max_abs_or_scaled_error 1.138e-13
+Finite shell inequalities, exact rational arithmetic 24
+Threshold exponents and translated cross ratios 6 1212
+Radial estimates in section 4 0.178654558 494.789328
+Symmetric smears with fixed outer fields 81 max_abs_or_scaled_error 1.384e-12
+Moment-order margins, exact rational arithmetic 120
+Adaptive strips, including y=90 250 max_abs_or_scaled_error 1.445e-14
+Angular degree and finite field dimensions 408 64
+Short-distance Bessel diagonals 168 max_abs_or_scaled_error 1.561e-14
+Lognormal and polynomial Hankel minors 9744 max_abs_or_scaled_error 5.119e-15
+Enclosed adjacent minors 1800 rational negative vectors and smooth support bounds 24
+Two-block exponents, six projective points and three factors checked
+Separated pairs, rational determinant upper bounds negative 34 of 36
+Offset Gram matrices, recomputed directly from scaled entries 7040 max_abs_or_scaled_error 4.837e-15
+Independent Bessel harmonic, derivative 8th mode 27.866971615186
+Growth by endpoint differences III 17 4.0
+Growth by endpoint differences IV 17 1.9999999999
+Two cuts and square Laurent coefficients 576 36
+Two lengths, sign certificates over rationals 78 78 smooth tests 16
+Two lengths, all normalized minima 7980 max_abs_or_scaled_error 3.05e-16
+Critical two-shell Gram and crossings 1056 max_abs_or_scaled_error 5.683e-13
+Critical Gaussian profile beta constant 76 max_abs_or_scaled_error 4.069e-16
+twins/gram unit diagonal 456 max_abs_or_scaled_error 2.996e-16
+faces/gram unit diagonal 800 max_abs_or_scaled_error 2.526e-16
+masked/probes unit diagonal 1440 max_abs_or_scaled_error 2.001e-16
+masked/eighth unit diagonal 90 max_abs_or_scaled_error 2.961e-16
+masked/analytic unit diagonal 7120 max_abs_or_scaled_error 5.533e-16
+Rational sign tests VII-IX 18 2 6975757441/1358954496
+Unequal distances and 16 onsets 576 max_abs_or_scaled_error 3.266e-16
+Mixed-mass limiting constant, independent variable 1 max_abs_or_scaled_error 1.11e-16
+Angular interpolation, Gaussian generating function 231 135
+Two-window bounds, jet exponents 360 770
+Remote multiplier frames, stopping nodes, Young matrices 625 699 60
+Central momentum test via Bessel K 42 max_abs_or_scaled_error 2.397e-16
+Slow KL multiplier and rare-event checks 320 160
+Simplex coefficients, form kernel pairs 15 324
+Sharp increment variance, integrated covariance 39 max_abs_or_scaled_error 2.665e-14
+Sorted intervals, word costs, single-rate exact 75 525 177753716576/1917454163625 13191424/756392175
+Massless atom via radial frequency integral 56 max_abs_or_scaled_error 2.887e-15
+Two-column rotation against independent distance formula 224 max_abs_or_scaled_error 2.433e-14
+Column eigenvalues in mpmath 28 max_abs_or_scaled_error 5.681e-16
+Independent Q22 path classification 658416 [1232, 1120, 1200, 1232]
+Two-sign word expansion and Young bound 60 108
+Cross intervals against exact zero-center integral 12 max_abs_or_scaled_error 2.131e-16
+Nonlinear sources, E-space independent coefficients 6 max_abs_or_scaled_error 2.694e-13
+Nonlinear sources, small-ball P coefficient 1 max_abs_or_scaled_error 5.289e-10
+Ordinary fourth moments and RP compressions reassembled 3168 max_abs_or_scaled_error 9.946e-15
+Schur sign checks from Arb integer enclosures 40 lower/upper 8 348481467/20000000000000000000000000000000000000000000000000000000 217800917/12500000000000000000000000000000000000000000000000000000
+Riesz positive shell eigenvalues 4 max_abs_or_scaled_error 8.749e-22
+Projection contact coefficient and norm limits 16 0.00453145837549
+cyclic smearing direct norms 6 max_abs_or_scaled_error 4.352e-16
+one-sided inversion maximum in sampled e0 directions 6 max_abs_or_scaled_error 1.145e-15
+implicit Padé filter compared with differentiated radial kernel 54 max_abs_or_scaled_error 1.279e-13
+dense Gram, unweighted Legendre basis 40 max_abs_or_scaled_error 2.842e-13
+R=160 deliberately ill-conditioned float64 control (16, 2.2972263432089903)
+Adjacent-degree Gram checks 64
+binomial evaluation, harmonic function and derivative 2 max_abs_or_scaled_error 1.09e-15
+PASS. Numerical checks of finite data, no interval certificate for quadrature.
+PASS 04-interacting-higher-point/02-6C-N4 (3.26s)
+
+PASS 17/17   FAIL 0

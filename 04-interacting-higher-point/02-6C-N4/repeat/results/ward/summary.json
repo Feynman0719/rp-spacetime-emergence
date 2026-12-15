@@ -1,0 +1,30 @@
+{
+  "checks": {
+    "asymptotic": true,
+    "bands": true,
+    "comparison": true,
+    "contact": true,
+    "interpolation": true,
+    "jet_lower": true,
+    "mass_time": true,
+    "scaled_adjoint": true,
+    "slow_boundary": true,
+    "subsequence": true
+  },
+  "metrics": {
+    "max_time_error": 4.6629367034256575e-15
+  },
+  "rows": {
+    "adjoint": 135,
+    "band": 101,
+    "coefficients": 231,
+    "contact": 31,
+    "gap": 16,
+    "interpolate": 231,
+    "powers": 770,
+    "slow": 124,
+    "time": 360
+  },
+  "seed": 614429,
+  "tag": "N4-ward"
+}

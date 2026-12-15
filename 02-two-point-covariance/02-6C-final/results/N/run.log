@@ -1,0 +1,25 @@
+2026-12-14T07:43:34.571337+00:00 N seed 614102
+run /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 ./code/mixture.py work/mnr/j1/results/N
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+{'numpy': '2.2.4', 'mpmath': '1.3.0', 'sympy': '1.13.3', 'scipy': '1.15.2'}
+bench.py cfac9c5c945bd3d7ecefd6dd70d7baf4d23edfc24e7c242701fb226bd15fc81b
+mixture.py dbcdd65f2f05a2bdeeaeacb17774f979ff65b351cfb6557c828ff19acbee06e8
+PASS mean_is_exactly_free
+PASS DCD_polynomials
+PASS orbit_multiplicities
+CSV kernels 4 rows 35a4d7577165f1753d97e50da1a5c3d106099a1a33210438bbda635f0c1edefa
+CSV G2 20 rows 09716a668e880269656200fca17175b62c1a3bbb6f3f921babc41b0c85b5987c
+PASS all_simple_normals_strictly_negative
+80_120_delta = 5.377642775528102e-17
+PASS quadrature_converges
+PASS flat_diagonal_blind_for_radial_witness
+PASS stable_eigenformula
+axis_min = -0.010339737861391697
+swap_min = -0.001273197701076754
+CSV strength 28 rows d18235dbd99cb680726993f2c789317959139ccc957d1045ea1e9b45d9217228
+PASS small_mixing_and_zero_control
+CSV Fourier 72 rows 7f3317e81b5271788a6921926ae44a9d1aff3059d2183ced4a6919fd301639e0
+real_integral_error = 2.6645352591003757e-15
+PASS independent_time_integrals
+PASS exact_swap_negative_quadratic
+ALL CHECKS PASSED 10 elapsed_s 0.1517

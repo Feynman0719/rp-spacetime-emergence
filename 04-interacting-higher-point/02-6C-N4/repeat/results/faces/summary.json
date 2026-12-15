@@ -1,0 +1,45 @@
+{
+  "checks": {
+    "angular": true,
+    "asymptotic_conn": true,
+    "compensation": true,
+    "diagonal": true,
+    "dyadic": true,
+    "edge": true,
+    "gaussian_formula": true,
+    "high_precision": true,
+    "independent_Bessel": true,
+    "internal_negative": true,
+    "large_test": true,
+    "limit_signs": true,
+    "multiplier": true,
+    "positive_limit2": true,
+    "projection": true,
+    "rational_witness": true
+  },
+  "metrics": {
+    "convergence": 0.00011438959844478624,
+    "double_limit": 0.060789844340162325,
+    "envelope": 6.661338147750939e-16,
+    "fraction_bound": 0.48041995157241424,
+    "max_Bessel_error": 6.3815619455454e-13,
+    "mp_angular": 8.918641891481645e-48
+  },
+  "rows": {
+    "audit": 8,
+    "bound": 2,
+    "budget": 12,
+    "caps": 30,
+    "dyadic": 192,
+    "edge": 18,
+    "final": 32,
+    "first": 32,
+    "gram": 800,
+    "integrals": 600,
+    "mixed": 9,
+    "precise": 18,
+    "top": 18
+  },
+  "seed": 614427,
+  "tag": "N4-faces"
+}

@@ -1,0 +1,34 @@
+{
+  "checks": {
+    "same outer speeds but irreducible coupled matrices": true,
+    "lower branch violates forward spectrum in rotation and coupled cases": true,
+    "noncommuting A,U test actually noncommuting": true,
+    "canonical Hessian positive and Williamson checks <2e-10": true,
+    "same entropies for same fixed masses": true,
+    "Dyson-Bessel and Fourier agree <1e-10": true,
+    "slow field reaches outer layer only with mixing": true,
+    "outside cone all components below 1e-10": true,
+    "slow edge quadratic onset": true,
+    "unequal mass tail robust to larger box and cutoff": true,
+    "algebra identities with positive and indefinite W": true,
+    "sheet flip preserves all diagonal moments, fails mixed examples at order 3": true,
+    "analytic mixed third moment flip difference (11)": true,
+    "front Fourier limit including [A,U]!=0": true,
+    "IR + UV positivity alone is insufficient": true,
+    "fixed cone + spectral bound distinguishes all five distorted examples in the grid": true
+  },
+  "passed": 16,
+  "total": 16,
+  "max_cov_error": 1.6475709685437323e-13,
+  "max_flow_error": 7.327471962526033e-15,
+  "max_entropy_spread": 2.561284517810236e-13,
+  "max_front_error": 2.4147350785597155e-14,
+  "max_identity_errors": [
+    4.697727926983446e-14,
+    3.878822832832685e-16,
+    4.829470157121748e-14,
+    4.5964967942984014e-14,
+    2.428378358313104e-13
+  ],
+  "max_limit_error": 2.7609329465490053e-07
+}
