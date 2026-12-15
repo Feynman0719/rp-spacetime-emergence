@@ -1,7 +1,7 @@
 \documentclass[11pt,a4paper]{article}
 \usepackage[hmargin=20mm,top=22mm,bottom=22mm]{geometry}
 \usepackage{amsmath,amssymb,mathtools,fix-cm}
-\usepackage{fontspec,kotex,xcolor,graphicx,booktabs,array}
+\usepackage{fontspec,xcolor,graphicx,booktabs,array}
 \usepackage[unicode,colorlinks=true,urlcolor=bluegreen,linkcolor=bluegreen]{hyperref}
 
 \definecolor{navy}{HTML}{172F46}
@@ -10,14 +10,16 @@
 \definecolor{lead}{HTML}{1B2F3F}
 \definecolor{softbg}{HTML}{F4F7F9}
 
-\setmainfont{texgyrepagella-regular.otf}[BoldFont=texgyrepagella-bold.otf]
+\setmainfont{texgyrepagella-regular.otf}[
+  BoldFont=texgyrepagella-bold.otf,
+  ItalicFont=texgyrepagella-italic.otf,
+  BoldItalicFont=texgyrepagella-bolditalic.otf
+]
 \setsansfont{texgyreheros-regular.otf}[BoldFont=texgyreheros-bold.otf]
-\setmainhangulfont{UnBatang.ttf}[BoldFont=UnBatangBold.ttf]
-\setsanshangulfont{UnDotum.ttf}[BoldFont=UnDotumBold.ttf]
 
 \usepackage{needspace}
 \hypersetup{
-  pdftitle={유한 반사양성성에서 시공간 공변성과 상호작용 4점함수로},
+  pdftitle={From Finite Reflection Positivity to Spacetime Covariance and Interacting 4-Point Functions},
   pdfauthor={}
 }
 \pagestyle{plain}
@@ -25,7 +27,7 @@
 \setlength\parindent{0pt}
 \setlength\emergencystretch{2em}
 
-\newcommand{\strongko}[1]{{\sffamily\bfseries\color{navy}#1}}
+\newcommand{\strongen}[1]{{\sffamily\bfseries\color{navy}#1}}
 \newcommand{\sectiontitle}[1]{%
   \par\Needspace{6\baselineskip}\addvspace{14pt}%
   {\sffamily\bfseries\color{navy}\fontsize{14.5}{20}\selectfont #1\par}\nopagebreak\vspace{2pt}%
@@ -43,33 +45,33 @@
 
 \begin{document}
 \color{lead}
-\fontsize{10.5}{16.8}\selectfont
+\fontsize{10.5}{16.2}\selectfont
 \setlength\parskip{5pt plus 1pt minus 1pt}
 \abovedisplayskip=8pt plus 1pt minus 2pt
 \belowdisplayskip=7pt plus 1pt minus 2pt
 \renewcommand{\arraystretch}{1.22}
 
-% --- 표제 ---
-\pdfbookmark[1]{표제 및 요약}{title}
+% --- Title ---
+\pdfbookmark[1]{Title and Executive Summary}{title}
 \begin{center}
-  {\sffamily\bfseries\color{navy}\fontsize{18.5}{26}\selectfont
-  유한 반사양성성에서 시공간 공변성과\\상호작용 4점함수로\par}
+  {\sffamily\bfseries\color{navy}\fontsize{18}{24}\selectfont
+  From Finite Reflection Positivity to\\Spacetime Covariance and Interacting 4-Point Functions\par}
   \vspace{2.5mm}
-  {\sffamily\color{fog}\fontsize{11}{15.5}\selectfont
-  연구 동기 · 기초 자유장 반례 · $B_4$ 공변성 · 정량적 안정성 및 RG · 고차 상관함수 종합 보고서\par}
+  {\sffamily\color{fog}\fontsize{10.8}{15}\selectfont
+  Motivation · Free-Field Counterexamples · $B_4$ Covariance · Stability \& RG · Higher-Point Correlations\par}
   \vspace{2mm}
-  {\color{fog}\fontsize{9.5}{13}\selectfont 2026-12-15 · \texttt{QM\_github} 정본 17개 모듈 + 추록(\texttt{05-addenda}) 통합 요약}
+  {\color{fog}\fontsize{9.5}{13}\selectfont 2026-12-15 · Comprehensive Summary of 17 Canonical Modules + Addenda (\texttt{05-addenda})}
 \end{center}
 
 \vspace{3mm}
 \noindent\colorbox{softbg}{%
   \parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
-    \strongko{핵심 요약.} 유클리드 양자장론(Osterwalder–Schrader 재구성)은 보통 $O(4)$ 회전 대칭과 단일 시간축 반사양성성(RP)을 함께 가정한다. 이 연구는 \textbf{$O(4)$ 회전 대칭과 공통 광속을 가정에서 제거}하고, 유한 개의 반사 초평면($B_4$의 네 단순반사)에 대한 반사양성성만을 요구할 때 무엇이 강제되는지를 추적한다.
+    \strongen{Executive Summary.} In Osterwalder–Schrader (OS) Euclidean quantum field theory, $O(4)$ rotational invariance and single-axis reflection positivity (RP) are ordinarily assumed together. This program \textbf{removes $O(4)$ symmetry and a common speed of light from the hypotheses} and asks what is forced solely by RP along a finite set of hyperplanes (the four simple reflections of $B_4$).
     \begin{itemize}\setlength\itemsep{2pt}\setlength\parskip{0pt}
-      \item \strongko{단일 방향의 한계:} 등시간 진공, 양의 에너지, 유한 전파, 단일 시간축 RP만으로는 서로 다른 특성속도($1, \sqrt{3}$), 헬리시티 분리 페르미온, Proca 편극 혼합을 배제할 수 없다.
-      \item \strongko{2점 공변성:} $B_4$ 네 방향 RP를 부과하면 스칼라·페르미온·벡터 2점함수의 $O(4)$ 공변성과 공통 인과 원뿔이 강제되며, 아핀 수준집합 반사만으로도 공통 계량이 복원된다.
-      \item \strongko{안정성과 RG:} 근사 RP의 결함($h=\Theta(\Delta)$ vs $d=\Theta(\Delta^2)$)을 정량화하고, Yukawa·QED 1-loop RG 흐름에서 속도비 $r\to 1$ 수렴에 따른 결함 감쇠를 추적했다.
-      \item \strongko{상호작용 4점함수:} 등방 2점함수 위에서 $B_4$ 다항식 RP만으로 비등방 4점 꼭짓점이 배제됨을 자유/유한 극점(\texttt{6C-N3}), 연속 Källén–Lehmann 스펙트럼(\texttt{6C-N4}), 두 질량 혼합 스칼라(\texttt{05-addenda})에서 확인했다.
+      \item \strongen{Limits of a Single Axis:} Equal-time canonical structure, positive energy, finite propagation, and single-axis RP still permit coexisting characteristic speeds ($1, \sqrt{3}$), helicity-split fermions, and Proca polarization mixing.
+      \item \strongen{Two-Point Covariance:} Imposing $B_4$ four-direction RP forces $O(4)$ covariance and a common causal cone for scalar, fermion, and vector two-point functions, and reconstructs the metric from affine level-set reflections alone.
+      \item \strongen{Stability and RG:} Under approximate RP, anti-Hermitian defects ($h=\Theta(\Delta)$) and negative-eigenvalue defects ($d=\Theta(\Delta^2)$) are separated; velocity ratios converge to $1$ in 1-loop Yukawa and $U(1)$ QED RG flows.
+      \item \strongen{Interacting 4-Point Functions:} Above an isotropic two-point function, $B_4$ polynomial RP excludes anisotropic 4-point vertices for free/finite-pole $S_2$ (\texttt{6C-N3}), continuous Källén–Lehmann spectra (\texttt{6C-N4}), and unequal-mass mixed scalars (\texttt{05-addenda}).
     \end{itemize}
   }%
 }
@@ -79,190 +81,183 @@
 \centering\small
 \begin{tabular}{@{}p{0.17\linewidth}p{0.27\linewidth}p{0.31\linewidth}p{0.19\linewidth}@{}}
 \toprule
-\strongko{단계} & \strongko{핵심 질문} & \strongko{주요 결과 및 반례} & \strongko{수록 경로} \\
+\strongen{Phase} & \strongen{Core Question} & \strongen{Main Results \& Counterexamples} & \strongen{Directory} \\
 \midrule
-00 · 동기 & OS 공리에서 회전 대칭을 빼면? & 단일 축 한계와 $B_4$ 문제 설정 & \texttt{00-motivation/} \\
-01 · 자유장 & 유한 전파로 생성자가 유일한가? & 5B 다중 광속($1,\sqrt{3}$) 반례 외 5종 & \texttt{01-foundations-.../} \\
-02 · 2점 공변성 & $B_4$ 4방향 RP는 무엇을 강제하나? & 정리 M·F·V·T, 아핀 계량 복원 & \texttt{02-two-point-.../} \\
-03 · 안정성·RG & 근사 RP와 RG 흐름에서 수렴하나? & $h$/$d$ 분리, KL 안정성, Yukawa/QED RG & \texttt{03-stability-.../} \\
-04 · 고차 상관 & 비등방 4점 꼭짓점이 남을 수 있나? & \texttt{6C-N3}(유한 극점), \texttt{6C-N4}(연속 KL) & \texttt{04-interacting-.../} \\
-05 · 추록 & 다중 질량·접촉항·통합 비교는? & $m_1\neq m_2$ 위반, 로그 꼬리, 5종 벤치마크 & \texttt{05-addenda/} \\
+00 · Motivation & What remains without $O(4)$ in OS? & Single-axis limits \& $B_4$ problem setup & \texttt{00-motivation/} \\
+01 · Free Fields & Does finite propagation fix $H$? & \texttt{5B} multi-speed ($1,\sqrt{3}$) + 5 models & \texttt{01-foundations-.../} \\
+02 · 2-Point RP & What does $B_4$ 4-way RP force? & Theorems M, F, V, T; affine metric & \texttt{02-two-point-.../} \\
+03 · Stability·RG & Does approximate RP / RG converge? & $h$/$d$ split, KL stability, Yukawa/QED RG & \texttt{03-stability-.../} \\
+04 · 4-Point RP & Can anisotropic 4-pt survive? & \texttt{6C-N3} (poles), \texttt{6C-N4} (continuous KL) & \texttt{04-interacting-.../} \\
+05 · Addenda & Mixed mass, contact, benchmark? & $m_1\neq m_2$ failure, log tail, 5-vertex table & \texttt{05-addenda/} \\
 \bottomrule
 \end{tabular}
 \end{table}
 
 % ======================================================================
-\pdfbookmark[1]{제1부 · 연구 동기와 문제 설정}{p1}
-\sectiontitle{제1부 · 연구 동기와 문제 설정}
+\pdfbookmark[1]{Part 1 · Motivation and Problem Setup}{p1}
+\sectiontitle{Part 1 · Motivation and Problem Setup}
 
-표준 유클리드 양자장론의 Osterwalder–Schrader(OS) 재구성에서는 유클리드 회전 대칭 $O(4)$와 단일 시간축 $e_0$에 대한 반사양성성(Reflection Positivity, RP)이 동시에 주어진다. 이 경우 모든 입자와 상호작용이 동일한 광속과 로런츠 대칭을 공유하는 것은 사실상 입력 가정에 이미 포함되어 있다.
-
-이 연구는 두 가정을 분리해 다음과 같은 역문제를 제기한다.
+Standard Osterwalder–Schrader (OS) reconstruction assumes both Euclidean $O(4)$ invariance and reflection positivity (RP) along a single time direction $e_0$, which builds a common light cone into the axioms. Separating these two inputs yields a sharp inverse problem:
 \begin{quote}
-\emph{“$O(4)$ 회전 대칭과 공통 광속을 사전에 가정하지 않고, 유한 개의 반사 초평면에 대한 반사양성성만을 요구할 때 시공간 공변성, 공통 인과 원뿔, 그리고 상호작용 고차 상관함수의 등방성이 어디까지 강제되는가?”}
+\emph{``Without assuming $O(4)$ rotational symmetry or a common speed of light in advance, how much of spacetime covariance, a common causal cone, and isotropy of interacting higher-point correlation functions is forced solely by RP along a finite set of reflection hyperplanes?''}
 \end{quote}
 
-법선 $n$에 대한 초평면 반사 $r_n x = x - 2(n\cdot x)n$과 필드 반사 $\Theta_n$(좌표 반사와 복소켤레의 합성)에 대해, 열린 반공간 $n\cdot x > 0$에 지지된 다항식 관측량 $F$의 반사 Gram 행렬
+For a unit normal $n$, let $r_n x = x - 2(n\cdot x)n$ and let $\Theta_n$ combine coordinate reflection with complex conjugation. For polynomial observables $F$ supported in the open half-space $n\cdot x > 0$, RP requires
 \[
-Q_n(F,F) = \mathbb{E}[(\Theta_n F)F] \ge 0
+Q_n(F,F) = \mathbb{E}[(\Theta_n F)F] \ge 0.
 \]
-을 검사한다. 좌표축 반사만으로는 서로 다른 시공간 축을 섞을 수 없으므로, 이 연구에서는 4차원에서 부호 붙은 좌표 순열군 $B_4$를 생성하는 네 단순반사 법선을 기본 입력으로 사용한다.
+Because coordinate-axis reflections alone cannot permute spacetime axes, we impose RP along the four simple reflection normals generating the signed permutation group $B_4$:
 \[
 n_0 = e_0,\qquad n_1 = \frac{e_0-e_1}{\sqrt{2}},\qquad n_2 = \frac{e_1-e_2}{\sqrt{2}},\qquad n_3 = \frac{e_2-e_3}{\sqrt{2}}.
 \]
-한 개의 법선 방향에서라도 음의 고유값이 검출되면 해당 모형은 $B_4$ 반사양성성을 위반하며 즉시 탈락한다.
+A single negative eigenvalue in any of these four directions refutes the candidate model.
 
 % ======================================================================
-\pdfbookmark[1]{제2부 · 기초 자유장 역문제와 반례}{p2}
-\sectiontitle{제2부 · 기초 자유장 역문제와 반례 (\texttt{01-foundations})}
+\pdfbookmark[1]{Part 2 · Free-Field Inverse Problems and Counterexamples}{p2}
+\sectiontitle{Part 2 · Free-Field Inverse Problems \& Counterexamples (\texttt{01-foundations})}
 
-먼저 유클리드 다방향 반사양성성으로 넘어가기 전에, 실시간 자유장에서 \strongko{등시간 진공, 양의 에너지, 엄밀한 유한 전파}만으로 동역학이 얼마나 결정되는지를 6단계에 걸쳐 분류하고 수치 반례를 구성했다.
+Before imposing multi-direction Euclidean RP, six real-time studies classify how much of the free-field generator is fixed by an equal-time vacuum, positive energy, and strict finite propagation.
 
 \begin{table}[h!]
 \centering\small
-\begin{tabular}{@{}p{0.18\linewidth}p{0.34\linewidth}p{0.42\linewidth}@{}}
+\begin{tabular}{@{}p{0.19\linewidth}p{0.33\linewidth}p{0.42\linewidth}@{}}
 \toprule
-\strongko{모듈} & \strongko{설정} & \strongko{판정 및 핵심 반례} \\
+\strongen{Module} & \strongen{Setup} & \strongen{Verdict \& Counterexamples} \\
 \midrule
-\texttt{01-vacuum-time} & 1D 단일 실수 스칼라, 고정 Fock 진공 & 유한 전파 $\implies H = aH_0 + uP$ (유일) \\
-\texttt{02-multi-vacuum} & 1D 복수 실수 스칼라, 고정 진공 & 유한 전파만으로는 다중 광속 반례 존재 \\
-\texttt{03-fermion-time} & 3D Weyl/Dirac, 고정 진공 & 헬리시티별 속도 분리($1, 1/2$) 반례 존재; 공통 원뿔 시 Clifford 관계 유도 \\
-\texttt{04-vector-time} & 3D Maxwell / Proca & Maxwell은 4계수, Proca는 10계수 허용; 편극 혼합으로 다중 내부 전면 발생 \\
-\texttt{05-scalar-5A} & 3D 단일 스칼라, 미지 Gaussian 진공 & $E(k) = u\cdot k + \sqrt{m^2 + k^T G k}$ 도출 \\
-\texttt{06-scalar-5B} & 3D 복수 스칼라, 일반 Gaussian 진공 & \strongko{다중 광속 반례:} $c_- = 1,\ c_+ = \sqrt{3}$ 공존 및 단일 시간축 RP 통과 \\
+\texttt{01-vacuum-time} & 1D single real scalar, fixed Fock vacuum & Finite propagation $\implies H = aH_0 + uP$ (unique) \\
+\texttt{02-multi-vacuum} & 1D multi-scalar, fixed vacuum & Multi-speed counterexamples exist \\
+\texttt{03-fermion-time} & 3D Weyl/Dirac, fixed vacuum & Helicity-split ($1, 1/2$) counterexample; common cone yields Clifford relations \\
+\texttt{04-vector-time} & 3D Maxwell / Proca & Maxwell (4 params), Proca (10 params); polarization mixing yields multiple inner fronts \\
+\texttt{05-scalar-5A} & 3D single scalar, unknown Gaussian & Derives $E(k) = u\cdot k + \sqrt{m^2 + k^T G k}$ \\
+\texttt{06-scalar-5B} & 3D multi-scalar, general Gaussian & \strongen{Multi-speed counterexample:} $c_- = 1,\ c_+ = \sqrt{3}$ coexisting and passing $e_0$ RP \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-\smalltitle{핵심 반례: 5B 두 스칼라 혼합계}
-3차원 운동량 $k$와 $s=|k|^2$에 대해 $P(k)=\operatorname{diag}(1,4)+sG_0$, $G_0=\left(\begin{smallmatrix}2&1\\1&2\end{smallmatrix}\right)$로 두면, 같은 등시간 진공과 양의 에너지를 유지하면서 고주파 특성속도가 $c_-=1$과 $c_+=\sqrt{3}$으로 나뉜다. \texttt{quickstart/demo1}의 재현 결과, 시간축 $e_0$의 33개 운동량에 대한 RP 최소 고유값은 $-1.274\times 10^{-16}$(수치 오차 0)으로 시간축 RP를 통과한다.
+\smalltitle{Key Counterexample: The 5B Mixed Two-Scalar Model}
+Taking $P(k)=\operatorname{diag}(1,4)+|k|^2 G_0$ with $G_0=\left(\begin{smallmatrix}2&1\\1&2\end{smallmatrix}\right)$ preserves the equal-time vacuum and positive energy while producing two high-momentum speeds $c_-=1$ and $c_+=\sqrt{3}$. In \texttt{quickstart/demo1}, the time-axis ($e_0$) RP Gram matrix across 33 momenta has minimum eigenvalue $-1.274\times 10^{-16}$ (zero within floating-point precision), passing single-axis RP.
 
 \begin{figure}[h!]
 \centering
 \includegraphics[width=0.82\linewidth]{01-foundations-free-fields/06-scalar-5B/results/mixed.png}
-\caption{\texttt{06-scalar-5B} 혼합 모형의 위상속도(왼쪽)와 초기 반지름 $0.3$ 펄스의 $t=1$ 방사형 응답(오른쪽). 두 장 모두 $r=1.7$에서 신호가 존재하며, 외곽 $0.3+\sqrt{3}\approx 2.032$ 밖에서는 사라진다.}
+\caption{\texttt{06-scalar-5B} phase velocities (left) and $t=1$ radial response to a radius-$0.3$ initial pulse (right). Both fields carry signal at $r=1.7$ and vanish beyond $0.3+\sqrt{3}\approx 2.032$.}
 \end{figure}
 
 % ======================================================================
-\pdfbookmark[1]{제3부 · 2점함수 공변성과 아핀 기하 복원}{p3}
-\sectiontitle{제3부 · 다방향 반사양성성과 2점함수 공변성 (\texttt{02-two-point})}
+\pdfbookmark[1]{Part 3 · Two-Point Covariance and Affine Metric Reconstruction}{p3}
+\sectiontitle{Part 3 · Two-Point Covariance \& Affine Metric (\texttt{02-two-point})}
 
-한 방향 RP가 허용했던 5B 다중 광속 반례는, $B_4$의 $45^\circ$ 기울어진 반사면을 추가하는 순간 즉시 붕괴한다.
+The 5B multi-speed counterexample fails immediately when a $45^\circ$-tilted $B_4$ reflection hyperplane is introduced.
 
-\smalltitle{입문 검산: 각도 스캔 (\texttt{01-euclidean-6} 및 \texttt{demo2})}
-5B 혼합계에서 느린 주모드의 $\pm$ 접선 운동량을 짝지어 반사면 각도 $\theta$를 $0^\circ$에서 $90^\circ$까지 회전하면, $0^\circ$와 $90^\circ$에서는 에르미트성 위반과 최소 고유값이 $0$($\sim 10^{-17}$)이지만, 중간 각도에서는 모두 음수가 된다. 특히 $B_4$ 단순반사에 해당하는 $45^\circ$에서 반에르미트 크기 $6.5765\times 10^{-3}$, 실수 대칭 부분 최소 고유값 \strongko{$-3.7246\times 10^{-5}$}가 검출되어 다중 광속이 배제된다.
+\smalltitle{Tilted Reflection Scan (\texttt{01-euclidean-6} and \texttt{demo2})}
+Pairing $\pm$ tangent momenta of the slow eigenmode and rotating the reflection normal from $0^\circ$ to $90^\circ$ yields zero defect at $0^\circ$ and $90^\circ$ ($\sim 10^{-17}$), but strict negativity at all intermediate angles. At $45^\circ$ (a $B_4$ reflection), the anti-Hermitian norm is $6.5765\times 10^{-3}$ and the minimum eigenvalue of the real symmetric part is \strongen{$-3.7246\times 10^{-5}$}.
 
 \begin{figure}[h!]
 \centering
 \includegraphics[width=0.78\linewidth]{02-two-point-covariance/01-euclidean-6/figures/directions.png}
-\caption{\texttt{01-euclidean-6}에서 5B 혼합계의 반사면 각도별 반사 결함과 음의 고유값 출현. $45^\circ$에서 반사양성성이 가장 강하게 깨진다.}
+\caption{\texttt{01-euclidean-6} angular scan of RP defects and negative eigenvalues for the 5B mixed model; violation peaks at $45^\circ$.}
 \end{figure}
 
-\smalltitle{일반 2점함수 정리 (\texttt{02-6C-final} 및 \texttt{03-affine-final})}
+\smalltitle{General Two-Point Theorems (\texttt{02-6C-final} and \texttt{03-affine-final})}
 \begin{itemize}\setlength\itemsep{2pt}
-  \item \strongko{정리 M (스칼라):} 4차원 유클리드 계량과 기약 유한 반사군(예: $B_4$)의 선형 RP, 국소 적분 가능성, 원점 밖 연속성 및 자외선 감쇠가 주어지면 $C(p)=\int (|p|^2+\lambda)^{-1}d\rho(\lambda)$인 $O(4)$ 불변 Källén–Lehmann(KL) 표현이 따른다.
-  \item \strongko{정리 F · V · T (스핀 장):} 페르미온(정리 F)에서는 Clifford 대수 구조가 도출되고, 벡터 및 2-형식(정리 V)에서는 기하학적 지표 반사와 공변성에서 공통 원뿔이 강제된다. 스핀-2의 예외는 \texttt{6C-final} §T에 분류되어 있다.
-  \item \strongko{정리 M$'$ (아핀 기하 복원):} 유클리드 내적을 미리 주지 않고 4차원 아핀 공간의 수준집합 반사 사상만 입력해도, 스칼라 밀도의 감쇠와 RP로부터 반사군이 보존하는 양의 계량이 전체 배율까지 유일하게 복원된다.
+  \item \strongen{Theorem M (Scalars):} Given a 4D Euclidean metric, linear RP for an irreducible finite Coxeter group ($B_4$), local integrability, continuity away from $0$, and UV decay, the 2-point function admits an $O(4)$-invariant Källén–Lehmann representation $C(p)=\int (|p|^2+\lambda)^{-1}d\rho(\lambda)$.
+  \item \strongen{Theorems F, V, T (Spin):} Fermions (Theorem F) yield Clifford algebra structure; vectors and 2-forms (Theorem V) yield a common causal cone from geometric index reflection and covariance. Spin-2 exceptions are classified in §T.
+  \item \strongen{Theorem M$'$ (Affine Reconstruction):} Without an a priori Euclidean inner product, level sets of a decaying scalar density and affine reflection maps reconstruct a positive metric invariant under the reflection group, unique up to overall scale.
 \end{itemize}
 
 % ======================================================================
-\pdfbookmark[1]{제4부 · 정량적 안정성과 1-loop RG 흐름}{p4}
-\sectiontitle{제4부 · 정량적 안정성과 1-loop RG 흐름 (\texttt{03-stability-and-rg})}
+\pdfbookmark[1]{Part 4 · Quantitative Stability and 1-Loop RG Flows}{p4}
+\sectiontitle{Part 4 · Quantitative Stability \& 1-Loop RG Flows (\texttt{03-stability-and-rg})}
 
-실제 물리 모형이나 수치 근사에서는 RP가 근사적으로만 성립할 수 있다. \texttt{rp-stability-final}, \texttt{spin-stability-final}, \texttt{kl-stability}는 2점함수가 등방성에서 $\Delta$만큼 벗어날 때 두 종류의 RP 결함이 서로 다른 스케일링을 따름을 보였다.
+When 2-point functions deviate from isotropy by $\Delta$, \texttt{rp-stability-final}, \texttt{spin-stability-final}, and \texttt{kl-stability} separate two distinct RP defects:
 \begin{itemize}\setlength\itemsep{2pt}
-  \item \strongko{반에르미트 결함 $h = \Theta(\Delta)$:} 기울어진 반사에서 나타나는 선형 오차. 일반 연속 KL 스펙트럼에서도 선형 안정성이 유지된다.
-  \item \strongko{음의 고유값 결함 $d = \Theta(\Delta^2)$:} $d = \Theta(\Delta^2)$은 스펙트럼이 이산적일 때와 동치이며, 24개 직선 튜브 반례에서 보이듯 작은 결함만으로 전역 회전 안정성을 곧바로 보장할 수는 없다.
+  \item \strongen{Anti-Hermitian defect $h = \Theta(\Delta)$:} Linear in $\Delta$ under tilted reflections; extends to general continuous KL spectra.
+  \item \strongen{Negative-eigenvalue defect $d = \Theta(\Delta^2)$:} $d = \Theta(\Delta^2)$ holds if and only if the spectrum is discrete; the 24-line tube counterexample shows that small finite-compression defects do not automatically imply global rotational stability.
 \end{itemize}
 
-또한 \texttt{yukawa-rg}, \texttt{qed-rg}, \texttt{multi-threshold-rg}에서는 비등방 Yukawa 및 $U(1)$ QED의 1-loop 재규격화군(RG) 흐름을 적분해, 적외선 극한에서 속도비 $r\to 1$로 수렴함에 따라 RP 결함($h$)이 4차원에서 로그 형태로 감쇠함을 확인했다(QED는 184자리 내부 정수 격자 인증 로그 \texttt{certify.py} 포함).
+In \texttt{yukawa-rg}, \texttt{qed-rg}, and \texttt{multi-threshold-rg}, integrating 1-loop RG flows for anisotropic Yukawa and $U(1)$ QED models demonstrates infrared convergence of velocity ratios $r\to 1$ accompanied by logarithmic decay of $h$ in 4D (with 184-digit integer-grid certification in \texttt{qed-rg/certify.py}).
 
 \begin{figure}[h!]
 \centering
 \includegraphics[width=0.76\linewidth]{03-stability-and-rg/04-yukawa-rg/figures/flow.png}
-\caption{\texttt{04-yukawa-rg}의 1-loop RG 흐름에서 속도비의 $r\to 1$ 수렴과 RP 결함 감쇠.}
+\caption{1-loop RG convergence $r\to 1$ and RP defect decay in \texttt{04-yukawa-rg}.}
 \end{figure}
 
 % ======================================================================
-\pdfbookmark[1]{제5부 · 상호작용 고차 상관함수}{p5}
-\sectiontitle{제5부 · 상호작용 고차 상관함수: 단일 스칼라 (\texttt{6C-N3}, \texttt{6C-N4})}
+\pdfbookmark[1]{Part 5 · Interacting Higher-Point Functions}{p5}
+\sectiontitle{Part 5 · Interacting Higher-Point Functions (\texttt{6C-N3}, \texttt{6C-N4})}
 
-목표 1의 핵심은 \emph{“2점함수가 이미 등방적일 때, $B_4$ 네 방향의 다항식 RP만으로 비등방 3·4점 상호작용 꼭짓점이 배제되는가?”}이다.
+\smalltitle{1. Free and Finite-Pole 2-Point Functions (\texttt{01-6C-N3})}
+Applying $D=-\Delta+m^2$ to one field creates a null state $Q_{11}=0$. Positive semidefiniteness forces $Q_{13}=0$, eliminating all anisotropic derivative 4-point vertices regardless of $Q_{33}$ (Theorems F, P, S, V). Without ordinary probability positivity ($\mathbb{E}|F|^2\ge 0$), an explicit anisotropic triple-coincidence contact term passes all polynomial RP checks.
 
-\smalltitle{1. 자유 및 유한 극점 2점함수 (\texttt{01-6C-N3})}
-2점함수가 자유 전파함수(또는 유한 개 극점)일 때, $D=-\Delta+m^2$ 필터를 한 장에 적용하면 선형 반사 노름 $Q_{11}=0$인 영노름 상태를 만들 수 있다. 양의 준정부호 Gram 행렬에서 $Q_{11}=0$이면 교차항 $Q_{13}$도 $0$이어야 하므로, $Q_{13}\neq 0$을 만드는 모든 비등방 미분 4점 꼭짓점은 6점 대각 $Q_{33}$의 크기와 무관하게 $\det Q = -|Q_{13}|^2 < 0$으로 탈락한다(정리 F, P, S, V). 반면 확률측도 양성을 빼고 형식적 모멘트만 취하면, 모든 차수의 다항식 RP를 통과하는 비등방 \strongko{세 점 일치 접촉항}이 존재함을 명시적으로 구성했다.
+\smalltitle{2. Continuous Källén–Lehmann Spectra (\texttt{02-6C-N4})}
+Continuous spectra eliminate null states ($Q_{11} > 0$). Without assuming a mass gap or ergodicity, \texttt{6C-N4} combines reflection semigroups $T(t)=e^{-tH_n}$, energy cones $|P_l|\le H_n$, complex-angle analytic continuation, and $SL_2(\mathbb{C})^2$ quaternion harmonic bounds ($Q_r(4r) \ge c r^\alpha$ vs $o(r^\alpha)$) to prove \strongen{$O(4)$ covariance of $S_4$ at non-coincident points} (Theorems F3$'$, F2).
 
-\smalltitle{2. 연속 Källén–Lehmann 스펙트럼 (\texttt{02-6C-N4})}
-연속 질량대가 있으면 영노름 상태가 사라져 $Q_{11} > 0$이 남는다. \texttt{6C-N4}는 영노름 없이 반사 반군 $T(t)=e^{-tH_n}$, 에너지 원뿔 $|P_l|\le H_n$, 복소 회전각 해석적 접속, 그리고 $SL_2(\mathbb{C})^2$ 사원수 조화 차수 모순($Q_r(4r) \ge c r^\alpha$ vs $o(r^\alpha)$)을 결합해 \strongko{서로 다른 네 점에서의 $S_4$ $O(4)$ 공변성}을 직접 증명했다(정리 F3$'$, F2).
-
-수치적으로는 중심 거리 $L$에 따른 거리 경쟁비 $\mathcal{R} = |Q_{13}|^2 / (Q_{11}Q_{33})$를 추적했다. 전체 KL 외선($m=Z=1,\ d\sigma=0.4\,\mathbf{1}_{[4,5]}d\lambda,\ \kappa=0.02$)에서 $L=3$일 때는 $\mathcal{R}=0.2878$로 미검출이지만, $L=4$에서 $\mathcal{R}=4.1659$, $L=5$에서 \strongko{$\mathcal{R}=50.4701 > 1$}이 되어 $\det Q < 0$으로 RP 위반이 확정된다.
+Numerically, for full KL external lines ($m=Z=1,\ d\sigma=0.4\,\mathbf{1}_{[4,5]}d\lambda,\ \kappa=0.02$), the distance-competition ratio $\mathcal{R} = |Q_{13}|^2/(Q_{11}Q_{33})$ grows from $0.2878$ ($L=3$) to $4.1659$ ($L=4$) and \strongen{$\mathcal{R}=50.4701 > 1$} ($L=5$), forcing $\det Q < 0$.
 
 \begin{figure}[h!]
 \centering
 \includegraphics[width=0.72\linewidth]{04-interacting-higher-point/02-6C-N4/figures/degree.png}
-\caption{\texttt{02-6C-N4}에서 한 입자 외선 $G_1$의 장거리($R=2L$) 첫 위반 필터 차수 및 로그 보정 경계.}
+\caption{First violating filter degree vs separation $R=2L$ with logarithmic correction for single-pole external lines in \texttt{02-6C-N4}.}
 \end{figure}
 
 % ======================================================================
-\pdfbookmark[1]{제6부 · 추록 및 통합 벤치마크}{p6}
-\sectiontitle{제6부 · 추록: 다중 질량, 접촉항 경계, 통합 벤치마크 (\texttt{05-addenda})}
+\pdfbookmark[1]{Part 6 · Addenda and Unified Benchmarks}{p6}
+\sectiontitle{Part 6 · Addenda: Mixed Masses, Contact Boundary, Benchmarks (\texttt{05-addenda})}
 
-단일 스칼라(\texttt{N4})에서 다중 스핀·게이지 상호작용(\texttt{N5})으로 넘어가기 전, 세 가지 연결고리를 추가로 수치 검산했다.
-
-\smalltitle{1. 질량이 다른 두 스칼라의 혼합 4점 꼭짓점}
-$m_1=1,\ m_2=2$인 두 스칼라 $\phi_1, \phi_2$에 $B_4$ 대칭을 보존하는 비등방 꼭짓점 $K_{B_4}=\kappa \sum_{\mu=0}^3 \int (\partial_\mu u_1)^2 (\partial_\mu u_2)^2 d^4x$를 부여하고, 실제 Poisson·Gaussian 확률장으로 구현(\texttt{mixed\_law})한 결과에서도 네 법선 모두에서 RP 위반이 검출되었다.
+\smalltitle{1. Mixed 4-Point Vertices with Unequal Masses ($m_1=1, m_2=2$)}
+For the $B_4$-symmetric anisotropic vertex $K_{B_4}=\kappa \sum_{\mu=0}^3 \int (\partial_\mu u_1)^2 (\partial_\mu u_2)^2 d^4x$ realized as a genuine Poisson–Gaussian probability field (\texttt{mixed\_law}), RP violations are detected across all four normals:
 
 \begin{table}[h!]
 \centering\small
 \begin{tabular}{@{}lrrr@{}}
 \toprule
-\strongko{2점 스펙트럼 추가항 $W$} & \strongko{$L=1$ 축 $Q_{22}$ 최소 고유값} & \strongko{$L=5$ 축 $1+3$ 결합} & \strongko{$L=5$ 최초 위반 차수(네 법선 공통)} \\
+\strongen{Extra spectrum $W$} & \strongen{$L=1$ axis $Q_{22}$} & \strongen{$L=5$ axis $1+3$} & \strongen{$L=5$ first degree (all 4)} \\
 \midrule
-없음 (자유 극점) & $-0.218812$ & $-142.14$ & 2차 \\
-유한 복수 극점 ($0.4 G_{49}$) & $-0.212771$ & $-142.14$ & 2차 \\
-연속 KL $[4,5]$ & $-0.007036$ & $-142.14$ & 3차 \\
-연속 KL $[49,50]$ & $-0.213097$ & $-142.14$ & 2차 \\
+None (free poles) & $-0.218812$ & $-142.14$ & 2 \\
+Second pole ($0.4 G_{49}$) & $-0.212771$ & $-142.14$ & 2 \\
+Continuum $[4,5]$ & $-0.007036$ & $-142.14$ & 3 \\
+Continuum $[49,50]$ & $-0.213097$ & $-142.14$ & 2 \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-\smalltitle{2. 로그 KL 꼬리와 삼중 일치 접촉항 경계}
-임의로 느린 로그 꼬리($C(p)\sim 1/\log(2+|p|^2)$)에서 미결로 남은 삼중 일치 접촉항에 대해 시간 경계 시험함수 $X_\epsilon$의 6차 모멘트 $\epsilon^3 S_6$을 탐색했다. 동일한 반사 Gram 행렬을 유지하면서도 연결 6점항 선택에 따라 $\epsilon^3 S_6$의 발산률이 $0$, 유한 상수($2.25810\times 10^6$), 또는 $\epsilon^{-2}$ 발산으로 달라짐을 확인했다. 다만 접촉항을 포함한 세 형식적 후보는 모두 통상 확률 양성성을 위반한다.
+\smalltitle{2. Logarithmic KL Tail and Triple-Coincidence Boundary}
+For $C(s) = (\log(2+s))^{-1}+G_2+G_3$, time-boundary tests $X_\epsilon$ ($\epsilon=2^{-j}$) show that two models with identical reflection Gram matrices (\texttt{source} vs \texttt{local\_shift}) exhibit distinct 6th-moment scaling ($\epsilon^3 S_6 \sim 4.89648\times 10^6\epsilon^{-2}$ vs $2.25810\times 10^6$). All three formal $\kappa\neq 0$ candidates violate ordinary probability positivity.
 
 \begin{figure}[h!]
 \centering
 \includegraphics[width=0.76\linewidth]{05-addenda/data/boundary.png}
-\caption{\texttt{05-addenda}의 로그 KL 꼬리 시간 경계 시험에서 $\epsilon \to 0$에 따른 $\epsilon^3 S_6$ 거동 비교.}
+\caption{Scaled one-sided 6th moment $\epsilon^3 S_6$ (left) and reflection Gram minimum eigenvalues (right) in \texttt{05-addenda}.}
 \end{figure}
 
-\smalltitle{3. 대표 꼭짓점 5종 통합 벤치마크 ($L=5$, 동일 4차원 기저)}
+\smalltitle{3. Unified Benchmark of Five Representative Vertices ($L=5$)}
 \begin{table}[h!]
 \centering\small
 \begin{tabular}{@{}llrr@{}}
 \toprule
-\strongko{비등방 후보} & \strongko{최초 위반 블록} & \strongko{최소 고유값} & \strongko{위반 법선 수} \\
+\strongen{Candidate} & \strongen{First Detecting Block} & \strongen{Min Eigenvalue} & \strongen{Violating Normals} \\
 \midrule
-$(\partial_0\phi)^4$ & 2차 $Q_{22}$ & $-0.104159$ & 4/4 \\
-$\phi^2(\partial_0\phi)^2$ & 2차 $Q_{22}$ & $-0.000770$ & 4/4 \\
-비등방 3점 미분항 & 1·2차 결합 & $-36.405406$ & 4/4 \\
-E1 연속 Gaussian 혼합 (대조군) & 미검출 & — & 0/4 \\
-단일 스칼라 연속 KL & 2차 $Q_{22}$ & $-0.310562$ & 4/4 \\
+$(\partial_0 u)^4$ & Degree 2 ($Q_{22}$) & $-0.104159$ & 4/4 \\
+$u^2(\partial_0 u)^2$ & Degree 2 ($Q_{22}$) & $-0.000770$ & 4/4 \\
+$u[(\partial_0 u)^2 - (\nabla u)^2/3]$ & Combined $Q_{11}, Q_{12}, Q_{22}$ & $-36.405406$ & 4/4 \\
+\texttt{E1} continuous Gaussian mixture & Not detected & — & 0/4 \\
+Single-field continuous KL & Degree 2 ($Q_{22}$) & $-0.310562$ & 4/4 \\
 \bottomrule
 \end{tabular}
 \end{table}
 
 % ======================================================================
-\pdfbookmark[1]{제7부 · 가정, 한계 및 검증 현황}{p7}
-\sectiontitle{제7부 · 가정, 한계 및 향후 과제}
+\pdfbookmark[1]{Part 7 · Assumptions, Open Boundaries, and Verification}{p7}
+\sectiontitle{Part 7 · Assumptions, Open Boundaries, and Verification}
 
-\smalltitle{입력 가정과 도출 결과의 경계}
 \begin{itemize}\setlength\itemsep{2pt}
-  \item \strongko{입력한 전제:} 4차원 아핀/유클리드 공간과 $B_4$ 반사 기하, 시공간 병진 불변성, 모든 고정 차수 모멘트의 완만성(temperedness), 실제 확률장(통상 확률 양성 $\mathbb{E}|F|^2\ge 0$), 그리고 상호작용 단계에서의 등방 KL 2점함수.
-  \item \strongko{가정하지 않고 도출한 결론:} $O(4)$ 회전 및 로런츠 대칭, 공통 광속, 질량 간극($m>0$), 고립 1입자 극점, 에르고딕성(F3$'$·F2 불필요).
-  \item \strongko{열린 경계:} (i) 임의로 느린 KL 꼬리에서의 3중 일치 접촉항($\delta(x_2-x_1)\delta(x_3-x_1)L_R(x_1-x_4)$) 완전 배제, (ii) 추가 조건 없는 $n\ge 6$점 함수의 모멘트 비결정성 문제, (iii) 페르미온·게이지·힉스 확장(\texttt{6C-N5}) 및 스핀-통계·모듈러 창발(목표 2·3).
+  \item \strongen{Assumed Inputs:} 4D affine/Euclidean space and $B_4$ reflection geometry, translation invariance, temperedness of all fixed-order moments, ordinary probability positivity ($\mathbb{E}|F|^2\ge 0$), and isotropic KL 2-point functions at the interacting stage.
+  \item \strongen{Derived Without Assumption:} $O(4)$/Lorentz symmetry, a common speed of light, mass gap ($m>0$), isolated one-particle poles, and ergodicity (not needed for F3$'$ or F2).
+  \item \strongen{Open Boundaries:} (i) Triple-coincidence contact terms ($\delta(x_2-x_1)\delta(x_3-x_1)L_R(x_1-x_4)$) for arbitrarily slow logarithmic KL tails, (ii) moment indeterminacy for $n\ge 6$, and (iii) spin/gauge/Higgs 4-point extensions (\texttt{6C-N5}) plus spin-statistics and modular emergence.
 \end{itemize}
 
-\smalltitle{재현 및 검증 현황}
-새 Python 3.13 가상환경에서 통합 검증기 \texttt{scripts/verify\_all.py} 실행 결과 정본 \strongko{17/17 모듈 PASS}, 입문자용 \texttt{quickstart/} 데모 \strongko{3/3 PASS}(약 4.2초), 그리고 \texttt{05-addenda/verify.py}의 116개 Gram 행렬(85자리 정밀도) 및 20개 극좌표 적분 교차검산이 모두 통과했다. 단, 수치 검사는 보관된 자료와 독립 검산 코드의 일관성을 확인한 것이며, 무한차원 해석적 증명에 대한 외부 동료 심사는 별도 과제로 남아 있다.
+\smalltitle{Verification Status}
+In a clean Python 3.13 environment, \texttt{scripts/verify\_all.py} passes all \strongen{17/17 canonical modules}, \texttt{quickstart/} passes \strongen{3/3 demos} ($\approx 4.2$ s), and \texttt{05-addenda/verify.py} re-checks 116 Gram matrices at 85-digit precision and 20 independent 4D polar integrals. Independent peer review of the infinite-dimensional analytic proofs remains a separate step.
 
 \end{document}

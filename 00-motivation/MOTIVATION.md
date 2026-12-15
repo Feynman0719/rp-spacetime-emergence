@@ -1,41 +1,41 @@
-# 연구 동기: 반사양성성은 시공간 공변성과 인과 구조를 어디까지 강제하는가?
+# Motivation: How Far Does Reflection Positivity Constrain Spacetime Covariance and Causal Structure?
 
-## 1. 핵심 질문
+## 1. The Core Question
 
-유클리드 양자장론(Osterwalder–Schrader 재구성)에서는 보통 다음 두 가지를 **처음부터 함께 가정**한다.
+In standard Euclidean quantum field theory (Osterwalder–Schrader reconstruction), two structural assumptions are usually imposed **together from the outset**:
 
-1. **연속 회전 대칭 $O(4)$** (로런츠 대칭과 공통 광속 $c$의 유클리드 대응물)
-2. **단일 시간축($e_0$)에 대한 반사양성성(Reflection Positivity, RP)**
+1. **Continuous rotational symmetry $O(4)$** (the Euclidean counterpart of Lorentz invariance and a common speed of light $c$).
+2. **Reflection Positivity (RP)** along a **single Euclidean time axis ($e_0$)**.
 
-이 연구는 두 가정을 분리해 다음 질문을 던진다.
+This project separates the two assumptions and asks:
 
-> **"$O(4)$ 회전 대칭이나 공통 광속을 미리 가정하지 않고, 유한 개의 반사 초평면(예: $B_4$의 네 단순반사)에 대한 반사양성성만 요구해도 시공간 공변성, 공통 인과 원뿔, 그리고 상호작용 고차 상관함수의 등방성이 자동으로 강제되는가?"**
-
----
-
-## 2. 왜 한 방향의 반사양성성만으로는 부족한가?
-
-등시간 정준 교환관계, 양의 에너지 스펙트럼, 유한 전파 속도(인과 원뿔), 그리고 단일 시간축 $e_0$에 대한 반사양성성을 모두 만족하더라도 **서로 다른 특성속도가 공존**할 수 있다.
-
-- **복수 스칼라 반례 (`01-foundations-free-fields/06-scalar-5B`):** 질량이 다른 두 실수 스칼라를 섞은 3+1차원 자유 모형은 같은 Fock 진공과 단일 시간축 RP를 만족하면서도 고주파 특성속도 $c_- = 1$과 $c_+ = \sqrt{3}$을 동시에 가진다.
-- **페르미온·벡터 반례 (`03-fermion-time`, `04-vector-time`):** 단일 시간축과 유한 전파만으로는 헬리시티별로 속도가 갈리는 Dirac 장이나 편극 혼합이 있는 Proca 장을 배제할 수 없다.
-
-즉, **한 방향의 반사양성성은 공통 광속을 설명하지 못한다.**
+> **"Without assuming $O(4)$ rotational symmetry or a common speed of light in advance, how much of spacetime covariance, a common causal cone, and isotropy of interacting higher-point correlation functions is forced solely by Reflection Positivity along a finite set of hyperplanes (specifically, the four simple reflections of $B_4$)?"**
 
 ---
 
-## 3. $B_4$ 네 방향 반사와 연구의 다섯 단계
+## 2. Why One Direction of Reflection Positivity Is Not Enough
 
-좌표축 반사만으로는 서로 다른 시공간 방향을 비교할 수 없으므로, 이 연구에서는 4차원 유클리드/아핀 공간에서 부호 붙은 좌표 순열군 $B_4$를 생성하는 **네 단순반사 법선**을 택한다.
+Even if a free quantum field system satisfies equal-time canonical commutation/anticommutation relations, positive energy, finite propagation speed, and single-axis RP along $e_0$, **multiple distinct characteristic speeds can coexist**:
+
+- **Multi-scalar counterexample (`01-foundations-free-fields/06-scalar-5B`):** A 3+1D free theory mixing two real scalars of different masses preserves the same Fock vacuum and passes single-axis RP, yet exhibits two distinct high-momentum speeds $c_- = 1$ and $c_+ = \sqrt{3}$.
+- **Fermion and vector counterexamples (`03-fermion-time`, `04-vector-time`):** Single-axis constraints and finite propagation allow helicity-split Dirac speeds ($1$ and $1/2$) and Proca polarization mixing with multiple inner wavefronts.
+
+Thus, **single-direction RP does not force a common light cone.**
+
+---
+
+## 3. $B_4$ Four-Direction Reflections and the Five-Phase Program
+
+Coordinate-axis reflections alone cannot compare different spacetime directions. We therefore impose RP along the **four simple reflection normals** generating the signed coordinate-permutation group $B_4$ in 4D Euclidean/affine space:
 
 $$
 e_0, \qquad \frac{e_0 - e_1}{\sqrt{2}}, \qquad \frac{e_1 - e_2}{\sqrt{2}}, \qquad \frac{e_2 - e_3}{\sqrt{2}}.
 $$
 
-이 네 방향 RP가 자유장에서 상호작용 고차 상관함수로 갈수록 무엇을 강제하고 어디에서 경계에 부딪히는지를 다음 순서로 추적한다.
+We track what these four reflections force — and where exact boundaries remain — across five phases:
 
-1. **01 · 기초 자유장 역문제 (`01-foundations-free-fields`):** 단일·복수 스칼라, 페르미온, Maxwell/Proca 자유장에서 유한 전파와 단일 축 RP가 허용하는 자유도와 반례를 분류한다.
-2. **02 · 2점함수 공변성 (`02-two-point-covariance`):** $B_4$ 네 방향 RP를 부과하면 스칼라·페르미온·벡터 2점함수의 $O(4)$ 공변성과 공통 인과 원뿔이 강제됨을 증명한다. 또한 유클리드 내적 없이 아핀 수준집합 반사만으로도 공통 계량이 복원됨을 보인다.
-3. **03 · 정량적 안정성과 RG 흐름 (`03-stability-and-rg`):** 정확한 RP가 아니라 근사 RP일 때 반에르미트 결함($h = \Theta(\Delta)$)과 음의 고유값 결함($d = \Theta(\Delta^2)$)이 어떻게 제어되는지 규명하고, Yukawa·QED 1-loop RG 흐름에서 속도비가 $1$로 수렴할 때 결함이 감쇠함을 추적한다.
-4. **04 · 상호작용 4점함수 (`04-interacting-higher-point`):** 2점함수가 이미 등방적일 때, $B_4$ 다항식 RP만으로 비등방 4점 꼭짓점이 배제되는지 판정한다(`6C-N3` 유한 극점, `6C-N4` 연속 Källén–Lehmann 스펙트럼).
-5. **05 · 추록 및 통합 벤치마크 (`05-addenda`):** 질량이 다른 두 스칼라의 혼합 4점 꼭짓점 위반, 로그 KL 꼬리에서의 3중 일치 접촉항 경계 탐색, 대표 꼭짓점 5종의 통합 벤치마크를 제공한다.
+1. **01 · Foundations — Free Fields (`01-foundations-free-fields`):** Classify the freedom left by finite propagation and single-axis RP in scalar, fermion, and Maxwell/Proca free fields, and construct explicit multi-speed counterexamples.
+2. **02 · Two-Point Covariance (`02-two-point-covariance`):** Prove that $B_4$ four-direction RP forces $O(4)$ covariance and a common causal cone for scalar, fermion, and vector two-point functions, and recover the common metric from affine level-set reflections alone without an a priori Euclidean inner product.
+3. **03 · Quantitative Stability and RG Flow (`03-stability-and-rg`):** Separate anti-Hermitian defects ($h = \Theta(\Delta)$) from negative-eigenvalue defects ($d = \Theta(\Delta^2)$) under approximate RP, extend stability to continuous Källén–Lehmann (KL) spectra, and track defect decay as velocity ratios converge ($r \to 1$) in 1-loop Yukawa and $U(1)$ QED RG flows.
+4. **04 · Interacting Higher-Point Functions (`04-interacting-higher-point`):** Given an isotropic two-point function, determine whether $B_4$ polynomial RP alone rules out anisotropic 3- and 4-point interaction vertices — first for free/finite-pole $S_2$ (`6C-N3`) and then for continuous KL spectra (`6C-N4`).
+5. **05 · Addenda and Unified Benchmarks (`05-addenda`):** Test mixed anisotropic 4-point vertices between two scalars of unequal mass ($m_1 \neq m_2$), probe the triple-coincidence contact-term boundary for slow logarithmic KL tails, and benchmark five representative anisotropic vertices on a unified 4D test-function basis.
