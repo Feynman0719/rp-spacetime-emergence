@@ -1,6 +1,8 @@
-# Revision 2 · Reflection positivity, charged fields and the spin–statistics connection
+# Reflection positivity, charged fields and the spin–statistics connection
 
-[Response to the referee](RESPONSE.md) · [English Summary Report](REPORT.md) · [English manuscript](paper.pdf) · [LaTeX source](paper.tex) · [Verification transcript](verification.log)
+[Proof index](PROOF_INDEX.md) · [English summary report](REPORT.md) · [English manuscript](paper.pdf) · [LaTeX source](paper.tex) · [Verification transcript](verification.log)
+
+This is the anonymous long-form manuscript. The [proof index](PROOF_INDEX.md) links 25 numbered results and three additional arguments to the PDF and the corresponding lines of the TeX source. Each proof specifies its inputs. The reconstruction results invoked in Sections 1 and 3 remain external mathematical theorems.
 
 The first page maps each conclusion to its hypotheses. Sections 1–2 distinguish four reflection-positive forms from a continuous reconstruction. Sections 3–4 compare extensions with identical observable data and study the obstruction to untwisting. Section 5 distinguishes the two-point sign, exchange of charged fields and the DHR statistics phase. Appendix A specifies the exact and numerical tests. The conditional transfer in Definition 1.4 and Remark 1.5 has a worked Gaussian example. Theorem 2.4 uses exact equality on the lifted even group for its spin statement. Theorem 5.4 propagates asymptotic exchange using a separate continuation hypothesis. Corollary 5.7 lists the sector and normalization assumptions.
 
@@ -47,8 +49,8 @@ There are 27 CSV tables with 1,120 rows, four JSON files and one NumPy archive i
 
 | Subject | Files in results | Reading guide |
 |---|---|---|
-| New group checks | [presentation.csv](results/presentation.csv), [cohomology.json](results/cohomology.json) | 32 regular-action lifts, linear system sizes, diagram counts and universal coefficients |
-| New kernel checks | [dirac_gap.csv](results/dirac_gap.csv), [gaussian_weyl.csv](results/gaussian_weyl.csv) | 14 Bessel gaps and 36 entries of a rank-five exponential Gram on one fibre |
+| Group checks | [presentation.csv](results/presentation.csv), [cohomology.json](results/cohomology.json) | 32 regular-action lifts, linear system sizes, diagram counts and universal coefficients |
+| Kernel checks | [dirac_gap.csv](results/dirac_gap.csv), [gaussian_weyl.csv](results/gaussian_weyl.csv) | 14 Bessel gaps and 36 entries of a rank-five exponential Gram on one fibre |
 | Symmetry | angular.csv, central.csv, coxeter.csv, polar.csv | Angular values at unit distance, five central bits, pair powers and 64 polar tests |
 | Gram matrices | points.csv, tests.csv, grams.npz, exact.csv | Four normals, 160 trials, 1,280 complex blocks and analytic witnesses |
 | Ordered states | ordered.json, mixing.csv, charged_shift.csv, u1.csv | Two corners, charge amplitudes and the ordered four-field example |
@@ -58,17 +60,17 @@ There are 27 CSV tables with 1,120 rows, four JSON files and one NumPy archive i
 | Automorphisms | centralizer.json, obstruction.csv, rotor.csv | Rotation centralizer, sector deficit and rotor boundary conditions |
 | Multiplets | su2.csv, exchange.csv, probes.csv | Invariant dimensions, finite compression, flip and external probes |
 
-### Interpreting the new certificates
+### Interpreting the certificates
 
 Read **relators** and **edge_hex** as strings to preserve leading zeros. The ten bits, with 1 for the central minus sign, encode the simple squares in order 0 to 3 and the powers for 01, 02, 03, 12, 13, 23. Both cubic signs have been normalized. To recover an edge take bit $4g+i$ from the least significant end of the integer in base 16. Number vertices from zero by breadth-first right multiplication, changing the first sign then interchanging successive positions. The verifier builds a distinct group multiplication table and checks all lifted relators, the generator cocycle equations, and the diagram ranks. “Survives” means that the necessary sign constraints hold. The extension count alone implies no reflection-positive realization.
 
 For the Gaussian control label indices run from 0 to 5 in the order in Appendix A.5. The exponent is an exact rational number. The checker verifies the Laplace formula and the Vandermonde rank over the rationals. Rows 2 and 4 coincide. For the Dirac gap **scaled_gap** is the gap multiplied by $e^u$, and **relative_gap** is the gap divided by $f$.
 
-### Earlier tests
+### Gram tests
 
 In tests.csv, **NH** is a Hermiticity failure. Columns ending in **_H** refer to the Hermitian part only. A negative minimum and a Hermiticity failure are separate diagnostics. A first failure of **2:02** concerns vacuum–quadratic reciprocity, while **2:11** is a linear Gram failure. **none_tested** is limited to the given tests. In colors.csv, residual6 is the normalized squared norm and raw_local records only the triangle test. The unnormalized Gram archive and the exact three-flavour table have different bases.
 
-The following example recovers the retuned Weyl spinor residual at the first normal. The Gaussian Weyl exponentials in the new control belong to a different, scalar example.
+The following example recovers the retuned Weyl spinor residual at the first normal. The Gaussian Weyl exponentials in the Gaussian control belong to a different, scalar example.
 
 ~~~python
 import numpy as np
@@ -90,4 +92,4 @@ pdflatex -interaction=nonstopmode -halt-on-error -output-directory=build paper.t
 pdflatex -interaction=nonstopmode -halt-on-error -output-directory=build paper.tex
 ~~~
 
-The document is an anonymous research manuscript. The included software checks finite models and identities. Analytic arguments and the applicability of external reconstruction and sector theorems require mathematical review.
+The document uses the standard article class with a mathematical-physics journal layout. No publisher-specific class or author data are required. The included software checks finite models and identities. Analytic arguments and the applicability of external reconstruction and sector theorems require mathematical review.
