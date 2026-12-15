@@ -51,4 +51,12 @@ Under approximate RP, the anti-Hermitian defect $h = \Theta(\Delta)$ and the neg
 
 1. **Triple-coincidence contact terms:** Under a UV power-law decay $C(P_i)=O(P_i^{-2\gamma})$ ($\gamma>0$) or a 6th-moment time-boundary condition, full distributional $O(4)$ invariance of $S_4$ holds. For arbitrarily slow logarithmic tails without these conditions, whether a triple-coincidence term $\delta(x_2-x_1)\delta(x_3-x_1)L_R(x_1-x_4)$ can survive in a genuine probability field remains open.
 2. **Higher moments ($n \ge 6$):** Extending 4-point covariance to all $n \ge 6$ requires additional conditions (such as bounded-observable RP or Carleman moment determinacy) due to moment indeterminacy.
-3. **Verification scope:** All numerical checks verify stored tables and independent high-precision/quadrature consistency (`17/17 PASS`). Independent peer review of the infinite-dimensional analytic proofs remains a separate step.
+3. **Verification scope:** All numerical checks verify stored tables and independent high-precision/quadrature consistency (`18/18 PASS`). Independent peer review of the infinite-dimensional analytic proofs remains a separate step.
+
+---
+
+## Spin–Statistics and Charged Extensions (`06-spin-statistics`, Goal 2)
+
+- **What $B_4$ RP + Projective Action Derive:** Under order-reversing antilinear RP with vacuum, $\Theta_n^2 = +I$ on each norm quotient, and $32$ central sign patterns of $B_4$ reduce to $2$ ($\kappa = \pm 1$). For four fixed free kernels (Scalar, Proca, Dirac, Weyl), any constant invertible antilinear label reflection fails for wrong exchange ($\eta = -\epsilon$).
+- **Observable-Only No-Go & Obstructions:** Observable data $(\mathcal{A}, \omega)$ and full standard-pair modular data $(S, J, \Delta)$ are identical across $P$-twisted extensions $\mathcal{F}' = E + XP$ (Theorem 3.3). On an infinite $\mathbb{Z}_3$ lattice missing a charge sector, an exterior automorphism $\beta$ obstructs any same-grade relative-local replacement (Counterexample 4.8, Lemma 4.9).
+- **Conditional Bridges & Parastatistics:** Weakening rigidity via $C_G(H)=\{1\}$ (Corollary 4.3) or imposing asymptotic tests $S_4/S_6$ + continuation (Theorems 5.2, 5.4) yields $\eta = \eta_2 = \kappa = \kappa_\rho = (-1)^{2s}$ under exact spin compatibility (Theorem 2.4) and Abelian DHR transportability (Corollary 5.7). Color-summed bilinears preserve all integer Green orders $p \ge 1$, while raw 3-flavor $S_6$ probes detect $p=1$ via $8(p-1)/p^2$. Canonical equal-time normalization remains free.

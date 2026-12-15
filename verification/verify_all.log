@@ -1,6 +1,3 @@
-2026-12-15 | Python 3.13.2 Darwin arm64
-numpy==2.2.4 scipy==1.15.2 mpmath==1.3.0 sympy==1.13.3
-python -I -B -W error::RuntimeWarning scripts/verify_all.py
 
 --- 01-foundations-free-fields/01-vacuum-time ---
 PASS experiment recorded 17 successful checks
@@ -37,7 +34,7 @@ PASS tilt_unstable hole minimum -0.2
 PASS chemical shift violates forward spectrum
 PASS equal_time_err transfer_err reconstruction_err max |error| = 7.105e-14 < 1e-10
 PASS independent compact detector
-PASS 01-foundations-free-fields/03-fermion-time (0.04s)
+PASS 01-foundations-free-fields/03-fermion-time (0.03s)
 
 --- 01-foundations-free-fields/04-vector-time ---
 PASS experiment recorded 20 successful checks
@@ -73,7 +70,7 @@ PASS two distinct UV speeds
 PASS mixed11 mixed21 max |error| = 2.977e-15 < 1e-10
 PASS exterior shear and fast mixed response
 PASS radial PDE refinement
-PASS 01-foundations-free-fields/06-scalar-5B (0.04s)
+PASS 01-foundations-free-fields/06-scalar-5B (0.03s)
 
 --- 02-two-point-covariance/01-euclidean-6 ---
 script hash 4819c7da57241cb8717c01155baf28e7d6f286900c53ac16d9b46b925e1e21d6
@@ -83,7 +80,7 @@ B 1 degree -4.111294283297657e-06 -860.1491368803197
 C max chart error 2.2148969836775397e-14
 D swap -0.24554507117008603
 PASS saved data checks
-PASS 02-two-point-covariance/01-euclidean-6 (0.04s)
+PASS 02-two-point-covariance/01-euclidean-6 (0.03s)
 
 --- 02-two-point-covariance/02-6C-final ---
 python 3.13.2 sympy 1.13.3
@@ -105,7 +102,7 @@ PASS 24 smoothed Gram blocks reread from triangular data and diagonalized
 max Rayleigh discrepancy 1.5543122344752192e-15 max eigen discrepancy 2.185751579730777e-16
 PASS both N6 pole numerators
 Post-run checks complete.
-PASS 02-two-point-covariance/02-6C-final (0.44s)
+PASS 02-two-point-covariance/02-6C-final (0.49s)
 
 --- 02-two-point-covariance/03-affine-final ---
 python 3.13.2 sympy 1.13.3
@@ -118,7 +115,7 @@ PASS exact Schur difference
 PASS real affine tests
 PASS harmonic multiplicities
 Post-run checks complete.
-PASS 02-two-point-covariance/03-affine-final (0.27s)
+PASS 02-two-point-covariance/03-affine-final (0.19s)
 
 --- 03-stability-and-rg/01-rp-stability-final ---
 python 3.13.2 sympy 1.13.3
@@ -142,7 +139,7 @@ PASS singular value comparison, perturbation 0.02
 PASS singular value comparison, perturbation 0.2
 PASS noncompact shear, exact integer power
 Post-run checks complete.
-PASS 03-stability-and-rg/01-rp-stability-final (0.70s)
+PASS 03-stability-and-rg/01-rp-stability-final (0.57s)
 
 --- 03-stability-and-rg/02-spin-stability-final ---
 python 3.13.2 sympy 1.13.3
@@ -160,7 +157,7 @@ PASS all compressed minima
 PASS infrared probe and exponents
 PASS Bianchi: symmetric dimension 10 and antisymmetric dimension 6 over Q
 Post-run checks complete.
-PASS 03-stability-and-rg/02-spin-stability-final (0.55s)
+PASS 03-stability-and-rg/02-spin-stability-final (0.48s)
 
 --- 03-stability-and-rg/03-kl-stability ---
 python 3.13.2 sympy 1.13.3
@@ -178,7 +175,7 @@ PASS Euclidean Clifford relations
 PASS Dirac residue involution at saturation, contraction otherwise
 PASS index-frame mismatch analytic block
 PASS all post-run checks
-PASS 03-stability-and-rg/03-kl-stability (0.29s)
+PASS 03-stability-and-rg/03-kl-stability (0.23s)
 
 --- 03-stability-and-rg/04-yukawa-rg ---
 python 3.13.2 sympy 1.13.3
@@ -199,7 +196,7 @@ PASS analytic unit-gap bound and kinetic loss on grid
 PASS integrals at s=9 in the three flows
 PASS large-time sign at isotropy
 ARCHIVE AUDIT COMPLETE
-PASS 03-stability-and-rg/04-yukawa-rg (0.38s)
+PASS 03-stability-and-rg/04-yukawa-rg (0.31s)
 
 --- 03-stability-and-rg/05-qed-rg ---
 python 3.13.2 sympy 1.13.3
@@ -220,7 +217,7 @@ PASS strict late loss of positivity
 PASS Ward, Bianchi and gauge residuals
 PASS independent integer-interval certificate: 8 negative trials
 ARCHIVE AUDIT COMPLETE
-PASS 03-stability-and-rg/05-qed-rg (1.16s)
+PASS 03-stability-and-rg/05-qed-rg (1.01s)
 
 --- 03-stability-and-rg/06-multi-threshold-rg ---
 Python 3.13.2 Sympy 1.13.3
@@ -243,7 +240,7 @@ PASS QED field odd derivative
 PASS log moment b=3
 PASS log moment b=4
 PASS all post-run checks
-PASS 03-stability-and-rg/06-multi-threshold-rg (0.42s)
+PASS 03-stability-and-rg/06-multi-threshold-rg (0.34s)
 
 --- 04-interacting-higher-point/01-6C-N3 ---
 Python 3.13.2 Sympy 1.13.3
@@ -272,7 +269,7 @@ PASS tag singular value squared = 12 - sqrt(130)
 PASS formal 2/4 coefficient and determinant by differentiation
 PASS formal 1/3 determinant by differentiation
 VERIFIED. Numerical tests do not certify the infinite-dimensional arguments.
-PASS 04-interacting-higher-point/01-6C-N3 (1.24s)
+PASS 04-interacting-higher-point/01-6C-N3 (1.13s)
 
 --- 04-interacting-higher-point/02-6C-N4 ---
 Archived and repeat hashes verified 364 programs 47
@@ -356,6 +353,43 @@ R=160 deliberately ill-conditioned float64 control (16, 2.2972263432089903)
 Adjacent-degree Gram checks 64
 binomial evaluation, harmonic function and derivative 2 max_abs_or_scaled_error 1.09e-15
 PASS. Numerical checks of finite data, no interval certificate for quadrature.
-PASS 04-interacting-higher-point/02-6C-N4 (3.26s)
+PASS 04-interacting-higher-point/02-6C-N4 (3.01s)
 
-PASS 17/17   FAIL 0
+--- 06-spin-statistics ---
+Python 3.13.2 NumPy 2.2.4 SymPy 1.13.3 mpmath 1.3.0
+PASS two matching runs, 32 data files
+PASS producer digest for both runs
+PASS 26 matching historical payloads against the local provenance record
+PASS all 28 base-edition result payloads preserved
+PASS retuned Weyl n0 adjoint defect 0.066580763 (rounded)
+PASS 27 CSV tables, 1120 records
+PASS 160 unique tests and 1280 constituent blocks
+PASS four independent roots, all sites in open half-spaces
+PASS Green p=2 and q=0 differ in all eight Q33 comparisons
+PASS all blocks by separate kernel, tensor and permutation formulas
+PASS 640 spectra, skew defects and both first-obstruction counts
+PASS 32 central sign patterns, two survivors, 24 pair powers
+PASS rational witnesses, ordered extension and q locality
+PASS all 18 mixtures, 288 four-word cyclic tests and both cluster defects
+PASS charge-one unequal amplitudes and all 24 U(1) orders
+PASS two-spin operator audit and CAR stage bijections, up to 4096 monomials
+PASS Green p=1..8 and real q controls, mixed and triangle contractions
+PASS 96 exact sixth-order Gram spectra and commutator norms
+PASS permutation orders and unbiased two-sign filter
+PASS 498 modular matrix units, fixed algebras and Tomita reciprocity
+PASS CAR and truncated oscillators, fourth- and sixth-order expectations
+PASS 20 rotor shifts, open versus cyclic boundary, exact characteristic polynomials
+PASS missing sector and incompatible local products on 2, 3 and 4 sites
+PASS SU(2) invariant dimensions, compression, triplet/singlet and remote probes
+PASS symmetry centralizer and three-site sign constraint
+PASS B4-invariant derivative field, independent symbolic differentiation
+PASS 64 polar factors, both signs and two heights
+PASS Catalan dimensions 1, 2, 5, 14 and normalized Green residuals 8(p-1)/p^2
+PASS B4 lifts: 384 elements, 128 sign assignments, 32 classes, 2 RP patterns
+PASS Howlett-Boyd and UCT ranks 2 + 3 = 5, 589824 generator cocycle tests per class
+PASS 14 strict Dirac gaps via 65-digit Bessel recurrence, relative tolerance 2e-12
+PASS Gaussian Weyl test: 36 exact exponents, PSD and rank 5 of the 6 by 6 Gram matrix
+All checks passed.
+PASS 06-spin-statistics (2.42s)
+
+PASS 18/18   FAIL 0

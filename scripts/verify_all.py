@@ -25,6 +25,7 @@ MODULES = (
     "03-stability-and-rg/06-multi-threshold-rg",
     "04-interacting-higher-point/01-6C-N3",
     "04-interacting-higher-point/02-6C-N4",
+    "06-spin-statistics",
 )
 
 

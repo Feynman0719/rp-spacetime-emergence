@@ -1,0 +1,4 @@
+modes,rank_mod2,matrix_dim,monomials
+2,4,4,16
+4,8,16,256
+6,12,64,4096

@@ -1,0 +1,950 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=26mm,top=25mm,bottom=25mm,headheight=15pt,headsep=9mm,footskip=13mm]{geometry}
+\usepackage{amsmath,amsthm,mathtools,newtxtext,newtxmath,microtype}
+\usepackage{booktabs,array,tabularx,fancyhdr,xcolor,enumitem,needspace}
+\definecolor{navy}{HTML}{152F49}
+\definecolor{teal}{HTML}{006559}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,bookmarksnumbered=true,
+pdftitle={Reflection positivity, charged fields and the spin-statistics connection},
+pdfsubject={Algebraic quantum field theory and Euclidean reconstruction}]{hyperref}
+\usepackage{bookmark}
+\newcommand{\A}{\mathcal A}
+\newcommand{\F}{\mathcal F}
+\newcommand{\B}{\mathcal B}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Hil}{\mathcal H}
+\newcommand{\W}{\mathcal W}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\N}{\mathcal N}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\ad}{\operatorname{Ad}}
+\newcommand{\eps}{\epsilon}
+\newcommand{\om}{\omega_{\mathrm E}}
+\newcommand{\Spin}{\mathrm{Spin}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\inv}{\operatorname{inv}}
+\newcommand{\bk}[1]{\left\langle #1\right\rangle}
+\newcommand{\field}{\mathcal X}
+\newcommand{\shead}[1]{\par\medskip\noindent\textbf{\color{navy}#1.}\enspace}
+\newcommand{\secstart}[1]{\clearpage\section{#1}}
+\newcommand{\sub}[1]{\Needspace{6\baselineskip}\subsection{#1}}
+\newcommand{\name}[1]{{\sffamily\bfseries\color{teal}#1}}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newtheoremstyle{precise}{8pt}{6pt}{\normalfont}{}{\bfseries\color{navy}}{.}{.55em}{}
+\theoremstyle{precise}
+\newtheorem{axiom}{Axiom}[section]
+\newtheorem{definition}[axiom]{Definition}
+\newtheorem{lemma}[axiom]{Lemma}
+\newtheorem{proposition}[axiom]{Proposition}
+\newtheorem{theorem}[axiom]{Theorem}
+\newtheorem{counterexample}[axiom]{Counterexample}
+\newtheorem{corollary}[axiom]{Corollary}
+\newtheorem{remark}[axiom]{Remark}
+\newtheorem*{gauss}{Example (Gaussian Weyl realization)}
+\newtheorem*{sufficient}{Proposition (A sufficient Wightman or OS setting)}
+\numberwithin{equation}{section}
+\setlist[description]{nosep,leftmargin=2.6em,labelwidth=2em,labelsep=.6em}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{navy}Reflection positivity and charged fields}
+\fancyhead[R]{\small\sffamily\color{teal}\nouppercase{\rightmark}}
+\renewcommand{\sectionmark}[1]{\markright{\thesection\quad #1}}
+\renewcommand{\subsectionmark}[1]{}
+\fancyfoot[C]{\small\thepage}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1.4em}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\pdfbookmark[1]{Abstract and axiom dependencies}{front}
+\begin{center}
+{\color{navy}\LARGE\bfseries Reflection positivity, charged fields and\\[3pt]the spin--statistics connection\par}
+\vspace{5pt}
+{\large\itshape Four Euclidean reflections and the limits of observable reconstruction}
+\end{center}
+\begin{abstract}
+We conditionally relate ordered Euclidean moments to charged extensions of a four-dimensional observable net. Reconstruction requires independent hypotheses, illustrated on the Gaussian scalar Weyl algebra. For a common projective action, vacuum-inclusive reflection positivity reduces 32 central sign classes of $B_4$ to two. For four fixed free kernels, the exclusion of wrong statistics assumes a constant invertible antilinear label reflection. An internal twist can preserve the observable standard pair and change relative locality. For Abelian charges we extract an exterior automorphism, give a centralizer criterion and exhibit a sector obstruction to reduction. The sandwich test S4 and the norm test S6 both carry asymptotic exchange information. Propagation to all separated configurations uses a further uniqueness hypothesis, such as real analyticity. A six-point norm distinguishes finite Green orders under the specified field tests.
+\end{abstract}
+
+\begin{center}\name{Axiom dependencies and obstructions}\end{center}
+{\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.16}
+\noindent\begin{tabularx}{\linewidth}{@{}P{.315\linewidth}LL@{}}
+\toprule
+\textbf{Hypotheses} & \textbf{Conclusion or conditional link} & \textbf{Limit or counterexample}\\\midrule
+\multicolumn{3}{@{}l}{\name{I\quad Euclidean data}}\\
+Translations, reverse antilinear maps, vacuum and field RP on four half-spaces
+& Four Hilbert quotients and $[\Theta_n^2 F]=[F]$
+& Continuous covariance can fail even for a $B_4$ scalar (\S1).\\
+Add common projective action and non-null linear tests
+& $32$ central patterns reduce to $\kappa=\pm1$
+& No spin label or exchange law yet (\S2).\\
+Add pair locality and asymptotic S4, then the exact spin restriction
+& $\eta_2=\kappa$, then $\kappa=(-1)^{2s}$
+& Two-point exchange can hold without higher exchange.\\
+Four fixed propagators and a constant invertible antilinear label reflection
+& Wrong order fails vacuum-inclusive RP
+& No claim for nonlocal or differential label maps.\\
+L, K, field RP, asymptotic S6, a non-null probe and vanishing odd moments
+& Three-cycle on an open set, then all exchanges with unique continuation
+& S4 and S6 supply exchange information. Real analyticity is additional.\\
+\midrule
+\multicolumn{3}{@{}l}{\name{II\quad Additional net or field hypotheses}}\\
+Regular Euclidean net, time-zero data and a realization $j$
+& Conditional link to a covariant observable net under reconstruction hypotheses
+& E alone supplies no such link. Charged words need further continuation.\\
+Haag duality for the endomorphism description, transportable localized sectors, finite statistics and modular covariance as in \cite{GL}
+& $U_\rho(2\pi)=\operatorname{sign}\lambda_\rho$ for irreducible covariant sectors
+& A sector phase does not fix arbitrary field representatives.\\
+Relative locality, Abelian frames, endpoint condition and scalar centre
+& Spacelike sign, identified with a sector phase under Corollary~\ref{cor:identification}
+& Canonical equal-time normalization remains free.\\
+\midrule
+\multicolumn{3}{@{}l}{\name{III\quad No-go results}}\\
+Only $(\A,\omega)$, including observable modular data
+& Standard and twisted choices agree on these data
+& These data do not select an implementation (\S3).\\
+Neutral products, frames and scalar centre
+& Exterior automorphism $\beta$
+& A missing sector obstructs reduction on the given space (\S4).\\
+Only colour-summed bilinears
+& Green realizations survive
+& Order one needs extra input, e.g.\ $d_\rho=1$ with $p=d_\rho$ (\S5).\\
+\bottomrule
+\end{tabularx}}
+\secstart{Axiomatic setup}\label{sec:setup}
+\shead{Scope and contributions}
+Sections 1.2, 2.2--2.4, 3.1 and 5.3--5.4 compare and reformulate established reconstruction methods, free-field tests, sector theory and Green and deformed contractions. Our contributions here are the discrete $B_4$ positivity reduction $32\to2$ in \S2.1, the exterior $\beta$ obstruction, centralizer criterion, three-state non-reduction example and adjacent-sector phase-ratio lemma in \S4, and the separation of S4 from S6 with the normalized six-point defect $8(p-1)/p^2$ in \S\S5.1--5.3. In particular, the multiplier computation and the Green component construction serve as prior inputs to the respective arguments. These attributions distinguish the arguments given here from the background results without asserting priority over all earlier formulations.
+
+\sub{The two algebras and the comparison problem}
+Work in Euclidean $\R^4$ and Minkowski $\R^{1,3}$, with $c=\hbar=1$. We use separate functionals $\om$ and $\omega$. The purpose of the comparison is to specify when a statement about one of them has content for the other. All separated-point identities can be read after smearing in mutually disjoint neighbourhoods. We impose no equation at coincidence.
+
+\begin{axiom}[E, ordered Euclidean data]\label{ax:E}
+Let $\W$ be the unital tensor algebra of compactly supported labelled tests, with translations $\tau_a$. Let $\om$ be normalized and translation invariant. We write $B(f,g)=\om(fg)$. Take the simple normals and half-spaces
+\[
+ n_0=e_0,\qquad n_i=(e_{i-1}-e_i)/\sqrt2\quad(1\le i\le3),\qquad
+ r_n=I-2nn^t,\quad H_n^+=\{x:n\cdot x>0\}.
+\]
+For each normal let $\Theta_n$ be a unital invertible antilinear order reversal, induced by a bijection on single tests reflecting their supports and satisfying
+$\Theta_n\tau_a=\tau_{r_na}\Theta_n$. On words supported in $H_n^+$ require
+\[
+ Q_n(F,G)=\om((\Theta_n F)G),\qquad
+ [Q_n(F_i,F_j)]_{ij}\succeq0
+\]
+for every finite list, including lists containing $\one$. This is field reflection positivity (RP). Observable RP is the restriction to the chosen observable subalgebra.
+\end{axiom}
+Write $\Hil_n=\overline{\W_n^+/\N_n}$ with $\N_n=\{F:Q_n(F,F)=0\}$ and $q_n(F)=[F]$. Positivity makes the null space orthogonal to the entire form. The quotient is a vector space with an inner product. Its null space need not be a left ideal. Left multiplication by an arbitrary word therefore need not represent an operator on it. A complex-linear reflection alone in this formula would give opposite diagonals on $F$ and $iF$.
+
+\begin{axiom}[HK, observable vacuum net]\label{ax:HK}
+On double cones $\OO$ take an isotone net of von Neumann algebras $\A(\OO)\subset B(\Hil_0)$ in the vacuum representation, local for spacelike separation $\OO_1\perp\OO_2$. Its quasilocal algebra is $\mathfrak A=\overline{\bigcup_{\OO}\A(\OO)}^{\|\cdot\|}$. A strongly continuous positive-energy representation of the covering Poincar\'e group acts covariantly, with cyclic invariant unit vector $\Omega$, $\omega(a)=\langle\Omega,a\Omega\rangle$. We specify irreducibility, uniqueness of the vacuum, additivity, standardness and duality when needed. This is the observable setting of \cite{HK}.
+\end{axiom}
+
+\begin{definition}[Additional structures]\label{def:field}
+Haag duality means $\A(\OO)=\A(\OO')'$ on $\Hil_0$, where the algebra of a complement is generated by contained double cones. A candidate extension consists of an isotone net $\F$ on $\Hil_F$ and a locally normal faithful representation $\pi$ with $\pi(\A(\OO))\subset\F(\OO)$, containing the vacuum representation as a subrepresentation. In fixed-point examples a compact gauge group $K$ acts locally and $\pi(\A(\OO))=\F(\OO)^K$ in the local von Neumann formulation. We suppress $\pi$ when this causes no confusion. A central grading involution splits $\F=E+X$ into even and odd spaces. For a circle action we use spectral degrees $m\in\Z$. Relative locality (RL) means $[\F(\OO_1),\pi(\A(\OO_2))]=0$ for $\OO_1\perp\OO_2$.
+\end{definition}
+The term \emph{candidate extension} leaves RL open. In the field system of Halvorson--M\"uger \cite[Def.~9.1, clause $(\varepsilon)$]{HM}, RL is already required. Normal commutation relations impose further Bose/Fermi commutators. The distinction matters when considering counterexamples.
+
+\sub{The Euclidean reconstruction and wedge hypotheses}
+\begin{definition}[Conditional observable bridge]\label{def:bridge}
+In addition to Axiom~\ref{ax:E}, assume the reconstruction framework of \cite[Def.~2.3, Thms.~3.4, 3.7]{Sch}. This includes a local Euclidean $C^*$-net $(\B,\alpha)$ with full Euclidean action, an invariant regular RP state $\varphi$ and a nontrivial time-zero algebra. Regularity means continuity of $g\mapsto\varphi(b_0\alpha_g(b_1)b_2)$. Require a support-preserving unital algebra map $j$ from the prescribed bounded observable words with
+\[
+ j(\Theta_n F)=\alpha_{r_n}(j(F)^*),\qquad
+ \varphi(j(F))=\om(F).
+\]
+Any extension to unbounded distributions needs a domain and convergence argument. The existence of these data is an independent hypothesis.
+\end{definition}
+
+\begin{remark}[Conditional identification]\label{rem:bridge}
+Given Definition~\ref{def:bridge}, on the observable subspace the comparison $q_n(F)\mapsto[j(F)]_\varphi$ is isometric on the quotient because
+$\varphi(\alpha_{r_n}(j(F)^*)j(G))=Q_n(F,G)$. Its completion reaches the closure of those vectors, and reaches the full reconstruction space only under density. Write $r=r_n$ and $\Theta b=\alpha_r(b^*)$ on $\B$. Here \emph{reflection fixed} means $\alpha_r(b)=b$, equivalently $\Theta b=b^*$. Under the time-zero hypothesis such a boundary element acts by $\pi_0(b)[c]=[bc]$ with $\|[bc]\|\le\|b\|\,\|[c]\|$. The reconstruction gives a strongly continuous positive-energy representation $U$ and the local $C^*$-algebra generated by
+\begin{equation}\label{eq:tz}
+ U(g)\pi_0(\B_0(V))U(g)^*,\qquad gV\subset\OO,
+\end{equation}
+where $V$ lies in the time-zero plane and $g$ is a proper orthochronous Poincar\'e transformation. Passing to the local bicommutants for Axiom~\ref{ax:HK} is a further step. These conclusions use reconstruction. They do not follow by taking the four quotients in E. Vacuum purity is a separate issue.
+\end{remark}
+
+\begin{gauss}
+Let $\phi$ be the centred real Gaussian field of mass $m>0$ on $\R^4$, with real covariance $C(f,h)=(f,(-\Delta+m^2)^{-1}h)$. Use compactly supported real tests and, for sharp time zero, compactly supported distributions of finite covariance norm. The field extends to these labels by $L^2$ continuity. Put
+\[
+ W(f)=e^{i\phi(f)},\qquad W(f)W(h)=W(f+h),\qquad W(f)^*=W(-f).
+\]
+These are commuting Euclidean random variables. For each bounded subset $V$ let $\B(V)$ be the $C^*$-algebra they generate in $L^\infty$ for labels supported in $V$. For unbounded sets take the $C^*$-algebra generated by bounded subsets. Write $\B_\pm$ for the algebras of the closed half-spaces $\pm t\ge0$, with $t=n\cdot x$. The Gaussian expectation $\varphi$ is a state, and the Euclidean action is $\alpha_gW(f)=W(g_*f)$ with push-forward of tests. Invariance of $C$ preserves the joint law and gives isometric automorphisms.
+
+Take the free complex span of the formal symbols $w(f)$ as single tests and form words with $\om(\prod_j w(f_j))=\exp[-C(F,F)/2]$, $F=\sum_j f_j$. This functional also follows by the real Gaussian characteristic function. The map $j(\prod_jw(f_j))=W(F)$ extends linearly, preserves support and respects multiplication. For example, $w(f)w(h)-w(f+h)$ lies in its kernel. Reverse the word antilinearly and replace $w(f)$ by $w(-(r_n)_*f)$. The two identities in Definition~\ref{def:bridge} follow immediately. Regularity follows first for exponential words from strong continuity of $g_*$ in the covariance norm, by density of smooth tests and isometry, then for all $b_i$ by uniform norm approximation. No norm continuity of $g\mapsto W(g_* f)$ is required.
+
+For smooth $f_i$ in the open positive half-space use the spatial Fourier transform and put $E_k=(|k|^2+m^2)^{1/2}$. Integrating the normal frequency gives
+\[
+ K_{ij}=C((r_n)_* f_i,f_j)
+  =\int\frac{d^3 k}{(2\pi)^3\,2E_k}
+       \overline{L_i(k)} L_j(k),\qquad
+ L_j(k)=\int_0^\infty e^{-tE_k}\widehat f_j(t,k)\,dt .
+\]
+Thus $K\succeq0$. The reflected exponential Gram is
+$D[\exp K_{ij}]_{ij}D$ with $D_{ii}=\exp[-C(f_i,f_i)/2]$. The entrywise exponential is positive by its Schur power series, including the constant term. Products reduce to sums of tests, and norm density extends RP to the local algebra. For a boundary distribution, first translate inwards and mollify with smaller support radius. Convergence in covariance norm gives convergence of all the characteristic functions used above.
+
+For nonzero real $h\in C_c^\infty(\R^3)$ put $f_0=\delta_0\otimes h$ and $b=W(f_0)$. Then
+\[
+ 0<\|f_0\|_C^2=C(f_0,f_0)
+ =\int\frac{|\widehat h(k)|^2}{2E_k}\,\frac{d^3 k}{(2\pi)^3}<\infty .
+\]
+The boundary support puts $b$ in $\B_+\cap\B_-$ by construction. It is reflection fixed, $\alpha_r(b)=b$ or equivalently $\Theta b=b^*$, and $|\varphi(b)|<1$ makes this unitary nonscalar.
+
+\shead{Thin strips and sharp time zero}
+Take $0\le\rho\in C_c^\infty(0,1)$ of integral one, $f_\varepsilon(t,\mathbf x)=\varepsilon^{-1}\rho(t/\varepsilon)h(\mathbf x)$ and $b_\varepsilon=W(f_\varepsilon)$. Since $m>0$ the covariance norm is equivalent to the $H^{-1}(\R^4)$ norm. Indeed
+\[
+ \|f_\varepsilon-f_0\|_C^2=
+ \int\frac{|\widehat\rho(\varepsilon p)-1|^2|\widehat h(k)|^2}{p^2+E_k^2}
+      \,\frac{dp\,d^3 k}{(2\pi)^4}\longrightarrow0
+\]
+by dominated convergence, since $|\widehat\rho-1|\le2$ and $|\widehat h(k)|^2/(p^2+E_k^2)$ is integrable. Yet $\|b_\varepsilon-b\|_\infty=2$ for every $\varepsilon>0$, since $\phi(f_\varepsilon-f_0)$ is a nondegenerate Gaussian with full real support. In fact, conditional on any finite set of interior smears, $\phi(f_0)$ still has positive variance, since $f_0$ is outside their span. Its conditional phase has full circle support, so any bounded function of those smears has $L^\infty$ distance at least one from $b$. This bound persists under norm closure.
+
+In the ordinary Euclidean GNS representation $(\pi_\varphi,\Omega_\varphi)$,
+\[
+ \|\pi_\varphi(b_\varepsilon-b)\Omega_\varphi\|^2
+  =\|b_\varepsilon-b\|_{2,\varphi}^2
+  =2\big(1-e^{-\|f_\varepsilon-f_0\|_C^2/2}\big)\longrightarrow0 .
+\]
+By commutativity this convergence holds on the dense set $\pi_\varphi(\B)\Omega_\varphi$. The uniform bound $\|\pi_\varphi(b_\varepsilon)\|=1$ yields $\pi_\varphi(b_\varepsilon)\to\pi_\varphi(b)$ strongly. For every $\delta>0$, the supports eventually lie in $0<t<\delta$. Hence $\pi_\varphi(b)$ belongs to the weak operator closure of the corresponding strip algebra and, by reflection, also to that for $-\delta<t<0$. In the distinct OS quotient, Cauchy--Schwarz and reflection invariance give
+$\|[b_\varepsilon]_\varphi-[b]_\varphi\|_{\rm OS}\le\|b_\varepsilon-b\|_{2,\varphi}$.
+No multiplication action of arbitrary strip elements on that quotient is used.
+
+\shead{Hypotheses of Schlingemann \cite{Sch}}
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{@{}P{.235\linewidth}L@{}}
+\toprule
+Reference & Verification in the Gaussian net\\\midrule
+Defs.~2.1--2.2 & Supports give isotony and covariance under $E(4)$. Commutativity gives locality. Gaussian expectation is bounded, unital and invariant, and the exponential Gram proves RP.\\
+Def.~2.3 & $g\mapsto\varphi(b_0\alpha_g(b_1)b_2)$ is continuous for all $b_i\in\B$ by the approximation argument above.\\
+Thm.~3.4 & This regular RP functional suffices for the positive-energy representation in each direction.\\
+(TZ), Thm.~3.7 & The fixed algebra $(\B_+\cap\B_-)^{\alpha_r}$ contains the nonscalar $b$ already at the $C^*$ level. With this extra input, Prop.~3.5 and Def.~3.6 give the time-zero representation and generators in \eqref{eq:tz} for the covariant local net.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\end{gauss}
+
+The Wightman and Euclidean reconstruction results \cite{StW,OS1,OS2} use additional distributional and symmetry hypotheses. The second Osterwalder--Schrader paper corrects and strengthens the original continuation analysis. Fermionic Euclidean realizations involve further algebraic choices \cite{FO}. The geometric action for wedges has its field-theoretic antecedent in the scalar result of Bisognano and Wichmann \cite{BW}.
+
+\Needspace{10\baselineskip}
+In the Klein--Landau continuation \cite{KL}, infinitesimal Euclidean rotations mixing the chosen time and a transverse direction act locally on support domains. The relevant local symmetric semigroups and their continuation require continuity and domain control. Four isolated reflections supply neither. In the regular Euclidean net construction of \cite[Thms.~2.1, 2.3 and Cor.~2.4]{SchW}, a time axis $n$ and a spatial unit $e\perp n$ select a wedge $W_e=\{x:\mathbf x\cdot e>|x^0|\}$. The wedge state is KMS for boosts at inverse temperature $2\pi$. With rapidity orientation fixed accordingly,
+\[
+ \Delta_{W_e}^{it}=U(\Lambda_e(-2\pi t)),\qquad
+ S_{W_e}=J_{W_e}\Delta_{W_e}^{1/2},\qquad
+ \A(W_e)'=\A(W_e').
+\]
+The conjugation is obtained from the transverse Euclidean reflection with adjunction in that construction. The time-reflection map defining the quotient takes its positive domain to the opposite half-space. It is not by itself $J_{W_e}$. Wedge duality alone does not identify the double-cone algebras with their Haag duals.
+
+\begin{definition}[Charged continuation condition]\label{def:charged}
+To transport statements about specified charged words, require the same labels and adjoints on a common dense domain of a covariant extension. Require agreement of the ordered Euclidean functions with the imaginary-time restrictions of the corresponding analytic vacuum matrix elements, and uniqueness on the connected domains used to reach spacelike boundary values. When comparing permutations require a common continuation region, for instance around a suitable open set of Jost configurations, with distributional boundary uniqueness. For operator conclusions require separating matrix elements, or an invariant dense domain on which all the compared products are defined.
+\end{definition}
+For example, equality of the two continued functions up to a scalar on a real analytic uniqueness set gives equality throughout that domain by uniqueness, hence equality of their boundary distributions. Testing with arbitrary outer words in a dense set then gives the operator identity as a form. In the other direction spacelike equality needs analytic gluing and a path to the separated Euclidean configurations. Existence of such a common region for every charged ordering can itself encode locality. We use it solely for explicitly conditional transfers. The Euclidean proofs below and the net proofs stand separately.
+
+\begin{counterexample}[A scalar test for the finite symmetry]\label{ce:angular}
+Let $\phi$ be the massless Euclidean Gaussian scalar with covariance $|x|^{-2}$, and set $\Phi=D\phi$ with $D=\sum_{\mu=0}^3\partial_\mu^4$. Smearing by $D$ preserves supports and commutes with all signed permutations. The full Gaussian RP forms pull back along this map for each simple normal. With $\Phi$ assigned the trivial $B_4$ label, its two-point function away from zero is $D^2|x|^{-2}$. At $e_0$ and $(1,1,1,1)/2$ the values are respectively $940032$ and $110592$. These follow by extracting the degree-eight Taylor coefficients of $(1+2x\cdot t+|t|^2)^{-1}$ for $|x|=1$. The two values exclude rotation invariance of this scalar covariance. They are consistent with embedding the observable in a derivative multiplet.
+\end{counterexample}
+
+\secstart{Reflection algebra and wrong statistics}\label{sec:ref}
+\sub{The square and the central signs}
+\begin{lemma}[Vacuum polarization]\label{lem:square}
+Under E, $\om(\Theta_n F)=\overline{\om(F)}$ on all finite words and
+\begin{equation}\label{eq:square}
+ q_n(\Theta_n^2 F)=q_n(F)\qquad(F\in\W_n^+).
+\end{equation}
+In particular a scalar square on a sector with a non-null vector equals $+1$.
+\end{lemma}
+\begin{proof}
+Hermiticity on $\one,F$ gives $\om(\Theta_n F)=\overline{\om(F)}$ for positive support. For a general bounded support choose $a$ moving it into $H_n^+$. Translation covariance of $\Theta_n$ and invariance of $\om$ give
+\[
+ \om(\Theta_nF)=\om(\tau_{r_na}\Theta_nF)=\om(\Theta_n\tau_aF)
+       =\overline{\om(\tau_aF)}=\overline{\om(F)}.
+\]
+The reversed product law gives $\Theta_n((\Theta_nF)G)=(\Theta_nG)\Theta_n^2F$. Applying the preceding equality to $(\Theta_nF)G$ yields $Q_n(G,\Theta_n^2F)=\overline{Q_n(F,G)}=Q_n(G,F)$. Thus the difference is null, as claimed in \eqref{eq:square}.
+\end{proof}
+
+On a complex scalar pair one may reflect $\psi\mapsto c_n\bar\psi$, $\bar\psi\mapsto c_n^{-1}\psi$ for $c_n>0$, with reflection of arguments and conjugation of coefficients understood. The two linear norms scale by positive reciprocal constants. In a Wick realization the charge blocks of the full form scale by $c_n^m$ in charge $m$, preserving RP. Products of two such reflections scale a charge by $c_j/c_i$. Even for orthogonal normals a common projective action need not result. More generally if $\Theta'=\Theta L$ on single tests, then $Q'(f,g)=Q(Lf,g)$. Positivity requires $L$ to descend to a positive symmetric form on the quotient, sufficient there for linear RP.
+
+\begin{axiom}[P, common projective action]\label{ax:P}
+Here $B(f,g)=\om(fg)$ is complex-bilinear in the two labels, whereas $Q_n$ is sesquilinear. On the same linear test space, any two reflection words covering the same signed permutation differ by a scalar on the whole space of labels under consideration, including the conjugate charges. Assume a nonzero linear norm for each simple normal. Write $t_i=\Theta_{n_i}$.
+\end{axiom}
+The ratio is even and preserves $B$ by Lemma~\ref{lem:square}. Thus $B(\lambda f,\lambda g)=\lambda^2B(f,g)=B(f,g)$, giving $\lambda^2=1$ when $B\ne0$. Reciprocal scalings on two charges are excluded by P.
+
+\begin{proposition}[Central extensions with marked quotient]\label{prop:32}
+Up to signs of the four lifts, the Coxeter relations of $B_4$ with central kernel $\{\pm1\}$ have five independent signs
+\[
+ a_0=t_0^2,\quad a_L=t_1^2=t_2^2=t_3^2,\quad
+ c_S=c_{02}=c_{03},\quad c_L=c_{13},\quad d=(t_0t_1)^4,
+\]
+where $t_it_j=c_{ij}t_jt_i$ on nonadjacent nodes. This counts sign data prior to imposing RP, with quotient and kernel fixed. Equivalently $H^2(B_4,\{\pm1\})\simeq(\Z/2)^5$ for the trivial action.
+\end{proposition}
+\begin{proof}
+Use the Coxeter presentation $s_i^2=1$ and $(s_i s_j)^{m_{ij}}=1$ for $i<j$, with $m_{01}=4$, $m_{12}=m_{23}=3$ and all remaining exponents 2. Let $z$ denote the marked central involution. In a lift, each of these ten relators is either $1$ or $z$. Along an odd edge the two simple reflections are conjugate. Their lifts are conjugate up to $z$, which leaves squares unchanged. Thus four square signs reduce to two. Among the three commuting pairs use commutator signs, since $(t_i t_j)^2=a_i a_j c_{ij}$. A conjugation carrying node 2 to node 3 can be chosen in the subgroup generated by nodes 2 and 3, which fixes node 0 by conjugation downstairs. Central discrepancies cancel in commutators upstairs. Hence $c_{02}=c_{03}$ and only two commuting signs remain.
+
+Replacing $t_i$ by $z^{b_i}t_i$ shifts the relator bit on $(i,j)$ by $m_{ij}(b_i+b_j)$ modulo 2. Set $b_1=0$, then choose $b_2$ and $b_3$ successively to annul both cubic bits. The quartic bit is unchanged. This gives at most $2^{2+2+1}$ marked classes. Indeed for fixed normalized relations the group presented by them with $z^2=1$ and $z$ central maps onto any realizing extension. Modulo $z$ its presentation is exactly that of $B_4$, so it has order at most $2|B_4|$. Every realizing extension has that order, making this map an isomorphism fixing kernel and quotient. The equivalence allows changes of section and says nothing about uniqueness of field representations. Sign changes here are for the extension classification only and need not preserve RP on chosen generators.
+
+For realization, let $J_0$ be a real quarter-turn, $X,Z$ real Pauli matrices, and $G_i$ realifications of Euclidean Clifford matrices in the simple directions, squaring to $I$. The sign bits (negative is 1) are
+\[
+\begin{array}{c|c@{\qquad}c|c}
+(J_0,I,I,I)&10000 &(I,J_0,J_0,J_0)&01000\\
+(X,Z,Z,Z)&00100 &(I,G_1,G_2,G_3)&00010\\
+(G_0,G_1,G_2,G_3)&00111&&
+\end{array}
+\]
+by Clifford multiplication. Append the geometric action and a central $-I$ to distinguish the kernel. Tensor products add bits over $\mathbb F_2$. The rows are independent. Common conjugation gives antilinear lifts of the real matrices. This realizes every bit vector.
+
+For an independent homological count, the abelianization identifies precisely the nodes joined by odd paths, so $H_1(B_4,\Z)\simeq(\Z/2)^2$. The Howlett multiplier calculation in the diagram form of Boyd \cite{Howlett,Boyd} gives three contributions to $H_2(B_4,\Z)$. The commuting-pair diagram has vertices $02,03,13$ and just the edge $02$--$03$, contributing two components. The even labels greater than two give the single edge $01$. The odd diagram, with edges $12,23$, has zero cycle rank. Thus $H_2(B_4,\Z)\simeq(\Z/2)^3$. For trivial coefficients $M=\{\pm1\}\simeq\mathbb F_2$ the universal coefficient sequence reads
+\[
+ 0\longrightarrow \operatorname{Ext}^1_{\Z}(H_1,M)
+ \longrightarrow H^2(B_4,M)
+ \longrightarrow \operatorname{Hom}_{\Z}(H_2,M)\longrightarrow0 .
+\]
+The end terms have dimensions two and three. As the middle group is a vector space over $\mathbb F_2$, its dimension is five. This checks the marked central extension count, before positivity. Appendix~\ref{app:data} verifies the relators directly on the regular action.
+\end{proof}
+
+\shead{Exact spin compatibility for the last assertion}
+Put $W^+=B_4\cap SO(4)$, let $\pi_s:\Spin(4)\to SO(4)$ be the covering, and take $\widetilde W^+=\pi_s^{-1}(W^+)$. With unit Clifford vectors squaring to $+1$ set $g_{ij}=n_i n_j$ in $\Spin(4)$, so $\pi_s(g_{ij})=r_i r_j$. We require a continuous representation $D$ of $\Spin(4)$ on the same tests (including pullback of arguments) such that the homomorphism
+\[
+ \widetilde W^+\longrightarrow {\rm GL}(\text{tests}),\qquad
+ g\longmapsto D(g),\qquad D(g_{ij})=t_i t_j
+\]
+is exact on every specified pair, including coinciding indices. These pairs generate $\widetilde W^+$ since their projections generate $W^+$ and the square of an orthogonal pair generates the kernel. Thus the image of an even word is independent of its factorization as a word in these lifts, with no extra scalar. Equivalently the concrete even products agree with the restricted spin representation, allowing its kernel. This is a condition on the lifted even group. A homomorphic section from the geometric $W^+$ would fail already on a half-turn. In particular an equality $t_i t_j=\lambda_{ij}D(g_{ij})$ up to an arbitrary phase would leave a factor $\lambda_{ij}^2$ on squaring and is insufficient.
+
+\begin{theorem}[Two surviving patterns]\label{thm:two}
+E and P imply
+\[
+ a_0=a_L=1,\qquad c_S=c_L=d=:\kappa\in\{1,-1\}.
+\]
+If all separated contractions on these labels obey $B(f,g)=\eta_2 B(g,f)$ for a common sign, then $\eta_2=\kappa$. If exact spin compatibility as just defined holds on a label multiplet $(j_L,j_R)$, then $\kappa=(-1)^{2(j_L+j_R)}=(-1)^{2s}$ for every diagonal rotation spin $s$ in that representation.
+\end{theorem}
+\begin{proof}
+The squares follow from Lemma~\ref{lem:square}. If an odd word $U$ preserves $H_n^+$ bijectively and $\Theta_n U=c\,U\Theta_n$, then order reversal gives
+\begin{equation}\label{eq:test}
+ Q_n(Uf,Uf)=c\,\overline{B(f,\Theta_n f)} .
+\end{equation}
+Two opposite values of $c$ at the same $n$ would force every linear norm there to vanish. At $n_3$ compare $t_0$ and $t_1$. At $n_0$ compare $t_2$ and $U=t_1t_0t_1$, the reflection in the $e_1$ direction. Since $U^2=1$, its commutator sign with $t_0$ is $(t_0U)^2=d$. This proves the reduction. When the two-point sign exists the right side of \eqref{eq:test} is $c\eta_2 Q_n(f,f)$. A nonzero norm fixes the product to $+1$. For orthogonal normals $g_{ij}^2=-1=(-1,-1)$ in $\Spin(4)$. Exact compatibility gives $(t_i t_j)^2=D(-1,-1)$, acting by $(-1)^{2(j_L+j_R)}$. Under the diagonal $SU(2)$ each spin $s$ differs from $j_L+j_R$ by an integer.
+\end{proof}
+The scalar and spinor realizations below attain both signs. Multiplying an antilinear map by $i$ preserves its square. The squares of linear Pin lifts have a different meaning. With an assumed exchange sign and no scalar commutator one can still put $D=\Theta_n^{-1}U^{-1}\Theta_n U$. Then $Q_n(Uf,Ug)=\eta_2\overline{Q_n(Df,g)}$. Hence $\eta_2 D$ descends as a positive form. If $D$ has finite order, its finite orbit spans give $D=\eta_2 I$ on the quotient. If an incompatible scalar sign kills every cross-plane contraction, translation and exchange confine the difference-variable support to that plane for invertible pointwise label maps. Four independent normals leave only contact support.
+
+\sub{A polar test for four free kernels}
+Fix a pair of conjugate labels of dimension $d$ with vanishing like-charge contractions and
+$B(\psi_i(x),\bar\psi_a(y))=S_{ia}(x-y)$. Test the reverse contraction $\eta S^t$ for $\eta=\pm1$. This is a hypothesis on Euclidean order. Use mass one for Proca and Dirac, zero otherwise. Set $r=|x|$, $f=K_1(r)/r$, $h=K_2(r)/r^2$ and
+\[
+ C(x)=x_0I+i\boldsymbol\sigma\cdot\mathbf x,\qquad
+ \gamma(x)=\begin{pmatrix}0&C(x)\\ C(x)^*&0\end{pmatrix}.
+\]
+Here $*$ denotes the Hilbert adjoint and an overline denotes entrywise conjugation. Suppress common positive normalizations. The last two columns are obtained below.
+\begin{center}
+\begin{tabular}{@{}llcc@{}}
+\toprule
+Field & Prescribed $S(x)$ & $V_n$ & $\eps$\\\midrule
+Scalar & $r^{-2}$ & $1$ & $+1$\\
+Proca & $(I-\partial\partial^t)f=(f+h)I-K_3(r)xx^t/r^3$ & $r_n$ & $+1$\\
+Dirac & $(I-\gamma(\partial))f=fI+h\gamma(x)$ & $\gamma(n)$ & $-1$\\
+Weyl & $C(x)^*/r^4$ & $C(n)$ & $-1$\\\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{lemma}[Polar factor and half-space positivity]\label{lem:polar}
+At a common height $u/2>0$ take all label vectors. For an antilinear label action $A K$, with $K$ conjugation, the linear Gram matrix is
+\[
+ A^t M,\qquad M=\begin{pmatrix}0&S(-un)\\ \eta S(un)^t&0\end{pmatrix}.
+\]
+The unique unitary $A$ making it positive is
+\begin{equation}\label{eq:polar}
+ A_*=\begin{pmatrix}0&\eps V_n^t\\ \eta V_n&0\end{pmatrix},
+ \qquad A_*\overline{A_*}=\eta\eps I.
+\end{equation}
+This choice gives linear RP on the full half-space for either candidate $\eta$.
+\end{lemma}
+\begin{proof}
+$M$ is invertible. In the Proca case the axial and transverse eigenvalues are $-3h$ and $f+h$. In the Dirac case $uh=K_2(u)/u>f$ since
+\[
+ uh-f=\frac1u\int_0^\infty e^{-u\cosh t}\big(\cosh(2t)-\cosh t\big)\,dt>0
+ \qquad(u>0).
+\] The Weyl axial values are $\pm C(n)^*/u^3$. If $M=U|M|$, positivity with $A$ unitary demands $A^t=U^*$, giving \eqref{eq:polar}.
+
+Write $a,b$ for the lower and upper signs in \eqref{eq:polar}. The two kernels at general points are $\eta a[S(y-r_nx)V_n]^t$ and $bV_nS(r_nx-y)$. At $a=\eta,b=\eps$, take tangential Fourier transforms, omitting positive constants and $e^{-E_k n\cdot(x+y)}/(2E_k)$ with $E_k=\sqrt{|k|^2+m^2}$. Transposition and $k\mapsto-k$ preserve positivity. The scalar symbol is 1. For Proca one obtains $r_n+\bar p p^t$, $p=k-iE_k n$, and its reflected transpose. The tangential block is $I+kk^t$ and the normal Schur complement is $|k|^2-E_k^2|k|^2/(1+|k|^2)=0$. Contact terms do not cross the open plane. The Dirac and Weyl symbols, respectively, are
+\[
+\begin{array}{ll}
+E_k I+(I-i\gamma(k))V_n,& E_k I-V_n(I-i\gamma(k)),\\
+E_k I-iC(k)^*V_n,& E_k I+iV_n C(k)^* .
+\end{array}
+\]
+The second summand in each expression is Hermitian and squares to $E_k^2 I$ by the Clifford identities and $k\perp n$. The time factors separate. The massless singularity $1/|k|$ is locally integrable in three dimensions.
+\end{proof}
+
+\begin{theorem}[Exclusion for constant invertible antilinear label reflections]\label{thm:wrong}
+For each listed kernel and $\eta=-\eps$, no constant invertible antilinear label reflection satisfies E even in one direction. The class includes charge mixing and nonunitary label matrices. If the square is required to be $+I$, the linear Gram test alone suffices for exclusion.
+\end{theorem}
+\begin{proof}
+Write $\Theta=\Theta_* L$ with $L$ linear. At one point $P_*=A_*^t M>0$. If $L^*P_*$ is positive semidefinite it is positive definite by invertibility. Thus $P_*^{1/2} L P_*^{-1/2}$ is positive definite and $L$ has positive real spectrum. If $\Theta^2=c I$ then
+\[
+ \Theta_* L\Theta_*^{-1}=c\,\eta\eps L^{-1}.
+\]
+The left spectrum is the conjugate of the spectrum of $L$, contradicting $c>0$ for the wrong sign. Under E the square equals the identity on the quotient and the invertible one-point Gram forces it on all labels. Point tests are limits of approximate identities, since the reflected and testing points remain separated. No assumption on a derivative-dependent or nonlocal reflection has been made.
+\end{proof}
+
+\sub{Where the obstruction occurs}
+For the wrong sign, $a=b=\eps$ reverses the first positive block. Retuning to \eqref{eq:polar} makes $Q_{11}$ positive but has $ab=-1$. The identity $V_n S(-r_n x)V_n=S(x)^*$ yields $\om((\Theta B)(\Theta A))=ab\,\overline{\om(AB)}$ for two fields. Thus $Q_{20}=-Q_{02}^*$, already a second-moment violation with the vacuum included. For $W=AB$ translated far from the plane, ordinary clustering gives $Q_{22}(W,W)\to-|\om(W)|^2$. More generally, positivity of the limiting rank-one matrix $\om(\Theta W_i)\om(W_j)$ on every quadratic list forces the two nonzero functionals to be conjugates up to a common positive factor $c$. The proof of Lemma~\ref{lem:square} on two-point words now gives $Q(G,\Theta^2 F)=cQ(G,F)$ on linear tests, which is equally impossible.
+
+For Wick trials the full expression at $W=AB$, $Z=CD$, $G=Q_{11}$ is
+\[
+ Q_{22}(W,Z)=ab\,\overline{B(A,B)}B(C,D)
+ +G(A,C)G(B,D)+\eta G(A,D)G(B,C).
+\]
+Here $B$ in a slot is a field label. In the retuned case $Q_{31}=-Q_{13}^*$. The rectangular $Q_{13}$ has no minimum eigenvalue. Testing the combined odd matrix requires the sixth moment $Q_{33}$. The compressed spectra are reported in Appendix~\ref{app:data}.
+
+\sub{Equal-time mode assignments and normalization}
+A neutral scalar with inversion covariance and antisymmetric contraction has zero separated covariance. For a polar vector the usual $O(4)$ tensor decomposition into $I$ and $xx^t$ gives the same conclusion. Two conjugate labels evade this elementary argument and are covered by Theorem~\ref{thm:wrong}.
+
+Changing only the Fock mode statistics on a positive Hilbert space can leave the ordered Wightman two-point contraction unchanged. Locality provides a different test. Using the usual free mode expansions, CAR for scalar particle and antiparticle modes add the two equal-time frequency terms, producing
+\[
+ \{\phi(\mathbf x),\phi^*(\mathbf y)\}=2D_m^+(0,\mathbf x-\mathbf y),\qquad
+ D_m^+(0,\mathbf z)=\int\frac{e^{i\mathbf k\cdot\mathbf z}}{2E_k}
+                       \frac{d^3k}{(2\pi)^3}.
+\]
+The massless value is $1/(4\pi^2|\mathbf z|^2)$. For spatial Proca components apply $\delta_{ij}-\partial_i\partial_j/m^2$ to $2D_m^+$ by polarization completeness. A transverse diagonal entry is nonzero. CCR for Dirac modes subtract the two energy projectors, giving $(\boldsymbol\alpha\cdot\mathbf k+\gamma^0 m)/E_k$ in Minkowski conventions, or $\pm\boldsymbol\sigma\cdot\mathbf k/|\mathbf k|$ for Weyl. These symbols are nonpolynomial, precluding support at the spatial origin. For linear modes with central mixed bracket $h_{fg}$ and vanishing like brackets both choices give
+\[
+ [N_f,N_g]=h_{fg}A_f^*A_g-h_{gf}A_g^*A_f,\qquad N_f=A_f^*A_f .
+\]
+Independent separated modes with nonvanishing cross brackets can therefore violate density locality as well. A positive rescaling preserves RP and exchange while rescaling canonical jumps quadratically. Even a local Wick square has an operator-valued commutator proportional to the underlying scalar commutator times an anticommutator. Neither exchange nor a sector phase fixes a canonical free-field algebra.
+
+
+\sub{The same sign test at both spin parities}
+Once two-point reversal holds, \eqref{eq:test} tests the product of two independently defined signs. The entries below are multiples of the same nonzero positive $Q_n(f,f)$, using the common input E and P for both rows.
+\begin{center}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Compatible example & $\kappa$ & Trial $\eta_2=+1$ & Trial $\eta_2=-1$ & Survivor\\\midrule
+Scalar & $+1$ & $+1$ & $-1$ & $+1$\\
+Weyl spinor & $-1$ & $-1$ & $+1$ & $-1$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The concrete matrices in \eqref{eq:polar} come from prescribed kinetic kernels. They furnish examples of the two branches, and do not determine a spin from an unlabeled moment functional. A definition of RP using a graded twist or a map preserving multiplication order would require its own version of Lemma~\ref{lem:square}.
+
+\secstart{Observable data and modular isomorphism}\label{sec:twist}
+\sub{Sector, representative and normalization}
+\begin{definition}[Localized charge]\label{def:dhr}
+A DHR representation is equivalent to the vacuum on the algebra of the spacelike complement of each double cone, with an equivalence chosen for that cone. Under Haag duality the transported action on $\Hil_0$ defines a localized transportable endomorphism $\rho$ of $\mathfrak A$ \cite{DHR,DHR2,HM}. Indeed, an equivalence on $\OO'$ gives $\rho|_{\A(\OO')}=\id$. If $\widetilde\OO\supset\OO$, locality and this identity put $\rho(\A(\widetilde\OO))$ inside $\A(\widetilde\OO')'=\A(\widetilde\OO)$. Transportability means equivalent localizations are available in all double cones.
+\end{definition}
+For an irreducible finite-statistics sector in four dimensions let $\varepsilon(\rho,\rho)$ be the DHR permutation symmetry. With the standard left inverse $\Phi_\rho$, write
+\[
+ \Phi_\rho(\varepsilon(\rho,\rho))=\lambda_\rho\one,\qquad
+ d_\rho=|\lambda_\rho|^{-1},\qquad \kappa_\rho=\operatorname{sign}\lambda_\rho .
+\]
+We reserve $\kappa$ for the Euclidean central sign, $\eta_2$ for ordered two-point reversal and $\eta$ for a common exchange sign on the specified fields.
+
+\begin{theorem}[Guido--Longo, cited result]\label{thm:gl}
+For an irreducible local modular covariant net in the sense of \cite[Thm.~3.3]{GL} and an irreducible covariant localized morphism of finite statistics, $U_\rho(2\pi)=\kappa_\rho I$.
+\end{theorem}
+Here modular covariance refers to the geometric action of the wedge modular groups, with the vacuum standardness and net hypotheses of the cited theorem. The separate Haag duality assumption in Definition~\ref{def:dhr} is a route from representations to morphisms. Dimension one is unnecessary for Theorem~\ref{thm:gl}. In the Doplicher--Roberts reconstruction under its full hypotheses \cite{DR,HM}, one obtains a field system with normal commutation relations. Applying its exchange rule to an independently supplied extension requires identification with that system. A change in the field strength is invisible to the statistics parameter.
+
+\sub{An indistinguishable observable standard pair}
+\begin{theorem}[Two extensions with the same observable data]\label{thm:twist}
+Start with a relatively local graded field net, and a unitary involution $P$ fixing $\Omega$, normalizing each local field algebra and commuting with the grading, the gauge action and spacetime symmetry. Put $\gamma=\ad P$. On the same Hilbert space define
+\[
+ \F'(O)=E(O)+X(O)P .
+\]
+The even nets, their gauge-invariant subnets, the observable representations and vacuum states agree. For every standard observable pair the Tomita operator, modular conjugation and modular operator agree. If $\gamma$ acts nontrivially on a distant observable and local odd fields have full left support, RL fails in $\F'$.
+\end{theorem}
+\begin{proof}
+For odd $x,y$, $(xP)(yP)=x\gamma(y)$, $(xP)^*=\gamma(x^*)P$ and $(xP)a=x\gamma(a)P$ for even $a$. This proves closure, and the continuous grading projections give local weak closure. Multiplication by $P$ preserves the odd degree. We have $(a+xP)\Omega=(a+x)\Omega$, so local cyclicity and separation of the field vacuum, when present, are preserved. On the observable vacuum space the map $a\Omega\mapsto a\Omega$ intertwines both initial maps $S_0 a\Omega=a^*\Omega$. Closure and uniqueness of polar decomposition give the assertion for $S=J\Delta^{1/2}$. No equality of the field Tomita operators is needed.
+
+For $a$ distant from $x$, $xP a=\gamma(a)xP$. If $\sum_i x_i x_i^*=1$ for a distant family, commutation for every $x_iP$ would imply $\gamma(a)=a$. More generally the same reasoning uses the join of their range projections. Consequently a condition on $(\A,\omega)$ alone gives the same answer for these two extensions.
+\end{proof}
+
+In a compatible Euclidean realization with reflection-equivariant $\gamma$, moving the $P$ factors to the right of a word gives an ordinary word with selected labels transformed by $\gamma$ and a terminal power of $P$. The latter fixes the vacuum and disappears on the right, and its adjoint disappears on the reflected left. This pulls back every Gram form. In clustering two contiguous blocks the second may undergo a common $\gamma$, harmless by state invariance. This argument requires an equivariant Euclidean realization of the symmetry.
+
+\begin{counterexample}[Relative signs and the fixed-point restriction]\label{ce:fixed}
+Take two self-adjoint species with a common original spacelike sign $\eps$, and let $P$ flip only $b$. In $\F'$ set $\widetilde a=aP,\ \widetilde b=i bP$. Same-species signs are $\eps$ while the mixed sign is $-\eps$. For the full parity net $a_L b_L$ is an even observable changed by $\gamma$. Restricting to $\A^P$ makes the exterior action trivial and removes this mixed product. The original full-pair hypothesis cannot then be applied. The exchange table agrees with the two-colour Green component rule. It does not establish irreducibility of a Green sum field.
+\end{counterexample}
+
+For an ordinary two-species CAR net the twist is compatible with quasilocal simplicity. In a finite block decompose $P=P_{\rm in}P_{\rm out}$ with the exterior parity commuting with the block. Multiplication by $P_{\rm in}$ permutes its odd space. Sending even elements to themselves and odd elements to their products with $P_{\rm out}$ embeds the full matrix algebra since $P_{\rm out}^2=1$. The increasing unital limit is simple. In examples with local odd unitaries the original odd charge of the parity fixed net is localized by conjugation, transported by even products, and invertible, hence of dimension one in the DHR setting. Twisting preserves the odd subspace of states. It need not preserve localization of that conjugation. This accounts for the compatibility of Theorems~\ref{thm:gl} and \ref{thm:twist}.
+
+\sub{State and charge restrictions tested separately}
+\begin{counterexample}[Two scalar components]\label{ce:L}
+Let $\phi$ be two independent real Gaussian scalars of common covariance $D$, $A=L\phi$ and
+\[
+ X_i=\begin{pmatrix}0&A_i\\\overline{A_i}&0\end{pmatrix},\qquad
+ \om(F)=\mathbb E[t F_{11}+(1-t)F_{22}],\quad 0\le t\le1 .
+\]
+Reflection is the reflected matrix adjoint. Each Gram form is a convex combination of sums of scalar column forms. Even words are diagonal, so separated even products commute, also in the real-time scalar realization at spacelike separation. With $H=LL^*$,
+\[
+ B_t/D=tH+(1-t)H^t=\Re H+i(2t-1)\Im H .
+\]
+The obstruction to symmetry is precisely $(2t-1)\Im H$. Non-normality of $L$ is neither necessary nor sufficient. A real shear is non-normal with real $H$, whereas the Hermitian matrix with diagonal $2,2$ and off-diagonal $i,-i$ gives $H_{12}=4i$.
+\end{counterexample}
+
+Take $L_0=\left(\begin{smallmatrix}1&0\\ i/2&1\end{smallmatrix}\right)$. At $t=1$, $\det H=1$ and $H_{12}=-i/2$. At positions $(0,1,3,7)$ on a line, $D_{ij}=|x_i-x_j|^{-2}$, with labels $(1,2,1,1)$, the moments of $ABCD$ and $CDAB$ both equal $-4489i/127008$ while that of $CABD$ has opposite sign. Each corner clusters by Gaussian clustering and vanishing odd means. In the cyclic space of the upper corner the top component is even and the bottom component odd in the scalar Fock space, so a second invariant vacuum vector is absent. Yet for an even $W$ with corner means $w_1,w_2$ the cluster defect of $W^*,W$ in the mixture equals $t(1-t)|w_1-w_2|^2$. For $W=X_1 X_2$ with $D=1$ this is $1/4$ at $t=1/2$. At common real smearing $x=\phi_1(f)$, $X_1^2-i[X_1,X_2]=\operatorname{diag}(0,2x^2)$, so the upper corner fails separation even using bounded functional calculus.
+
+With $L=\operatorname{diag}(1,-i)$ the fields are $\sigma_x\phi_1,\sigma_y\phi_2$. All nonvanishing expectations require even multiplicity of each flavour, hence equal corner means. Clustering survives the normalized trace mixture and the Euclidean matrix-function state is faithful modulo almost-everywhere equality. The two-point function is symmetric. With labels $(1,2,2,1)$ the difference of $ABCD$ and $CABD$ is $2D_{14}D_{23}=1/98$. Faithfulness here concerns the Euclidean product state. In a nontrivial grading the even algebra cannot act irreducibly on the whole charged space. Its vacuum representation and local standardness are separate questions.
+
+\begin{counterexample}[A single charged generator]\label{ce:u1}
+For a complex free scalar $Y$, put $X=\left(\begin{smallmatrix}0&c\\d&0\end{smallmatrix}\right)Y$ in the upper corner with $c,d>0$. The two opposite-charge contractions have coefficients $c^2,d^2$. Gauge invariance alone permits $4,1$. An irreducible multiplet can carry the same auxiliary matrix for each component. Invariance fixes the contraction tensors without identifying two ordered coefficients.
+\end{counterexample}
+
+For two equal-mass complex species of the same charge let $P$ exchange them and $X=Y_1P$, $X^*=Y_2^*P$. Both two-point orders now give $D$. Moving $P$ through the other factors yields
+\[
+ \om(X_1 X_2 X_3^* X_4^*)=D_{14}D_{23},\qquad
+ \om(X_1 X_3^* X_2 X_4^*)=D_{13}D_{24}+D_{14}D_{23}.
+\]
+At the same four positions these are $1/196$ and $65/7938$. In the full two-flavour field net with global weak closure $B(\Hil_F)$, gauge averaging bounded approximants gives the observable weak closure $\bigoplus_q B(\Hil_q)$. Thus charge one is a single irreducible observable representation, despite the multiplicity of interpolating fields. This assertion is for the full fixed-point net. The subnet generated by a selected field requires its own analysis.
+
+
+\sub{Which extra information distinguishes the fields?}
+The logical distinction is between a representation class and the chosen operators creating vectors in it. The following comparisons concern implications, so the counterexamples need not meet every condition in the table simultaneously.
+\begin{center}
+\small\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{\linewidth}{@{}LLL@{}}
+\toprule
+Restriction & What it controls & Remaining example\\\midrule
+C1. Cyclicity and uniqueness of the invariant vector & Contiguous cluster projection in the mixing example & The upper corner for $L_0$ violates two-point symmetry.\\
+C1. Local separation in the original field extension & Excludes the null positive corner observable & The symmetry twist preserves local standardness.\\
+C2. One charge generator or an irreducible sector & Charge selection, or irreducibility of the observable representation & The auxiliary matrix, or the two-species swap, respectively.\\
+C3. Modular covariance and the localized finite-statistics sector hypotheses & Sector phase in Theorem~\ref{thm:gl} & The localizability of the sector survives the twist.\\
+C4. The sandwich limit with all pair exchanges & A common two-point sign, proved in \S5 & The unitary two-flavour mixture violates a three-cycle.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+For instance, let $y$ be a local odd unitary in a standard parity extension. On observables supported outside its localization, $\ad y$ is the identity. The unitary $yP$ generates the same vector $y\Omega$ and lies in the same parity space. Its adjoint action there on exterior observables is $\gamma$. The condition of being a local implementer has changed even though the two state vectors are equal.
+
+\secstart{The exterior automorphism and its obstructions}\label{sec:auto}
+\sub{Abelian frames and the residual symmetry}
+We work with bounded operators. The following arguments use the norm algebra generated by local algebras. They also apply to lattice nets with disjoint finite supports when the indicated support properties hold. We state explicitly the assumptions on disconnected supports.
+
+\begin{axiom}[N1 and N2]\label{ax:frames}
+Let $\field(O)$ be the odd space for $\Z_2$ or charge $+1$ for $U(1)$, and let the degree-zero algebra be $\mathfrak A$.
+\begin{description}
+\item[N1.] For $u,x$ of degree one, $u^*x,ux^*$ belong to $\mathfrak A$, locally in every common containing region. They commute with any observable spacelike to both endpoints.
+\item[N2.] Every small region contains finite families of degree one with
+$\sum_i u_i u_i^*=\one$ and $\sum_j v_j^*v_j=\one$. The families may differ. There are common distant auxiliary regions for any finite collection. For double cones assume inner regularity,
+$\A(O)=\big(\bigcup_{D\Subset O}\A(D)\big)^{\prime\prime}$,
+and require that for each such $D$ some small $R\subset O$ is spacelike to $D$. Here $D\Subset O$ means compact containment. In discrete models one may instead verify regional preservation directly.
+\end{description}
+Use a faithful locally normal realization with weakly closed local images. For a norm net take norm closure in the inner regularity assumption. Local products and charges transform covariantly whenever spacetime symmetry is invoked.
+\end{axiom}
+
+A normalized Majorana mode and the spectral sign of a real scalar smear with zero kernel give odd unitary examples of both frame identities. These examples check compatibility, without deriving the frames from spin. HK locality of connected regions by itself does not assert N1 for an arbitrary charged extension.
+
+\begin{theorem}[Exterior automorphism]\label{thm:beta}
+Under N1--N2 a net automorphism $\beta$ is determined by any frame distant from $a$,
+\begin{equation}\label{eq:beta}
+ \beta(a)=\sum_i u_i a u_i^*,\qquad
+ \beta(a)x=xa\quad(x\text{ spacelike to }a).
+\end{equation}
+It commutes with degree-preserving spacetime symmetries. For parity $\beta^2=\id$. Its triviality is equivalent to RL for the specified charges.
+\end{theorem}
+\begin{proof}
+Commute $a$ through $u_i^*x$. The difference of two choices kills all such $x$ and thus vanishes by $\sum xx^*=\one$ for a third frame. Common distant frames establish linearity and multiplicativity, the latter by applying the intertwining identity twice. The sum preserves adjoints and the unit and is contractive, giving the norm extension. 
+
+For $a\in\A(D)$, $D\Subset O$, use an N2 frame in $R\subset O$ spacelike to $D$. By N1 each $(u_i a)u_i^*$ belongs to $\A(O)$. A fixed frame spacelike to $O$ gives the same map by \eqref{eq:beta}, ultraweakly continuous on $\A(O)$. By inner regularity and the Kaplansky density theorem each $a\in\A(O)$ is a strong, hence ultraweak, limit of a norm-bounded net in $\bigcup_{D\Subset O}\A(D)$. Weak closedness gives $\beta(\A(O))\subset\A(O)$. Norm continuity suffices for norm nets.
+
+Opposite charges have the same two frame properties by taking adjoints. Choosing all frames distant from a common sufficiently large support gives $\sum_jv_j^*\beta(a)v_j=a$ by \eqref{eq:beta}, and conversely with charges reversed. This proves invertibility and the parity assertion. Choice independence implies covariance. The last statement follows by the two identities in \eqref{eq:beta}.
+\end{proof}
+
+\begin{corollary}[Centralizer criterion]\label{cor:central}
+Let $G$ be the group of region-preserving automorphisms of $\mathfrak A$ commuting with the specified spacetime action. Include state preservation only if $\omega\beta=\omega$ is independently known. Suppose each $h$ of a chosen $H\le G$ lifts to a region- and degree-preserving symmetry $\widehat h$ of the actual extension. Then $\beta\in C_G(H)$. Thus $C_G(H)=\{\id\}$ suffices for RL. For parity, absence of nonidentity involutions in this centralizer suffices.
+\end{corollary}
+\begin{proof}
+Applying $\widehat h$ to the frame gives $h\beta(a)=\sum_i\widehat h(u_i)h(a)\widehat h(u_i)^*=\beta h(a)$. A charge-reversing symmetry instead gives $h\beta h^{-1}=\beta^{-1}$.
+\end{proof}
+Full rigidity (N3) takes $G$ trivial. With $H=G$ the criterion tests its centre. The lifting requirement is information about the extension, so the criterion is consistent with Theorem~\ref{thm:twist}. Central twists can escape. Vacuum invariance follows, for example, from uniqueness in a $\beta$-stable class of invariant states. Uniqueness of an invariant vector in one representation alone is weaker.
+
+\shead{A nontrivial symmetry allowed by the criterion}
+On infinitely many sites take one Majorana $c_i$ and a neutral qubit per site. Require region preservation and commutation with finite site permutations. Uniform $SO(3)$ rotations of qubits form $H$. A symmetry centralizing these rotations fixes each one-site $M_2$, since its Bloch rotation commutes with all rotations. In the two-site even algebra the relative commutant of the two qubits is spanned by $\one$ and $B_{ij}=ic_i c_j$. An automorphism fixing the qubits sends $B_{ij}$ to $\pm B_{ij}$. Permutations make the sign $s$ common and $B_{ij}B_{jk}=iB_{ik}$ gives $s^2=s$. These elements generate the even algebra. Its centre is scalar by exhaustion using odd numbers of sites, whose even Clifford algebras are full matrix algebras, tensored with qubits. Each $c_i$ supplies both frames. A twist by a noncentral half-turn of the qubits violates the lifting hypothesis for the full $H$. The calculation in Appendix~\ref{app:data} uses finitely many rotations to test the centralizer.
+
+\shead{A state criterion with a known information cost}
+For locally separating $\Omega$, the inequalities
+\[
+ \omega(\beta(a^*a))\le\omega(a^*a),\qquad
+ \Re\omega(a^*\beta(a))\ge\omega(a^*a)
+\]
+on generators give $\|(\beta(a)-a)\Omega\|^2=0$ and hence equality. They are equivalent to pointwise fixation there. For an involution it suffices to require $\Re\omega(a^*\beta(a))\ge0$ on a $\beta$-stable linear space of local generators. Apply it to $a=b-\beta(b)$. Both tests explicitly involve the exterior action.
+
+\sub{From relative locality to spacelike exchange}
+\begin{lemma}[Extending RL to neutral pairs]\label{lem:chain}
+Suppose two endpoints spacelike to a charged support can be linked by a finite chain of small regions such that successive regions lie in a common region spacelike to that support. Then N1, N2 and RL allow the charge to commute with the neutral product at the two endpoints.
+\end{lemma}
+\begin{proof}
+Insert $\sum v_j^*v_j=\one$ at an intermediate region to split $u x^*=\sum_j (u v_j^*)(v_j x^*)$. Use the other frame to split $u^*x$. Iterate along the chain and apply RL to each factor. In $3+1$ dimensions the spacelike complement of a double cone is path connected. A compact path joining interior points admits a finite cover by small double cones in the complement. Choose an ordered subchain $\OO_0,\ldots,\OO_l$ from the cover, including the endpoint cones, with consecutive overlaps nonempty. Each open intersection $\OO_m\cap\OO_{m+1}$ contains a nonempty smaller double cone $D_m$. Choose the N2 family inside $D_m$. Each link now has both ends in one covering cone, since $D_{m-1},D_m\subset\OO_m$. N1 puts its neutral product there, so RL applies. On a lattice use disjoint finite unions. Alternatively the endpoint form of RL can be assumed explicitly.
+\end{proof}
+
+\begin{theorem}[Scalar exchange]\label{thm:scalar}
+Under N1--N2, RL, the endpoint condition of Lemma~\ref{lem:chain} and $Z(\mathfrak A)=\C\one$, there is a sign $\eta$ with $xy=\eta yx$ and $xy^*=\eta y^*x$ at spacelike separation for the degree-one family.
+\end{theorem}
+\begin{proof}
+Choose frames $u,v,w$ remote from $x,y$ and each other, with $u$ left normalized and $v,w$ right normalized. By commuting neutral pairs,
+\[
+ xy=y\sum_j v_j^* x v_j
+   =\Big(\sum_i u_i y u_i^*\Big)x.
+\]
+Replace $y$ by $w_k$, multiply on the left by $w_k^*$ and sum. This gives
+\[
+ \sum_j v_j^*xv_j=Kx,\qquad K=\sum_{ki}w_k^*u_i w_k u_i^*.
+\]
+Two choices of $u,w$ can be compared using a common distant $v$ and a common left-normalized family of $x$'s. Thus $K$ is choice independent. It is neutral and can be constructed away from every local observable. In particular $w_k^*u_i$ and $w_k u_i^*$ each commute with that observable by N1. Therefore $K=\eta\one$. Interchanging twice and using the frames to obtain a nonzero product gives $\eta^2=1$. Finally commute $x$ through $z y^*$ and use $xz=\eta zx$, then cancel a right-normalized family of auxiliary $z$'s. This gives the mixed relation.
+\end{proof}
+This proof operates on the Abelian charge spaces in Axiom~\ref{ax:frames}. To transfer the sign to Euclidean words use Definition~\ref{def:charged}. Theorem~\ref{thm:two} then identifies it with the spin parity under its stated hypotheses.
+
+\sub{A strict lifting criterion}
+\begin{definition}[Reduction on the given space]
+A strict Klein reduction keeps the observable representation, grading and region labels. It expresses the degree-$m$ spaces as $X_m=Y_m P^m$ with $Y$ relatively local, where a single degree-preserving unitary $P$ normalizes the local algebras of $Y$ and $P^2=I$ for parity. We assume generation by degree one, its adjoint and the neutral algebra. If vacuum and covariance are required, $P$ must preserve them.
+\end{definition}
+\begin{proposition}[Lift and untwist]\label{prop:lift}
+A strict reduction exists precisely when $\beta$ lifts to a region- and degree-preserving field automorphism $\gamma$ spatially implemented by such a $P$ on the given representation.
+\end{proposition}
+\begin{proof}
+Set $Y_m=X_mP^{-m}$. Equation~\eqref{eq:beta} gives $Y_1a=aY_1$ at separation. For $x_m\in X_m$,
+\[
+ (x_mP^{-m})(x_nP^{-n})=x_m\gamma^{-m}(x_n)P^{-(m+n)},\qquad
+ (x_mP^{-m})^*=\gamma^m(x_m^*)P^m .
+\]
+This preserves the graded product and adjoint inclusions, with the same neutral algebra. Conversely $P$ normalizes the twisted net as well, and the frame formula applied to $Y_1P$ gives $\ad P|_{\mathfrak A}=\beta$.
+\end{proof}
+A state-preserving lift in its cyclic representation has the usual GNS implementer. A parity lift whose square is a gauge transformation poses a further coherence problem. Two lifts can differ by a symmetry fixing observables pointwise. Even without prescribing $P$, a correspondence $x\mapsto y_x$ preserving $y_x y_z^*=xz^*$ and a common right frame has $P=\sum_j y_{v_j}^*v_j$. Multiplication gives $P^*P=PP^*=1$ and $y_xP=x$. Using a distant right frame and RL recovers $\ad P|_{\mathfrak A}=\beta$.
+
+For a general degree-one equivalence bimodule $X$, a lift induces a bijection $W$ satisfying $W(axb)=\beta(a)W(x)\beta(b)$ and $W(x)^*W(y)=\beta(x^*y)$, and analogously for left inner products. A change of bimodule class is an obstruction (compare \cite{SW}). For $X=\mathfrak A u$ generated by a unitary, put $\alpha=\ad u|_{\mathfrak A}$. Writing $\gamma(u)=vu$ gives
+\begin{equation}\label{eq:outer}
+ \beta\alpha\beta^{-1}=\ad v\circ\alpha,\qquad v\in\mathcal U(\mathfrak A).
+\end{equation}
+In parity, $w=u^2$ adds $v\alpha(v)w=\beta(w)$ and $\beta(v)v=1$. For the universal crossed product presented by these generator relations these equations suffice algebraically, by the map on generators with inverse $u\mapsto\beta^{-1}(v^*)u$. Local preservation and spatial implementation require separate checks.
+
+\sub{A missing sector and a stronger obstruction}
+\begin{counterexample}[Three-state lattice]\label{ce:clock}
+Use the incomplete infinite tensor product of $\C^3$ based at $|0\rangle$ on countably many sites. Let $S|k\rangle=|k+1\bmod3\rangle$, $Z|k\rangle=\zeta^k|k\rangle$ with $\zeta=e^{2\pi i/3}$. The global $\Z_3$ gauge action is generated by the \emph{diagonal clock} $Z_\infty=\mathrm{s}\!-\!\lim_\Lambda\prod_{i\in\Lambda} Z_i$, well defined first on the finite-excitation basis and then by uniform boundedness. Conjugation fixes $Z_i$ (charge zero) and sends $S_i$ to $\zeta S_i$ (charge $+1$). The observable algebra is the quasilocal fixed algebra of this action. Write $\Hil_q$ for total charge $q$ and $C$ for the linear unitary that inverts every charge. Retain only $\Hil_0\oplus\Hil_1$ with projections $E_0,E_1$ and grading $E_0-E_1$. For each finite region use its neutral algebra and all $YC$ with $Y$ an ordinary local charge-one element. These operators preserve the selected sum because $q\mapsto1-q$. Their adjoints have the same form and two odd factors multiply to an ordinary neutral element. In particular
+\[
+ u_i=S_iC,\qquad u_i^*=u_i,\qquad u_i^2=1,\qquad u_i u_j=S_iS_j^{-1}.
+\]
+N1 and N2 hold and $\beta=\ad C$ on observables, with regional preservation immediate. The parity extension need not be a relatively local field system.
+\end{counterexample}
+
+Each sector restriction is faithful. For a finite neutral algebra every local charge is compensated by a charge at one outside site, preserving its norm. The restriction extends isometrically. In the vacuum sector the local diagonal projections force a commuting operator to be diagonal in the finite excitation basis. Neutral matrix units connect any two configurations of equal charge. Thus the vacuum representation is irreducible, and the faithful quasilocal algebra has scalar centre.
+
+The local clocks $Z_\Lambda=\prod_{i\in\Lambda} Z_i$ converge strongly on the selected representation to $E_0+\zeta E_1$ as $\Lambda$ exhausts the lattice. Their images converge to $E_0+\bar\zeta E_1$. The spectra differ. No unitary on this representation implements $\beta$. Moreover $\delta=\ad S_i|_{\mathfrak A}$ satisfies $\alpha=\delta\beta$ and $\beta\delta\beta^{-1}=\delta^{-1}$. Equation~\eqref{eq:outer} would make $\delta^2$ inner. The clocks form a norm-central sequence in the observable algebra, since they eventually commute with each fixed local observable. Inner automorphisms asymptotically fix them, whereas $\delta^2(Z_\Lambda)=\zeta^{-2}Z_\Lambda$ for $i\in\Lambda$. This also rules out a degree-preserving algebraic lift.
+
+\begin{lemma}[Adjacent-sector phase ratio]\label{lem:ratio}
+Use the charge convention $Y:\Hil_m\to\Hil_{m+1}$ and $Y^*:\Hil_{m+1}\to\Hil_m$, with indices taken modulo the grading order when finite. Let the same observable algebra act faithfully in each grade $\Hil_m$. Suppose local unitary clocks factor over disjoint finite unions and their strong limit acts on grade $m$ by $\lambda_m I$. If a relatively local charge-one family with N1--N2 exists on these grades, $\lambda_m/\lambda_{m+1}$ is independent of $m$.
+\end{lemma}
+\begin{proof}
+Take $Y$ supported in $O$ and $X$ in a disjoint region. RL for the exterior clocks gives $\ad Z_O(Y^*)=\ad Z_\infty(Y^*)$, and $Z_O$ commutes with $X$. Thus $X$ first raises the grade and $Y^*$ lowers it. For $b=Y^*X$,
+\[
+ (\ad Z_O(b))|_{\Hil_m}=(\lambda_m/\lambda_{m+1})\,b|_{\Hil_m}.
+\]
+Each identity holds in the same abstract algebra by faithfulness. For $X\ne0$ at least one $Y$ in a left frame has $Y^*X\ne0$. Hence all ratios coincide.
+\end{proof}
+The ratios in Counterexample~\ref{ce:clock} are $\bar\zeta,\zeta$. Consequently even a different family on the same graded observable representation fails. The putative odd unitaries $L_i=S_iE_0+S_i^*E_1$ commute with distant observables, but their product $L_i^*L_j$ acts by $S_i^*S_j$ and $S_iS_j^*$ on the two grades. The two nine-dimensional local matrices differ by rank six. Finite total-charge projections can mask this obstruction. Faithfulness of each grade on the infinite quasilocal algebra is essential.
+
+\sub{Integer charge, continuum and doublet variants}
+\shead{Integer charge}
+Add independent integer rotors with shift $T_i$ at each site, using finite excitations and the algebra neutral under both charges. With $a(2k)=0$, $a(2k+1)=1$, retain
+\[
+ \bigoplus_{m\in\Z}\Hil_{a(m),m},\qquad u_i=S_iT_i C .
+\]
+Here $C$ inverts only the first charge. The shift is $(q,m)\mapsto(1-q,m+1)$ and $u_i^2=T_i^2$. Use the net generated by the neutral algebra and these unitaries. Degree $n$ has original charges $(a(n),n)$ and factor $C^n$, by multiplication, so degree zero is exactly the specified algebra. Gauge rotations act by $e^{im\theta}$. Outside compensation gives faithful restrictions again. The alternating ratios obstruct RL, and the first clocks still obstruct the lift.
+
+\shead{Continuum obstruction to a spatial lift}
+For the free complex scalar assume the standard vacuum net with separating local vacuum, irreducible global field algebra and charge conjugation $C$. Use local von Neumann algebras. The polar phase of a complex smear with a real test of nonzero variance is a charge-one unitary. The two real components strongly commute, and their joint nondegenerate Gaussian law has no atom at zero. The kernel projection therefore annihilates the separating vacuum. Normality of the smear gives both unitary supports. Keep the charge spaces $0,1$ and fields $YC$ as above. They have the same neutral products and spacetime covariance. Gauge averaging bounded local approximants yields the global observable weak closure $\bigoplus_{q\in\Z}B(\Hil_q)$, so the sector representations are disjoint. The restrictions to the vacuum sector are faithful by local separation and norm closure. Composing the selected representation with $\beta$ replaces $1$ by $-1$. This excludes a spatial implementer. The lattice phase-ratio argument is not assumed for this continuum example.
+
+\shead{A non-Abelian doublet}
+For a standard localized $SU(2)$ doublet with $\psi_i^*\psi_j=\delta_{ij}\one$ and $\sum_i\psi_i\psi_i^*=\one$, the fixed-location map $\rho(a)=\sum_i\psi_i a\psi_i^*$ is a unital endomorphism. The standard localization gives identity on the exterior. A twist produces $\rho\circ\ad P$ there restricted to $\ad P$. On the full algebra $\rho$ can be proper. Individual products $\psi_i^*x_j$ generally transform nontrivially, so N1 does not follow from invariance of the contracted sums.
+
+Tensor the three-state extension with such a standard doublet net (assuming its existence), retaining the sum of $\Hil_0$ tensored with the even space and $\Hil_1$ with the odd space of the central $-I$ in $SU(2)$. Take neutral algebra $\mathfrak A_1\otimes\mathfrak A_2$ and doublets $u_i\otimes\psi_a$, with a common disjoint-support geometry. The isometry relations persist. The exterior action is $\beta_1\otimes\id$. Both parities being nonzero, the clock spectra still differ. If the restrictions to each aligned grade are faithful, a hypothetical relatively local replacement would give the neutral unitary $\sum_a\psi_a(O)\psi_a(R)^*$ for disjoint regions. Applying the proof of Lemma~\ref{lem:ratio} termwise, with the inverse ratio for this order, contradicts its nonvanishing. Neutrality here is required of the sum, not each term. The hidden first charge is essential to this example. We assign no DHR dimension to its nonlocalized exterior action.
+
+\sub{Reconstruction after changing the right action}
+\begin{theorem}[Weak reconstruction]\label{thm:weak}
+For the Abelian setting of Theorem~\ref{thm:beta}, the degree-one space gives a relatively local integer-graded extension after changing its right action. This construction need not preserve the original sector representation or parity fusion.
+\end{theorem}
+\begin{proof}
+Use the closed degree-one bimodule $X$ and the same vector space $Y$ with
+\[
+ a\cdot y=ay,\qquad y\cdot a=y\beta^{-1}(a),\qquad
+ \bk{y,z}_{\mathfrak A}=\beta(y^*z),\qquad
+ {}_{\mathfrak A}\bk{y,z}=yz^* .
+\]
+Positivity and completeness follow from the original norm, fullness from N2, and compatibility from $(yz^*)w=y\cdot\beta(z^*w)$. Thus $Y$ is an equivalence bimodule with $y\cdot a=ay$ at separation. Form the bilateral Hilbert module sum with fibres $Y^{\otimes m}$ for $m>0$, $\mathfrak A$ at zero and powers of the conjugate bimodule for negative degrees. Left multiplication $L_y$ acts by tensoring or by contracting a leading conjugate factor with the left inner product. The compatibility identity ensures agreement of adjacent contractions and $L_y^*L_z=L_{\beta(y^*z)}$, $L_yL_z^*=L_{yz^*}$, where $L_a$ denotes the left action. These give bounded operators. Tensoring the sum with a faithful representation of $\mathfrak A$ gives a Hilbert space realization, faithful on the degree-zero fibre. Use $\A(O)$ and $L_y$ for $y\in Y(O)$ as local generators. Neutral words reduce by adjacent contractions to local observables, since $\beta$ preserves regions. Averaging over the circle gives the norm-closed fixed algebra. The displayed separated right action proves RL.
+\end{proof}
+
+\shead{Bimodule interpretation}
+In the monoidal category of $\mathfrak A$--$\mathfrak A$ correspondences the operation is
+$Y\simeq X\otimes_{\mathfrak A}{}_{\mathrm{id}}\mathfrak A_{\beta^{-1}}$.
+The last factor has ordinary left action, right action $b\cdot a=b\beta^{-1}(a)$ and right inner product $\beta(b^*c)$. The map $x\otimes b\mapsto xb$ verifies the isomorphism. On Picard classes this amounts to multiplication by the class of the automorphism bimodule. It gives a homomorphism $m\mapsto [Y]^m$ from $\Z$ into the Picard group and a concrete graded realization of these fibres. It asserts neither equivalence of the original and new graded extensions nor a symmetric tensor equivalence of DHR categories.
+
+Returning to parity requires a coherent product $Y\otimes_{\mathfrak A}Y\simeq\mathfrak A$. In the three-state example $u\cdot a=\delta(a)u$, so the square has outer class $\delta^2$. The construction supplies no automatic positive energy, vacuum equivalence or Euclidean RP on the new space.
+
+
+\secstart{Asymptotic state tests and statistical dimension}\label{sec:states}
+\sub{A four-point condition}
+Return to ordered Euclidean words. Assume odd moments vanish and $B\ne0$. Use the following hypotheses only where indicated.
+\begin{axiom}[L and K]\label{ax:LK}
+L permits exchange of disjoint even words inside arbitrary surrounding words at separated points. K denotes ordinary clustering of contiguous blocks,
+$\om(X\tau_R Y)\to\om(X)\om(Y)$, along the specified large translations and their negatives. These are assumptions on the specified Euclidean moments. L for all pairs is stronger than locality of a smaller algebra of gauge-invariant contractions.
+\end{axiom}
+Write $A_R=\tau_R A$, and similarly for other letters. The sandwich condition below prescribes the limit expected after moving the inner pair past one distant field. It carries asymptotic exchange information without requiring equality at finite distance.
+\begin{equation*}\tag{S4}\label{eq:S4}
+ \lim_{|R|\to\infty}\om(A_R B' C D_R)=B(A,D)B(B',C).
+\end{equation*}
+\begin{theorem}[Two-point exchange]\label{thm:S4}
+Under L and \eqref{eq:S4}, with translation invariance and a nonzero separated contraction, there is a common $\eta_2=\pm1$ with $B(A,D)=\eta_2 B(D,A)$. With E and P it equals $\kappa$, and with the exact spin compatibility of \S2.1 it equals $(-1)^{2s}$.
+\end{theorem}
+\begin{proof}
+Exchange the even words $A_RB'$ and $CD_R$, translate the result by $-R$, and take the second sandwich limit. This gives
+\begin{equation}\label{eq:pair}
+ B(A,D)B(B',C)=B(C,B')B(D,A).
+\end{equation}
+Take both pairs equal to a fixed pair with nonzero contraction. Its reversal has the same square. Now hold that pair fixed and vary the other pair, including pairs with zero contraction. These two types of limits suffice. The remaining claims follow from Theorem~\ref{thm:two}.
+\end{proof}
+A unique invariant vector controls a projection between contiguous clusters and does not determine the sandwich. For $L_0$ in Counterexample~\ref{ce:L}, outside labels $(1,1)$ and inside labels $(1,2)$ give $+i/2$ on the left and $-i/2$ on the right after dividing out spatial factors. In the unitary mixture the two corner means of each even pair agree. S4 holds but the four-point cyclic defect remains. A restriction to one charge generator or a prescribed sector does not recover all exchanges.
+
+For a bounded realization, a stronger route to S4 is separation of $\Omega$ for the global even weak closure on the \emph{full} space, together with L and K. Every weak cluster point $Z$ of remote even translates is in that closure and commutes with each fixed local even observable. Clustering gives $Z\Omega=\omega(O)\Omega$ by testing on the cyclic even subspace, which contains $Z\Omega$. Separation gives $Z=\omega(O)I$. This provides the sandwich limit for arbitrary bounding insertions. The Euclidean Gaussian times trace realization with $L=\operatorname{diag}(1,-i)$ can use the standard multiplication representation with faithful matrix trace, where the unit vector is separating. It still violates higher exchange. Global separation on the full charged space is a very strong assumption and differs from local standardness in a vacuum sector.
+
+\sub{The six-point test and propagation}
+For a fixed normal abbreviate $T=\Theta_n$, $Q=Q_n$. Choose a positive-half-space linear probe $d$ with $h=Q(d,d)>0$ and move it far tangentially. For each positive quadratic word $O$ write $N=hQ(O,O)$. Impose
+\begin{equation*}\tag{S6}\label{eq:S6}
+ \limsup_R Q(Od_R,Od_R)\le N,\qquad
+ \liminf_R\Re Q(d_R O,Od_R)\ge N .
+\end{equation*}
+\begin{lemma}[Information in S6]\label{lem:S6}
+Assume E, L and K. Then \eqref{eq:S6} is equivalent to $\|d_R O-Od_R\|_Q\to0$ for the indicated probe and all such $O$.
+\end{lemma}
+\begin{proof}
+Put $d'=Td_R$. In $\om((TO)d'd_R O)$ move the even pair $d'd_R$ to the front by L and apply K. Thus $Q(d_R O,d_R O)\to N$. Expanding the norm and using the two inequalities proves sufficiency. The converse follows by the triangle inequality and Cauchy--Schwarz, including $N=0$.
+\end{proof}
+The positive matrices $\left(\begin{smallmatrix}1&1\\1&2\end{smallmatrix}\right)$ and $I_2$ show why an interference bound or a diagonal bound by itself does not suffice at the level of forms. Thus S6 contains asymptotic commutator information on charged words.
+
+\begin{sufficient}
+Assume a standard Wightman realization with normal spacelike commutation in one homogeneous family and its usual OS continuation to separated Schwinger functions, or an OS system with the corresponding permutation rule. Both cases require a purely bosonic or purely fermionic family and exclude mixed families. Assume clustering K for these functions along the translations used here. With E and the usual reversed adjoint, these hypotheses imply both S4 and S6.
+\end{sufficient}
+\begin{proof}
+For Wightman fields the comparison first holds at mutually spacelike real points. The ordinary continuation and locality gluing of the normal theory give the permutation law at separated Euclidean arguments \cite{StW,OS1,OS2}. This uses the full continuation assumptions, including the appropriate regularity. For OS data take that permutation law directly. Moving $D_R$ past $C$ and $B'$ costs two identical signs, so $\om(A_R B' C D_R)=\om(A_R D_R B' C)$. Apply K to obtain S4. Likewise $d_R O$ and $O d_R$ agree in all separated moments after two transpositions. In particular the two vectors have zero difference in the reflected norm, and their common squared norm tends to $N$ by L and K. Both limits in S6 are equalities.
+\end{proof}
+This is a sufficient direction using normal exchange as an input. In the converse argument below S4 carries a sandwich exchange limit and S6 carries an asymptotic commutator limit. Real analyticity of each ordering, or an equivalent uniqueness property for the identities used, is a separate hypothesis. Ordinary clustering is insufficient for these substitutions.
+
+\begin{theorem}[Propagation from asymptotic to exact exchange]\label{thm:prop}
+Assume E, L, K, vanishing odd moments, a non-null linear probe and S6 for all indicated quadratic words. No normal exchange law or S4 is assumed. Then $\om([O,C]X)=0$ for single $C$ and odd word $X$ both in the negative half-space, away from collisions. Suppose further that each ordering is real analytic off the diagonals, or that the indicated identities have unique continuation to the entire connected configuration space. Then at arbitrary separated points every adjacent transposition multiplies the moment by the same $\eta=\eta_2\in\{\pm1\}$.
+\end{theorem}
+\begin{proof}
+By L, $[O,d_R C]=0$, so $d_R[O,C]=[d_R,O]C$. Commuting the two even blocks $d'[d_R,O]$ and $CX$ gives
+\[
+ \om(d'd_R[O,C]X)=\om(CX d'[d_R,O])
+ =Q\big(T^{-1}(CX d'),[d_R,O]\big).
+\]
+The first vector has squared norm $\om(CX d'd_R T^{-1}(CX))$, bounded by L and K after moving the middle pair. The second tends to zero by Lemma~\ref{lem:S6}. The left side tends to $h\,\om([O,C]X)$ by K. This proves the open-configuration identity using $T^{-1}$, without replacing it by $T$ on labels.
+
+Analyticity within a single OS time-ordering domain does not itself imply the Euclidean permutation law relating distinct orderings. The collision-free ordered configuration space in four dimensions is connected. Unique continuation gives the leading three-cycle everywhere. For four slots $(123)$ and $(13)(24)$ generate $A_4$. Inductively, an available block interchange $(j,j+2)(j+1,j+3)$ conjugates a cycle on old slots to one containing the next slot. Since $A_m$ is transitive on ordered distinct pairs for $m\ge4$, this gives $A_{m+1}$. Thus all even permutations preserve the moments. Use $(12)(34)$ on two distant pairs and K to obtain \eqref{eq:pair}. Append a distant nonzero reference pair to any even word and simultaneously transpose that pair and the desired adjacent slots. Clustering and cancellation prove the sign rule. Odd moments vanish by assumption.
+\end{proof}
+For $4,6,8,10$ slots, adjacent two-pair swaps alone generate groups of orders $2,18,288,7200$. Adjacent three-cycles give $12,360,20160,1814400$. The first group preserves slot parity. These finite checks illustrate the additional symmetry used by the proof. Full exchange and K conversely give S4 by bringing the outside letters together with two swaps.
+
+\sub{Green components and the meaning of order}
+Consider $p$ independent ordinary free fields $Y_\alpha$, with a common exchange sign $\eps$ in the example and independent species parity operators $P_\alpha$ fixing the vacuum. The Klein transformation and normalized sum are
+\[
+ X_\alpha=\Big(\prod_{\delta<\alpha}P_\delta\Big)Y_\alpha,\qquad
+ \Phi=p^{-1/2}\sum_\alpha X_\alpha,\qquad
+ \chi_{\alpha\beta}=\eps(2\delta_{\alpha\beta}-1).
+\]
+A single parity crossing reverses only the different-colour sign. This is the Green component realization \cite{Green,GM}. For the unnormalized single-mode sum $b$, the vacuum contraction is $bb^*\Omega=p\Omega$. The cross terms cancel in $b^*b+\eps bb^*$, giving $[b^*b+\eps bb^*,b^*]=2b^*$ by the ordinary one-mode relations. These relations specify an example.
+
+\begin{proposition}[Survival and detection]\label{prop:green}
+Every integer $p\ge1$ in this realization has all-order field RP on the four half-spaces. The colour-summed bilinears give the same operators and state as for the underlying ordinary species. For three independent flavours of the normalized sum write $A=\Phi_1(f)$, $B=\Phi_2(g)$, $O=AB$ and $d_R=\Phi_3(\tau_R h_0)$. Here independence means diagonal flavour covariance with the free colour pairing rule, using the same colour parities across flavours. With $N=Q(d,d)Q(O,O)>0$,
+\begin{equation}\label{eq:green}
+ \frac{\|d_R O-Od_R\|_Q^2}{N}=\frac{8(p-1)}{p^2}.
+\end{equation}
+Thus S6 on these products selects $p=1$ for finite integer order.
+\end{proposition}
+\begin{proof}
+Move all parity factors to the right of each positive word. The remaining terminal parity disappears on the vacuum and its adjoint disappears on the opposite side of the form. All-order positivity is the pullback of ordinary RP. Direct cancellation gives
+$\sum_\alpha X_\alpha^*(f)X_\alpha(g)=\sum_\alpha Y_\alpha^*(f)Y_\alpha(g)$.
+The same holds on the algebra they generate, retaining locality and clustering there.
+
+In a pairing expansion each pair carries one colour. Every crossing contributes $\chi_{\alpha\beta}$. The four-point crossing average is $\eps(2/p-1)$. For the diagonal $Q(d_R O,d_R O)$ the flavour sequence is $(2,1,3,3,1,2)$ and the unique pairing is $(1,6),(2,5),(3,4)$. The other diagonal has sequence $(3,2,1,1,2,3)$ and the same nested pairing. Neither has crossings. Each equals $N$ by flavour diagonality and tangential translation invariance. For the off-diagonal term the word and arcs are
+\[
+ Q(d_R O,O d_R)=\om\big((TB)(TA)(Td_R)\,A B d_R\big),\qquad
+ (1,5)_c,\ (2,4)_b,\ (3,6)_a .
+\]
+Here $a,b,c$ are the colours of flavours $3,1,2$. The arc $(3,6)$ crosses the other two, since $1<3<5<6$ and $2<3<4<6$, and $(2,4)$ lies inside $(1,5)$. Six sum factors give $p^{-3}$. Thus
+\[
+ r_p=\frac{Q(d_R O,O d_R)}N
+   =p^{-3}\sum_{a,b,c}\chi_{ab}\chi_{ac}
+   =p^{-3}\sum_a [\eps(2-p)]^2=(2/p-1)^2 .
+\]
+The difference has normalized squared norm $2(1-r_p)$, proving \eqref{eq:green}. The far pair surrounds the inner pair without crossing in the S4 limit, so all orders $p$ pass that limit.
+\end{proof}
+For $p=2$, $\chi_{ab}=\eps s_as_b$ with $s=(1,-1)$. Interchanging two even blocks contributes only even powers, so L survives although $r_2=0$. The positive Gram form separates two non-null states. For large $p$ the defect approaches zero again. A uniform finite numerical tolerance cannot exclude all $p>1$. For independent identically distributed centred ordinary bilinears the variance of their sum is $p$ times the individual variance. An inference of order from variance requires calibrated nonzero single-colour variance and independence.
+
+\begin{proposition}[Statistical dimension and order]\label{prop:dim}
+In a complete normal Doplicher--Roberts system with an irreducible sector $\rho$ corresponding to a gauge representation $V_\rho$ of dimension $p$, one has $d_\rho=p$ and $\lambda_\rho=\kappa_\rho/p$. If the Green colours have this identification, the Green order coincides with $d_\rho$.
+\end{proposition}
+\begin{proof}
+The symmetric tensor equivalence identifies the statistics operator on the multiplet tensor square with $\kappa_\rho$ times the flip and the standard left inverse with normalized partial trace \cite{DR,GL,HM}. In an orthonormal basis the flip is $\sum_{ij}E_{ij}\otimes E_{ji}$. Its normalized partial trace is $I/p$. Equivalently the conjugate tensor has norm squared $p$. This gives the formulas.
+\end{proof}
+The proposition requires a specified irreducible gauge multiplet. Several flavours of a single one-dimensional charge give a different interpretation of a colour count. In particular the cyclic subspace of a sum field and the full many-species Fock representation need not agree. The colour-summed algebra above need not be the complete observable net of a DR system. Neither S6 on all raw products nor the equality $p=d_\rho$ follows just by taking its fixed points.
+
+\sub{Ordered deformations and an observable triangle}
+For real $q$ weight an ordered Wick pairing $\pi$ by $q^{\operatorname{cr}(\pi)}$ times its ordered two-point factors. Assume reflection covariance of the two-point functions and positive linear RP. Group contractions internal to each half and record their mutual crossings and the open slots they enclose in the corresponding half amplitudes. Reflection reverses the left half, so the remaining crossings are inversions of a permutation matching the $k$ open slots. Thus the form is a sum over $k$ of tensor-power forms with
+\[
+ P_q^{(k)}=\sum_{\pi\in S_k}q^{\inv(\pi)}U_\pi .
+\]
+For $|q|\le1$ these are positive \cite{BS}. Indeed encode a permutation by the order of every pair of symbols. The Hamming distance is the length of the relative permutation, so $[q^{\inv(\sigma^{-1}\tau)}]$ is a compression of a tensor power of $\left(\begin{smallmatrix}1&q\\q&1\end{smallmatrix}\right)$. Apply this matrix to $U_\sigma v$ and sum to obtain $k!\bk{v,P_q^{(k)}v}$. For $|q|>1$, two independent one-particle modes and centred quadratic words detect a negative $1\pm q$. This result concerns the stated ordered Wick prescription.
+
+For three independent flavours allow the raw bilinears $X=\bar\psi_2\psi_1$, $Y=\bar\psi_1\psi_3$, $Z=\bar\psi_3\psi_2$ as separated observables. With nonzero unique contraction product, $XYZ$ has no crossings, $YXZ$ has three and reverses one contraction. The ratios of the two moments (second divided by first) are
+\[
+ T_q=\eps q^3,\qquad T_p=\eps\,\mathbb E[\chi_{ab}\chi_{bc}\chi_{ca}]
+     =1-\frac{2(p-1)(p-2)}{p^2}.
+\]
+For Green components the signed product is negative exactly when all three colours differ. Thus $p>2$ already fails this raw L test. In the ordered model $r_q=q^2$ in the S6 probe so its two real endpoints survive that probe, while $T_q=1$ selects $q=\eps$. At $p=2$ the four-point crossing matches $q=0$ but the triangular six-point contribution differs. Restricting to colour sums removes the premise of this test.
+
+\sub{Identifying the three signs in an actual realization}
+\shead{Inputs for the comparison}
+We take the full degree-zero quasilocal algebra, $\mathfrak A=\mathfrak F_0$, in a grading by parity or by integer charge. This identification is restricted here to Abelian $\Z_2$ or $U(1)$ symmetry, since for non-Abelian $K$ the fixed-point net $\F(O)^K$ can be smaller than the neutral net of a grading subgroup. Here $\mathfrak F$ is the norm algebra generated by the field net. For homogeneous degree-one unitaries $x,y$ this gives
+\[
+ x\mathfrak A x^* \subseteq\mathfrak A,\qquad x^*\mathfrak A x\subseteq\mathfrak A,\qquad
+ yx^*\in\mathfrak A
+\]
+and both inclusions for $y$ as well. Indeed each displayed product has degree zero. The two inclusions imply equality. Full neutrality is sufficient, and one inclusion alone would not establish an automorphism. For a smaller observable algebra one must verify normalization by both unitaries and membership of the transporter separately. We also assume transportability to every double cone and covariance of $\rho$ in the DHR vacuum setting. These properties do not follow from the existence of a single pair.
+
+\begin{corollary}[Dimension one, normal exchange and the sector theorem]\label{cor:identification}
+Under the preceding inputs suppose Theorem~\ref{thm:scalar} applies with RL, and $x,y$ are degree-one unitaries in spacelike separated double cones normalizing $\mathfrak A$, with $yx^*\in\mathfrak A$. Assume $\rho=\ad x|_{\mathfrak A}$ is a covariant transportable automorphism in the irreducible vacuum representation. Then the field exchange sign equals the DHR statistics phase. Under Theorem~\ref{thm:gl} it equals the $2\pi$ rotation sign. With the charged continuation of Definition~\ref{def:charged}, E and P on the same non-null labels, it also equals $\eta_2=\kappa$.
+\end{corollary}
+\begin{proof}
+RL localizes $\rho$ because $xax^*=a$ for every exterior observable. The same argument applies to $y$. By hypothesis $t=yx^*\in\mathfrak A$, carrying $\rho$ to the spacelike localized $\ad y$. The DHR permutation symmetry for two copies is represented by $t^*\rho(t)$ with this transporter convention. In fact the commutation of the two separated morphisms makes this an intertwiner of $\rho^2$, and the transport prescription defines the statistics operator. Direct multiplication yields
+\[
+ t^*\rho(t)=x y^* x y x^*x^*=\eta\one .
+\]
+Its standard left inverse gives $\lambda_\rho=\eta$. The opposite exchange convention takes the adjoint and gives the same sign. The remaining identifications follow from the stated theorems and uniqueness of continuation.
+\end{proof}
+This comparison connects the normal commutation sign in a dimension-one Doplicher--Roberts realization \cite{DR,HM} to the Guido--Longo sector theorem \cite{GL}. One can either use the normal exchange law in the DR realization directly or obtain the scalar sign under Theorem~\ref{thm:scalar}. The sector theorem alone does not select local implementers. The extra implementer hypothesis specifies the link to the sector. It is unnecessary for the algebraic sign proof in \S4. In a charge convention in which $\ad x$ on the vacuum corresponds to the conjugate sector, the statement concerns that morphism. For a higher-dimensional multiplet the transported operator need not be scalar and its normalized trace enters instead. Assigning an arbitrary element of a candidate extension to a localized morphism would bypass precisely the issue exposed by Theorem~\ref{thm:twist}.
+
+\sub{Logical conclusion}
+There are two separate conditional routes. E and P with L and S4 fix a two-point sign. S6, K and continuation as in Theorem~\ref{thm:prop} extend the rule to separated words. Independently, N1--N2 and the centralizer criterion yield RL, followed by scalar exchange under Theorem~\ref{thm:scalar}. A charged continuation identifies the two descriptions when it is available. For covariant localized sectors the modular spin--statistics theorem supplies its own relation without fixing an arbitrary extension. The twists preserve the observable input to that theorem. The obstruction of Lemma~\ref{lem:ratio} uses additional sector representations. No route here derives a canonical field normalization or identifies arbitrary flavour multiplicity with statistical dimension.
+
+
+\appendix
+\secstart{Finite tests and reproducibility}\label{app:data}
+\sub{Reflected Gram matrices}
+For each $n$, act by the Householder matrix taking $e_0$ to $n$ (identity for $n=e_0$) on the four points
+\[
+ (2,0,0,0),\quad(2,3/4,0,0),\quad(9/4,-2/5,7/10,7/20),\quad(5/2,0,0,3/5).
+\]
+Keep a fixed ambient component basis. Use all labels at all sites for degree one, all ordered labels at the first two sites for degree two, and alternating charges with indices $(i,j,i)$ at the first three sites for degree three. Dimensions are $8d,4d^2,2d^2$. Pairings act on a reversed reflected word followed by the testing word. Define $Q_{ij}$ by the two degrees. The Hermitian residual is the maximum absolute entry of $M-M^*$, with threshold $10^{-10}\max(1,\|(M+M^*)/2\|_{\rm op})$. A matrix above threshold fails before the sign of its Hermitian part is considered. A negative eigenvalue below the negative threshold is a numerical witness. Positivity on a compression alone cannot establish RP.
+
+\begin{center}
+\small\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+& Involution & \multicolumn{3}{c}{Retuned}\\
+\cmidrule(lr){2-2}\cmidrule(l){3-5}
+Wrong order & $\min Q_{11}$ & $\min Q_{11}$ & $\min Q_{22}$ & $\max|Q_{13}-Q_{31}^*|$\\\midrule
+Scalar & $-0.206415$ & $9.35068\,10^{-4}$ & $-6.31344$ & $0.126196$\\
+Proca & $-0.0103937$ & $3.71185\,10^{-5}$ & $-843.708$ & $0.0806821$\\
+Dirac & $-0.0185437$ & $1.66611\,10^{-5}$ & $-153.300$ & $0.0255674$\\
+Weyl & $-0.0474935$ & $1.80178\,10^{-4}$ & $-22.4746$ & $0.0665808$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The table uses $n_0$, $\eta=-\eps$, with $a=b=\eps$ or $a=\eta,b=\eps$. The first three columns agree across the four normals at this precision. The last column can depend on the component basis. For the scalar and Weyl use singular vectors of the equal-height contraction. With $k=2,3$ respectively, the retuned quadratic diagonal entry is $4^{-2k}-(4/3)^{2k}$, giving $-65455/20736$ and $-16776487/2985984$. Each exact diagonal value bounds the corresponding spectral minimum from above. Setting $\eta=\eps$, $a=-\eps$, $b=\eps$ tests a wrong square alone and reverses the first block.
+
+For each kernel all eight sign triples are included. For scalar and Dirac add Green order two and ordered $q=1/2,-\eps,5/4$. Of 160 tests, 96 fail on $Q_{11}$, 16 first fail the vacuum cross check, 8 first fail at order four and 40 survive the tested matrices. With only homogeneous linear and quadratic tests the corresponding counts are 96, 24 and 40. Green order two gives $\min Q_{22}=0.00390625$ for scalar and $1.51163\,10^{-6}$ for Dirac. The scalar values at $q=1/2,5/4$ are $0.00208354,-0.000650532$. The Green order-two and $q=0$ three-particle matrices differ by a triangular pairing in all eight comparisons.
+
+\sub{Standard pairs and charge diagnostics}
+Each of two physical cells has modes $a,b$ and a purifying partner. Occupation labels $i=(n_a,n_b)$ have $w_i\propto 2^{-n_a}3^{-n_b}$. The product of pair vectors $\sum_i\sqrt{w_i}|i,\bar i\rangle$ is the unique ground state of the sum of complementary pair projections. It is a test vacuum with faithful local restrictions. Use Jordan--Wigner signs for CAR. The oscillator cutoff obeys $[a_d,a_d^*]=I-d|d-1\rangle\langle d-1|$. Finite matrices cannot satisfy the exact CCR by the trace identity. Include the purifiers in the $b$ parity $P$.
+
+For the one-cell even algebra, equal-total-parity matrix units $e_{ij}=E_{ij}/\sqrt{w_j}$ form an orthonormal GNS basis. Directly,
+\[
+ Je_{ij}=e_{ji}\quad\text{antilinearly},\qquad
+ \Delta e_{ij}=(w_i/w_j)e_{ij}.
+\]
+A twisted product through an opposite-parity $k$ gives $p_k p_j E_{ij}$, $p_i=(-1)^{n_b}$. Transport by this real diagonal change of basis gives zero difference for $S,J,\Delta$ and the vacuum in all 498 cases. With $e=\lceil d/2\rceil$, $o=\lfloor d/2\rfloor$ the two dimensions are $(e^2+o^2)^2+4e^2o^2$ and $(e^2+o^2)^2$. The difference is the negative eigenspace dimension of $\ad P$.
+\begin{center}
+\small
+\begin{tabular}{@{}lrrcc@{}}
+\toprule
+Cell & $\dim\A$ & $\dim\A^P$ & Minimum of $\Delta$ & Maximum of $\Delta$\\\midrule
+CAR and separate cutoff $d=2$ &8&4&$1/6$&6\\
+Cutoff $d=3$ &41&25&$1/36$&36\\
+Cutoff $d=4$ &128&64&$1/216$&216\\
+Cutoff $d=5$ &313&169&$1/1296$&1296\\\bottomrule
+\end{tabular}
+\end{center}
+With $A,B$ the respective mode quadratures, the squared norm ratios
+\[
+ \frac{\|(A_LB_R-\eps B_RA_L)\Omega\|^2}{\|B_RA_L\Omega\|^2},
+ \qquad
+ \frac{\|[A_L B_L,A_R]\Omega\|^2}{\|A_RA_LB_L\Omega\|^2}
+\]
+are $(0,0)$ before and $(4,4)$ after the twist, with $[A_L^2,A_R]=0$ throughout. These tests use charged fields. For the independent three-flavour S6 test take $n,2n,3n+Re$ with $e$ a unit tangential vector, $R=6,19$. Reflected lengths $2,4,6$ give $N=48^{-2}$ for scalar or $48^{-3}$ for a Weyl component. The matrix in the order $dAB',AB'd$ is $N\left(\begin{smallmatrix}1&r\\r&1\end{smallmatrix}\right)$, with $r=1,-1,0,1/9,1/4$ for ordinary, twisted, Green two, Green three and $q=1/2$. The smaller eigenvalue is $N(1-|r|)$.
+
+\sub{Exterior action, compression and the infinite shift}
+For the bilateral integer rotor $S$ with neutral spectator $P=Z$ the charge-one unitary $S\otimes P$ acts externally by $\ad Z$ on $M_2$, with eigenspaces $(I,Z)$ and $(X,Y)$ for the two signs. On the diagonal rotor algebra tensored with $M_2$ one also has the bilateral shift. Its spectrum is the circle since it is an invertible isometry and all unimodular phases occur on bounded sequences. A finite $U(1)$ representation has a lowest charge missed by all degree-one ranges. An open $n$-step shift has unit defect of rank one and characteristic polynomial $x^{4n}$ on the diagonal test algebra with spectator. Cyclic closure gives $\Z_n$, with polynomial $(x^n-1)^{b_+}(x^n-(-1)^n)^{b_-}$ where $b_\pm$ are spectator multiplicities. The tests use $n=2,\ldots,6$.
+
+Two square isometries on a finite space cannot have orthogonal nonzero ranges. Use instead $R_i v=e_i\otimes v$ from $(\C^2)^{\otimes n}$ to the next level. They satisfy $R_i^*R_j=\delta_{ij}I$ and $\sum_i R_i A R_i^*=I_2\otimes A$. The invariant algebra $\B_n$ is spanned by permutations by Schur--Weyl duality. Its dimension is
+\[
+ C_n=\sum_{k=0}^{\lfloor n/2\rfloor}\left(\binom nk-\binom n{k-1}\right)^2
+     =\frac1{n+1}\binom{2n}{n},
+\]
+using the two-row multiplicities and binomial convolution. The flip has eigenvalue $+1$ on the triplet and $-1$ on the singlet, with normalized partial trace $I/2$. Reversing the grading reverses both signs.
+
+The rectangular embedding has no intrinsic finite matrix spectrum. Compress back using normalized last-site trace, $T_n(A)=I_2\otimes\tr_{\rm last}(A)$. Its $n$th power is the scalar projection and its rank is $C_{n-1}$, since adjoining a last identity in the domain supplies every element of the range. With the neutral spectator the characteristic polynomial is $x^{4C_n-4}(x-1)^{b_+}(x+1)^{b_-}$. For $n=1,2,3,4$ the invariant dimensions are $1,2,5,14$, and the compressed ranks with spectator are $4,4,8,20$. The fixed space for $P=Z$ has dimension two. The auxiliary probe comparing $X$ with $iZY=X$ changes the displayed number of factors but gives the same normalized Hilbert--Schmidt commutator. It supplies no independent high-order moment.
+
+On the norm inductive limit under adjoining a right identity, prefixing the left identity defines a proper isometry $T$ on the invariant algebra. The flip of the first two sites is outside its range. Its spectrum as a bounded linear map is the closed unit disk. Indeed $\|(T-\lambda)x\|\ge(1-|\lambda|)\|x\|$ inside the disk, making the invertible subset relatively closed there by local uniform inverse bounds, and open by stability of inversion. It omits zero. Outside the disk use the Neumann series. Thus the compression spectrum cannot be substituted for the infinite one.
+
+\sub{Independent checks and scope}
+The three-state finite models on two, three and four sites retain $6,18,54$ dimensions. The largest intertwiner ranks for inversion are $3,9,27$ since only charge zero can be matched. These finite observable algebras have centre. The infinite proof uses faithfulness in each grade. For the $SO(3)$ example, commuting with three coordinate quarter-turns leaves a one-dimensional real linear commutant, whose proper orthogonal scalars reduce to $I$. The checker also uses a cyclic permutation of axes and a diagonal half-turn. The three-site equation for $s$ fixes the remaining sign.
+
+The generator builds 27 CSV files with 1,120 records, four JSON result files and one compressed archive of 1,280 Gram blocks. Independent checks use 45-digit Bessel recurrences on rounded radii and double-precision contractions for 640 spectra and Hermiticity defects. Exact tests cover $1\le p\le8$ and 96 six-point matrices. Separate controls differentiate the angular example and check the polar factors for both signs in every direction at $u=3/4,4$ (maximum entrywise residual below $8\cdot10^{-15}$). These finite checks concern the examples and identities only.
+
+\sub{A presentation certificate and two analytic controls}
+\begingroup\small
+\shead{Marked extensions}
+Enumerate the 384 signed permutations breadth first from the identity by right multiplication in generator order. Give each step $g\to gs_i$ a lift bit $e(g,i)$. For each of the ten relators impose
+\[
+ \sum_{k=1}^{|w|} e(gs_{i_1}\cdots s_{i_{k-1}},i_k)=r_w
+ \pmod 2,\qquad w=s_{i_1}\cdots s_{i_{|w|}},
+\]
+at every vertex. The resulting 3,840 rows share ten right-hand bits. Fix the section by setting all 383 tree bits to zero. There are $1,536+10$ unknowns. Elimination over $\mathbb F_2$ gives rank 1,539. Tree normalization determines the edge bits from the relator signs, since with zero signs every loop sums to zero by the presentation. The 128 assignments split into 32 orbits under the four effective changes of simple lifts.
+
+Each row of \texttt{presentation.csv} stores the normalized relator signs and the full edge certificate, with bit $4g+i$ of the hexadecimal integer indexed from the low end. The independent checker evaluates every relator on the double cover and computes $f(g,h)$ by summing the lifted steps from $g$ along the tree word of $h$. For each class it checks all $384^2\cdot4=589{,}824$ identities
+\[
+ f(g,h)+f(gh,s_i)=f(h,s_i)+f(g,hs_i).
+\]
+These suffice by induction on the length of the third argument, starting from the normalized identity. The checker also counts the homology diagram components, compares with the Clifford realizations and selects the two patterns of Theorem~\ref{thm:two}.
+
+\shead{Dirac gap}
+At 14 arguments from $10^{-3}$ to $128$ the computation compares the direct Bessel values and exponentially scaled differences with a 65-digit evaluation using $K_2=K_0+2K_1/u$. All gaps are positive, with a relative comparison tolerance of $2\cdot10^{-12}$ and no absolute floor. At $u=128$ the gap is approximately $2.62145\cdot10^{-61}$ and the ratio to $f$ is $0.0117415$. The integral in \S2.2 gives the all-$u$ statement.
+
+\shead{One Gaussian Fourier fibre}
+Use energy one at times $t_j=j\log 2$ for $j=1,2,3$. Test $0,e_1,e_2,e_3,e_1-e_2,e_1+e_3$. Direct evaluation on the six signed times with covariance $e^{-|t-s|}/2$ gives 36 rational exponents. Independently, for $L(a)=\sum_j 2^{-j}a_j$ and $V(a)=\sum_{ij}a_i a_j2^{-1-|i-j|}$ the log entry is
+\[
+ \log Q_{ab}=\tfrac12\big(L(a)L(b)-V(a)-V(b)\big).
+\]
+The labels $e_2,e_1-e_2$ share $(L,V)=(1/4,1/2)$. Rank is exactly five. On the five distinct $L$ values the first five Schur powers give a scaled Vandermonde Gram of full rank. The remaining terms are positive semidefinite.
+
+\clearpage
+\endgroup\markright{References}\small
+\phantomsection\addcontentsline{toc}{section}{References}
+\begin{thebibliography}{99}
+\bibitem{HK} R.~Haag and D.~Kastler, \href{https://doi.org/10.1063/1.1704187}{An algebraic approach to quantum field theory}, J. Math. Phys. \textbf{5} (1964), 848--861.
+\bibitem{DHR} S.~Doplicher, R.~Haag and J.~E.~Roberts, \href{https://doi.org/10.1007/BF01877742}{Local observables and particle statistics I}, Commun. Math. Phys. \textbf{23} (1971), 199--230.
+\bibitem{DR} S.~Doplicher and J.~E.~Roberts, \href{https://doi.org/10.1007/BF02097680}{Why there is a field algebra with a compact gauge group describing the superselection structure in particle physics}, Commun. Math. Phys. \textbf{131} (1990), 51--107.
+\bibitem{GL} D.~Guido and R.~Longo, \href{https://arxiv.org/abs/funct-an/9406005}{An algebraic spin and statistics theorem}, Commun. Math. Phys. \textbf{172} (1995), 517--533. Theorem 3.3.
+\bibitem{HM} H.~Halvorson, with an appendix by M.~M\"uger, \href{https://arxiv.org/abs/math-ph/0602036}{Algebraic quantum field theory}, arXiv:math-ph/0602036 (2006). Sections 8--10, especially Definitions 9.1 and 9.17 and Theorem 10.32.
+\bibitem{KL} A.~Klein and L.~J.~Landau, \href{https://doi.org/10.1007/BF01208260}{From the Euclidean group to the Poincar\'e group via Osterwalder--Schrader positivity}, Commun. Math. Phys. \textbf{87} (1982), 469--484.
+\bibitem{Sch} D.~Schlingemann, \href{https://arxiv.org/abs/hep-th/9802035}{From Euclidean field theory to quantum field theory}, arXiv:hep-th/9802035 (1998). Theorems 3.4, 3.7.
+\bibitem{SchW} D.~Schlingemann, \href{https://arxiv.org/abs/hep-th/9912219}{Application of Tomita--Takesaki theory in algebraic Euclidean field theories}, arXiv:hep-th/9912219 (1999). Theorems 2.1 and 2.3 and Corollary 2.4.
+\bibitem{SW} K.~Schwieger and S.~Wagner, \href{https://arxiv.org/abs/1505.00688}{Part I, Free actions of compact Abelian groups on $C^*$-algebras}, Adv. Math. \textbf{317} (2017), 224--266.
+\bibitem{Green} H.~S.~Green, \href{https://doi.org/10.1103/PhysRev.90.270}{A generalized method of field quantization}, Phys. Rev. \textbf{90} (1953), 270--273.
+\bibitem{GM} O.~W.~Greenberg and A.~K.~Mishra, \href{https://arxiv.org/abs/math-ph/0406011}{Path integrals for parastatistics}, arXiv:math-ph/0406011 (2004), Sec.~3.
+\bibitem{BS} M.~Bo\.zejko and R.~Speicher, \href{https://arxiv.org/abs/funct-an/9408002}{Completely positive maps on Coxeter groups, deformed commutation relations, and operator spaces}, arXiv:funct-an/9408002 (1994).
+\bibitem{OS1} K.~Osterwalder and R.~Schrader, \href{https://doi.org/10.1007/BF01645738}{Axioms for Euclidean Green's functions}, Commun. Math. Phys. \textbf{31} (1973), 83--112.
+\bibitem{OS2} K.~Osterwalder and R.~Schrader, \href{https://doi.org/10.1007/BF01608978}{Axioms for Euclidean Green's functions II}, Commun. Math. Phys. \textbf{42} (1975), 281--305.
+\bibitem{FO} J.~Fr\"ohlich and K.~Osterwalder, \href{https://ncatlab.org/nlab/files/FrohlichOsterwalder1975.pdf}{Is there a Euclidean field theory for fermions?}, Helv. Phys. Acta \textbf{47} (1974), 781--805.
+\bibitem{StW} R.~F.~Streater and A.~S.~Wightman, \href{https://press.princeton.edu/books/paperback/9780691070629/pct-spin-and-statistics-and-all-that}{PCT, Spin and Statistics, and All That}, Princeton University Press, Princeton, NJ, Princeton Landmarks edition (2000). ISBN 978-0-691-07062-9.
+\bibitem{BW} J.~J.~Bisognano and E.~H.~Wichmann, \href{https://doi.org/10.1063/1.522605}{On the duality condition for a Hermitian scalar field}, J. Math. Phys. \textbf{16} (1975), 985--1007.
+\bibitem{DHR2} S.~Doplicher, R.~Haag and J.~E.~Roberts, \href{https://doi.org/10.1007/BF01646454}{Local observables and particle statistics II}, Commun. Math. Phys. \textbf{35} (1974), 49--85.
+\bibitem{Howlett} R.~B.~Howlett, \href{https://doi.org/10.1112/jlms/s2-38.2.263}{On the Schur multipliers of Coxeter groups}, J. London Math. Soc. (2) \textbf{38} (1988), 263--276.
+\bibitem{Boyd} R.~Boyd, \href{https://arxiv.org/abs/1811.00400}{The low-dimensional homology of finite-rank Coxeter groups}, arXiv:1811.00400v2 (2020), Definition 1.1 and Theorem A.
+\end{thebibliography}
+\end{document}

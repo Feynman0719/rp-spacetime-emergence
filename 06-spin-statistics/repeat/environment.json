@@ -1,0 +1,10 @@
+{
+  "blas_threads_requested": 1,
+  "numpy": "2.2.4",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "python": "3.13.2",
+  "randomness": "none",
+  "scipy": "1.15.2",
+  "source_sha256": "1ad6dcf5815c44466ba99c5059929be7574374532d845d0172adeeeefedcf028",
+  "sympy": "1.13.3"
+}

@@ -1,0 +1,5 @@
+spin,twist,beta_overlap,relative_defect_norm2,same_flavor,different_flavor,bilocal_commutes
+0,0,1,0,1,1,1
+0,1,-1,4,1,-1,1
+1/2,0,1,0,-1,-1,1
+1/2,1,-1,4,-1,1,1

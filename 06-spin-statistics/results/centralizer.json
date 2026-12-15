@@ -1,0 +1,14 @@
+{
+  "centralizer_linear_dimension": 1,
+  "pair_signs": [
+    1
+  ],
+  "proper_orthogonal_scalars": [
+    1
+  ],
+  "twist_commutator_ranks": [
+    2,
+    2,
+    0
+  ]
+}

@@ -1,0 +1,5 @@
+kind,twist,norm4,norm6,fixed
+U1,0,0,0,0
+U1,1,4,4,0
+SU2,0,0,0,0
+SU2,1,4,4,0
