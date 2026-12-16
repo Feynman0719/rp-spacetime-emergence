@@ -1,7 +1,0 @@
-field,mass,cubic_symmetry,equations,unknowns,rank,nullity,predicted
-Maxwell,0,0,414,126,122,4,4
-Maxwell,0,1,830,126,125,1,1
-Proca,1,0,1815,192,182,10,10
-Proca,1,1,2463,192,191,1,1
-Proca,2,0,1815,192,182,10,10
-Proca,2,1,2463,192,191,1,1

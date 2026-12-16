@@ -1,7 +1,0 @@
-{
-  "entries": 25,
-  "equal": true,
-  "filter": "results/**/*.csv, results/**/*.json, figures/*.png",
-  "mismatches": [],
-  "reference": "work/spin/final1"
-}

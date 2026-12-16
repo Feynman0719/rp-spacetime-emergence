@@ -1,7 +1,0 @@
-{
-  "entries": 19,
-  "equal": true,
-  "filter": "results/**/*.csv, results/**/*.json, figures/*.png",
-  "mismatches": [],
-  "reference": "work/stab/all3"
-}

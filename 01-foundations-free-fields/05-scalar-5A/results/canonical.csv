@@ -1,8 +1,0 @@
-model,candidates,nullity,equivalent,expected
-KG,1,1,True,True
-swap,1,1,True,True
-shear_8,50,1,True,True
-rational_shear,1,1,True,True
-two_shears,8,1,True,True
-rank2_std,1,1,True,True
-rank2_twisted,2,0,False,False
