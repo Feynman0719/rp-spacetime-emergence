@@ -1,0 +1,216 @@
+\input{style.tex}
+\init{U}{Common conventions and links between parts}
+\topic{U.0}{What can observation records determine?}{Introduction}
+\lead{A positive form makes a space of states. Choosing a future singles out an orientation. Comparing distinct settings constrains the geometry of translations. To recover local physics one must still identify which operators belong to which regions.}
+
+\head{Three routes through the results}
+\textbf{Euclidean data.} Part II starts with ordered words. It obtains signs on separated configurations under reflection positivity, even locality, clustering and further exchange tests. Passage to the graded input of Part I needs control of coincidences, as U.5b shows. For scalars, I.R derives a metric and a mass representation. Under additional probability and surface assumptions, I.3--I.4 lead to an observable net.
+
+\textbf{Time records.} Part V first constructs one positive translation and a proper half-sided modular inclusion. A joint law with complementary settings, control symmetry and pulse comparisons can give four translations. G17 already determines the Lorentz action on them. V.4 checks compatibility with III-A in explicit coordinates. It supplies no independent evidence for G17. To obtain a representation on states and transport wedge algebras one also needs the product and opposition tests in V.5.
+
+\textbf{Finite systems.} Part IV compares a uniform algebra distance with a limit on fixed probes. In its chiral example one first obtains an inclusion in modular time. Only the half-sided modular inclusion theorem then furnishes the associated physical translation.
+
+\head{What the reverse construction means}
+With unrestricted bounded wedge letters, V.5b encodes every member of the stated wedge class. Within that class the record conditions have no greater discriminating power than the wedge axioms. The physical content of the forward construction depends on which letters are supplied independently. V.5c gives three different outcomes for bounded regions.
+\caveat{The routes require a common identification before their conclusions describe a single theory. Positivity alone selects neither dimension nor local interactions.}
+\loc{U denotes common material, K the main synthesis, T the complete technical study. Numbering inside each T chapter is local. III includes studies A and B.}
+
+\topic{U.1}{Conventions and domains}{Notation}
+\head{Time and orientation}
+Inner products are linear in the second argument. We use $c=\hbar=1$, natural logarithms, $d_{\rm st}=1+d_{\rm sp}$, Minkowski signature $(+,-,\ldots,-)$ and a positive Euclidean metric. The $d$ in V, D05 is spatial, while that in III-A counts spacetime coordinates. We set
+\[
+ T(a)=e^{\ii aP},\qquad
+ \sigma_s^M=\ad\Delta_M^{\ii s},\quad
+ D_M(r)=\Delta_M^{-\ii r/(2\pi)},\quad
+ D_M(r)T(a)D_M(-r)=T(e^ra).
+\]
+The last relation assumes an inward positive translation. Active insertion uses $\ad T(u)$ with $u=\ii\tau$. The insertion parameter of III-A, Section 2 is $t=-u=-\ii\tau$.
+
+For a negative half-sided modular inclusion (HSMI), $N\subseteq M$ share a cyclic and separating vector $\Omega$ and $\sigma_s^M(N)\subseteq N$ for every $s\le0$. Proper means $N\ne M$. Cyclicity for $N'\cap M$ is extra. In IV the parameter in $e^{-\ii t h}$ is modular time.
+
+\head{Reflections and grading}
+Use the ordered $B_4$ normals $n_0=e_0$, $n_i=(e_{i-1}-e_i)/\sqrt2$, $1\le i\le3$, and $r_n=I-2nn^t$. The antilinear $\Theta_n$ reverses word order. Both off-diagonal Dirac or Weyl blocks have a minus sign in the geometric convention. Then $\Theta_n^2=I$. For orthogonal normals $(\Theta_n\Theta_m)^2=(-1)^kI$ with $k$ odd labels. In pair order $01,02,03,12,13,23$ the reflection products have orders $4,2,2,3,2,3$. Their corresponding powers on one spinor have signs $-,-,-,+,-,+$.
+
+$J_W$ is the Tomita conjugation. For grading $\Gamma_{\rm gr}$ write $P_\pm=(I\pm\Gamma_{\rm gr})/2$ and $\zz=P_+-\ii P_-$. Under the field hypotheses the geometric implementer is $\zz J_W$. Keep this twist distinct from second quantization $\Gamma(T)$ and V's product comparison $C_{\rm pol}$.
+
+\head{Forms}
+$S_r$ denotes a moment. S4 and S6 name specific limits of II. Reflection positivity (RP) uses $\omega((\Theta_n F)G)$, state positivity uses $\omega(A^*B)$, and future projection uses a real inner product. Test a rectangular block $Q_{ij}$ within the full Gram matrix.
+\loc{T-I (1.1)--(1.2), T-II Axiom 1.1, T-III-B Proposition 2.2, T-IV Theorem 7.5, T-V S01--S06.}
+
+\topic{U.2}{When finite tests suffice}{Compactness}
+\lead{Specify the candidate space, test family, tolerance, order of limits and intended output. A common bound must survive the increase in the number of tests.}
+\result{Lemma U.2}
+For a nonempty compact space $K$, a nonempty index set $I$ and lower semicontinuous $r_i:K\to[0,\infty]$,
+\[
+ \min_{z\in K}\sup_{i\in I} r_i(z)
+ =\sup_{\varnothing\ne F\subset I,\ F\ {\rm finite}}
+     \min_{z\in K}\max_{i\in F} r_i(z).
+\]
+In particular, zero on the right gives a common exact solution. A finite value $\delta$ gives a common solution with all residuals at most $\delta$.
+
+\prooftext The left side dominates each finite minimum. If the right side is finite, denote it by $a$. Each finite maximum attains its minimum. Thus the closed sets $\{r_i\le a\}$ have the finite intersection property. Compactness supplies their common point. The infinite case follows from the first inequality. \hfill$\square$
+
+\head{Three uses}
+\begin{enumerate}
+\item For fixed data on a dense sequence of tests, $\sum_i2^{-i}\min(1,r_i)=0$ detects simultaneous vanishing. Extend by continuity in the tested variables. See I.1, II.2 and V.5.
+\item The ultraweak operator balls of III.2 and the weakly compact function balls of I.4 support finite simultaneous constraints. In III.3 the bound $B_n$ may depend on the region but must precede the test count.
+\item If failure forces $b(r)\ge c>0$ for every sufficiently small $r$, a zero lower limit rules it out. I.2 uses this observation. In III.1 a composition estimate additionally propagates small errors to fixed times.
+\end{enumerate}
+\caveat{Weak limits can lose unitarity or multiplicative identities. The orthonormal sequence in a Hilbert space converges weakly to zero with unit norms. Powers of the bilateral shift converge weakly to zero although their adjoint products are the identity.}
+\loc{See III.3b for the convexification step used before passing to products.}
+
+\topic{U.3}{Identifying two reconstructions}{Equivalence on the cyclic space}
+\lead{A match of spectra or factor types leaves the correspondence of observables undetermined. Joint Gram data can fix it.}
+Use the same labels for bounded generators, adjoints and the empty word. Put $x_j(w)=\pi_j(w)\Omega_j$ on $\HH_j$ for $j=1,2$. Assume these word vectors have dense span and that each specified regional algebra is the double commutant of the generators with its labels.
+
+\result{Theorem U.3}
+Equality of $\ip{x_1(v)}{x_1(w)}$ and $\ip{x_2(v)}{x_2(w)}$ for all words is equivalent to a unitary identifying vacua and labelled generators. It is unique. It carries the regional algebras and the modular data of standard wedge pairs into each other. Vacuum-preserving symmetries acting identically on words are intertwined as well.
+
+\prooftext The null linear combinations agree, so the word correspondence extends to a surjective isometry. Prefixing a letter intertwines the bounded generators on a dense set, hence everywhere. Take double commutants. For a standard pair the map intertwines $a\Omega\mapsto a^*\Omega$ on the whole algebra core. Closure and uniqueness of polar decomposition give the claim. The converse follows by isometry. \hfill$\square$
+
+\head{Finite lists}
+If $\norm{G_1-G_2}\le\delta$ for positive Gram matrices, embed the two spans isometrically by sending their vectors to the corresponding columns of $\sqrt{G_j}$. Combinations with the same coefficient column $c$ differ by at most $\sqrt\delta\,\norm c$. Indeed $G_1\le G_2+\delta I$ and the reverse inequality give the square-root estimate by operator monotonicity. The latter follows by writing the integrand below as $I-t(A+tI)^{-1}$ times the scalar weight.
+\[
+ \sqrt A=\frac1\pi\int_0^\infty A(A+tI)^{-1}\frac{dt}{\sqrt t}
+\]
+One column of lengths $0,\sqrt\delta$ shows the exponent is sharp.
+\caveat{Embeddings of different finite lists need not agree. For unbounded fields one first needs domains and a bounded realization. Translation labels, time orientation and support assignments are part of the data.}
+\loc{T-I Definition 1.3 and Proposition 1.4, T-II Definition 1.4, T-III-A Section 9, T-III-B Section 5.}
+
+\topic{U.4}{An operational distance for inclusion}{Exact binary experiment}
+Let $N\subseteq M$ be von Neumann algebras with common identity and let $\alpha:M\to M$ be normal, positive and unital. Choose normal states $\rho,\eta$ agreeing on $N$ with equal prior probabilities. After composition with $\alpha$, use $0\le E\le I$ in $N$ to guess the first state. Independently flip the answer with probability $(1-s)/2$, $0<s\le1$. Define
+\[
+ p_s=\tfrac12\big[1+s(\rho-\eta)(\alpha(E))\big],
+ \qquad d(\alpha)=\sup_{x=x^*\in N,\ \norm x\le1}\dist(\alpha(x),N).
+\]
+\result{Theorem U.4}
+Optimizing over these pairs and effects gives
+\[
+ \sup p_s=(1+s d(\alpha))/2,\qquad
+ \mathcal I_s(\alpha):=\sup D_{\rm KL}({\rm Ber}(p_s)\Vert{\rm Ber}(1/2))
+       =F(s d(\alpha)),
+\]
+\[
+ F(y)=\tfrac12[(1+y)\log(1+y)+(1-y)\log(1-y)],\qquad
+ \tfrac12 y^2\le F(y)\le(\log 2)y^2\quad (|y|\le1).
+\]
+Here $0\log0=0$. The divergence concerns the correctness bit, whereas III.1 compares output states by Araki entropy.
+
+\prooftext Since $N$ is ultraweakly closed, the distance of a self-adjoint element to $N$ equals its norm as a functional on the preannihilator of $N$. One can take self-adjoint normal functionals of norm at most one by choosing a phase and symmetrizing. Their positive and negative parts have equal mass $a\le1/2$ because the identity lies in $N$. For $a>0$ division by $a$ gives a pair agreeing on $N$. Conversely half a difference of such states is admissible. Thus
+\[
+ d(\alpha)=\tfrac12\sup_{\rho|_N=\eta|_N}
+ \norm{((\rho-\eta)\circ\alpha)|_N}
+ =\sup_{\rho,\eta,E}|(\rho-\eta)(\alpha(E))|.
+\]
+For the last equality write $x=2E-I$. Interchanging the states changes the sign. Substitution into the binary divergence gives $F$. Integrating $F'(y)=\operatorname{arctanh}y$ yields
+\[
+ F(y)=\sum_{k\ge1}\frac{y^{2k}}{2k(2k-1)} .
+\]
+Use the first term and the sum at $1$ for the two bounds. \hfill$\square$
+\loc{T-III-A Proposition 8.3 and T-IV Proposition 6.1. A single probe gives a lower bound.}
+
+\topic{U.4b}{Different limits of the same experiment}{Time composition}
+\lead{One successful discrimination can refute inclusion. Proving inclusion requires controlling the supremum.}
+\head{Standard pairs}
+For the common standard vector in III.1 let $\alpha_t=\sigma^M_{-t}$ for $t>0$. For any prescribed $0<s(t)\le1$,
+\[
+ \forall t>0,\ \alpha_t(N)\subseteq N
+ \quad\Longleftrightarrow\quad
+ \liminf_{t\downarrow0}\frac{\mathcal I_{s(t)}(\alpha_t)}
+                              {s(t)^2t^2}=0.
+\]
+On separable spaces one may use a norm dense countable subset of the agreeing pairs and an ultraweakly dense countable family of effects. At fixed time this follows from norm continuity in the pairs and normality in the effect.
+
+\prooftext By U.4 the right side means $d(t_j)=o(t_j)$ on a sequence $t_j\downarrow0$. Approximate images of self-adjoint contractions in $N$ by self-adjoint elements of $N$ of norm at most $1+d(t)+\eps$. Applying the approximation twice and taking $\eps\downarrow0$ yields
+\[
+ 1+d(t+u)\le(1+d(t))(1+d(u)).
+\]
+For $T>0$ and $m_j=\lfloor T/t_j\rfloor$ we have $d(m_jt_j)\le e^{T d(t_j)/t_j}-1\to0$. Strong continuity and strong closedness yield inclusion at $T$. The converse has $d(t)=0$ everywhere. \hfill$\square$
+
+\head{Finite CAR systems}
+For $\theta_j=\arcsin s_j((I-P)UP)$ in IV.1,
+\[
+ \mathcal I_s=F\big(s\sin(\min\{2\sum_j\theta_j,\pi/2\})\big).
+\]
+For fixed $s>0$, as the positive trace norm $T$ of the cross block tends to zero, $\mathcal I_s/T^2\to2s^2$. Indeed $\sum\theta_j/T\to1$ uniformly in the rank. In the window $\tau/N$ of IV.3 the limiting value is $F(s\sin(\min\{c_*|\tau|,\pi/2\}))$ locally uniformly by continuity.
+\caveat{The optimizing states may vary with size. A chiral limit on fixed packets can behave differently. Properness is always a separate check.}
+\loc{III.1 and IV.1--IV.4.}
+
+\topic{U.5}{From separated signs to a graded law}{A sufficient extension test}
+\lead{Coincidences on a partial diagonal can escape a test that approaches only the full diagonal.}
+Start on the tensor algebra of II with the translation, centering, parity, temperateness, reflection labels and RP of I. Assign grades $k_i$. At every order assume the exchange identity with $\epsilon_\tau=(-1)^{k_ik_{i+1}}$ for each adjacent transposition $\tau$ on separated configurations. II.2 applies within its homogeneous family. Mixed exchanges require their own tests.
+
+Let $\mathcal D_r$ be the union of pair diagonals. Choose a smooth radial compactly supported $0\le\chi\le1$ equal to one near zero. Swap labels and positions together on tests. Set
+\[
+ b_a(X)=1-\prod_{i<j}\Big(1-\chi((x_i-x_j)/a)\Big).
+\]
+Allow prescribed graded-symmetric contact terms $C_r$, possibly zero. For $T_r=S_r-C_r$ require for all $r,\tau$ and compactly supported smooth $\varphi$
+\[
+ \liminf_{a\downarrow0}
+ \big(|T_r(b_a\varphi)|+|T_r(b_a\,\tau\varphi)|\big)=0
+\]
+This holds, for instance, for locally finite measures whose variation gives $\mathcal D_r$ zero mass.
+
+\result{Theorem U.5}
+The law descends to the graded algebra and retains RP.
+
+\prooftext The symmetric multiplier $1-b_a$ vanishes near $\mathcal D_r$. A partition of unity reduces its support to products of separated patches. Therefore at each $a>0$
+\[
+ |S_r(\varphi)-\epsilon_\tau S_r(\tau\varphi)|
+ \le |T_r(b_a\varphi)|+|T_r(b_a\,\tau\varphi)|
+\]
+Taking the lower limit kills the exchange ideal in all surrounding words. Reflection reverses order and preserves grade, hence preserves this ideal. The positive Gram form descends. \hfill$\square$
+\caveat{More singular symmetric distributions may also descend. No probability realization or spectral density follows from this argument.}
+\loc{Compare the ordered input T-II, Axiom 1.1 with the algebra of T-I.}
+
+\topic{U.5b}{A contact term invisible to open cuts}{Counterexample}
+\lead{Add a local fourth cumulant that remembers the order of two independent real scalar fields. No contact block can join opposite open half-spaces.}
+Take the free Euclidean law $\omega_0$ with equal positive masses. Labels 1 and 2 are even. For real $\lambda\ne0$ put
+\[
+ K(i_1 f_1,\ldots,i_4 f_4)
+ =\lambda\,c_{i_1 i_2 i_3 i_4}
+            \int_{\R^4} f_1(x) f_2(x) f_3(x) f_4(x)\,d^4x,
+ \quad c_{1122}=c_{2211}=1
+\]
+All other coefficients vanish. A letter $if$ pairs a species and a test function. For each word sum over collections $\mathcal B$ of disjoint four-element subsets. Retain the induced order in each subset and in the complement. Include the empty collection.
+\[
+ Lw=\sum_{\mathcal B}\left(\prod_{B\in\mathcal B}K(w|_B)\right)
+                  w|_{(\cup\mathcal B)^c},\qquad
+ \omega(w)=\omega_0(Lw)
+\]
+This preserves normalization, centering, parity, translations and temperateness and leaves the two-point functions unchanged.
+
+\head{Positivity at all lengths}
+Reality and reversal symmetry give $L\Theta_n=\Theta_nL$. For words supported in the positive open side, opposite supports make a mixed contact block vanish. Thus
+\[
+ \omega((\Theta_n F)G)=\omega_0((\Theta_n LF)LG).
+\]
+Since $LF$ stays on the positive side, this proves RP for all finite lists and every normal. Multiplicativity of $L$ is unnecessary.
+
+\head{A separating test}
+All separated moments coincide with the free moments, hence pass separated L, K, S4 and S6. For a common nonzero real test $f$ the words 1122 and 1212 differ by $\lambda\int f^4$. This prevents descent to the even polynomial algebra of I.
+\caveat{The example defines an ordered functional. It does not construct a commutative probability law or an interacting field.}
+\loc{Compare T-I Counterexample 3.2, which concerns anisotropy inside the graded algebra. For scalar RP see \src{https://arxiv.org/pdf/0705.0712\#page=2}{Jaffe and Ritter, Theorem 1}.}
+
+\topic{U.6}{What follows when the tests compose?}{Conditional synthesis}
+\result{Synthesis}
+Here is one sufficient chain. Each step specifies the input still needed at that stage.
+
+\begin{enumerate}
+\item Give joint records and a complementary pair as in G11. Use the two R05 tests on each marginal, optionally replacing the energy response by V.2. Require totality of each setting separately on the common space. The future algebras at each setting are type $\tIII$ factors with proper negative HSMI. Complementarity and relabelling force control rank two.
+
+\item Add the pulse and measurability tests of V.3 or V.3c. G17 supplies four translations and the Lorentz action on them. V.4 is a compatibility check of information already obtained in G17, expressed in the normalization of III-A (A1)--(A3). Add the measurability, product and antipodal commutation conditions of V.5 for an ordinary wedge net with modular boosts.
+
+\item Add III.2's vector approximation over increasing bounded regions. Under the standard wedge hypotheses this is equivalent to generation of the wedges by bounded intersections. III.4b determines the central action on the local subspace. V.5c shows why this test is independent.
+
+\item For fields check III.3's grading, net, vacuum, localization and covariance hypotheses in the chosen representation. Compare separated continuations under III-B with II. To include coincidences use U.5 or another extension criterion. For a scalar law leading through I.3--I.4 to an observable net, verify identification by U.3.
+\end{enumerate}
+
+\prooftext Use H03--H05, R05, S05--S06 and G13 for step 1. Use G15--G17 and G30--G36 followed by III-A Criterion 5.1 and Theorem 5.2 for step 2. Apply III.2b and III.3c on their stated spaces for the last steps. \hfill$\square$
+
+\head{Two limits on the interpretation}
+With arbitrary bounded wedge letters V.5b reverses the construction. On the specified output class the record conditions have no greater discriminating power than the wedge axioms. The physical content of the forward implication depends on which letters are given independently.
+
+Part IV supplies a one-direction alternative only after the limiting inclusion has been proved. Its $t$ is modular time. \textbf{Only after applying the HSMI theorem} may one use the associated physical translation in V. Its parameter $a$ is distinct from $t$. The example supplies no joint G11 law.
+\loc{No minimality or simultaneous realization in one nonperturbative interacting theory is asserted.}
+\end{document}

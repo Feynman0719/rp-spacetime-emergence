@@ -1,0 +1,454 @@
+part	label	kind	number	line	page	title
+I	ax:E	Axiom	1.1	192	4	E, Euclidean moments
+I	ax:HK	Axiom	1.2	215	5	HK, the observable net
+I	def:bridge	Definition	1.3	222	5	Conditional observable bridge
+I	prop:bridge	Proposition	1.4	234	6	Comparison on the specified observable algebra
+I	ex:gauss	Example	1.5	256	6	Gaussian Weyl realization
+I	L275	Remark	1.6	275	7	Topology of the surface limit
+I	ex:speeds	Counterexample	1.7	286	7	Common localization and spectral speeds
+I	th:pencil	Theorem	1.8	343	9	Finite propagation criterion
+I	ex:tails	Counterexample	1.9	401	10	Invisible canonical tails and a last moment
+I	th:matched	Theorem	1.10	440	11	Finite canonical system with a matched cone
+I	th:cone	Theorem	2.1	484	13	Spectral cone on the time quotient
+I	ty:aff	Theorem	Theorem M′	535	15	affine metric
+I	lem:angle	Lemma	2.2	599	16	A two-plane bound
+I	ty:M	Theorem	Theorem M	677	19	scalar
+I	lem:shift	Lemma	2.3	695	19	Shift and interpolation
+I	ty:F	Theorem	Theorem F	702	20	two charges
+I	cor:polyF	Corollary	2.4	787	22	Polynomial inverse in F
+I	ty:V	Theorem	Theorem V	834	23	geometric labels
+I	cor:roots	Corollary	2.5	928	26	Connected reflection families
+I	lem:growth	Lemma	2.6	973	27	Polynomial growth and a two-plane bound
+I	ty:T	Theorem	Theorem T	993	28	a sharp $B_4$ threshold
+I	ty:A0	Theorem	Theorem A0	1047	31	finite spectra
+I	th:law	Theorem	3.1	1088	33	Conditional Gaussian law
+I	ex:contact	Counterexample	3.2	1265	40	All-order anisotropic contact
+I	prop:contacts	Proposition	3.3	1287	41	Contact supports of graded formal moments
+I	lem:sep	Lemma	4.1	1320	42	Separation
+I	ty:L	Lemma	Lemma L	1340	43	independent limits
+I	ty:A	Theorem	Theorem A	1414	47	all mass moments
+I	ty:Ftwo	Theorem	Theorems F3′ and F2	1572	54	real scalar probability
+I	ty:X	Theorem	Theorem X	1640	57	bounded-cylinder tests
+I	cor:extra	Corollary	4.2	1710	60	An observable bridge beyond a Gaussian law
+I	ty:D	Theorem	Theorem D	1746	62	two disjoint collision balls
+I	ty:Dp	Theorem	Theorem D′	1771	62	differential identities
+I	ty:P	Theorem	Theorem P	1798	64	one high frequency in one pair
+I	ex:C3	Counterexample	4.3	2167	78	C3, tempered formal moments
+I	th:W	Theorem	4.4	2372	84	W, transfer from a linear wedge space
+I	lem:wedgecheck	Lemma	4.5	2420	86	An analytic-vector sufficient condition for the wedge hypothesis
+I	prop:loc	Proposition	4.6	2440	87	A localized pair test
+I	prop:crit	Proposition	4.7	2572	91	Critical flow in the stated one-loop system
+I	prop:mass	Proposition	4.8	2716	94	Loss of sensitivity at positive mass
+I	cor:chain	Corollary	5.1	2746	96	Four affine tests and a surface observable
+II	ax:E	Axiom	1.1	144	2	E, ordered Euclidean data
+II	ax:HK	Axiom	1.2	162	3	HK, observable vacuum net
+II	def:field	Definition	1.3	166	3	Additional structures
+II	def:bridge	Definition	1.4	172	3	Conditional observable bridge
+II	rem:bridge	Remark	1.5	181	3	Conditional identification
+II	L199	Example		199	4	Gaussian Weyl realization
+II	def:charged	Definition	1.6	274	6	Charged continuation condition
+II	ce:angular	Counterexample	1.7	279	6	A scalar test for the finite symmetry
+II	lem:square	Lemma	2.1	306	7	Vacuum polarization
+II	ax:P	Axiom	2.2	324	7	P, common projective action
+II	prop:32	Proposition	2.3	329	7	Central extensions with marked quotient
+II	thm:two	Theorem	2.4	381	9	Two surviving patterns
+II	lem:polar	Lemma	2.5	422	10	Polar factor and half-space positivity
+II	thm:wrong	Theorem	2.6	503	12	Exclusion for constant invertible antilinear label reflections
+II	def:dhr	Definition	3.1	624	15	Localized charge
+II	thm:gl	Theorem	3.2	634	15	Guido--Longo sector theorem, \cite{GL}
+II	thm:twist	Theorem	3.3	678	17	Two extensions with the same observable data
+II	ce:fixed	Counterexample	3.4	704	17	Relative signs and the fixed-point restriction
+II	ce:L	Counterexample	3.5	724	18	Two scalar components
+II	ce:u1	Counterexample	3.6	784	20	A single charged generator
+II	ax:frames	Axiom	4.1	825	21	N1 and N2
+II	thm:beta	Theorem	4.2	839	21	Exterior automorphism
+II	cor:central	Corollary	4.3	894	23	Centralizer criterion
+II	lem:chain	Lemma	4.4	952	25	Extending RL to neutral pairs
+II	thm:scalar	Theorem	4.5	967	26	Scalar exchange
+II	L1007	Definition	4.6	1007	27	Reduction on the given space
+II	prop:lift	Proposition	4.7	1010	27	Lift and untwist
+II	ce:clock	Counterexample	4.8	1047	28	Three-state lattice
+II	lem:ratio	Lemma	4.9	1078	29	Adjacent-sector phase ratio
+II	thm:weak	Theorem	4.10	1157	32	Weak reconstruction
+II	ax:LK	Axiom	5.1	1230	34	L and K
+II	thm:S4	Theorem	5.2	1238	34	Two-point exchange
+II	lem:S6	Lemma	5.3	1269	35	Information in S6
+II	L1296	Proposition		1296	35	A sufficient Wightman or OS setting
+II	thm:prop	Theorem	5.4	1308	36	Propagation from asymptotic to exact exchange
+II	prop:green	Proposition	5.5	1376	38	Survival and detection
+II	prop:dim	Proposition	5.6	1419	39	Statistical dimension and order
+II	L1435	Proposition		1435	40	Reflection positivity of ordered pairings
+II	cor:identification	Corollary	5.7	1484	41	Dimension one, normal exchange and the sector theorem
+III-A	p:j	Proposition	2.1	134	3	Reflection into the commutant
+III-A	t:circle	Theorem	2.2	147	3	Ordered circle RP
+III-A	t:line	Theorem	2.3	175	4	Ordered line RP
+III-A	p:rays	Proposition	3.1	212	5	One and two rays
+III-A	p:finite	Proposition	3.2	223	5	Finite obstructions
+III-A	t:cone	Theorem	4.1	268	7	Rank-two criterion
+III-A	c:count	Corollary	4.2	363	9	A rank test in the algebraic data
+III-A	l:bound	Lemma	4.3	380	10	Dimension of determinant-one cone symmetries
+III-A	t:three	Theorem	4.4	387	10	Two moving planes and one shift
+III-A	p:minimal	Proposition	4.5	408	11	Attainment and the meaning of minimality
+III-A	p:sample	Proposition	4.6	463	13	Finite verification of a proposed translation basis
+III-A	t:irred	Theorem	4.7	494	14	Transverse planes and an irreducible action
+III-A	l:shared	Lemma	4.8	526	16	Two flows sharing an expanding eigenline
+III-A	t:star	Theorem	4.9	556	17	A connected configuration of null rays
+III-A	c:discriminant	Corollary	4.10	605	18	One scalar distinguishing three and four
+III-A	crit	Criterion	5.1	636	19	Compatibility of one wedge
+III-A	t:lift	Theorem	5.2	646	19	Unitary lift and wedge net
+III-A	p:local	Proposition	5.3	676	20	Local intersections and recovery of wedges
+III-A	p:edge	Proposition	5.4	697	21	One edge displacement
+III-A	p:actualmi	Proposition	5.5	735	23	A shared null boundary in the reconstructed net
+III-A	t:all	Theorem	6.1	770	24	Simultaneous hyperplane RP on separated words
+III-A	t:field	Theorem	6.2	808	25	An energy-damped scalar limit
+III-A	x:singlet	Example	7.1	976	32	A pure two-site state
+III-A	l:fock	Lemma	7.2	989	32	From a standard real space to a standard algebra
+III-A	t:mass	Theorem	7.3	1002	33	Information lost by keeping one inclusion
+III-A	p:consistency	Proposition	7.4	1026	33	Consistency with spacetime wedges
+III-A	p:bounded	Proposition	7.5	1046	34	Bounded local approximants to a scalar field
+III-A	x:orthant	Example	7.6	1098	36	Four algebras and a four-dimensional orthant
+III-A	x:spectator	Example	7.7	1109	36	The opposite wedge is extra
+III-A	x:speeds	Example	7.8	1117	37	Separate boosts and failure of diagonal gluing
+III-A	p:ratio	Proposition	7.9	1156	38	A dimensionless dynamical choice
+III-A	p:order	Proposition	8.1	1172	39	Restriction and resolvents
+III-A	t:information	Theorem	8.2	1215	40	A single reference and its invisible perturbations
+III-A	p:distance	Proposition	8.3	1333	44	Size of the inclusion defect
+III-A	x:markov	Example	8.4	1366	45	Exact Markov recovery with modular leakage
+III-A	x:deep	Example	8.5	1400	46	Full modular order without a half-sided orbit
+III-A	p:same	Proposition	8.6	1412	46	Same reference, full tensor factor
+III-A	p:cp	Proposition	9.1	1463	47	Continuous homogeneous transfer
+III-A	x:cp	Example	9.2	1480	48	Two channels
+III-A	t:twist	Theorem	10.1	1501	48	Indistinguishability of a parity twist
+III-A	x:aux	Example	10.2	1532	50	A probe invisible to the chosen observables
+III-A	p:para	Proposition	10.3	1548	50	The surviving multiplicity
+III-A	x:charged	Example	10.4	1564	51	Even exchange and two failures of charged tests
+III-A	p:direct	Proposition	11.1	1618	53	Simultaneous direct checks
+III-A	p:timelike	Proposition	11.2	1643	54	Timelike words inside the wedge
+III-B	t:edge	Theorem	2.1	154	3	One displaced graded commutator
+III-B	p:central	Proposition	2.2	197	5	Which central rotation is available
+III-B	t:limit	Theorem	3.1	222	6	Covariant damped limit
+III-B	c:noodd	Corollary	3.2	354	11	An obstruction on the observable space
+III-B	p:theta	Proposition	4.1	414	12	Label reflections and their squares
+III-B	l:glue	Lemma	4.2	435	13	Continuation through a change of Euclidean order
+III-B	t:rp	Theorem	4.3	465	14	Simultaneous graded hyperplane positivity
+III-B	p:eval	Proposition	4.4	499	15	Evaluation from the bounded approximants
+III-B	l:strip	Lemma	5.1	522	16	Strip boundary and translations
+III-B	l:graph	Lemma	5.2	541	17	Wedge polynomials in the Tomita graph
+III-B	t:action	Theorem	5.3	567	18	Conjugation on the limiting fields
+III-B	t:compare	Theorem	5.4	612	19	Comparison in the tube and on the boundary
+III-B	c:recover	Corollary	5.5	722	23	Recovering the label adjoint on the nonzero multiplet
+III-B	x:klein	Example	5.6	736	23	A convention change and an inconsistent untwisting
+III-B	l:shell	Lemma	6.1	766	24	Shell metrics and locality
+III-B	t:freebw	Theorem	6.2	807	26	Free wedge graph
+III-B	p:radial	Proposition	6.3	873	28	Two representations of the reflected kernel
+III-B	l:bound	Lemma	7.1	920	29	Annihilation with two energy weights
+III-B	t:approx	Theorem	7.2	950	30	Local CAR and Weyl constructions
+III-B	t:rate	Theorem	7.3	1146	36	Squeezing the full norm by the vacuum column
+III-B	l:moment	Lemma	7.4	1184	37	Two constants in closed form
+III-B	p:boost	Proposition	7.5	1217	37	Leading covariance defect of the cutoff
+III-B	x:speed	Example	8.1	1300	40	Two velocities for vectors and curvatures
+III-B	t:wrong	Theorem	8.2	1319	40	Wrong statistics cannot be repaired by a constant label matrix
+III-B	x:time	Example	8.3	1341	41	The null relation and the order defect
+III-B	p:sector	Proposition	9.1	1504	46	Unitary charges and general statistical dimension
+III-B	t:twist	Theorem	9.2	1526	47	Preserved modular flows and products of conjugations
+III-B	x:two	Example	9.3	1555	48	The same two-point functions and different mixed exchange
+III-B	c:detect	Corollary	9.4	1564	48	A fourth-order test for this twist
+III-B	p:mass	Proposition	9.5	1588	49	Compatible free representatives and the two limiting observables
+III-B	c:cluster	Corollary	9.6	1628	51	Separated clustering and the homogeneous tests
+III-B	l:quad	Lemma	10.1	1708	53	Rapidity quadrature on the sample set
+III-B	p:cert	Proposition	10.2	1725	54	Finite precision statement for the archived samples
+IV	p:cdp	Proposition	2.1	328	4	Conditional state positivity
+IV	l:ideals	Lemma	2.2	407	5	Products of simple ideals
+IV	t:cones	Theorem	2.3	458	6	Conditional complex cones
+IV	p:orientation	Proposition	2.4	519	7	Consistency of three copies
+IV	p:pr	Proposition	2.5	614	8	A failed reflection and a failed purification
+IV	l:poly	Lemma	2.6	663	8	Polytopic obstruction
+IV	t:polygon	Theorem	2.7	691	9	Polygon test
+IV	p:choi	Proposition	2.8	743	9	The associated map
+IV	p:transfer	Proposition	2.9	770	10	Transfer and reflected time
+IV	p:rebit	Proposition	3.1	836	10	Rebits and purification
+IV	p:quat	Proposition	3.2	880	11	Realization of a quaternionic pair
+IV	x:transpose	Example	3.3	922	12	Transpose and adjoint
+IV	p:invisible	Proposition	3.4	950	12	A family of invisible channel parameters
+IV	p:tomita	Proposition	3.5	983	13	The obstruction is in time
+IV	p:32	Proposition	4.1	1039	13	Marked signs over either field
+IV	p:two	Proposition	4.2	1106	14	Conditional reduction to two patterns
+IV	l:realspin	Lemma	4.3	1164	15	Cost of real Euclidean generators
+IV	t:spin	Theorem	4.4	1185	15	Finite spin and RP comparison
+IV	t:torus	Theorem	5.1	1294	17	No covariant embedded choice from a Hamiltonian
+IV	p:curve	Proposition	5.2	1351	17	Isospectral curve
+IV	l:curvature	Lemma	5.3	1391	18	Purity curvature
+IV	t:cyclic	Theorem	5.4	1409	18	Connected path and star, same cyclic data
+IV	p:binary	Proposition	5.5	1577	20	When a path is recovered
+IV	p:trees	Proposition	5.6	1633	21	Every tree minimizes the binary curvature
+IV	t:pointer	Theorem	5.7	1682	22	Full pointer search and all-time degeneracy
+IV	x:pointer	Example	5.8	1806	23	Two kinds of remaining ambiguity
+IV	p:recover	Proposition	5.9	1836	24	Ordered fields and phase fixing
+IV	p:dual	Proposition	6.1	1887	24	Information tests and their domains
+IV	t:exact	Theorem	6.2	1948	25	Exact CAR leakage
+IV	p:pairs	Proposition	6.3	2058	27	Divergent supremum and a bounded pair
+IV	l:entropy	Lemma	6.4	2138	28	Two lower bounds and the actual mixture
+IV	l:faith	Lemma	7.1	2208	28	No exact endpoint occupations
+IV	l:cov	Lemma	7.2	2284	29	Covariance limit
+IV	l:function	Lemma	7.3	2334	30	Endpoint-safe functional calculus
+IV	p:standard	Proposition	7.4	2373	31	Standardness and modular action
+IV	t:critical	Theorem	7.5	2450	31	One branch and the full spatial cut
+IV	l:rate	Lemma	7.6	2576	33	Resolvent control at a Fermi point
+IV	c:fixed	Corollary	7.7	2676	34	Packet entropy
+IV	t:kink	Theorem	7.8	2694	34	Fixed-reference divergence
+IV	t:mode	Theorem	7.9	2774	35	One mode at the moving cut
+IV	l:cauchy	Lemma	7.10	2897	37	A positive Cauchy matrix and its displacement
+IV	p:linearupper	Proposition	7.11	2989	38	Linear upper bound on the preparation cost
+IV	l:virial	Lemma	7.12	3051	39	Edge moments and nearest neighbors
+IV	t:linear	Theorem	7.13	3197	40	Order of the critical defects
+IV	l:sturm	Lemma	7.14	3424	43	Ordering, separation and an endpoint estimate
+IV	l:orbit	Lemma	7.15	3557	45	Interior gaps from the Jacobi orbits
+IV	p:variation	Proposition	7.16	3726	46	Variation control and the generator at the cut
+IV	t:crossover	Theorem	7.17	3826	48	Moving-time limit of the full defect
+IV	l:short	Lemma	7.18	4025	50	Matched arcs and the short-arc logarithm
+IV	l:transport	Lemma	7.19	4166	52	Transport of a regular symbol
+IV	t:density	Theorem	7.20	4278	53	Leakage distribution and relative entropy density
+IV	t:mass	Theorem	8.1	4464	55	Loss of one-sided confinement at finite physical mass
+IV	l:window	Lemma	8.2	4631	57	Time-window inequality
+IV	t:mean	Theorem	8.3	4664	57	No convergence to zero throughout a half-window
+IV	x:flat	Example	8.4	4716	58	Every size has the same two energies
+IV	p:dimension	Proposition	8.5	4754	59	What arbitrarily many modes supply
+IV	t:net	Theorem	8.6	4798	59	Same ground state, different local cuts
+IV	l:response	Lemma	9.1	4941	61	Two oscillatory sums
+IV	l:spatial	Lemma	9.2	5003	62	Spatial estimates
+IV	l:escape	Lemma	9.3	5146	64	Frequency weights
+IV	t:windows	Theorem	9.4	5200	64	Distribution of the defects
+IV	l:residual	Lemma	10.1	5781	71	Residual transfer through both logarithms
+IV	l:filterphase	Lemma	10.2	5947	73	Exterior residuals for the modular phase
+IV	t:certificate	Theorem	10.3	6022	74	Computer-assisted massive bounds
+IV	c:ray	Corollary	11.1	6412	78	Affine output
+IV	x:orthant	Example	11.2	6449	79	Four positive directions without a Lorentz cone
+IV	p:tilt	Proposition	11.3	6486	79	Ordinary time versus the second simple normal
+V	O01	Definition	2.1	298	4	Operational background
+V	O02	Definition	2.2	331	4	Local equivalence and CDP purification
+V	O03	Lemma	2.3	342	4	A test for the tensor dimension
+V	O04	Lemma	2.4	373	5	Products and faces
+V	O05	Lemma	2.5	395	5	Reversible freedom and steering
+V	O06	Lemma	2.6	417	5	Faithfulness of a purification and dilation
+V	O07	Definition	2.7	439	5	A restricted dilation test
+V	O08	Lemma	2.8	453	6	An infinite orbit
+V	O09	Lemma	2.9	471	6	A two-sided local direction
+V	O10	Lemma	2.10	491	6	Turning a motion into a filter
+V	O11	Lemma	2.11	521	6	Transfer to arbitrary functionals
+V	O12	Lemma	2.12	548	7	Exponentiation
+V	O13	Lemma	2.13	560	7	Determinant normalization
+V	O14	External input	2.14	584	7	Order and Jordan interfaces
+V	O15	Lemma	2.15	621	7	Separation by an order interval
+V	O16	Lemma	2.16	633	8	No nontrivial sector sum
+V	O17	Lemma	2.17	654	8	Multiplication of ranks
+V	O18	Lemma	2.18	668	8	The square test
+V	O19	Theorem	2.19	685	8	Operational route to V-Q1
+V	O20	Lemma	2.20	707	8	Consistency under triples
+V	O21	Theorem	2.21	758	9	Operations in the CDP branch
+V	O22	Definition	2.22	799	10	A restriction to squares
+V	O23	Lemma	2.23	816	10	A reversible comparison after padding
+V	O24	Theorem	2.24	844	10	Both purification routes and a restricted test
+V	O25	Definition	2.25	889	11	Approximate pure mobility
+V	O26	Lemma	2.26	901	11	Where closure suffices
+V	O27	Lemma	2.27	924	11	A two-dimensional block
+V	O28	Lemma	2.28	972	12	An off-diagonal alternative
+V	O29	Lemma	2.29	1012	12	The invariant left by a proper action
+V	O30	Proposition	2.30	1039	12	The square removes the alternating case
+V	O31	Lemma	2.31	1068	13	Repeating small arcs
+V	O32	Lemma	2.32	1096	13	Density plus one path
+V	O33	Theorem	2.33	1120	13	A dynamical replacement for purification uniqueness
+V	O34	Corollary	2.34	1176	14	When the path is automatic
+V	O35	Lemma	2.35	1197	14	Exact programs
+V	O36	Counterexample	2.36	1221	14	Dense mobility without a path
+V	E01	Definition	3.1	1271	15	Frame hypotheses
+V	E02	Definition	3.2	1288	15	Linear conservation
+V	E03	Lemma	3.3	1302	15	An orthogonal simplex section
+V	E04	Lemma	3.4	1339	16	Four-variable identity
+V	E05	Lemma	3.5	1366	16	Equivariance of a commuting map
+V	E06	Lemma	3.6	1380	16	Injectivity is forced
+V	E07	External input	3.7	1402	16	Compact root theory
+V	E08	Lemma	3.8	1415	16	The normalizer acts on a simplex
+V	E09	Theorem	3.9	1438	17	Single-system energy reconstruction
+V	E10	External input	3.10	1473	17	Strong symmetry and spectrality
+V	E11	Corollary	3.11	1484	17	A compact group may have several components
+V	E17	Definition	3.12	1515	18	A reciprocal seed
+V	E18	Lemma	3.13	1532	18	The orbit span is a graph
+V	E19	Theorem	3.14	1558	18	A one-pair formulation of the energy input
+V	E20	Lemma	3.15	1571	18	A finite termination bound
+V	E21	Counterexample	3.16	1593	19	A conserved real seed fails the comparison
+V	E23	Definition	3.17	1616	19	One measurement and its missing directions
+V	E24	Lemma	3.18	1653	19	The normal section from one mixture
+V	E25	Lemma	3.19	1687	20	Columns of a stochastic projection
+V	E26	Lemma	3.20	1703	20	An obstruction on a classical simplex
+V	E27	Lemma	3.21	1719	20	Two independent rotations at a regular mixture
+V	E28	Lemma	3.22	1747	20	Irreducibility without frame transitivity
+V	E29	Lemma	3.23	1761	20	How the permutations are forced
+V	E30	Theorem	3.24	1797	21	One measurement suffices for the energy route
+V	E31	Proposition	3.25	1819	21	What hypothesis has been exchanged
+V	E32	Counterexample	3.26	1847	21	Three tests of the premises
+V	E12	Lemma	3.27	1879	22	A real plane test
+V	E13	Proposition	3.28	1900	22	The three matrix families
+V	E22	Lemma	3.29	1920	22	No nonconstant quaternionic assignment
+V	E14	Counterexample	3.30	1946	22	Real purification and a hidden direction
+V	E15	Counterexample	3.31	1969	23	One motion and existence of probabilities
+V	E16	Proposition	3.32	1986	23	The remaining choice of imaginary unit
+V	S01	Definition	4.1	2016	23	Standard pairs and signed inclusion
+V	S02	External input	4.2	2035	24	Tomita--Takesaki
+V	S03	External input	4.3	2051	24	Borchers
+V	S04	External input	4.4	2065	24	Araki--Zsid\'o and the type test
+V	S05	Lemma	4.5	2091	24	Strictness and the correct generator
+V	S06	Theorem	4.6	2112	24	A dynamical route independent of Gaussianity
+V	S07	External input	4.7	2131	25	Universal embezzlement
+V	S08	Lemma	4.8	2145	25	Dilation against point spectrum
+V	S09	Theorem	4.9	2157	25	Almost periodic obstruction
+V	S18	Lemma	4.10	2172	25	The active spectral class
+V	S19	Corollary	4.11	2205	25	A stronger obstruction and another type argument
+V	S10	Model	4.12	2229	26	Two ratios repeated
+V	S11	Lemma	4.13	2242	26	Factor and local approximants
+V	S12	Lemma	4.14	2261	26	The modular spectral type
+V	S13	Lemma	4.15	2281	26	Survival in every centralizer corner
+V	S14	Counterexample	4.16	2306	26	Full spectrum with no inward ray
+V	S15	External input	4.17	2327	27	Information inequalities
+V	S16	Theorem	4.18	2339	27	A small-signal entropy criterion
+V	S17	Counterexample	4.19	2373	27	A modular rotation visible after the cut
+V	P01	Definition	5.1	2403	28	Scalar record and future space
+V	P02	Lemma	5.2	2436	28	Positive frequency gives complex cyclicity
+V	P03	Definition	5.3	2453	28	Circle representation
+V	P04	Lemma	5.4	2473	28	Matching the time semigroup to polynomials
+V	P05	Lemma	5.5	2500	29	Continuous variational formula
+V	P06	Theorem	5.6	2529	29	Prediction of one past filter
+V	P07	Lemma	5.7	2556	29	The residual and the singular sector
+V	P08	Theorem	5.8	2580	30	The exact standardness boundary
+V	P09	Corollary	5.9	2607	30	Equivalence of the absolutely continuous futures
+V	F01	Definition	6.1	2631	30	Vacuum Weyl law
+V	F02	Lemma	6.2	2651	30	Weyl correlations and covariance
+V	F03	Lemma	6.3	2684	31	Cyclicity
+V	F04	Lemma	6.4	2701	31	A full complex mode
+V	F05	Lemma	6.5	2728	31	Second quantization of modular data
+V	F06	Theorem	6.6	2770	32	Exact clock criterion for V-Q2 and the ray of V-Q3
+V	F07	Lemma	6.7	2804	32	Two exact errors
+V	F08	Theorem	6.8	2818	32	Failure of stability under energy cuts
+V	F09	Corollary	6.9	2843	32	No open decision region in density norm
+V	F10	Counterexample	6.10	2860	33	All grid measurements can agree
+V	F11	Proposition	6.11	2876	33	Arbitrary finite time lists
+V	F12	Proposition	6.12	2897	33	A tail threshold even without spectral zeros
+V	T01	Definition	6.13	2933	33	A common Hilbert space for densities
+V	T02	Lemma	6.14	2944	34	The missing scalar condition
+V	T03	Theorem	6.15	2968	34	Stability of a future projection
+V	T04	Corollary	6.16	3000	34	Consequences on Fock space
+V	T05	Counterexample	6.17	3019	34	Staying standard is insufficient
+V	T06	Corollary	6.18	3031	35	A stable regularization and a failing one
+V	T07	Definition	6.19	3060	35	Filter degree
+V	T08	Lemma	6.20	3079	35	Lower bound by a circle substitution
+V	T09	Lemma	6.21	3117	35	Uniform upper bound by a test polynomial
+V	T10	Theorem	6.22	3160	36	Degree and cutoff do not commute
+V	T11	Corollary	6.23	3189	36	Rational enclosures at very high degrees
+V	F13	Lemma	6.24	3209	37	Three fractional moment domains
+V	F14	Corollary	6.25	3236	37	Signed first moments
+V	Q01	Definition	7.1	3268	37	A spectral preparation
+V	Q02	Lemma	7.2	3283	37	Every finite gap law
+V	Q03	Lemma	7.3	3305	38	Dimension-free finite-word estimate
+V	Q04	Theorem	7.4	3333	38	A joint finite-system limit
+V	Q05	Lemma	7.5	3369	38	Finite histories have no moving cut
+V	Q06	Counterexample	7.6	3383	39	All two-point data and the wrong algebra
+V	H01	Definition	7.7	3421	39	Prediction from the full record law
+V	H02	Lemma	7.8	3446	39	Cyclicity without a Gaussian assumption
+V	H09	Lemma	7.9	3462	39	Irreducibility at all times
+V	H10	Corollary	7.10	3482	40	A cutoff on total energy
+V	H03	Lemma	7.11	3507	40	The remote future in positive energy
+V	H04	Lemma	7.12	3532	40	Separation as a real intersection
+V	H05	Theorem	7.13	3551	40	A distribution-free record criterion
+V	H06	Corollary	7.14	3585	41	A necessary spectral test beyond Gaussianity
+V	H07	Counterexample	7.15	3609	41	Moving the supremum through the limit
+V	H08	Model	7.16	3622	41	A bounded non-Gaussian record that succeeds
+V	R01	Definition	7.17	3651	42	Stationary bounded word law
+V	R02	Lemma	7.18	3677	42	Cyclic representation of the data
+V	R03	Lemma	7.19	3696	42	A single finite-window energy test
+V	R04	Lemma	7.20	3718	42	Predictor decay excludes ground multiplicity
+V	R05	Theorem	7.21	3737	43	A criterion on joint moments alone
+V	R06	Counterexample	7.22	3756	43	Hermitian tests can miss the sign
+V	R08	Counterexample	7.23	3770	43	Predictor decay does not repair the sign test
+V	R07	Lemma	7.24	3807	43	One idle pure flag suffices
+V	I01	Definition	7.25	3843	44	Real data and a lift
+V	I02	Lemma	7.26	3860	44	Fixed and moving parts from correlations
+V	I03	Lemma	7.27	3886	44	A bounded polar formula on moving vectors
+V	I04	Definition	7.28	3918	45	A real comparison on moving vectors
+V	I05	Lemma	7.29	3937	45	Extending the phase through the word algebra
+V	I06	Theorem	7.30	3962	45	Positive-energy lifts
+V	I07	Corollary	7.31	3998	45	A real rank test for a single vacuum
+V	I08	Proposition	7.32	4015	46	An equivalent probability and response test
+V	I09	Lemma	7.33	4043	46	One return test removes the silent summand
+V	I10	Theorem	7.34	4063	46	From real records to a complex modular ray
+V	I15	Definition	7.35	4109	47	An oriented fixed vector
+V	I16	Lemma	7.36	4139	47	The sign and size of the fixed vector
+V	I17	Theorem	7.37	4164	47	An all-real test from one difference to a ray
+V	I18	Counterexample	7.38	4211	48	No uniform averaging time for the phase
+V	I11	Counterexample	7.39	4234	48	Three ordered matrix records
+V	I12	Counterexample	7.40	4270	49	A silent classical sector
+V	I14	Counterexample	7.41	4282	49	Individual letters can pass
+V	I13	Model	7.42	4296	49	A real input with a proper ray
+V	B01	Definition	8.1	4313	49	A selection problem
+V	B02	Theorem	8.2	4325	49	A stabilizer obstruction
+V	B03	Proposition	8.3	4347	49	Cyclic data admit many exact rules
+V	B04	Definition	8.4	4377	50	Distinguished controls and drift
+V	B05	Theorem	8.5	4387	50	Recovering qubit sites
+V	B06	Lemma	8.6	4412	50	Detecting a pair in the drift
+V	B07	Counterexample	8.7	4431	50	Losing the control distinction
+V	B08	Proposition	8.8	4443	50	What graph growth can certify
+V	G01	Definition	9.1	4475	51	Covariant commuting controls
+V	G02	Lemma	9.2	4507	51	Two signed weights
+V	G03	Lemma	9.3	4527	51	What the balance condition costs
+V	G04	Theorem	9.4	4553	52	The positive translation cone
+V	G05	Definition	9.5	4573	52	Lossless transverse operations
+V	G06	Theorem	9.6	4584	52	A conditional four-dimensional modular arrangement
+V	G07	Proposition	9.7	4626	53	A weaker closure test for the action alone
+V	G08	Definition	9.8	4665	53	Homogeneous opposition
+V	G09	Lemma	9.9	4676	53	The three-setting obstruction
+V	G10	Lemma	9.10	4691	53	A unique antipode
+V	G11	Definition	9.11	4714	54	Jointly recorded settings
+V	G12	Lemma	9.12	4740	54	What joint statistics supply
+V	G13	Theorem	9.13	4778	54	Rank from complementary records
+V	G14	Definition	9.14	4799	55	Independence of a two-pulse decomposition
+V	G15	Lemma	9.15	4814	55	Two terms suffice
+V	G16	Lemma	9.16	4847	55	One lossless displacement
+V	G17	Theorem	9.17	4872	55	An alternative route to the four-dimensional action
+V	G18	Definition	9.18	4903	56	Joint real records
+V	G19	Theorem	9.19	4925	56	Synchronization at one intermediate overlap
+V	G20	Corollary	9.20	4964	56	A route from a real controller and real records
+V	G21	Definition	9.21	5013	57	A comparison of two orthogonal pairs
+V	G22	Lemma	9.22	5032	57	Circle averages on polynomial layers
+V	G23	Lemma	9.23	5068	58	An isolated least positive coefficient
+V	G24	Theorem	9.24	5089	58	A sharp test for affine direction dependence
+V	G25	Definition	9.25	5131	58	Two durations
+V	G26	Lemma	9.26	5152	58	One common energy bound
+V	G27	Lemma	9.27	5182	59	Commutation at right angles
+V	G28	Lemma	9.28	5205	59	Linear dependence on each common energy subspace
+V	G29	Theorem	9.29	5232	59	Six comparisons in place of the universal pulse rule
+V	G30	Definition	9.30	5275	60	Polar products of two boosts
+V	G31	Lemma	9.31	5307	60	Continuity of the polar assignment
+V	G32	Lemma	9.32	5338	60	Detecting the residual action
+V	G33	Lemma	9.33	5354	61	Perpendicular products suffice algebraically
+V	G34	Theorem	9.34	5372	61	When the modular boosts themselves represent the cover
+V	G35	Lemma	9.35	5406	61	One commutation test for opposed futures
+V	G36	Theorem	9.36	5425	61	Transport without a mass shell
+V	D01	Definition	10.1	5472	62	A real multiplicity space
+V	D02	Lemma	10.2	5488	62	Real Fourier half-lines
+V	D03	Proposition	10.3	5514	62	Cyclicity of the relative commutant
+V	D04	Lemma	10.4	5548	63	The boost on the clock
+V	D13	Theorem	10.5	5585	63	Ambiguity of a parametrized nest
+V	D14	Counterexample	10.6	5608	63	A time-dependent channel rotation
+V	D05	Model	10.7	5637	64	A mass shell as a choice of controls
+V	D06	Lemma	10.8	5657	64	Inward, opposite and neutral flows
+V	D07	Theorem	10.9	5681	64	Realization of the four-dimensional hypotheses
+V	D08	Counterexample	10.10	5719	65	Identical labelled histories
+V	D09	Lemma	10.11	5740	65	Reversal by a rotation
+V	D10	Corollary	10.12	5775	65	Wedge assignment in the scalar realization
+V	D11	Proposition	10.13	5805	66	A finite-channel obstruction
+V	D12	Counterexample	10.14	5839	66	Signed controls of every higher rank
+V	D15	Model	10.15	5880	67	All three joint tests can hold
+V	D16	Counterexample	10.16	5897	67	A commuting failure of the two-pulse rule
+V	D17	Counterexample	10.17	5929	67	Failure of modular closure despite calibrated clocks
+V	D20	Lemma	10.18	5982	68	A strict comparison of rapidities
+V	D21	Counterexample	10.19	5996	68	Failure on vectors with the exact Lorentz action on translations
+V	D19	Counterexample	10.20	6057	68	The oblique comparison cannot simply be deleted
+V	D18	Counterexample	10.21	6088	69	All antipodal comparisons can miss the obstruction

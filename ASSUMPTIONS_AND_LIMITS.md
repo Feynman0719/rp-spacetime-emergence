@@ -1,6 +1,6 @@
 # Assumptions, Derived Conclusions, and Open Boundaries
 
-[Overview](README.md) · [6C Formulation](02-two-point-covariance/02-6C-final/REPORT.md) · [N4 Summary](04-interacting-higher-point/02-6C-N4/RESULTS.md)
+[Overview](README.md) · [Integrated Assumptions Ledger](final-I-V/ASSUMPTIONS.md) · [Lean 4 Tier 3 Contracts](lean-I-V/LeanIV/Tier3Interfaces.lean) · [6C Formulation](02-two-point-covariance/02-6C-final/REPORT.md) · [N4 Summary](04-interacting-higher-point/02-6C-N4/RESULTS.md)
 
 ## Reflection Positivity Setup
 

@@ -1,0 +1,48 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[left=27mm,right=27mm,top=28mm,bottom=27mm,headheight=23pt,headsep=21pt,footskip=32pt]{geometry}
+\usepackage{amsmath,amssymb,mathtools,newtxtext,newtxmath,microtype,booktabs,array,tabularx,enumitem}
+\usepackage[table]{xcolor}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{162F47}
+\definecolor{teal}{HTML}{046B65}
+\definecolor{slate}{HTML}{405A72}
+\definecolor{hair}{HTML}{A3C6C6}
+\definecolor{wash}{HTML}{EDF5F5}
+\definecolor{amber}{HTML}{914118}
+\hypersetup{pdfauthor={},colorlinks=true,linkcolor=teal,urlcolor=teal,citecolor=teal,bookmarksopen=true}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\bfseries\small\color{ink}From Observation Records to Spacetime}
+\fancyhead[R]{\sffamily\footnotesize\color{slate}Research edition\quad\textcolor{teal}{/}\quad v1.0}
+\fancyfoot[L]{\sffamily\footnotesize\color{slate}\unitname}
+\fancyfoot[R]{\sffamily\small\color{teal}\bfseries\unitid\enspace\textcolor{hair}{/}\enspace\thepage}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{hair}\leaders\hrule height \headrulewidth\hfill}}
+\setlist{leftmargin=1.65em,topsep=3pt,itemsep=3pt,parsep=1pt}
+\setlength\parskip{6pt}\setlength\parindent{0pt}
+\setlength\emergencystretch{2em}
+\renewcommand{\arraystretch}{1.27}\linespread{1.13}\raggedbottom
+\newcommand{\init}[2]{\def\unitid{#1}\def\unitname{#2}\hypersetup{pdftitle={#1. #2}}\begin{document}\color{ink}}
+\newcommand{\topic}[3]{\clearpage\pdfbookmark[1]{#1\space #2}{b-#1}%
+{\sffamily\color{teal}\bfseries\small #1\qquad #3\par}\vspace{4pt}%
+{\sffamily\bfseries\fontsize{20}{24}\selectfont\color{ink}#2\par}\vspace{6pt}}
+\newcommand{\head}[1]{\par\medskip{\sffamily\bfseries\color{ink}\large #1\par}\nopagebreak}
+\newcommand{\lead}[1]{\noindent\begingroup\setlength{\fboxsep}{10pt}
+\colorbox{wash}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep-3pt\relax}\color{ink}\normalsize #1\end{minipage}}\endgroup\par}
+\newcommand{\prooftext}{\textbf{\sffamily\color{teal}Proof}\quad}
+\newcommand{\result}[1]{\par{\sffamily\color{teal}\bfseries #1}\quad}
+\newcommand{\caveat}[1]{\par{\sffamily\bfseries\color{amber}Scope}\quad #1\par}
+\newcommand{\loc}[1]{\par\vfill{\color{hair}\hrule}\smallskip{\sffamily\footnotesize\color{slate}\textbf{Cross-reference}\quad #1\par}}
+\newcommand{\src}[2]{\href{#1}{#2}}
+\newcommand{\R}{\mathbb R}\newcommand{\C}{\mathbb C}\newcommand{\Q}{\mathbb Q}
+\newcommand{\N}{\mathbb N}\newcommand{\HH}{\mathcal H}
+\newcommand{\A}{\mathcal A}\newcommand{\F}{\mathcal F}\newcommand{\M}{\mathcal M}
+\newcommand{\Om}{\Omega}\newcommand{\ii}{\mathrm i}
+\newcommand{\ad}{\operatorname{Ad}}\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\im}{\operatorname{Im}}\newcommand{\re}{\operatorname{Re}}
+\newcommand{\tr}{\operatorname{tr}}\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\Span}{\operatorname{span}}\newcommand{\id}{\operatorname{id}}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\eps}{\varepsilon}\newcommand{\tIII}{\mathrm{III}_1}
+\newcommand{\zz}{Z_{\rm gr}}\newcommand{\one}{\mathbf1}

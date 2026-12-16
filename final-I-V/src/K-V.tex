@@ -1,0 +1,398 @@
+\input{style.tex}
+\init{K-V}{Time records and spacetime}
+\topic{V.0}{What spatial information does a record carry?}{Three questions}
+\lead{One clock yields one oriented translation under the hypotheses below. Additional rules for comparing clocks on a common space constrain dimension and Lorentz symmetry. Boosts with identical actions on translations may still disagree on vectors.}
+
+\head{V-Q1. When is the model complex quantum theory?}
+O19--O21 and O25--O33 use operational inputs including composition, existence of purifications and local equivalence. On the latter route reversible extensions of binary measure-and-prepare channels and approximate motion of pure states yield density. A nonconstant continuous reversible path on one system supplies the step to exact realization in O33. O36 separates the conclusions.
+
+E23--E31 use readout on one control system, motion filling the unread directions, a unique invariant state, compact connected symmetry and reciprocal response. This gives no automatic physical realization of every completely positive operation on composites. I17 recovers a phase and energy orientation from bounded real words. Across settings one needs mixed inner products as in G18--G19.
+
+\head{V-Q2. When is the future standard and factorial?}
+Use the one-particle test of V.1 for Gaussian vacuum records or all words in V.2 for general records. Temporal order and dynamics remain inputs even without a prescribed spatial partition.
+
+\head{V-Q3. How does one ray extend to four translations?}
+After positive energy, a common representation and complementarity, V.3 compares pulses. V.4 checks compatibility of G17 with T-III-A. V.5 imposes additional tests on implementers and wedges.
+
+\head{Conventions}
+The inner product is linear in its second argument. Write $\sigma_s^M=\ad\Delta_M^{\ii s}$, $D_M(r)=\Delta_M^{-\ii r/(2\pi)}$ and $U(a)=e^{\ii aP}$. A proper negative HSMI has $N\subsetneq M$, common cyclic and separating $\Om$ and $\sigma_s^M(N)\subseteq N$ for all $s\le0$. Cyclicity for the relative commutant is separate.
+\loc{Letter plus two digits denotes a stable T-V identifier. I17 belongs to V. V-Q1--V-Q3 correspond to the original A1--A3 questions.}
+\topic{V.0b}{Resolution tests for exact realization}{Equivalent criterion}
+\lead{Approximation of all quantum instruments does not guarantee exact realization. A single compact set of physical channels can certify the extra step.}
+
+Assume O25 in full, including finite-dimensional composition, local equivalence, pure purification, reversible binary channel extensions and dense pure-state orbits. For a nontrivial $A$, take the actual reversible channels $S$ on $AA$ and their closure $K$. By O26 and O30, $K$ is a compact connected projective unitary group. On the ambient $D$-dimensional real space of maps use $\|X\|=\max_{g,h\in K}\|gXh\|_0$, giving a bi-invariant distance.
+
+\result{Proposition V.0b} Write $N(E,r)$ for the largest size of a subset with pairwise distances greater than $r$. Exact realization in O33 is equivalent to
+\[
+ \exists A,\quad \exists L\subset S\ \text{compact},\qquad
+        \limsup_{r\downarrow0}\frac{N(L,r)}{N(K,r)}>0 .
+\]
+The same $L$ must work at every resolution.
+
+\prooftext Let $\mu$ be normalized Haar measure, $v(r)$ the mass of a closed radius-$r$ ball. A maximal packing covers $K$ by radius-$r$ balls. The radius-$r/3$ balls around the packing in $L$ are disjoint. Thus
+\[
+ N(K,r)v(r)\ge1,\qquad N(L,r)v(r/3)\le\mu(L_{r/3}) .
+\]
+In one $r$-ball, points separated by more than $r/3$ admit disjoint ambient $r/6$ balls inside a $7r/6$ ball. A maximal such family yields $v(r)\le7^D v(r/3)$. Hence $\mu(L)\ge7^{-D}\limsup N(L,r)/N(K,r)>0$ by compactness.
+
+Translation continuity in $L^2(K)$ by continuous approximation gives continuity of $\mu(L\cap gL)$. Positivity near identity puts a neighborhood in $LL^{-1}\subset S$. Connectedness gives $S=K$, hence a nonconstant path and O33. Conversely every unitary channel and inverse is then physical, so take $L=K$. \hfill$\square$
+\loc{O25--O36. A dense subgroup can mimic changing finite packings. The fixed compact set is essential to this test.}
+\topic{V.0c}{Aligning two imaginary units}{Real joint records}
+Assume G18, total real words in each setting and I17. On the shared real space each setting yields an orthogonal complex structure $J_p$ with $J_p\pi(A)\Om=\pi(A)y_p$ for its words. Let $g$ be the real inner product and $D_p$ the normalized nonzero real word-polynomial vectors. Choose settings $p,q$ with overlap $0<c=\tr(pq)<1$.
+
+\result{Proposition V.0c} For fixed $\eta\ge0$ the following is equivalent to $\|J_p-J_q\|\le\sqrt{2\eta}$.
+\[
+ \forall x\in D_p\quad\forall\delta>0\quad\exists y\in D_q,\qquad
+ \|x-y\|<\delta,\quad g(J_p x,J_q y)\ge1-\eta-\delta .
+\]
+Set $a=\arccos\sqrt c$, $l=2\min\{a,\pi/2-a\}$, $m=\lceil\pi/(2l)\rceil$. Then
+\[
+ \sup_{u,v}\|J_u-J_v\|\le\min\{2,\,2m\sqrt{2\eta}\}.
+\]
+At $\eta=0$ obtain the unique joint complexification of G19.
+
+\prooftext Send $\delta\downarrow0$, so $y\to x$ and $g(J_p x,J_q x)\ge1-\eta$. For unit $x$ the squared difference is $2-2g(J_p x,J_q x)$. Use density. Conversely approximate $x$ to within $\delta$ from $D_q$.
+
+Relabeling transports the test to all pairs of overlap $c$. Two lines at distance $0<d=\arccos\sqrt{\tr(uv)}\le l$ admit representatives $\cos(d/2)e\pm\sin(d/2)f$ for orthonormal $e,f$. The line through $\sqrt b\,e+\ii\sqrt{1-b}\,f$ has overlap $\sin^2(d/2)+b\cos d$ with both. Some $0\le b\le1$ gives $c$, including $c=1/2$ when $d=\pi/2$. Join arbitrary lines by an arc in their complex plane with at most $m$ such segments. Apply two comparisons per segment and the triangle inequality. \hfill$\square$
+
+\caveat{A positive error controls distance to a reference structure. Existence of a structure making every letter exactly complex linear requires more. Conditioning deteriorates near overlap zero or one.}
+\loc{I15--I17 and G10, G18--G20. The imaginary unit in the arc argument belongs to the setting coordinates.}
+\topic{V.1}{Separation for multiple probes}{One-particle criterion}
+\lead{Individual spectra discard relative phases. For joint spectra the precise test compares each reference probe with all distant future predictors.}
+
+Let $h\ne0$ be separable complex, $T(t)=e^{\ii tP_1}$, $P_1\ge0$, $\ker P_1=0$. Assume all translates of a finite or countable family $e_j$ are complex total. Include all real Weyl amplitudes and put
+\[
+ K_a=\overline{\Span_{\R}\{T(t)e_j:t>a\}},\qquad
+ M_a=\{W(f):f\in K_a\}''\quad\text{on }\mathcal F_s(h)
+\]
+Let $E_L$ project onto a closed real subspace in the real inner product $\re\ip{\cdot}{\cdot}$. Set $C=(P_1-\ii I)(P_1+\ii I)^{-1}$.
+
+\result{Theorem V.1} Equivalently, (a) the vacuum separates some $M_a$, (b) $\|E_{K_n}e_j\|\to0$ for every $j$, or (c) for every $j$ the quantity below tends to zero.
+\[
+ b_{j,n}=\sup_{0\ne v\in\mathcal V}
+ \frac{|\re\ip{C^{-n}e_j}{v}|^2}{\norm v^2},\qquad
+ \mathcal V=\Span_{\Q}\{C^k e_i:k\ge0,\ i\ge1\}.
+\]
+Use actual indices only. All terms use bounded integrands against $\mu_{ij}(B)=\ip{e_i}{E_{P_1}(B)e_j}$. Then each $M_a$ is a $\tIII$ factor and $M_b\subsetneq M_a$ for $a<b$ is a proper negative HSMI with reconstructed generator $(b-a)\,\mathrm d\Gamma(P_1)$.
+
+\prooftext Positive-frequency boundary uniqueness on $\ip{\xi}{T(t)e_j}$ makes $K+\ii K$ dense for $K=K_0$. Separation is equivalent to $K\cap\ii K=0$. Indeed for $K^\sharp=(\ii K)^{\perp_\R}$ the real orthogonal complement of $K^\sharp+\ii K^\sharp$ is $\ii K\cap K$. Use F03 for sufficiency and F04 on a nonzero complex mode for necessity.
+
+As in H03, $L=\bigcap_{n\ge0}T(n)K=K\cap\ii K$. The left side is invariant for all times and complex by separating positive and negative frequency measures in the real orthogonality relation, with no atom at zero. The right side is complex and forward invariant, hence invariant for all times by boundary uniqueness.
+\loc{P01--P08, F01--F06, H03. Here $C$ denotes the Cayley transform.}
+\topic{V.1b}{The order of prediction limits}{Proof of Theorem V.1}
+Decreasing real projections converge strongly to the intersection projection. Thus (b) is equivalent to $E_L e_j=0$ for every probe. Complex linearity, translation invariance and totality give $L=0$.
+
+\head{Cayley formulation}
+The strong integral $C=I-2\int_0^\infty e^{-s}T(s)\,ds$ gives $CK\subseteq K$. Conversely the disk function
+\[
+ F_t(z)=\exp[-t(1+z)/(1-z)]\quad(t>0)
+\]
+has modulus at most one and real Taylor coefficients. For $0<r<1$, $F_t(rC)$ is a norm limit of real polynomials. The transform has no eigenvalue one, so spectral dominated convergence gives strong convergence to $T(t)$ as $r\uparrow1$. Time continuity places $e_j$ in $K$. Hence $\overline{\mathcal V}=K$.
+
+The space $L_C=\bigcap_{n\ge0}C^nK$ is invariant under $C^{\pm1}$, hence all $T(t)$ by the approximation and its adjoint. Thus $L_C\subseteq L$. Conversely the integral and its adjoint give invariance of $L$ under $C^{\pm1}$, whence $L\subseteq L_C$. Therefore
+\[
+ b_{j,n}=\norm{E_{C^nK}e_j}^2\ \downarrow\ \norm{E_L e_j}^2.
+\]
+The only invariant vectors of $\Gamma(T)$ are on the vacuum line since positive particle sectors have no zero-energy eigenvalue. Apply S05--S06 for type and generator. \hfill$\square$
+
+\head{A phase counterexample}
+In $L^2(w_*\,dp)$, $w_*=2/[\pi(1+p^2)]$, take $e_1=1,e_2=\ii$. Each normalized nonzero real combination passes F06. The closed joint future contains the first future and its imaginary multiple, so equals $h$. Its full Fock algebra has a nonseparating vacuum.
+
+For a single channel P08 requires both $\mu_s=0$ and $\int_0^\infty \log w(p)\,dp/(1+p^2)>-\infty$. Positive prediction error alone misses singular sectors. Finite maxima give lower bounds on the predictor supremum.
+\loc{P07--P09, F04--F06 and D01--D03. Relative-commutant cyclicity in D03 is model dependent.}
+\topic{V.1c}{A matrix spectral test for finitely many probes}{Equivalent criterion}
+\lead{At full rank a logarithmic determinant suffices once singular mass is excluded. At lower rank the motion of the row space also matters.}
+
+For $m<\infty$ probes push the matrix measure by $z=(p-\ii)/(p+\ii)$ to the lower open semicircle $I_-$. Use $\tau=d\theta/(2\pi)=dp/[\pi(1+p^2)]$. Write $H^\infty_{\R}$ for bounded analytic disk functions with real Taylor coefficients and radial $L^2(\tau)$ boundary values.
+
+\result{Theorem V.1c} Separation in V.1 is equivalent to all three conditions.
+\begin{enumerate}
+\item The joint measure is $W\,d\tau$, with $W\ge0$ of constant almost-everywhere rank $r\in\{1,\ldots,m\}$.
+\item For one fixed principal block $W_J$ of size $r$, $\int_{I_-}\log\det W_J\,d\tau>-\infty$.
+\item Some $r\times m$ matrix $F$ over $H^\infty_{\R}$ has boundary row space equal to the complex row space of $W$ almost everywhere on $I_-$.
+\end{enumerate}
+For $r=m$ take $F=I$. In coordinates $d\mu=W_p\,dp$ the second condition becomes
+\[
+  \int_0^\infty\frac{\log\det W_p}{1+p^2}\,dp>-\infty
+\]
+The logarithmic Jacobian is absolutely integrable with this weight. The rows need not be orthogonal or eigenvectors.
+
+\head{Relation to multivariate prediction}
+This adapts classical pure nondeterminism to real futures and positive frequencies. Compare \src{https://www.sciencedirect.com/science/article/pii/0047259X7290022X}{Rozanov} and \src{https://arxiv.org/pdf/2302.13388\#page=3}{Szabados, \S1, pp.\ 3--4}. At points of invertibility $F_J^{-1}F_{J^c}=W_J^{-1}W_{J,J^c}$. The quotient may have poles inside the disk.
+\loc{V.1d--e give a direct proof independent of eigenvector selection. See the \src{https://onlinelibrary.wiley.com/doi/full/10.1111/jtsa.12670}{correction by Szabados}. No priority claim is made for the classical prediction criterion.}
+\topic{V.1d}{Recovering the analytic row space}{Necessity}
+Suppose $K\cap\ii K=0$ for $K=K_0$. Each nonzero single channel future lacks a complex line. Applying P08 in its own cyclic space gives absolutely continuous diagonal measures. Positivity gives absolute continuity off the diagonal as well. The spectral theorem identifies $h$ with measurable columns modulo the null space for
+\[
+ \norm v_W^2=\int_{I_-}v^*Wv\,d\tau
+\]
+Indeed simple columns mapped by the spectral projections of the probes give an isometry with dense image by totality. The future $K$ is the closure of real polynomial columns by V.1b.
+
+\head{Select sufficiently many rows}
+Choose countably many $h_j\in K^{\perp_\R}$ with dense complex span, possible since $K\cap\ii K=0$. Their rows $h_j^*W$ span the row space almost everywhere. To see this, approximate each coordinate column, multiply by $W^{1/2}$ and pass from $L^2$ convergence to a pointwise subsequence. For essential maximum rank $r$, countability gives a fixed selection of $r$ rows and $r$ columns $J$ with determinant nonzero on a positive-measure set.
+
+\head{Real coefficients and boundedness}
+The selected row matrix $H$ is integrable by Cauchy--Schwarz. Extend by $H(\bar z)=\overline{H(z)}$. Orthogonality gives $\int z^n H\,d\tau=0$ for $n\ge0$. Its Poisson extension $\mathcal H$ is analytic with real coefficients. For $|\zeta|<1$ the function
+\[
+ Q(\zeta)=\int_{\mathbb T}\frac{z+\zeta}{z-\zeta}(1+\norm{H(z)})\,d\tau(z)
+\]
+also has real coefficients and $\re Q\ge1+\|\mathcal H\|$. Thus $g=1/Q$ and $F=g\mathcal H$ are bounded analytic with real coefficients. Parseval gives radial $L^2$ boundary values. Poisson convergence to $H$ in $L^1$ permits a common subsequence giving $F=gH$ on the boundary.
+\loc{All boundary identities hold almost everywhere. $W$ is needed only on the lower semicircle.}
+\topic{V.1e}{Logarithmic size and real phase}{Completing the proof}
+For a nonzero bounded analytic $b$, $\log^-|b|$ is integrable on the boundary. Divide out the zero at the origin. The circular mean of $\log|b|$ dominates $\log|b(0)|$ by removal of interior zeros with finite Blaschke factors and the harmonic mean formula. Along radii avoiding zeros and tending to one with almost-everywhere boundary convergence, the positive part is bounded and Fatou controls the negative part.
+
+Apply this to $g$ to get nonzero boundary values almost everywhere. Then $\det F_J$ is nonzero on a set of positive measure and by the same argument almost everywhere. The rank is $r$ almost everywhere and the rows of $F$ span the required space. Exterior-product Cauchy--Schwarz on $W^{1/2}h_j$ and the coordinate columns $W^{1/2}e_i$ for $i\in J$, with $|g|\le1$, gives
+\[
+ |\det F_J|^2\le\det W_J\,\prod_{j=1}^r h_j^*Wh_j .
+\]
+The positive log parts of $h_j^*Wh_j$ are integrable. This proves necessity of the second condition.
+
+\head{A continuous injection into scalar problems}
+Conversely $w=\min(1,\lambda_{\min}(W_J))$ is positive with integrable logarithm since the other positive log parts sum to at most $\tr W$. Rank and row-space equality give the elimination identities
+\[
+ v'=v_J+W_J^{-1}W_{J,J^c}v_{J^c},\qquad
+ v^*Wv=(v')^*W_J v',\quad Fv=F_J v'
+\]
+Thus $v\mapsto Fv$ is a bounded complex-linear injection into $L^2(w\,d\tau)^r$, since $w\|Fv\|^2\le\|F\|_\infty^2 v^*Wv$ and $\ker F=\ker W$.
+
+Real polynomial columns map into the weighted closure of real polynomials by $L^2$ Taylor convergence on the full circle and $w\le1$. The normalized scalar law $w\,d\tau$ satisfies P08. Each coordinate future intersects its imaginary multiple trivially. Injectivity gives $K\cap\ii K=0$. \hfill$\square$
+\loc{Combine V.1 with this criterion for separation, factor type and proper inclusions at every cut.}
+\topic{V.1f}{The quantifiers for infinitely many channels}{Counterexample and sufficient bound}
+\head{Identical eigenvalues, different separation}
+Replace $(1,\ii)$ in V.1b by $(1,z)$. Relative to $w_*\,dp$ both matrix densities have eigenvalues $2,0$. The latter admits $F=(1,z)$. For the former, $F_2-\ii F_1$ would vanish on the lower semicircle and hence identically by V.1e. Real coefficients then force both to vanish.
+
+\head{Every finite family can pass}
+On $h=L^2(w_*\,dp)\otimes\ell^2(\N_0)$ use basis $u_j$ and multiplication by $e^{\ii tp}$ on the first factor. Take constant probes
+\[
+ e_{2j}=u_{2j}+u_0,\qquad e_{2j-1}=u_{2j-1}+\ii u_0,\quad j\ge1
+\]
+For every finitely supported coefficient family,
+\[
+ \left\|\sum_l c_l e_l\right\|^2
+ =\sum_l |c_l|^2+\left|\sum_j(c_{2j}+\ii c_{2j-1})\right|^2 .
+\]
+Every finite subfamily has density at least $w_* I$ and passes V.1c in its generated complex space. Yet averages of the first $N$ even and odd probes approach $u_0,\ii u_0$ with error $1/\sqrt N$. Both belong to $K$, destroying separation. All basis directions are accessible in the closed complex span, giving totality with translates.
+
+\head{One sufficient condition}
+Assume absolute continuity and common pointwise bounds on every finite coordinate compression relative to $\tau$,
+\[
+ 0<w(z)I\le W(z)\le b(z)I,\qquad
+ b(z)<\infty,\qquad \int_{I_-}\log w\,d\tau>-\infty
+\]
+Truncate $w$ above at one. The identity extends continuously from finite columns into $L^2(w\,d\tau;\ell^2)$. A Cauchy sequence mapped to zero tends to zero in $W$-norm on $\{b/w\le n\}$. These projections increase strongly to identity by absolute continuity on dense finite columns. Hence the map is injective. Finish coordinatewise as in V.1e.
+\loc{Pointwise $b$ need not be integrable or constant. The example has unbounded largest eigenvalue as channels accumulate.}
+\topic{V.2}{Energy orientation without Gaussianity}{Bounded response and future prediction}
+Retain R01, including bounded letters and adjoints, all-order positivity, simultaneous time-shift invariance, joint time continuity and nonzero centered variance. Write $U(t)=e^{\ii tG}$ in the word GNS space without assuming a sign for $G$.
+
+\result{Theorem V.2} For real $k\in L^1(0,\infty)$ suppose $h(p)=\int_0^\infty k(t)\sin(pt)\,dt$ is strictly positive for $p>0$. Then $G\ge0$ is equivalent to
+\[
+ \forall A\in\mathcal P_{\Q+\ii\Q},\qquad
+ \mathcal E_k(A)=\int_0^\infty k(t)\im\omega(A^*\alpha_t(A))\,dt\ge0 .
+\]
+Use finite polynomials at rational times with complex rational coefficients. The triangle in R03 works, as do positive mixtures over positive lengths of finite nonzero mass and finite first moment.
+
+\prooftext Fubini gives $\mathcal E_k(A)=\ip{A\Om}{h(G)A\Om}$. Boundedness of the continuous odd $h$ and density extend positivity to every vector. Any nonzero vector in a negative spectral subspace would give a strictly negative value. The converse is spectral calculus. The triangular transform $(pT-\sin(pT))/(Tp^2)$ is positive for $p,T>0$, hence also after mixing. \hfill$\square$
+
+\result{Error bound} A uniform lower bound $-\eps\|A\Om\|^2$ yields $h(G)\ge-\eps I$. This excludes spectral mass on negative intervals $J$ with $\inf_J|h|>\eps$. Frequencies near zero or at large magnitude may escape. A rectangular window has zeros at multiples of $2\pi/T$, so a mixed two-level system at this gap hides negative transitions.
+
+\head{Quantifying the distant future}
+Put $v_A=(A-\omega(A))\Om$. Add for each fixed self-adjoint polynomial $A$
+\[
+ \lim_{n\to\infty}\ 
+ \sup_{\substack{B=B^*,\ \text{all times}>n\\v_B\ne0}}
+ \frac{|\re\ip{v_A}{v_B}|}{\|v_B\|}=0
+\]
+Then R04 and H03--H05 give the simple vacuum line and F06(iii). The supremum covers all orders before sending the future to infinity. Clustering with fixed $B$ is weaker. Q06 obstructs a universal two-point replacement.
+\loc{R01--R08, H01--H05 and I17. Complexify real records before applying the response test.}
+\topic{V.3}{Pulse lengths and edge preservation}{Directional comparison}
+\lead{Density of generated time subgroups allows other pulse lengths. A one-sided inclusion suffices at the edge.}
+
+Assume G11 joint records, $\mathrm{SU}(n)$ relabeling, totality per setting, R05 and symplectic complementarity $K_q=K_p^\sharp$ for one centered pair. G12--G13 give $n=2$, $q=I-p$. Write $p_u=(I+u\cdot\boldsymbol\sigma)/2$, $U_u(t)=e^{\ii t A_u}$. For orthonormal $x,y,z$ put $a,b=(z\pm x)/\sqrt2$ respectively and $c,d=(z\pm y)/\sqrt2$.
+
+\result{Theorem V.3} Let positive length sets $S_0,S_1,S_2$ have $\{t^2:t\in S_0\},S_1,S_2$ each generating a dense additive subgroup of $\R$. Require weak Borel dependence on direction at times in $S_0$. The following three lines together are equivalent to the pulse rules and a nonzero preserving translation of G17.
+\begin{align*}
+ U_z(t)U_{-z}(t)&=U_x(t)U_{-x}(t) &&(t\in S_0),\\
+ \ad\!\left(U_x(t)U_{-x}(-t)\right)M_z&\subseteq M_z &&(t\in S_1),\\
+ U_a(t)U_b(t)&=U_c(t)U_d(t) &&(t\in S_2).
+\end{align*}
+Two common lengths $s,t>0$ with $(t/s)^2\notin\Q$ suffice, e.g.\ $1,2^{1/4}$ in G25.
+
+\prooftext A half-turn about $x$ reverses the left factors of line one while fixing the right. Thus opposite pulses commute at these lengths. Conjugation by $D_z(-\log t)$ changes their parameters to $1,t^2$. Density, strong continuity, rescaling and inverses give full strong commutation. Also $S_0$ generates a dense group, since containment in $c\mathbb Z$ would put the squares in $c^2\mathbb Z$. This yields the common energy $K=A_u+A_{-u}$ of G26.
+
+A half-turn about $z$ transports line two to the inverse inclusion for the same algebra. Hence equality. Opposite-axis commutation and density for $S_1$ give normalization at every time. Comparing $K$ with $D_z(r)KD_z(-r)$ as in G27 gives strong commutation for orthogonal axes.
+\loc{G11--G17, G21 and G25--G29. The comparisons are equalities and inclusions on the full representation.}
+\topic{V.3b}{Directional errors in scalar responses}{Completing the proof}
+Both sides of line three are now groups. Density for $S_2$ extends equality to all times. Weak Borel dependence propagates by products using a countable basis and sequential limits. On $K\le E$ one has $0\le A_u\le E$. Differentiate line three and rotate it. Every $f(u)=\ip{\xi}{A_u\xi}$ satisfies G24. Its pointwise conclusion and polarization give
+\[
+ A_u=\tfrac12(K+u_x L_x+u_y L_y+u_z L_z),\qquad L_v=A_v-A_{-v}
+\]
+Exponentiate commuting bounded coordinates and send $E\uparrow\infty$ for G14. The translation $p_x-p_{-x}\ne0$ preserves the algebra. Conversely use G15 additivity and G16 transverse preservation. \hfill$\square$
+
+\head{A sharper constant after the antipodal test}
+Use probabilities $\sigma,dg$ on $S^2,\mathrm{SO}(3)$, and $D_f(g)=f(ga)+f(gb)-f(gc)-f(gd)$.
+
+\result{Corollary} For bounded real Borel $f$ with constant antipodal sum,
+\[
+ \inf_{\alpha,\beta}\int_{S^2}|f(u)-\alpha-\beta\cdot u|^2\,d\sigma
+ \ \le\ \frac{256}{567}\int_{\mathrm{SO}(3)} |D_f(g)|^2\,dg
+\]
+The constant is optimal within this class.
+
+\prooftext Subtract the constant component. Only odd degrees remain. By G22--G24 the defect integral is $4\sum_j\lambda_j\|f_j\|_2^2$ with $\lambda_j=1+p_j(0)-2p_j(1/2)$ for Legendre $p_j$. Odd $j$ have $p_j(0)=0$. Write $x_j=p_j(1/2)$ and $B_j=x_j^2+x_{j-1}^2-x_jx_{j-1}$. The recurrence gives
+\[
+ \tfrac34 x_{j+1}^2\le B_{j+1}=\tfrac34 x_j^2+
+ \big(\tfrac{j}{j+1}\big)^2(x_{j-1}-x_j/2)^2\le B_j .
+\]
+Starting at $1,1/2$ gives $x_7=457/2048$, larger than
+\[
+ (x_3,x_5,x_9,x_{11},x_{13})=
+ \left(-\tfrac7{16},\tfrac{23}{256},-\tfrac{17557}{65536},
+ \tfrac{33487}{524288},\tfrac{1390867}{8388608}\right).
+\]
+For $(x_{14},x_{15})=(-3836858,-14094103)/2^{26}$ one has $4B_{15}<3x_7^2$. Thus the least odd $\lambda_j$ for $j\ge3$ is $567/1024$. Equality holds for $f(u)=p_7(u_z)$. \hfill$\square$
+\loc{G23--G24, G26--G28. Degree six attaining the unrestricted constant $128/21$ is excluded. Scalar optimality does not imply quantum realizability.}
+\topic{V.3c}{Approximate comparisons at small times}{Equivalent criterion}
+\lead{Each comparison may use its own sequence of short times. Rescaling the opposite-axis commutator introduces the additional power of time.}
+
+Retain the G11 setting of V.3. Require weak Borel dependence in direction along one positive sequence tending to zero. Put $W_u(t)=U_u(t)U_{-u}(t)$, $V_x(t)=U_x(t)U_{-x}(-t)$ and apply U.4 with $N=M_z,M=B(\HH)$.
+\[
+ \begin{split}
+ e_0(t)&=\norm{W_z(t)-W_x(t)},\qquad
+ e_1(t)=d(\ad V_x(t)),\\
+ e_2(t)&=\norm{U_a(t)U_b(t)-U_c(t)U_d(t)} .
+ \end{split}
+\]
+\result{Theorem V.3c} The pulse rules of G17 and a nonzero preserving translation are together equivalent to
+\[
+ \liminf_{t\downarrow0}\frac{e_0(t)}{t^2}=0,\quad
+ \liminf_{t\downarrow0}\frac{e_1(t)}{t}=0,\quad
+ \liminf_{t\downarrow0}\frac{e_2(t)}{t}=0 .
+\]
+The second test can use the binary divergence of U.4 divided by $s(t)^2t^2$ instead.
+
+\prooftext The half-turn about $x$ reverses only $W_z(t)$, bounding the opposite commutator by $2e_0(t)$. Conjugate by $D_z(-\log t)$ to get
+\[
+ \norm{[U_z(1),U_{-z}(t^2)]}\le2e_0(t)
+\]
+Along the first sequence take $m=\lfloor r/t^2\rfloor$ for $r>0$. At $mt^2$ the bound is $2me_0(t)\to0$. Strong continuity and rescaling give opposite-axis commutation. Both $W$ are now groups, so $\lfloor r/t\rfloor e_0(t)$ gives equality at all times and G26.
+
+Now $V_x$ is a group. Apply the composition proof of U.4b to its strongly continuous automorphisms. The second liminf gives inclusion at every positive time. A half-turn gives the reverse, hence G27. Both final products are now groups, so telescope using the third liminf. Integer multiples of the Borel times are dense. Finish with G28--G29. Conversely every error vanishes. \hfill$\square$
+\loc{Full representation norms. One may separate a subsequential $o(t^2)$ opposite commutator and a subsequential $o(t)$ first error. Optimality of the exponents is open here.}
+\topic{V.3d}{Uniform control over directions}{A circle average}
+\lead{A mean-square estimate misses changes on null sets. A uniform bound on all rotations permits averaging while keeping one direction fixed.}
+
+For the scalar class of V.3b let $\Pi f(u)=\int(1+3u\cdot v)f(v)\,d\sigma(v)$ be projection onto constants and linear functions. Use pointwise suprema throughout.
+\[
+ r=f-\Pi f,\qquad D=\sup_{g\in\mathrm{SO}(3)}|D_f(g)|,\qquad
+ M=\sup_{u\in S^2}|r(u)|.
+\]
+\result{Lemma V.3d} $M\le8D$. No optimality claim is made.
+
+\prooftext The residual is odd and $D_r=D_f$. Let $T$ be probability averaging on $u\cdot v=1/2$. Fix $ga=u$ and average over remaining rotations. The equatorial $gb$ contributes zero, while $gc,gd$ are both uniform on this circle. Hence $\sup|r-2Tr|\le D$. Iterate and use V.3b to get
+\[
+ M\le3D+4\sup|T^2r|,\qquad
+ \norm r_2\le(16/\sqrt{567})D .
+\]
+After two steps the endpoint has inner product $v=1/4+(3/4)\cos\phi$ with the initial point, $\phi$ uniform on $[0,\pi]$. Indeed the transverse lengths about the intermediate axis are both $\sqrt3/2$. Azimuth is uniform by rotation invariance.
+
+Cut intervals of length $\delta=\pi/128$ off both ends. Their total contribution is at most $M/64$. The central density relative to spherical probability is $2/(\pi\sqrt{(1-v)(v+1/2)})$ on the retained interval and zero outside. Its squared norm against $dv/2$ is
+\[
+ \frac{16}{3\pi^2}\log\cot(\delta/2)<(8/5)^2 .
+\]
+Use $\cot(\pi/256)<256/\pi<83<e^{9/2}$ and $\pi>31/10$. Cauchy--Schwarz gives $M\le3D+M/16+(32/5)\norm r_2$. Substituting $16/\sqrt{567}<11/16$ yields the claim. \hfill$\square$
+\loc{The hypothesis controls every rotation of the real response. A change at one point can evade an integrated defect.}
+\topic{V.3e}{The energy range of one pulse comparison}{Quantitative estimate}
+\lead{Given exact common energy and transverse preservation, one final comparison controls directional linearity on a chosen energy band. The time must be chosen with the energy ceiling.}
+
+Assume G26--G27, weak Borel directions and rotational relabeling. Denote the norm on $\HH_E=\one_{[0,E]}(K)\HH$ by $\|\cdot\|_E$ and put
+\[
+ \widetilde A_u=\tfrac12(K+u_xL_x+u_yL_y+u_zL_z),\quad
+ D_E=\norm{A_a+A_b-A_c-A_d}_E
+\]
+where $L_j=A_j-A_{-j}$. The coordinate coefficients strongly commute.
+
+\result{Theorem V.3e} For $0<|t|E<1$,
+\[
+ \sup_{u}\norm{A_u-\widetilde A_u}_E
+ \le8(1+\sqrt3)D_E,\qquad
+ D_E\le\frac{\norm{U_a(t)U_b(t)-U_c(t)U_d(t)}_E}{|t|(1-E|t|)} .
+\]
+\prooftext Rotations commute with $K$. For each unit $\xi\in\HH_E$, $f(u)=\ip{\xi}{A_u\xi}$ has constant antipodal sum and every rotated defect is at most $D_E$. V.3d gives an affine approximation within $8D_E$ everywhere. Its constant is $\ip{\xi}{K\xi}/2$ and its slopes differ from $\ip{\xi}{L_j\xi}/2$ by at most $8D_E$. Use $\sum |u_j|\le\sqrt3$ and the self-adjoint norm formula.
+
+Set $X=A_a+A_b-K$, $Y=A_c+A_d-K$. Then $-K\le X,Y\le K$. Orthogonal-axis commutation turns the numerator into $\norm{e^{\ii tX}-e^{\ii tY}}_E$. Integrate the difference and subtract $\ii t(X-Y)$. The remainder is bounded by $\int_0^{|t|} E(|t|-s+s)D_E\,ds=Et^2D_E$, giving the second estimate. \hfill$\square$
+
+\head{Return to pulses}
+For equal weighted projection sums, replace each factor by its commuting approximation. The two new products coincide. Telescoping costs at most the first bound times the sum of absolute durations on both sides. Hence if $E_j\uparrow\infty$ and the final error at $t_j=1/(2E_j)$ is $o(1/E_j)$, G28 holds exactly on every fixed band.
+\loc{The common energy has already been obtained. One fixed time cannot provide this estimate at arbitrarily high energies.}
+\topic{V.4}{Checking the geometry already obtained in G17}{Compatibility with Part III}
+\lead{This is a compatibility check on information already obtained in G17. It supplies no independent derivation of dimension or boosts. A single ray satisfying F06 or R05 cannot support the substitution.}
+
+\result{Proposition V.4} Choose $M_1=M_z,M_2=M_x,M_3=M_y$ and $N=\ad U_z(1)M_z$. Write the commuting translations as $U_z(t)=U(tp_z)$ and $D_i(r)=\Delta_{M_i}^{-\ii r/(2\pi)}$. Normalize by
+\[
+ h=I/2,\quad e_j=\sigma_j/2,\quad p_j=h+e_j,\quad
+ X=t h+\sum x_j e_j,\qquad 4\det X=t^2-|\mathbf x|^2
+\]
+The generator of $h$ is $K/2$ in the notation of G26. Using $K$ instead doubles the time unit. These $e_j$ are spatial basis elements.
+
+\prooftext R05 and S05 identify the normalized seed translation with $U_z$. In the faithful additive representation of G17 each $D_i$ boosts $h,e_i$ and fixes transverse directions.
+\begin{enumerate}[label=\textbf{(A\arabic*)},leftmargin=3.4em]
+\item All conjugates have form $a\mapsto U(aX)$ and commute. Their real span is four-dimensional. For $i=x,y$ boost $p_z$ to $\cosh r\,h+\sinh r\,e_i+e_z$. Subtract opposite rapidities to recover $e_i$. Add and subtract $2p_z$ to get $h$, then $e_z=p_z-h$.
+\item Displacements span precisely $\Span_\R\{h,e_i\}$. The two rays $h\pm e_i$ scale by $e^{\pm r}$, independent displacements for $r\ne0$.
+\item The common $h$ has positive generator as the average of $p_i,p_{-i}$. Each flow moves it off its line.
+\end{enumerate}
+Thus the inputs of T-III-A Theorem 4.1 match. Its conclusion was not used to prove G17. \hfill$\square$
+
+\head{A clock shared too strongly}
+A vacuum-preserving group shifting every setting by the same time would equal every $U_u$ by setting-wise totality. Complementary settings would scale this group by both $e^r$ and $e^{-r}$, forcing $U_u((e^r-e^{-r})t)=I$ for all $t$, contrary to nontriviality. G11 does not impose this joint shift.
+\loc{G11--G17, G26. T-III-A lines 240--278. Dimension in D05 counts spatial directions.}
+\topic{V.5}{From boost actions to a wedge net}{Implementers and locality}
+\head{The actual unitary product}
+For polar decomposition $g=b(v)k\in\mathrm{SL}(2,\C)$ let $V(g)=D(v)R_k$ provisionally. Borel rotation coefficients on countably many total words give strong continuity by G31. Test
+\[
+ C_{\rm pol}(s,t)=V(b(sz)b(tx))^*D_z(s)D_x(t),\qquad
+ \ip{\xi}{[C_{\rm pol}(s,t),X_j]\eta}=0
+\]
+for all rational $s,t$, total $\xi,\eta$ and the time-zero generators $X_j$ and adjoints of one setting. Here $C_{\rm pol}$ is the original $Z(s,t)$, unrelated to $\zz$. It commutes with translations and fixes the vacuum. Commutation extends to the translated generators, so totality forces identity. Orthogonal boost decomposition in G32--G34 gives the product law.
+
+\head{From symplectic complement to duality}
+G11 gives $K_{-z}=K_z^\sharp$. Test $[M_z,M_{-z}]=0$ separately. Now $M_{-z}\subset M_z'$ and their Tomita fixed real spaces coincide. Conjugating by the antiunitary of the common polar decomposition gives reverse inclusion by G35. Axial boosts and rotations preserve $M_z$, a half-turn gives the commutant, and G16 gives transverse normalization. These are the stabilizer, opposite wedge and edge requirements W1--W3 of T-III-A. Use actual rotations from G34.
+
+\head{Three obstructions}
+\begin{itemize}
+\item S14 has type $\tIII$ and dense modular eigenvalues but admits no proper HSMI for that vector. S19 requires a Lebesgue component.
+\item D08 extends a common null record to different dimensions. D15 gives a mass-shell consistency example. Neither selects a rest Hamiltonian.
+\item D19 tests the need for oblique pulses. D21 tests the boost product law on vectors.
+\end{itemize}
+\caveat{Bounded intersections, field approximants, spin grading and Euclidean extension remain after G36. If $R_{-I}$ fixes all letters, cyclicity forces identity. III.4b gives pointwise trivial central action on ordinary bounded intersections.}
+\loc{G30--G36, D16--D21. Compare \src{https://arxiv.org/pdf/1004.0616\#page=7}{Longo--Witten, proof of Proposition 2.7} and \src{https://arxiv.org/pdf/math/0412061v3\#page=8}{Araki--Zsid\'o, Theorems 2.1--2.2}.}
+\topic{V.5b}{Encoding wedges as records}{Reverse direction}
+\lead{With unrestricted letters the record conditions have no more discriminatory power than the specified wedge-net axioms. The physical content of the forward implication depends on which letters are independently supplied.}
+
+Consider a separable Hilbert space of dimension at least two, a strongly continuous positive-energy representation of the $3+1$ Poincar\'e cover and a group-fixed unit vector $\Om$ spanning the translation-invariant space. Assume isotony, covariance, standardness on every wedge, ordinary wedge duality and exact modular boosts.
+
+\result{Theorem V.5b} All these data arise from records satisfying G11, the G17 pulse and preservation conditions and the measurability, product and antipodal tests in G30--G36. Conversely the outputs belong to this class. Use V.4 for orientation and units. Letter choices need not be unique.
+
+\head{Fixed vectors on a null ray}
+Take $W_u=\{(t,\mathbf x):\mathbf x\cdot u>|t|\}$ and $M_u=\A(W_u)$. The generator of $U_u(a)=U(ap_u)$ is positive. A kernel beyond the vacuum would give a nonzero joint spectral projection on the future null ray orthogonal to $p_u$ away from zero. Rotations produce uncountably many orthogonal nonzero projections, contradicting separability. The spectral projection at zero momentum has range the vacuum line by assumption. Each ray is therefore nontrivial with only that fixed line.
+
+\head{Letters and the future}
+Take elements $x$ of the unit ball of $M_u$ as time-zero letters, using $\ad U_u(t)x$ at time $t$. A countable strong-star dense list and bounded limits suffice. Evaluate every ordered product in the same vacuum. Marginals are stationary, letters uniformly bounded and strong-star continuous. Standardness and nontriviality yield positive variance for some letter. The future after $a$ is precisely
+\[
+ \bigvee_{t>a}\ad U_u(t)M_u=\ad U_u(a)M_u .
+\]
+One inclusion follows by inward motion and the other by strong continuity as $t\downarrow a$. Setting-wise totality follows as well.
+\loc{R01, R05, S05--S06, G11. The input letters here may already describe entire wedges. No microscopic detector model is inferred.}
+\topic{V.5c}{Identical tests, different bounded algebras}{Completing the reverse direction}
+\head{Proof continued}
+S05--S06 give F06(iii) at all cuts, hence R05 gives both record tests. Rotations preserve the vacuum and transport the unit balls. Antipodal commutants give symplectic complements of centered real spaces. Thus G11 holds. Equal weighted pulse displacements give equal products by additivity. Transverse translations preserve $M_z$. The given rotations and boosts give $C_{\rm pol}=I$, measurability and antipodal commutation. G36 uniqueness recovers the representation and wedge net.
+
+Conversely G34 and G36 give standardness, duality, modular boosts and covariance. R05 gives a unique fixed line already on one ray and hence for all translations. Countable generation and totality at a single setting in G11 give separability. \hfill$\square$
+
+\head{Three outputs}
+\begin{enumerate}
+\item \textbf{Cyclic bounded regions.} Encode the massive free scalar example of T-III-A. The vacuum is cyclic in every double-cone intersection.
+\item \textbf{Only scalars.} Take the bosonic Fock net of a four-dimensional massless irreducible positive-energy infinite-spin representation of Bose type. Standard wedge spaces supply standardness, duality and modular boosts. Positive particle sectors have no eigenvalue zero for the energy sum. By \src{https://arxiv.org/pdf/1505.01759\#page=24}{Longo--Morinelli--Rehren, Corollary 9.2}, every bounded intersection equals $\C I$. Their cyclic spacelike-cone intersections need not be generated by bounded regions as in III.4c.
+\item \textbf{Nontrivial without joint cyclicity.} Tensor the two nets. Vacuum, modular groups and wedge duality tensorize. Every bounded intersection is $B_{\rm sc}(O)\bar\otimes I$. Indeed all normal first-factor slices lie in every corresponding second wedge, hence are scalar. Slice separation forces $x\otimes I$, and reverse slices put $x$ in $B_{\rm sc}(O)$. The opposite inclusion is immediate. The local vacuum space is only $\HH_{\rm sc}\otimes\C\Om_\infty$.
+\end{enumerate}
+\caveat{All three have trivial central rotation and pass the same conditions. Their joint moments can differ.}
+\loc{T-III-A lines 1026--1042, \src{https://arxiv.org/pdf/1505.01759\#page=23}{infinite-spin free nets, \S9}, III.2 and III.4b.}
+\end{document}

@@ -1,0 +1,29 @@
+From Observation Records to Spacetime | Parts I-V | v1.0 | 2026-12-16 KST
+
+$ python3 -B verify.py --strict-metadata
+Exit 1. Strict equality failed for the two metadata fields in qa/protection-delta.tsv.
+
+$ python3 -B verify.py --deep
+Release SHA-256 and exact inventory verified for 64 files (manifest excluded).
+Predecessor manifest 184/184, source ledger 350/350, shared I-II files 4/4, technical TeX 6/6, plot and 860 label records match.
+Indexed 69 inherited topics plus II.2c, 453 technical entries and 378 proof ranges. Local Markdown targets checked.
+Six in-memory omissions of review corrections rejected.
+Review markers, three exchange permutations, normal pairs, scaling, Legendre gap and 20 transferred values checked.
+Green p=2 exact contractions at 33 points, derivatives 0-32 and partial matching coefficients through 32 slots checked.
+Seven release PDF page counts and 12 TeX build records match the validated page ledger.
+Integrated text and destinations verified for 70 topics, 453 technical entries and 860 technical labels.
+Fresh three-pass TeX build matches 12 logs and 6 label maps. All page-level checks match qa/pdf.tsv.
+Part-01-I.pdf 139 pages, byte-identical rebuild.
+Part-02-II.pdf 72 pages, byte-identical rebuild.
+Part-03-III.pdf 145 pages, byte-identical rebuild.
+Part-04-IV.pdf 100 pages, byte-identical rebuild.
+Part-05-V.pdf 107 pages, byte-identical rebuild.
+Reading-I-V.pdf 71 pages, byte-identical rebuild.
+Integrated-I-V.pdf 523 pages, byte-identical rebuild.
+Matched chapter streams, geometry, text, raster, bookmarks, name trees, link actions and cover menus.
+Protected content matches for 22 trees, 5004 entries and 4375 regular files.
+NOTICE: full metadata equality is false. Current differences from the original snapshot:
+QM_github/01-foundations-free-fields/01-vacuum-time	mtime_ns	1797302112626718469	1797406577154853263
+QM_github/01-foundations-free-fields/01-vacuum-time/results-stderr.txt	mode	0o644	0o600
+Scope: release checks and protected paths and contents. See the separate metadata finding above.
+All checks passed.

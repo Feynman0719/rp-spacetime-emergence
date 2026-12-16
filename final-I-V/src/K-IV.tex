@@ -1,0 +1,194 @@
+\input{style.tex}
+\init{K-IV}{Finite cuts and continuum limits}
+\topic{IV.0}{What the microscopic data fix}{Two limits}
+\lead{Finite inclusion errors and half-sidedness of a limiting algebra depend on which quantities are fixed before the limit and where a supremum is taken.}
+
+\head{Complex order and reflection}
+Passing from positive experimental probabilities to complex matrix order requires composition and transformation rules. T-IV Proposition 2.1 invokes the CDP assumptions explicitly. Routes O and E of V use different extra inputs. None of these routes selects a spatial partition or a field reflection matrix. Over the reals the antilinear map $u\mapsto A\bar u$ becomes
+\[
+ \begin{pmatrix}\re A&-\im A\\ \im A&\re A\end{pmatrix}
+ \begin{pmatrix}I&0\\0&-I\end{pmatrix}
+\]
+Dropping the last matrix changes the reflection products. T-IV \S4 takes $B_4$ geometry as input, ordered by $n_0=e_0$, $n_i=(e_{i-1}-e_i)/\sqrt2$. Both off-diagonal blocks of the paired Dirac reflection carry minus signs.
+
+\head{Multiple cuts of one Hamiltonian}
+Take a finite free fermion system with $b$ filled and $b$ empty modes, with ground projection $P_{\rm sea}$. Allow all isometric choices of $b$ modes. Any contraction $0\le C\le I$ can be realized by identifying each subspace with $\C^b$ and setting
+\[
+ Jv=(\sqrt C\,v,\sqrt{I-C}\,v),\qquad
+ J^*J=I,\qquad J^*P_{\rm sea}J=C
+\]
+For $0<C<I$ the matrix $h=\log(I-C)-\log C$ can therefore be any self-adjoint matrix. The embedding need not be spatially local. T-IV \S8 supplies separate examples under graph constraints.
+
+\head{Between III and V}
+In finite dimension nested algebras with a common cyclic and separating vector have equal dimension by the two bijective vacuum maps, hence coincide. A proper HSMI requires a different setting. IV selects a spatial cut and a chiral branch before taking a limit. V selects the future of an infinite time record. Identification of these representations remains an additional problem.
+\loc{T-IV Propositions 2.1, 4.1--4.2, Theorem 4.4, \S5 and lines 1868--1890, 4787 ff.}
+\topic{IV.0b}{Aligning transpose conventions}{Partial composition data}
+\lead{When each complex pair has one of two known order cones, cycle checks can align their conventions even with incomplete pair data.}
+
+For the nontrivial complex blocks of T-IV Theorem 2.3 write $s_{ij}=0$ for the usual positive cone and $1$ for its partial transpose. On the graph of known pairs a coordinate transpose $b_i\in\mathbb F_2$ changes signs to $s_{ij}+b_i+b_j$. Check loops $s_{ii}=0$ separately.
+
+\result{Proposition IV.0b} Choose a tree in each component. All signs can be removed simultaneously if and only if every cycle formed by one remaining edge and its tree path has zero sum. With $n$ vertices, $m$ edges and $k$ components there are $m-n+k$ independent tests, counting loops if present.
+
+\prooftext Set the root label to zero and take $b_i$ equal to the sum along its path. The remaining errors are exactly the cycle sums. Each equation contains a unique non-tree edge. Conversely vertex labels contribute twice around any cycle. Measured triangles suffice for every sign assignment precisely when they span the cycle space. Otherwise extend a functional vanishing on their span but nonzero on a missing cycle to the edge space. \hfill$\square$
+
+\head{Noise on a complete graph}
+For a simple complete graph with $n\ge3$, let $q$ be the fraction of odd triangles and $p$ the least fraction of residual edges over transpose choices. Then
+\[
+ \frac q3\ \le\ p\ \le\ \frac{n-2}{n}\,q .
+\]
+Every odd triangle needs an erroneous edge, and each edge occurs $n-2$ times. This proves the lower bound. Set $b_r=0$, $b_i=s_{ri}$. Residual edges count odd triangles through $r$. Averaging over roots gives $3q\binom n3/n$. Divide by $\binom n2$.
+
+\caveat{Aligned signs do not construct all composites. The charge triangles in II and the joint complex structure in V require their own tests.}
+\loc{T-IV Proposition 2.4 and lines 519--535. Compare O26 and V.0c.}
+\topic{IV.1}{The full algebra defect for a finite CAR cut}{Sharp bounds}
+Split the one-particle space into inside and outside with inside projection $P$. Let $\alpha_U$ be the automorphism from second quantization of a number-preserving $U$. For $A=\operatorname{CAR}(P h)\subset B=\operatorname{CAR}(h)$ set
+\[
+ \delta_P(U)=\sup_{\substack{x=x^*\in A\\ \|x\|\le1}}\inf_{y\in A}
+    \|\alpha_U(x)-y\|,\qquad B_U=(I-P)UP,\qquad T_U=\norm{B_U}_1
+\]
+Use the unnormalized one-particle trace norm. T-IV Theorem 6.2 gives the exact identity for $s_j=s_j(B_U)$,
+\[
+ \delta_P(U)=\sin\left(\min\Big\{2\sum_j\arcsin s_j,\,\pi/2\Big\}\right).
+\]
+The factor two is essential. An even parity witness realizes the lower bound, so passing to the even algebras gives the same value.
+
+\result{Theorem IV.1} Given only $T=T_U$ and no dimension bound, the following envelopes are sharp.
+\[
+ \sin\big(\min\{2T,\pi/2\}\big)\le\delta_P(U)
+ \le\begin{cases}2T\sqrt{1-T^2},& T\le1/\sqrt2,\\
+ 1,&T>1/\sqrt2.\end{cases}
+\]
+Thus $\delta_{P_N}(U_N)\to0$ exactly when $T_{U_N}\to0$. Along nonzero $T\to0$ the ratio $\delta_P(U)/T$ tends to two.
+
+\prooftext Use $\arcsin x\ge x$ for the lower bound. Increasing derivative gives $\arcsin x+\arcsin y\le\arcsin(x+y)$ when $x+y\le1$. Iterate and take sine when $2\arcsin T\le\pi/2$. A single plane attains the upper bound for $T\le1$. Above one, use a singular value one and distribute the remaining sum over finitely many entries in $[0,1]$. For the lower envelope take $m$ independent rotations with $s_j=T/m$ and send $m$ to infinity. The two envelopes give the small-$T$ ratio. \hfill$\square$
+
+\caveat{In the last example the largest singular value and the Hilbert--Schmidt norm vanish for fixed positive $T$. Tests of finitely many packets can miss a full-algebra defect.}
+\loc{T-IV Theorem 6.2, lines 1948--2051. $T$ here is a norm.}
+\topic{IV.2}{Stability under changes of cut and generator}{Dimension-free estimate}
+\lead{The exact angle formula yields a uniform perturbation bound for two cross blocks, provided their input and output spaces can be placed in common spaces.}
+
+\result{Theorem IV.2} Order the singular values of two finite cross blocks $B,B'$ decreasingly and pad by zeros. Embed the blocks isometrically on each side and extend by zero. Then
+\[
+ |\delta(B)-\delta(B')|\ \le\
+ 2\sum_j|s_j(B)-s_j(B')|\ \le\ 2\norm{B-B'}_1 .
+\]
+A single infinitesimal plane rotation shows sharpness of the first constant.
+
+\prooftext Hold all but one singular value $s$ fixed. Before saturation the derivative for $S=\sum_j\arcsin s_j$ satisfies
+\[
+ 0\le\frac{2\cos(2S)}{\sqrt{1-s^2}}\le 2 ,
+ \qquad 0\le\arcsin s\le S<\pi/4 .
+\]
+The function is continuous and constant beyond saturation. Sum the coordinate changes. For the second inequality decompose $X-Y=D_+-D_-$ for self-adjoint matrices and put $Z=Y+D_+=X+D_-$. By min--max, each ordered eigenvalue of $Z$ majorizes the corresponding ones of both matrices. Thus
+\[
+ \sum_j|\lambda_j(X)-\lambda_j(Y)|
+ \le\tr(Z-X)+\tr(Z-Y)=\|X-Y\|_1 .
+\]
+Use $X=\left(\begin{smallmatrix}0&B\\B^*&0\end{smallmatrix}\right)$ and the analogous $Y$ for $B'$. The signed singular values give a factor two on each side. \hfill$\square$
+
+\head{Generator comparison}
+At a common cut take $U=e^{-\ii t h}$ and $U'=e^{-\ii t h'}$. Integrate the unitary difference and use the trace ideal inequality. Scalar shifts of $h'$ only change a phase, so
+\[
+ |\delta_P(U)-\delta_P(U')|
+ \le 2|t|\,\inf_{\lambda\in\R}\norm{h-h'-\lambda I}_1 .
+\]
+When the embedding changes the subsystem itself, compare the cross blocks directly.
+\loc{T-IV Proposition 6.1, Theorems 6.2 and 7.17.}
+\topic{IV.3}{A time window for the critical ring}{Perturbative transfer}
+Take a half-filled antiperiodic ring, $N\in4\N$, $q_N=-(T+T^*)/2+m\,\mathrm{diag}((-1)^j)$ and $T^N=-I$. Write $A_N=[0,N/4)$, $B_N=[0,N/2)$ and compress the ground projection to $B_N$ to obtain $0<C_N<I$. The modular generator $h_N=\log(I-C_N)-\log C_N$ differs from the microscopic $q_N$. Let $P_N$ project from $B_N$ onto $A_N$.
+
+\head{Three scales}
+At $m=0$ T-IV Theorem 7.5 gives branch motion $f(w)\mapsto f(w-2\pi\sigma t)$ in the interval coordinate. For $t\le0$ the $+1$ branch moves inward and $-1$ outward. Leakage of a fixed inward packet vanishes. Keeping both branches gives neither orientation of half-sidedness for the equal-time inclusion. Yet the finite-algebra defect $\delta_N(t)=\delta_{P_N}(e^{-\ii t h_N})$ eventually equals one for each fixed $t\ne0$.
+
+For bounded times T-IV Theorem 7.17 gives $\delta_N(t_N)\to0\iff N|t_N|\to0$ in this critical model. Put $c_*=4G_{\rm Cat}/\pi$ with Catalan's constant $G_{\rm Cat}$.
+
+\result{Corollary IV.3} Retain the cut and replace $h_N$ by self-adjoint $h'_N$. If $d_N=\inf_\lambda\|h_N-h'_N-\lambda I\|_1=o(N)$ then for every finite $L$,
+\[
+ \sup_{|\tau|\le L}\left|\delta'_N(\tau/N)
+       -\sin\big(\min\{c_*|\tau|,\pi/2\}\big)\right|\longrightarrow0 .
+\]
+Also $\delta'_N(t_N)/(N|t_N|)\to c_*$ when $0<N|t_N|\to0$.
+
+\prooftext IV.2 contributes at most $2Ld_N/N$ to the window error and $2d_N/N$ to the ratio error. Apply Theorem 7.17. More generally the difference of defects vanishes if $|t_N|d_N\to0$. \hfill$\square$
+
+\caveat{The hypothesis alone does not transfer exact saturation or fixed nonzero times. Endpoint sensitivity of the logarithm prevents inferring the hypothesis from a small mass change. Distinguish $m_N=\mu/N$ from fixed lattice mass.}
+\loc{T-IV Theorems 7.5, 7.13, 7.17, 8.1 and \S\S9--10. The clock is modular.}
+\topic{IV.3b}{Integrated motion across the cut}{Interaction picture}
+\lead{Fast rotations within the two blocks can be removed before comparing the integrated off-diagonal generator.}
+
+At a common finite cut $P$ choose two self-adjoint generators $h_j$ and a scale $s>0$. Let $A_j,D_j$ be the diagonal blocks of $h_j/s$, $B_j$ its outward block. The rescaled time $\tau$ corresponds to $t=\tau/s$. Set
+\[
+ \begin{split}
+ K_j(u)&=e^{\ii uD_j}B_j e^{-\ii uA_j},\\
+ \varepsilon_L&=\sup_{|v|\le L}
+ \left\|\int_0^v (K_1(u)-K_2(u))\,du\right\|_1 .
+ \end{split}
+\]
+\result{Theorem IV.3b} For $\delta_j(\tau)=\delta_P(e^{-\ii\tau h_j/s})$,
+\[
+ \sup_{|\tau|\le L}|\delta_1(\tau)-\delta_2(\tau)|
+ \le4\big[1+L(\norm{B_1}+\norm{B_2})\big]\,\varepsilon_L .
+\]
+Use operator norms in brackets and trace norm after integration.
+
+\prooftext Left multiplication by $e^{\ii u(A_j\oplus D_j)}$ preserves cross singular values. The resulting $V_j(u)$ obeys
+\[
+ V_j'=-\ii H_j V_j,\qquad
+ H_j=\begin{pmatrix}0&K_j^*\\K_j&0\end{pmatrix},\qquad V_j(0)=I
+\]
+Set $F(v)=\int_0^v(H_1-H_2)\,du$. Then $\norm F_1\le2\varepsilon_L$ and $\norm{H_j}=\norm{B_j}$. The solution difference is
+\[
+ -\ii\int_0^\tau V_1(\tau)V_1(u)^* F'(u)V_2(u)\,du
+\]
+Integrating by parts bounds the endpoint term in trace norm by $2\varepsilon_L$. The two derivative terms cost additional factors $L\norm{B_j}$ respectively. Compress to the outward block and apply IV.2. \hfill$\square$
+
+\loc{For $s=N$ a vanishing right side at every finite $L$ transfers the window law of IV.3. For the slope one needs control after division by $|\tau|$.}
+\topic{IV.3c}{A rapidly detuned pair of modes}{Noncommuting limits}
+\lead{Uniformly small defects on a whole time window can coexist with a large slope at its origin.}
+
+Take one inner and one outer mode, $s=N$, $b>0$, $\omega_N\to+\infty$. Compare
+\[
+ \frac{h_N}{N}=\begin{pmatrix}0&b\\ b&\omega_N\end{pmatrix},
+ \qquad \frac{\widehat h_N}{N}=\begin{pmatrix}0&0\\0&\omega_N\end{pmatrix}
+\]
+The distance modulo scalars in IV.3 is $2Nb$, outside its hypothesis. But $K_N(u)=b e^{\ii u\omega_N}$ and the reference cross term vanishes. Thus $\varepsilon_L\le2b/\omega_N$ for every $L$ and IV.3b gives uniform window convergence.
+
+\head{Exact angle}
+Subtracting $\omega_N I/2$ leaves a matrix squaring to $\Omega_N^2 I$, with $\Omega_N=\sqrt{b^2+\omega_N^2/4}$. Hence
+\[
+ s_N(\tau)=\frac b{\Omega_N}|\sin(\Omega_N\tau)|,\qquad
+ \delta_N(\tau/N)=\sin(\min\{2\arcsin s_N(\tau),\,\pi/2\}).
+\]
+Uniformly $s_N(\tau)\le2b/\omega_N$. Nevertheless
+\[
+ \lim_{N\to\infty}\lim_{\tau\downarrow0}
+ \frac{\delta_N(\tau/N)}{\tau}=2b,\qquad
+ \lim_{\tau\downarrow0}\lim_{N\to\infty}
+ \frac{\delta_N(\tau/N)}{\tau}=0 .
+\]
+The resonant case $\omega_N=0$ has the same $B=b$ and defect $\sin(2b|\tau|)$ for $0<b|\tau|<\pi/4$. The cross generator alone cannot determine the window law.
+
+\head{Attachment to the ring}
+Take the direct sum of both systems and of their cuts. Each finite modular generator is realized by $C=(I+e^h)^{-1}$. Adding $\arcsin s_N$ to the angle sum changes the fixed-window defect by at most $2\arcsin s_N$. For $\tau_N>0$ with $\Omega_N\tau_N\to0$, the normalized slope in the unsaturated range becomes $c_*+2b$.
+\loc{These are finite number-preserving Gaussian states. No particular microscopic lattice interaction is realized by this comparison.}
+\topic{IV.4}{What survives the continuum limit?}{Strong tests on one branch}
+\lead{Full-algebra convergence requires the trace condition of IV.1. Fixed packets on a chosen limiting branch admit a strong-operator criterion.}
+
+\result{Proposition IV.4} Let unitaries $U_N(t)$ and projections $P_N$ on a common Hilbert space converge strongly at fixed $t$ to $U(t),P$. Extend embedded unitaries by identity on the complement. If for each $t\le0$
+\[
+ \lim_N\|(I-P_N)U_N(t)P_N f\|=0
+\]
+on a fixed dense list, then $U(t)P\HH\subseteq P\HH$. Conversely this inclusion gives the limit on every fixed vector under the same convergence assumptions. For a strongly continuous limiting group negative rational times suffice.
+
+\prooftext Strong convergence of uniformly bounded products gives $(I-P)U(t)P$ as limit. Uniform norm at most one extends the dense-list result. Strong continuity extends rational times. \hfill$\square$
+
+\head{From one-particle invariance to proper HSMI}
+One must identify generators of the CAR algebra and their modular action in the same representation. T-IV \S7 checks the limiting covariance, standardness, modular flow and observables in the missing interval. The relevant branch interval algebras are hyperfinite $\tIII$ factors. The conclusion does not automatically extend to the records in V. Only after the HSMI theorem is applied can its associated translation be considered, with a parameter distinct from modular $t$.
+
+\head{Two controls}
+\begin{itemize}
+\item Splitting a fixed $T$ into $m$ singular values $T/m$ in IV.1 hides an algebra defect from the largest leakage. A single successful state pair in III similarly misses the supremum.
+\item The covariance $e^{-|t|}e^{-|\mathbf x|^2}$ in T-IV Proposition 11.3 passes time reflection and fails the second simple normal. A positive time spectrum alone leaves the four reflections in I outstanding.
+\end{itemize}
+\loc{T-IV Theorem 7.5, \S8 and Proposition 11.3. T-V T03 has a separate convergence condition for real future spaces.}
+\end{document}

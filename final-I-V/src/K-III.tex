@@ -1,0 +1,269 @@
+\input{style.tex}
+\init{K-III}{Modular geometry and local fields}
+\topic{III.0}{What a single inclusion determines}{Translation and geometry}
+\lead{A proper half-sided modular inclusion supplies a positive translation and a dilation. Identifying other directions, placing wedges and constructing fields require further data.}
+
+Let $\Om$ be cyclic and separating for both $N\subsetneq M_1$. If $\ad\Delta_{M_1}^{\ii s}N\subseteq N$ for every $s\le0$, then
+\[
+ P=\overline{(\log\Delta_N-\log\Delta_{M_1})/(2\pi)}\ge0,\quad
+ T(a)=e^{\ii aP},\quad D_i(r)=\Delta_{M_i}^{-\ii r/(2\pi)} .
+\]
+The difference starts on the common logarithm domain. We have $D_1(r)T(a)D_1(-r)=T(e^r a)$ and $N=\ad T(1)M_1$ by \src{https://arxiv.org/pdf/math/0412061v3\#page=7}{Araki--Zsid\'o, Theorem 2.1}. No cyclicity for the relative commutant is used.
+
+\head{Two ways of comparing directions}
+In T-III-A (A1), the conjugates of $T$ by all finite words in the $D_i$ commute for all parameters. Rational parameters and commutator coefficients on dense vector pairs suffice by strong continuity of finite products. Write $V$ for the real span of translations, $B_i$ for the infinitesimal conjugation actions (matrices called $D_i$ in the technical chapter).
+\begin{itemize}
+\item (A2)--(A3) prescribe rank two for the displacement planes $L_i=\im B_i$ and a common positive $h$ moved off its line by each flow. Theorem 4.1 yields $\dim V\le k+1$ for $k$ flows. Dimension four needs spatial rank three. V.4 checks this route on data already obtained in G17.
+\item Theorem 4.4 uses three algebras including the translate, $\dim L_1+\dim L_2\le4$ and trace-free Lie dimension at least five. Theorem 4.7 uses disjoint rank-two planes and real irreducibility. III.0b gives a bounded-degree criterion for the latter.
+\end{itemize}
+\caveat{The three-algebra lower bound applies to the specified faithful geometric wedge models. It supplies no universal minimum for reconstruction.}
+\loc{T-III-A \S\S3--4, Theorems 4.1, 4.4, 4.7 and Proposition 4.5. The labels (A1)--(A3) here are distinct from V-Q1--V-Q3.}
+\topic{III.0b}{A finite degree test for irreducibility}{Equivalent criterion}
+Retain (A1), $\dim L_i=2$ and $L_1\cap L_2=0$ in Theorem 4.7. Here $V=L_1+L_2$ has dimension four. An auxiliary Euclidean norm used for this test does not fix the reconstructed metric.
+
+\result{Lemma} For $d=\dim V$ let $\mathcal W_m$ consist of index words of length at most $m$, including the empty word. For $B=(B_1,\ldots,B_k)$ let $B_w$ denote the ordered product. Common real irreducibility is equivalent to strict positivity of
+\[
+ \gamma(B)=\min_{\|u\|=\|v\|=1}
+ \left(\sum_{w\in\mathcal W_{d-1}}|\ip v{B_wu}|^2\right)^{1/2}.
+\]
+In the two-plane case degree three suffices.
+
+\prooftext Fix $u\ne0$ and write $E_j(u)=\Span_\R\{B_wu:|w|\le j\}$. Then $E_{j+1}=E_j+\sum_i B_i E_j$. Equality implies invariance. In the irreducible case dimension grows from one by at least one at every step before reaching $V$. Thus $E_{d-1}=V$. Continuity on the compact product of unit spheres now gives a positive minimum. Conversely take $u$ in a nonzero proper invariant subspace and $v$ in its orthogonal complement. Differentiating and exponentiating identify the invariant subspaces for the matrices and the flows. \hfill$\square$
+
+\head{A margin under perturbations}
+If $\|B_i\|,\|\widetilde B_i\|\le M$ and $\max_i\|B_i-\widetilde B_i\|\le\eps$, telescoping the products gives
+\[
+ |\gamma(B)-\gamma(\widetilde B)|\le
+ \eps\left(\sum_{j=1}^{d-1} k^j j^2 M^{2(j-1)}\right)^{1/2}.
+\]
+Each word contributes at most $jM^{j-1}\eps$ at length $j$. Apply the reverse triangle inequality before minimizing. A certified lower bound above this error survives.
+
+\caveat{The minimum ranges over two entire spheres. Finite samples need not certify it. This estimate does not establish exact (A1), rank two or cone preservation from noisy data.}
+\loc{T-III-A lines 240--268, 387--409 and 494--497. Input matrices are required.}
+\topic{III.1}{Relative entropy at small modular times}{Equivalent criterion}
+\lead{III.1 and the binary divergence in U.4b both test the same inclusion defect $d(t_j)=o(t_j)$ along a sequence $t_j\downarrow0$. The two divergences need not agree numerically.}
+
+Let $N\subseteq M$ have a common cyclic and separating vector, $\alpha_t=\sigma^M_{-t}$ for $t>0$. Mix each normal state with the same faithful normal state $\tau$ by $\rho_\eps=(1-\eps)\tau+\eps\rho$. Use Araki entropy with natural logarithms on restriction to $N$.
+\[
+ L(t,\eps)=\sup_{\rho|_N=\eta|_N}
+ D_N(\rho_\eps\circ\alpha_t\,\Vert\,\eta_\eps\circ\alpha_t),\quad
+ d(t)=\sup_{\substack{n=n^*\in N\\\|n\|\le1}}\dist(\alpha_t(n),N).
+\]
+\result{Theorem III.1} For every fixed choice of function $0<\eps(t)<1$, negative half-sidedness is equivalent to
+\[
+ \liminf_{t\downarrow0}\frac{L(t,\eps(t))}{\eps(t)^2t^2}=0 .
+\]
+Check $N\ne M$ separately. In a separable representation the supremum may use any norm-dense countable family in the space of agreeing pairs.
+
+\prooftext T-III-A Proposition 8.3 identifies $2d(t)$ with the supremal norm of the difference of the two evolved restrictions. Common faithful mixing removes a faithfulness restriction by approximation. The mixture scales each difference by $\eps$. Binary measurement and the entropy lower bound give
+\[
+ 2\eps^2d(t)^2\le L(t,\eps)
+\]
+The norm supremum is unchanged on the dense family. We need no norm continuity of entropy.
+
+The liminf supplies the sequence in the lead. Approximants of norm at most $1+d(s)+o(1)$ give $1+d(s+t)\le(1+d(s))(1+d(t))$. At fixed $T>0$ the defect after $\lfloor T/t_j\rfloor$ iterations is at most $\exp(Td(t_j)/t_j)-1$. Strong continuity and strong closure of $N$ give $\alpha_T(N)\subseteq N$. Conversely both restrictions agree exactly at every time, so $L=0$. \hfill$\square$
+\loc{U.4--U.4b, T-III-A Theorem 8.2 and Proposition 8.3, T-V S16. A single successful signal cannot supply the required uniform bound.}
+\topic{III.2}{Two tests for bounded regions}{Nontriviality and cyclicity}
+Start with the ordinary covariant wedge net under W1--W3 of T-III-A, or use the graded wedge hypotheses of T-III-B. For a bounded double cone $O$ define
+\[
+ B(O)=\bigcap_{Y\supset O}\A(Y),\qquad M=\A(W_0),\quad W_0\supset O
+\]
+Use the actual commutants $\A(Y)'$ also in the graded case.
+
+\head{Fix the region before testing}
+On a separable space choose a countable strong-star dense list in $\bigcup_{Y\supset O}\A(Y)'_1$, where the subscript denotes the unit ball. On bounded sets this topology is second countable by evaluation on a dense sequence. Enumerate the normal functionals $\ell_i(x)=\ip u{[x,b]v}$ for these $b$ and dense pairs of unit vectors. Write $C_m(R)$ for those $x\in M$ with $\|x\|\le R$ and $|\ell_i(x)|\le1/m$ for $i\le m$.
+
+\result{Proposition III.2} For any fixed pair of normal states,
+\[
+ \lim_m\frac12\sup_{x=x^*\in C_m(1)}|(\rho-\eta)(x)|
+     =\frac12\norm{(\rho-\eta)|_{B(O)}} .
+\]
+A positive limit for some fixed pair is equivalent to $B(O)\ne\C I$. For a dense sequence $v_r$ in the space and $u_i$ in its unit sphere, cyclicity of $\Om$ for $B(O)$ is equivalent to
+\[
+ \forall r,k\ge1\quad\exists R<\infty\quad\forall m\ge1\quad
+ \exists x\in C_m(R)\quad
+ \max_{i\le m}|\ip{u_i}{x\Om-v_r}|\le 1/k .
+\]
+\prooftext The $C_m(R)$ are decreasing ultraweakly compact sets whose intersection is the ball in $B(O)$ by the bicommutant theorem. Take a cluster point of maximizers for the first identity. Unit vectors in the ranges of a nontrivial projection and its complement distinguish it. For the second test impose the vector constraints in the same compactness argument. The resulting $x$ satisfies every constraint, whence $\|x\Om-v_r\|\le1/k$. One actual approximant gives the converse. \hfill$\square$
+\loc{T-III-A Proposition 5.3. A radius growing with $m$ would destroy the compactness step.}
+\topic{III.2b}{Recovery of a wedge from bounded regions}{Equivalent criterion}
+\lead{The approximating double cone may depend on the vector and the requested accuracy. Cyclicity for a single bounded region is unnecessary.}
+
+Take increasing double cones $O_j$ eventually containing every bounded double cone, and write
+\[
+ H_{\rm loc}=\overline{\bigcup_j B(O_j)\Om},\qquad
+ B_W=\bigvee_{O\subset W}B(O)
+\]
+Assume positive energy, translation covariance, standard wedges and exact modular boosts.
+\result{Corollary} For any wedge $W$,
+\[
+ \overline{B_W\Om}=H_{\rm loc},\qquad
+ B_W=\A(W)\quad\Longleftrightarrow\quad H_{\rm loc}=\HH .
+\]
+Thus insert $\exists j,R$ after $\forall r,k$ in the second test of III.2 and form $C_m$ for $O_j$.
+
+\prooftext The directed union defines a closed cyclic space reducing all the bounded algebras, hence containing $B_W\Om$. If $\xi\perp B_W\Om$ and $a\in B(O)$, then $\ip{\xi}{U(x)a\Om}=0$ on the nonempty open set of translations with $\overline O+x\subset W$. Positivity along each future timelike $e$ gives a bounded holomorphic function at $x+ze$ in the upper half-plane with continuous boundary values. Vanishing on an interval extends to the line. Saturate the open zero set successively along a timelike basis to reach every $x$. Thus $\xi\perp H_{\rm loc}$.
+
+If $H_{\rm loc}=\HH$, then $B_W$ is cyclic and invariant under the entire modular group. The \src{https://www.sciencedirect.com/science/article/pii/0022123672900043}{Takesaki expectation} preserving the vacuum acts on $x\Om$ by projection onto $\overline{B_W\Om}$. This is the identity, and separation gives equality of the algebras. The converse follows from wedge cyclicity. \hfill$\square$
+
+\head{Why the order of quantifiers matters}
+On independent fair signs consider functions invariant under flips of the first $m$ signs. Two states can still distinguish the next sign perfectly. Invariance under every individual flip kills all nonconstant finite Walsh coefficients. The intersection contains only constants, although the optimizing states at each stage gave perfect discrimination.
+\loc{This test leaves individual double-cone cyclicity and Haag duality open. It remains necessary after G36.}
+\topic{III.3}{Local fields from finite lists of constraints}{Sufficient condition}
+\lead{One can construct a convergent sequence from separately chosen candidates. Same-index products of the original candidates require further control.}
+
+Retain the separable, strongly continuous positive-energy setting of T-III-B Theorem 3.1 with covariant graded local von Neumann net, unique vacuum line, finite multiplet $L$ with continuous representation $\rho$, grading and adjoint $\mathfrak m$. For scalars take $L=\C,\rho=1$. Put $H=P(e_0)$, $R=(1+H)^{-1}$ and $\HH_s=\operatorname{Dom}(1+H)^s$, $\HH_\infty=\bigcap_{s\ge0}\HH_s$. Let double cones $O_n$ decrease to the origin and let $v_i$ be dense in the unit sphere.
+
+\head{Fix the bounds in order}
+First choose nonnegative integers $p,q$, a common bound $C<\infty$, a fixed $u_*$, a unit vector $\xi\perp\Om$ and $c>0$. Use a list $g_l$ generating a dense subgroup of the Lorentz cover, repeating finite lists. Three axial boosts of rapidity one work in the four-dimensional setting of T-III-B.
+
+For each $n$ require a finite $B_n$ such that for every $m$ a linear map $a=a_{n,m}$ exists. Form $C_m(B_n)$ as in III.2 using $M=B(\HH)$ and the unit ball of $\F(O_n)'$. Use wedge tests only for a net defined by intersections. Require exact grading and $a(u)^*=a(\mathfrak m u)$. For each basis index $u$ impose
+\[
+ a(u)\in C_m(B_n),\qquad \norm{R^p a(u)R^q}\le C,\qquad
+ \re\ip{\xi}{R^p a(u_*)\Om}\ge c .
+\]
+The last inequality is a single fixed signal. For $i,j,l\le n$ require
+\[
+ \left|\ip{v_i}{R^p\!\left(U(g_l)a(u)U(g_l)^*-a(\rho(g_l)u)\right)R^q v_j}\right|
+ \le 1/n .
+\]
+\result{Theorem III.3} There is a nontrivial covariant local field with the given adjoint and grading on its cyclic vacuum space. Translation smearings of the constructed sequence converge strongly from $\HH_{s+p+q}$ to $\HH_s$ for each $s\ge0$.
+
+\caveat{The norm bounds are global. Existence of examples at $p=q=0$ is not asserted.}
+\loc{T-III-A Theorem 6.2 and lines 875--927, T-III-B Theorem 3.1 and lines 299--311.}
+\topic{III.3b}{Passing from lists to a field}{Proof of Theorem III.3}
+\head{Close locality first}
+For fixed $n$ the product of the operator balls of radius $B_n$ over the basis is ultraweakly compact. Pass to a cluster point as $m\to\infty$. The finitely tested covariance, adjoint, grading and signal inequalities are closed. So is the damped norm bound. The commutant argument of III.2 applies to non-self-adjoint components too, giving actual $a_n(u)\in\F(O_n)$.
+
+\head{Recover covariance after damping}
+The $D_n(u)=R^p a_n(u)R^q$ are uniformly bounded. Take a common weak operator subsequential limit $D(u)$ on the separable space. The spectrum cone compares $P(ge_0)$ with $H$ on their joint spectrum up to positive constants. In
+\[
+ L_g^{(j)}=R^j U(g)R^{-j},\quad
+ D(\rho(g)u)=L_g^{(p)}D(u)(L_g^{(q)})^*
+\]
+the first expression extends from finite energies to a bounded operator. The second holds at every tested generator by weak convergence and density. Products and inverses extend it to the generated group. Continuity on finite energies and locally uniform bounds give the full cover.
+
+\head{Smear and multiply last}
+In the $j$th tail collect images of the first $j$ dense vectors under every damped component and its adjoint into one direct sum. Approximate their weak limit within $1/j$ in norm by a common real convex combination, using weak closure of convex sets. The resulting operators retain shrinking localization and converge strong-star after damping. The signal $\re\ip{\xi}{D(u_*)\Om}\ge c$ survives.
+
+For $P_k=\one_{[k,k+1)}(H)$ and translation smearing with Schwartz $f$, the band estimate of T-III-B gives uniformly
+\[
+ \|P_k b(f) P_r\|\le C_{f,N}(k+2)^p(r+2)^q(1+|k-r|)^{-N}.
+\]
+Weight output by order $s$ and input by order $s+p+q$. The difference kernel is summable for $N>s+p+1$. Strong convergence on fixed bands and tail control yield the claimed limit. Telescope products, allowing $p+q$ derivatives per factor. Adjoints and locality pass on $\HH_\infty$, and an approximate identity detects the signal. \hfill$\square$
+\loc{Convexification precedes products. Weak limits of the original factors alone would not justify this argument.}
+\topic{III.3c}{Finite Gram matrices for local tests}{Interpolation}
+\lead{At each finite stage the input can be specified by inner products of chosen test vectors and fixed bounds.}
+
+\result{Interpolation lemma} Let $G$ be the Gram matrix of $w_1,\ldots,w_l$ and $B\ge0$. There exists $\|a\|\le B$ with $\ip{w_i}{a w_j}=X_{ij}$ exactly when
+\[
+ \begin{pmatrix}BG&X\\X^*&BG\end{pmatrix}\ge0 .
+ \tag{J}
+\]
+Varying relative scale and phase gives equivalence to
+$|c^*Xd|\le B\sqrt{c^*Gc}\sqrt{d^*Gd}$ for every $c,d$. Null relations disappear, giving a bounded form on the span. Extend its representing operator by zero on the orthogonal complement. Cauchy--Schwarz gives necessity, including singular $G$.
+
+\head{Choosing the finite vectors}
+\begin{enumerate}
+\item In III.2 enlarge $M$ to $B(\HH)$ and include the reference wedge in the commutant list. The intersection stays unchanged. Two fixed vector states suffice for detecting nontriviality. Include $u,v,bv,b^*u$ for each commutator, and $\Om,u_i$ for the vector constraints. Self-adjointness can be imposed on the matrix.
+\item In III.3 use (J) for each basis component with $B=B_n$. Test $|\ip{R^p v_i}{aR^q v_j}|\le C$ for $i,j\le m$. Include $U(g_l)^*R^p v_i,U(g_l)^*R^q v_j$ and the signal vectors. Close the common list under grading and impose the adjoint and grading relations on the entries.
+\end{enumerate}
+
+\result{Equivalence} Compression gives every finite system. Conversely the common-span zero extensions respect adjoints and grading. Send $m$ to infinity with $B_n$ fixed. Every damped coefficient inequality holds at the cluster point and density yields the norm bound $C$. Apply III.3b. \hfill$\square$
+
+\caveat{The test requires Gram data for an increasing family. Access to a dense list in each commutant is a separate input.}
+\loc{III.2 and III.3 with the same quantifier order.}
+\topic{III.3d}{A certificate for a failed finite test}{Dual formula and stability}
+For a common Gram matrix and component bounds $B_\alpha$, write the remaining constraints as $\mathcal L(X)\in T$ in a finite-dimensional real Euclidean space. The nonempty closed convex target $T$ may combine disks, points and half-lines. Define $A_\alpha(y)$ by
+\[
+ y\cdot\mathcal L(X)=\sum_\alpha\re\tr(A_\alpha(y)^*X_\alpha)
+\]
+\result{Theorem III.3d} The minimum Euclidean residual is
+\[
+ \begin{split}
+ \Delta(G)&=\min_{X\ {\rm satisfying}\ (J)}
+       \dist(\mathcal L(X),T)\\
+ &=\max_{\|y\|\le1}
+ \left[\inf_{b\in T} y\cdot b-
+ \sum_\alpha B_\alpha\|\sqrt G\,A_\alpha(y)\sqrt G\|_1\right].
+ \end{split}
+\]
+A single positive bracket excludes that list at those bounds. Here $\|\cdot\|_1$ is the unnormalized trace norm.
+
+\prooftext By III.3c applied to the columns of $\sqrt G$, (J) is equivalent to $X_\alpha=\sqrt G C_\alpha\sqrt G$ with $\|C_\alpha\|\le B_\alpha$. Singular value decomposition gives the weighted sum of trace norms as the support function. The candidate image is compact convex. A directional gap cannot exceed the closest distance to $T$. For positive distance the unit vector pointing from a nearest candidate to its nearest target achieves equality by first variation of squared distance along both sets. At zero distance take $y=0$. \hfill$\square$
+
+\head{Uncertain Gram data}
+For fixed $\mathcal L,T,B_\alpha$ and positive matrices $G,\widetilde G$, set $\delta=\|G-\widetilde G\|$. Then
+\[
+ |\Delta(G)-\Delta(\widetilde G)|
+ \le\sqrt\delta\big(\sqrt{\norm G}+\sqrt{\norm{\widetilde G}}\big)
+ \sup_{\|y\|\le1}\sum_\alpha B_\alpha\norm{A_\alpha(y)}_1 .
+\]
+Replace the two factors successively using the square-root bound in U.3 and the ideal property of trace norm. Residuals above this error still certify exclusion. Allow separately for any displacement of the target.
+\loc{This certificate concerns a fixed bound and one finite stage. Failure here need not exclude larger bounds.}
+\topic{III.4}{Which reflection fixes the grading?}{Field and observable nets}
+\head{Three distinct operations}
+The vacuum-preserving grading $\Gamma$ gives $P_\pm=(I\pm\Gamma)/2$ and $\zz=(I+\ii\Gamma)/(1+\ii)=P_+-\ii P_-$. Write $J_W$ for Tomita conjugation and $\mathcal K_W=\zz J_W$ for the graded geometric implementer. Since $J_W\zz J_W=\zz^*$, $\mathcal K_W^2=I$. For orthogonal spatial wedge axes,
+\[
+ (\mathcal K_{W_1}\mathcal K_{W_2})^2=U(-I)=\Gamma
+\]
+uses the reflection implementation of T-III-B and \src{https://arxiv.org/pdf/funct-an/9406005\#page=10}{Guido--Longo, Theorem 2.11} under cone cyclicity, normal graded locality and modular covariance. The representation is that of the field net.
+
+By T-III-A Theorem 5.2 alone the central element in four dimensions is a vacuum-fixing involution. Additional local generation in the ordinary case makes it trivial. The field hypotheses identify its odd sign. The notation $\Gamma(T)$ for second quantization in V supplies no such grading.
+
+\head{Euclidean word reflection}
+For paired spinor indices the geometric Euclidean rule is
+\[
+ \theta_n u=-\begin{pmatrix}0&V_n^\mathsf T\\ V_n&0\end{pmatrix}\bar u,
+ \qquad V_n=\gamma(n)\ \text{or}\ n_0 I+\ii\mathbf n\cdot\boldsymbol\sigma .
+\]
+On words $\Theta_n$ reflects positions and reverses order without an additional reversal sign. Each $\Theta_n^2=I$. The relation $(\Theta_n\Theta_m)^2=(-1)^k I$ here assumes orthogonal normals and $k$ odd slots. Real-time antiunitary conjugation preserves product order.
+
+\head{Further input}
+For the fields of III.3 the spectral, locality and continuation hypotheses give separated-point RP. Wedge comparisons use a common analytic domain and the required boundary values. Contact terms, agreement with an independently given Euclidean law and existence of an interacting model require further work. General sufficiency for arbitrary nonmonotone Dirac weights in $1+1$ beyond the additional tail criteria remains open here.
+\loc{T-III-A Theorems 5.2 and 6.1--6.2. T-III-B Propositions 2.2 and 4.1, Theorems 4.3 and 5.4, \S\S7--8 and Appendix A. Perturbative checks compare coefficients.}
+\topic{III.4b}{The central rotation on local states}{Restriction theorem}
+\lead{A wedge representation can be larger than the space generated in bounded regions. Vectors with the wrong central sign cannot be approximated by bounded-region vacuum orbits.}
+
+In four dimensions assume the positive-energy covariant wedge net and exact modular boosts of III.2b. Use opposite-wedge commutation and $\Gamma=I$ for an ordinary net. In the graded case assume a vacuum-fixing grading preserving each wedge and normal graded commutation for opposite wedges. Let $U$ be the covering representation implementing these boosts and $C=U(-I)$. The grading commutes with each Tomita operator and hence the boosts and their products, including $C$.
+
+\result{Theorem III.4b} For the projection $E_{\rm loc}$ onto $H_{\rm loc}$,
+\[
+ E_{\rm loc}\le (I+C\Gamma)/2,\qquad
+ CxC^*=\Gamma x\Gamma\quad (x\in B(O)).
+\]
+For the ordinary G36 net the centre fixes every bounded intersection pointwise. Global identity follows if $H_{\rm loc}=\HH$. V.5c shows why sign agreement alone does not prove generation.
+
+\head{Proof 1. Restrict the net}
+For every open $D$ restrict $\bigvee_{O\subseteq D}B(O)$ to $H_{\rm loc}$. Directedness and covariance show this space reduces the algebras, $U$ and $\Gamma$. Every spacelike cone admits an open set of translations of any given bounded double cone into it. The boundary uniqueness argument of III.2b gives cyclicity for the restricted cone algebra.
+
+Two spacelike separated open double cones are contained in opposite wedges. Indeed their open convex difference misses each closed causal cone. Separate it from each cone to obtain future and past causal covectors strictly positive on the difference. The segment joining them misses zero and meets the two null boundaries in independent covectors. For each choose a cut between the projections of the two regions. The resulting null hyperplanes bound a translated wedge, and reversing both inequalities yields its opposite. Normal graded locality therefore passes to double cones and then to the generated algebras by homogeneous decomposition and weak closure.
+\loc{No double-cone cyclicity on the ambient Hilbert space has been assumed.}
+\topic{III.4c}{Modular restriction and spin}{Proof of Theorem III.4b}
+\head{Proof 2. Restrict the closed Tomita operator}
+Write $M=\A(W)$, $B=B_W$ and $E=E_{\rm loc}$. By III.2b $\overline{B\Om}=H_{\rm loc}$. Restriction is faithful by separation and the restricted wedge is standard. Modular invariance of $B$ gives the vacuum-preserving Takesaki expectation $\mathcal E:M\to B$ with
+\[
+ E x\Om=\mathcal E(x)\Om,\qquad
+ S_M E x\Om=\mathcal E(x)^*\Om=E S_M x\Om .
+\]
+Project both coordinates of graph approximants from the core $M\Om$. Then $E$ reduces $S_M$ and $B\Om$ is a graph core on the range. Polar decomposition restricts the modular group. Covariance on all open sets follows by transporting the generators.
+
+\head{Proof 3. Apply Guido--Longo on the restricted space}
+{\small\renewcommand{\arraystretch}{1.14}
+\begin{tabularx}{\linewidth}{@{}p{.266\linewidth}X@{}}
+\toprule
+\src{https://arxiv.org/pdf/funct-an/9406005\#page=7}{\S2, pp.\ 7--10} & Verification on $H_{\rm loc}$\\\midrule
+Setting & Isotone von Neumann algebras for all open regions of four-dimensional Minkowski space, generated as in Proof 1.\\
+(1) Vacuum & The same unit vector is cyclic for each spacelike cone by Proof 1. Wedges are standard by Proof 2.\\
+(2) Normal commutation & The restricted self-adjoint unitary $\Gamma$ fixes $\Om$, grades every region and gives commutation except for odd--odd anticommutation at spacelike separation.\\
+(3) Modular covariance & For every $W,D,t$, $\Delta_W^{\ii t}$ acts on the restricted algebra of $D$ by the boost of $W$ with rapidity $-2\pi t$ in our orientation.\\
+Prop.\ 2.4, (2.5) & The vacuum-preserving covering representation has those precise boost unitaries, hence equals $U$ on this space.\\
+Thms.\ 2.10--2.11 & The same hypotheses supply the reflection result and identify the $2\pi$ rotation with the grading.\\\bottomrule
+\end{tabularx}\par}
+Boost brackets generate rotations. Products of translated boosts with inverse boosts generate translations. Thus $C=\Gamma$ on the restricted space, giving the projection bound. The two conjugates of $x$ agree on $\Om$ and belong to a common wedge, so separation gives equality. \hfill$\square$
+\[
+ \dist(\xi,H_{\rm loc})\ge\tfrac12\norm{(I-C\Gamma)\xi}.
+\]
+If $C\Gamma\xi=-\xi$, compactness in III.2 forces $\sup_{x\in C_m(R)}|\ip{\xi}{x\Om}|\to0$ for fixed $O,R$. A fixed positive signal fails at finite order.
+\loc{See CITATION\_CHECK.md. This conclusion does not select a charged extension.}
+\end{document}

@@ -1,0 +1,312 @@
+Lean IV | integrated release 1.0.0 | verification receipt
+Assembled 2026-12-16T08:25:20+00:00
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Nine package HEAD revisions and tracked source diffs checked against lake-manifest.json.
+Source comparison with goal5-informational-emergence/FormalCore.lean passed for 34 original theorems and the verbatim proof body.
+Protected-tree comparison against the pre-work snapshot
+23 protected trees, 5080 entries, 4440 regular files unchanged.
+
+$ LEAN_NUM_THREADS=2 lake build
+Local project targets rebuilt from an empty project build directory with the pinned dependency cache.
+All nine LeanIV traces contain -DwarningAsError=true and -DautoImplicit=false.
+✔ [6343/6423] Built LeanIV.Part1 (1.8s)
+✔ [6405/6431] Built LeanIV.Common (1.0s)
+✔ [6417/6431] Built LeanIV.Part4 (1.6s)
+✔ [6420/6452] Built LeanIV.Part3 (1.6s)
+✔ [6442/6452] Built LeanIV.Tier3Interfaces (1.5s)
+✔ [6444/6452] Built LeanIV.Part2 (1.9s)
+✔ [6446/6452] Built LeanIV.Bridge (1.4s)
+ℹ [6448/6452] Built LeanIV.Part5 (3.4s)
+info: LeanIV/Part5.lean:100:0: 'PartV.polar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanIV/Part5.lean:101:0: 'PartV.fourTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanIV/Part5.lean:102:0: 'PartV.bracketSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanIV/Part5.lean:103:0: 'PartV.energyEquivariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanIV/Part5.lean:180:0: 'PartV.pointSpectrumObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanIV/Part5.lean:181:0: 'PartV.jordanGaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanIV/Part5.lean:182:0: 'PartV.balanceRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanIV/Part5.lean:183:0: 'PartV.lorentzBoost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanIV/Part5.lean:184:0: 'PartV.shellInvariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanIV/Part5.lean:239:0: 'PartV.remoteFuture' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanIV/Part5.lean:299:0: 'PartV.windowSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanIV/Part5.lean:300:0: 'PartV.uniformPrediction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanIV/Part5.lean:370:0: 'PartV.equiangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanIV/Part5.lean:371:0: 'PartV.oppositionTriangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanIV/Part5.lean:372:0: 'PartV.commonAngle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanIV/Part5.lean:373:0: 'PartV.pairExtension' depends on axioms: [propext]
+info: LeanIV/Part5.lean:412:0: 'PartV.tailCommBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanIV/Part5.lean:413:0: 'PartV.cornerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanIV/Part5.lean:464:0: 'PartV.logRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanIV/Part5.lean:465:0: 'PartV.filterCrossover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanIV/Part5.lean:506:0: 'PartV.realPhaseExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanIV/Part5.lean:577:0: 'PartV.stationaryColumns' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanIV/Part5.lean:578:0: 'PartV.complementaryReadouts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanIV/Part5.lean:634:0: 'PartV.twoTimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanIV/Part5.lean:635:0: 'PartV.pulseDilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanIV/Part5.lean:694:0: 'PartV.squareParity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanIV/Part5.lean:695:0: 'PartV.innerBall' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanIV/Part5.lean:696:0: 'PartV.programOrthogonality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanIV/Part5.lean:724:0: 'PartV.residualIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanIV/Part5.lean:770:0: 'PartV.polarMultiplication' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanIV/Part5.lean:771:0: 'PartV.palindromeTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanIV/Part5.lean:772:0: 'PartV.palindromePhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanIV/Part5.lean:821:0: 'PartV.midpointPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanIV/Part5.lean:822:0: 'PartV.strictHyperbolic' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6450/6452] Built LeanIV (1.2s)
+Build completed successfully (6452 jobs).
+exit 0
+Warnings 0 | errors 0 | proof placeholders 0 | new global axioms 0
+
+$ lake env lean -j2 -DwarningAsError=true -DautoImplicit=false qa/AxiomAudit.lean
+'LeanIV.compactTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.compactTolerance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.rootShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.gramRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.gramVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.optimalBinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.composition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.composeSubspace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.contactReverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.contactGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part1.subtractions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part1.oddPartZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part1.complexDenominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part1.stieltjesFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part1.chartX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part1.chartY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part1.angleRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part1.angularMode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part1.carlemanFast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part1.carlemanLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part1.interpolationTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part1.nearestAtom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part2.exchanges' does not depend on any axioms
+'LeanIV.Part2.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part2.gramFacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part2.sixForcesEquality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part2.defectNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part2.reversedPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part2.weightedDefect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part2.twoOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part2.seriesDefect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part2.reflectionSquare' depends on axioms: [propext]
+'LeanIV.Part2.orthogonalPower' depends on axioms: [propext]
+'LeanIV.Part2.cliffordPair' depends on axioms: [propext]
+'LeanIV.Part2.green' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part2.kernelJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part2.greenJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part2.majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part2.greenPairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part2.greenInitial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part2.kernelJetStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part2.greenDerivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part2.greenBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part2.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part2.jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part2.jetDominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part2.bangFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part2.bangSupremum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part2.replaceContraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part2.stinespringError' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part2.cornerEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part3.boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part3.traceBoost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part3.traceGram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part3.dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part3.lorentzSigns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part3.words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part3.wordCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part3.pinskerSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part3.compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part3.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part3.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part3.blockPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part3.blockCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part3.nullColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part3.projectionDistance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part4.miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part4.starEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part4.missNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part4.charged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part4.triangleCharge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part4.rotateSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part4.errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part4.oddCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part4.chargeSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part4.countBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part4.cycleRatios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part4.clipped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part4.defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part4.atThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part4.derivativeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part4.slopeRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part4.shortTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part4.highFrequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part4.iteratedLimits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartV.polar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartV.fourTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartV.bracketSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartV.energyEquivariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartV.pointSpectrumObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartV.jordanGaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartV.balanceRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartV.lorentzBoost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartV.shellInvariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartV.remoteFuture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartV.windowSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartV.uniformPrediction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartV.equiangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartV.oppositionTriangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartV.commonAngle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartV.pairExtension' depends on axioms: [propext]
+'PartV.tailCommBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartV.cornerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartV.logRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartV.filterCrossover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartV.realPhaseExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartV.stationaryColumns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartV.complementaryReadouts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartV.twoTimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartV.pulseDilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartV.squareParity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartV.innerBall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartV.programOrthogonality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartV.residualIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartV.polarMultiplication' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartV.palindromeTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartV.palindromePhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartV.midpointPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartV.strictHyperbolic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part5.legPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part5.leg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part5.legStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part5.tableZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part5.tableX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part5.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part5.envelopeStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part5.envelopeTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part5.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part5.tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part5.oddZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part5.oddGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part5.fullGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part5.sharpFactors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part5.optimalOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part5.optimalFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part5.circleAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part5.twoSteps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part5.sphericalSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part5.uniformDirection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part5.coordSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part5.bandResidual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part5.energyBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Part5.pulseRemainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Tier3.Op' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Tier3.Un' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Tier3.Alg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Tier3.cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Tier3.separating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Tier3.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Tier3.commutant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Tier3.Flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Tier3.Semantics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Tier3.Standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Tier3.TT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Tier3.BOR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Tier3.HalfSided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Tier3.AZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Tier3.Geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Tier3.normalLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Tier3.FieldNet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Tier3.GL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Tier3.wedgeIntersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Tier3.LMR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Tier3.StateDuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Tier3.Stinespring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Tier3.NSV' does not depend on any axioms
+'LeanIV.Tier3.Pinsker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Tier3.Space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Tier3.moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Tier3.DeJeu' does not depend on any axioms
+'LeanIV.verifiedNSV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.greenDiverges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.flippedGuess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.binaryFromDistance' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+176 declarations | 124 explicit theorems | 34 inherited | 90 added
+Allowed foundational dependencies only. Distinct nonempty dependency lists and counts
+{'propext, Classical.choice, Quot.sound': 169, 'propext': 4}
+Without dependencies 3
+Proof-map statement anchors checked 124/124.
+
+Additional kernel replay against imports
+Aggregate replay exited with signal 11 during development. Separate processes were used for every module containing declarations.
+The root imports modules only. The Bridge result includes its final cross-module proofs.
+$ LEAN_NUM_THREADS=1 lake env leanchecker -v LeanIV.Common
+replaying LeanIV.Common
+exit 0
+$ LEAN_NUM_THREADS=1 lake env leanchecker -v LeanIV.Part1
+replaying LeanIV.Part1
+exit 0
+$ LEAN_NUM_THREADS=1 lake env leanchecker -v LeanIV.Part2
+replaying LeanIV.Part2
+exit 0
+$ LEAN_NUM_THREADS=1 lake env leanchecker -v LeanIV.Part3
+replaying LeanIV.Part3
+exit 0
+$ LEAN_NUM_THREADS=1 lake env leanchecker -v LeanIV.Part4
+replaying LeanIV.Part4
+exit 0
+$ LEAN_NUM_THREADS=1 lake env leanchecker -v LeanIV.Part5
+replaying LeanIV.Part5
+exit 0
+$ LEAN_NUM_THREADS=1 lake env leanchecker -v LeanIV.Tier3Interfaces
+replaying LeanIV.Tier3Interfaces
+exit 0
+$ LEAN_NUM_THREADS=1 lake env leanchecker -v LeanIV.Bridge
+replaying LeanIV.Bridge
+exit 0
+Kernel replay passed for all 8 declaration-bearing modules.
+
+SHA-256 | hashlib and shasum -a 256 independently agree on 19 payloads.
+The sealed MANIFEST.sha256 additionally covers this receipt. It excludes itself and generated .lake artifacts.
+c75666b5df7a332bb2c9d839e7872a51eb4f8d2ab905e41f8f9f0e28f811562d  .gitignore
+aa6bab83c6acc5e3feb8e1eff28803e8fa1619d7ee17c1c202fe32b9e0fe696c  LeanIV.lean
+7aa7cf713a41581c3cdeef48262bd62f7e551d30088394f3e1c01568769307d8  LeanIV/Bridge.lean
+af36a5bcd08b0f395a22dda00a0ebbf0cdd16b46657e1c148a0d7b3c3a69d404  LeanIV/Common.lean
+1d49f6724d9ba44744d4366f64a9dd0248297d0f8930a02b69c7110546f20657  LeanIV/Part1.lean
+f8a34d0afaab0c5dfd6833f131a622b1d10fd54cb61f57a699d7328516bce452  LeanIV/Part2.lean
+5c3c8c02e5aea29f886df0642d0def3822aa0db0d50b9ca2b2777b18bd5e464f  LeanIV/Part3.lean
+28d5a1dc94f09363bd74b3b75a5a5d75135c130fdf12d990b40cbb48bfa0a271  LeanIV/Part4.lean
+2284ab7fe10b7728605045f1aba606bcb218c1cf55e56550e25c3966cbd230c7  LeanIV/Part5.lean
+42db73489c3ad9dc7bc012a44ea68c7cd856eca42632506d088f7b9529bf3277  LeanIV/Tier3Interfaces.lean
+e1f996e5d1b9c489e9ebcd895db16bf318b3464a42a2b3f9d5565a8208793c7a  PROOF_MAP.md
+52e9daecb49f80b125b9a06b8a25ebd1cf61f2efd6feaae87b8cf4fa51e60ba5  README.md
+83fbfd37c71668329088b2520b9ace7f3417487aabad5b3c60b0bcdbc1f6dce3  lake-manifest.json
+9015a777c367bcf5ae84ccd8e817ebf227716c2d38c678013c459c7e0ebee975  lakefile.toml
+582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a  lean-toolchain
+eab4b4ca609368a2c84b12e5da97701daff8e4ee924c9562194b650bcb1ddb47  qa/AxiomAudit.lean
+9ad64d4cf895d14774d4782a4dd3e85a87bc0d7f5af52ed39ee8a84e23924b92  qa/protected.json
+5762c1673b4130483fc5cad5916a451026d3d2eaa8cc6ee2b9a2c2a60c6834be  tools/protect.py
+4c2f520487f6079f8b609b0a1d3eec61305f6dd4cbe1019060a2b60b2bd042de  verify.py
+
+Full acceptance run before appending this transcript
+Only the receipt digest changes when the transcript is attached. All other payload hashes remain as listed.
+$ python3 -B verify.py
+23 protected trees, 5080 entries, 4440 regular files unchanged.
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake build passed. All project traces use -DwarningAsError=true.
+124 theorems (34 inherited), 176 axiom reports passed.
+Kernel replay LeanIV.Common
+Kernel replay LeanIV.Part1
+Kernel replay LeanIV.Part2
+Kernel replay LeanIV.Part3
+Kernel replay LeanIV.Part4
+Kernel replay LeanIV.Part5
+Kernel replay LeanIV.Tier3Interfaces
+Kernel replay LeanIV.Bridge
+23 protected trees, 5080 entries, 4440 regular files unchanged.
+SHA-256 passed for 20 of 20 release files.
+All checks passed.

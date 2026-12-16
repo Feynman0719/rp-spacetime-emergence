@@ -2,20 +2,26 @@
 
 Can two fields that preserve the same vacuum and propagate within a finite light cone have different characteristic speeds? **Yes.** In a mixed two-scalar free model, the speeds $1$ and $\sqrt{3}$ coexist. Yet the moment we also require reflection positivity across a hyperplane tilted at $45^\circ$ to the time axis, a negative reflection norm appears. Starting from such counterexamples, this repository traces the exact assumptions needed to recover continuous $O(4)$ rotational covariance, a common causal cone, and isotropy of interacting 4-point functions from finite-direction reflection positivity (RP).
 
-[Motivation](00-motivation/MOTIVATION.md) · [Assumptions & Limits](ASSUMPTIONS_AND_LIMITS.md) · [Comprehensive Overview PDF](OVERVIEW.pdf) · [Verification Log](verification/verify_all.log) · [Quickstart Output](verification/quickstart.log)
+[Motivation](00-motivation/MOTIVATION.md) · [Assumptions & Limits](ASSUMPTIONS_AND_LIMITS.md) · [Integrated Parts I–V (PDF)](final-I-V/Integrated-I-V.pdf) · [Reading Edition (PDF)](final-I-V/Reading-I-V.pdf) · [Lean 4 Formalization](lean-I-V/README.md) · [Comprehensive Overview PDF](OVERVIEW.pdf)
 
-*(Note: Root documentation, `00-motivation/MOTIVATION.md`, `OVERVIEW.pdf`, `05-addenda/REPORT.md`, and `06-spin-statistics/` are in English. Archived technical reports and papers inside `01`–`04` retain their original Korean text to preserve `MANIFEST.sha256` integrity.)*
+*(Note: Root documentation, `00-motivation/MOTIVATION.md`, `OVERVIEW.pdf`, `05-addenda/REPORT.md`, `06-spin-statistics/`, `final-I-V/`, and `lean-I-V/` are in English. Archived technical reports and papers inside `01`–`04` retain their original Korean text to preserve `MANIFEST.sha256` integrity.)*
 
-## Five Phases
+## Integrated Edition (Parts I–V) & Lean 4 Formalization
+
+- **[final-I-V (v1.0)](final-I-V/README.md):** Complete 5-part research edition ([Reading Edition, 71 pp](final-I-V/Reading-I-V.pdf) · [Integrated Edition, 523 pp](final-I-V/Integrated-I-V.pdf)) unifying Euclidean $B_4$ reflection positivity, spin–statistics and local charges, modular emergence of $SO^+(1,3)$ and local fields, finite-cut pre-modular obstructions, and informational emergence from time records. Includes [Proof Index](final-I-V/PROOF_INDEX.md), [Assumptions Ledger](final-I-V/ASSUMPTIONS.md), [Audit Report](final-I-V/AUDIT_REPORT.md), and [Primary-Source Comparison](final-I-V/CITATION_CHECK.md).
+  - Volumes: [Part I](final-I-V/Part-01-I.pdf) · [Part II](final-I-V/Part-02-II.pdf) · [Part III](final-I-V/Part-03-III.pdf) · [Part IV](final-I-V/Part-04-IV.pdf) · [Part V](final-I-V/Part-05-V.pdf)
+- **[lean-I-V (Lean 4.36.0 + Mathlib)](lean-I-V/README.md):** Machine-checked formalization of **124 theorems** (34 inherited from Part V + 90 new across Common U, Parts I–V, and Bridge), with `0` `sorry`, `0` custom axioms (`propext`, `Classical.choice`, `Quot.sound` only), `176/176` `#print axioms` reports, and `8/8` independent kernel module replays. External infinite-dimensional operator-algebraic and analytic inputs are explicitly isolated in [Tier3Interfaces.lean](lean-I-V/LeanIV/Tier3Interfaces.lean) (with the non-strict Bang/NSV estimate discharged by `LeanIV.verifiedNSV`). See [PROOF_MAP.md](lean-I-V/PROOF_MAP.md) for the exact theorem-by-theorem mapping.
+
+## Research Phases (Parts I–V + Archive)
 
 | Phase | Question | Result and Next Step |
 |---|---|---|
 | [00 Motivation](00-motivation/MOTIVATION.md) | What remains when $O(4)$ symmetry is dropped from OS reconstruction? | Separates rotational invariance from RP and formulates the $B_4$ 4-direction problem. [Plan](00-motivation/revised-research-plan.md) · [Shear & Reflection](00-motivation/gaussian-shear-and-reflection.md) |
-| [01 Free Fields](01-foundations-free-fields/) | Do equal-time vacuum, positive energy, and finite propagation fix the generator? | Counterexamples with multiple speeds and polarizations survive, even under single-axis RP. |
-| [02 Two-Point Covariance](02-two-point-covariance/) | What changes when RP is imposed along multiple directions in one geometry? | Irreducible finite reflection groups ($B_4$) + regularity force $O(4)$ two-point covariance and a common metric. |
-| [03 Stability & RG](03-stability-and-rg/) | Can approximate RP control speed differences and RG flows? | Separates $h$ and $d$ defects; velocity ratios converge to $1$ in 1-loop Yukawa and QED flows. |
-| [04 Higher-Point Functions](04-interacting-higher-point/) | Can anisotropic 4-point vertices survive above an isotropic 2-point function? | Ruled out at non-coincident points for finite poles (`N3`) and continuous KL spectra (`N4`); triple-coincidence contact boundary remains open for slow tails. |
-| [06 Spin–Statistics (Goal 2)](06-spin-statistics/) | Do $B_4$ RP and observable locality alone force spin–statistics and CCR/CAR? | Reduces $B_4$ central signs $32\to 2$ ($\kappa=\pm1$) and rules out wrong statistics for four free kernels; observable/modular data alone yield a No-Go for relative locality, with conditional bridges via $S_4/S_6$ and $C_G(H)=\{1\}$. |
+| [Part I · Euclidean RP](final-I-V/Part-01-I.pdf) (`01`–`04`) | Does $B_4$ RP determine $O(4)$ covariance and 4-point isotropy? | Proves $O(4)$ KL representation, causal cones, and non-coincident 4-point covariance (`N3`, `N4`); triple-coincidence contact boundary remains open for slow tails. |
+| [Part II · Statistics & Charges](final-I-V/Part-02-II.pdf) (`06`) | Do $B_4$ RP and observable locality force spin–statistics and CCR/CAR? | Reduces $B_4$ central signs $32\to 2$ ($\kappa=\pm1$), rules out wrong statistics for four free kernels, and gives conditional bridges via $S_4/S_6$ and $C_G(H)=\{1\}$. |
+| [Part III · Modular Emergence](final-I-V/Part-03-III.pdf) | What spacetime geometry and local fields emerge from modular inclusions? | Derives $d = 1 + \operatorname{rank} R$, $SO^+(1,3)$, hyperplane RP, and local Dirac/Weyl/Proca/Maxwell approximants from half-sided modular inclusions (HSMI). |
+| [Part IV · Finite Cuts](final-I-V/Part-04-IV.pdf) | When do finite lattice/tensor cuts fail to recover HSMI? | Establishes critical leakage saturation $\delta_N(t)\to 1$, noncommuting detuned limits, and why DPI/SSA/Markov saturation alone is insufficient. |
+| [Part V · Time Records](final-I-V/Part-05-V.pdf) | Can $\mathrm{III}_1$ HSMI and $SO^+(1,3)$ emerge from time records without spatial cuts? | Derives $\mathrm{III}_1$ HSMI via Paley–Wiener + time records, proves 3-route complex structure and sharp multidirectional constants ($256/567$, $128/21$), and constructs the infinite-spin bounded-region obstruction (`V.5c`). |
 
 ## Quickstart
 

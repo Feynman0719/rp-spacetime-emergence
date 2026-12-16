@@ -1,0 +1,224 @@
+\input{style.tex}
+\init{K-II}{Ordered records, exchange and charges}
+\topic{II.0}{Which sign can the data determine?}{Part II}
+\lead{Start with ordered words. Pulling back the graded law of Part I would import the exchange identity one wants to test.}
+On the free tensor algebra use a normalized translation-invariant law and an invertible antilinear order reversal $T=\Theta_n$ reflecting supports and intertwining translations with their reflections. Condition E requires positivity of every Gram matrix of $Q(F,G)=\omega((TF)G)$ in the positive half-space, including the vacuum. The involution follows on the RP quotient under T-II Lemma 2.1. For the geometric spinor lifts it already holds on labels.
+
+\head{Three levels}
+\begin{enumerate}
+\item The projective lift P has a discrete reflection sign $\kappa_{\rm ref}$. The 32 marked $B_4$ central extensions reduce under positivity and the stated label hypotheses to $00000$ and $00111$ in order $(a_0,a_L,c_S,c_L,d)$. A one means a negative sign.
+\item The sign $\eta_2$ exchanges a two-point contraction. The sign $\eta$ exchanges adjacent letters of the chosen homogeneous family at all separated orders. II.1--II.2b connect these assertions under additional hypotheses.
+\item $\kappa_\rho$ is a sector statistics phase. Relative locality (RL) and transporters must be checked in a field extension. The observable modular data alone need not fix it.
+\end{enumerate}
+
+The S4 sandwich limit uses $B(A,D)=\omega(AD)$ and distant translates:
+\[
+ \lim_{|R|\to\infty}\omega(A_R B' C D_R)=B(A,D)B(B',C).
+\]
+It is different from the Schwinger moment $S_4$ and the defect $D_4$ below. In interaction tables read a continuous coupling as $\kappa_{\rm int}$.
+\loc{T-II Axiom 1.1, Sections 2--5. Compare U.1, U.5 and T-I lines 193--210.}
+
+\topic{II.1}{What the sixth-order test adds}{An exact reduction}
+Fix separated positive-side letters $A,B$, a positive-side probe $d$ with $h=Q(d,d)>0$, and a distant tangential translate $D=d_R$. Write $d'=TD$, $X=TB$, $Y=TA$. Assume E, adjacent even-block exchange L in arbitrary contexts and contiguous two-block clustering K on separated supports. Set
+\[
+ q=\omega(XYAB),\qquad q'=\omega(YXBA),\qquad
+ w=\omega(XABY),\qquad D_4(A,B)=q+q'-2\re w .
+\]
+\result{Theorem II.1}
+The following limits hold.
+\[
+ \lim_R \operatorname{Gram}_Q(DAB,ABD)
+   =h\begin{pmatrix}q&w\\\bar w&q'\end{pmatrix},\qquad
+ \lim_R\norm{[D,AB]}_Q^2=hD_4(A,B).
+\]
+Thus $D_4\ge0$ and S6 is equivalent to $D_4=0$ for the indicated ordered products. The additional test has four letters. Its derivation uses E, L and K through six.
+
+\prooftext Let $b_i$ exchange two consecutive pairs starting at position $i$. Read operations from left to right.
+\begin{center}\begin{tabular}{@{}lll@{}}
+\toprule Original order & Exchanges & Result\\\midrule
+$XYd'DAB$ & $b_1$ & $d'DXYAB$\\
+$d'XYABD$ & $b_3,b_2$ & $d'DYXBA$\\
+$XYd'ABD$ & $b_1,b_3,b_2$ & $d'DXABY$\\\bottomrule
+\end{tabular}\end{center}
+\textbf{Scope of L.} Row one already uses $d'D$. Rows two and three require even blocks mixing letters on opposite sides of the reflection plane. For example the second row first exchanges $YA$ with $BD$, then $XB$ with $DY$. Row three exchanges $AB$ with $DX$ at the last step. Same-side block locality is insufficient.
+
+The leading translated pair contributes $h$ by K. Positivity of the limiting matrix gives $|w|\le\sqrt{qq'}$. The S6 diagonal upper bound and interference lower bound become $q'\le q$ and $\re w\ge q$. They imply $q=q'=w$. Conversely a zero defect annihilates $(1,-1)$ in this positive matrix, also for $q=0$. For sums use the triangle inequality on commutator norms. \hfill$\square$
+\loc{T-II Axiom 5.1 and Lemma 5.3. The three word permutations are checked independently in the release verifier.}
+
+\topic{II.2}{One inequality and averaged errors}{Separated tests}
+\result{Corollary}
+If every ordered pair is tested, $\re w(A,B)\ge q(A,B)$ suffices. Positivity implies $q\le\sqrt{qq'}$, hence $q\le q'$. Reversing the letters gives the opposite inequality. Therefore $w=q=q'$.
+
+\head{A single average}
+Assume continuity on separated tests. Enumerate a dense family of pairs in rational support boxes, closed under reversal. Give a reversed pair the same positive weight $\lambda_j$ and normalize the total to one. Put $m_j=1+q_j+q'_j$. Then
+\[
+ \mathfrak d=\sum_j\lambda_j\frac{q_j-\re w_j}{m_j}
+     =\tfrac12\sum_j\lambda_j\frac{D_{4,j}}{m_j}\ \ge0 .
+\]
+Indeed $q'_j$ is the diagonal $q$ of the reversed pair and $|w_j|\le\sqrt{q_jq'_j}$ ensures convergence. Thus $\mathfrak d\le0$ is equivalent to S6 on the entire list, then on all separated pairs by continuity. Without continuity keep the universal quantifier.
+
+\head{Longer words}
+Put a letter $C$ and an odd word $Y_0$ on disjoint negative-side supports and take $F=T^{-1}(CY_0)$. Reorder $DC$ against $AB$ and use L again to get
+\[
+ \omega(d'D[AB,C]Y_0)=Q(DF,[D,AB]),\qquad
+ Q(DF,DF)\longrightarrow h Q(F,F).
+\]
+Use K and Cauchy--Schwarz, cancel $h^2$ and obtain
+\[
+ |\omega([AB,C]Y_0)|^2\le Q(F,F)D_4(A,B)
+       \le 2Q(F,F)\,m_j\,\mathfrak d/\lambda_j
+\]
+where the last bound refers to pair $j$ of the list. At zero error the extension of this open identity, vanishing odd moments and K yield a common exchange sign as in T-II Theorem 5.4.
+\caveat{Keep $T^{-1}$ on the specified representatives. Involutivity on the quotient does not justify swapping representatives in arbitrary words.}
+\loc{T-II lines 1308--1359. See II.2a for the needed continuation step.}
+
+\topic{II.2a}{Propagating just the exchange defect}{Conditional sufficient criterion}
+\lead{The implication below is mathematical. Its derivative hypothesis is verified for the controls in II.2c and remains unverified for general interacting theories.}
+Retain E, L, K, the non-null probe, vanishing odd moments and $D_4=0$ as in II.1. Assume the separated moments in each ordering are distributions.
+
+Fix any separated configuration $y$ of even length $r\ge4$. Choose an initial configuration $x$ with the first two entries positive and the rest negative so the segment to $y$ avoids all collisions. It suffices to avoid the finitely many lower-dimensional conditions that $x_i-x_j$ be a negative multiple of $y_i-y_j$.
+
+Choose sufficiently small balls at the entries of $y$ so that throughout the straight translation of centers from $x$ to $y$ the balls remain mutually separated and initially satisfy the stated half-space constraints. Transport product tests along these segments and set
+\[
+ f(s)=\omega([A_s B_s,C_s]Y_s) .
+\]
+Here $Y_s$ has odd length.
+
+\result{Criterion II.2a}
+For every $r,y$ require one such path and boxes with the following bound for every product test. The sequence may depend on the path, tests and labels.
+\[
+ \sup_{[0,1]}|f^{(j)}|\le M_j,\qquad 0<M_j<\infty,\quad
+ \mu_j=M_j/M_{j-1}\ \text{nondecreasing},\qquad \sum_{j=1}^\infty\mu_j^{-1}=\infty .
+\]
+Ratios start at $j=1$. Smoothness follows from smooth translation of the tests. These hypotheses suffice for the separated exchange conclusion of T-II Theorem 5.4.
+
+\prooftext II.2 kills $f$ near zero, so II.2b kills $f(1)$. Product tests determine distributions on each product of boxes. Hence the first three-cycle is allowed everywhere on the separated set. With the block swaps it generates all even permutations as in T-II. Append a distant nonzero pair, transpose that pair and a chosen adjacent pair together, then apply K. Cancellation of the distant contraction transfers its unique exchange sign to every adjacent pair. \hfill$\square$
+\loc{Temperateness or analyticity in one time ordering alone does not provide the derivative bounds. Compare T-II lines 1340--1353.}
+
+\topic{II.2b}{Propagation with finite derivative bounds}{A form of Bang's inequality}
+For the bounds of II.2a put
+\[
+ B(s)=\sup_{j\ge0}\frac{|f^{(j)}(s)|}{e^j M_j},\qquad
+ B(s+h)\le\max\{B(s),e^{-q}\}\,\exp(e\mu_q|h|)
+\]
+This uses the non-strict version of \src{https://arxiv.org/pdf/math/0208233\#page=6}{Nazarov, Sodin and Volberg, Lemma 2.1}. Divide by $M_0$ to match their normalization. The following proof also covers complex functions.
+
+For $j<q$ expand through order $q-j-1$ with integral remainder. Use $M_{j+k}/M_j\le\mu_q^k$. Bound the remainder by $M_q |h|^{q-j}/(q-j)!$ and sum the exponential series. For $j\ge q$ the normalized derivative is bounded by $e^{-q}$. Uniformly small tails give continuity of $B$. At $h=0$ the weak inequality is essential.
+
+\result{Finite propagation}
+For integers $0\le l<k$ one has
+\[
+ \begin{split}
+ &|f^{(j)}(0)|\le e^{j-k}M_j\quad (0\le j<k),\qquad
+ \frac1e\sum_{q=l+1}^{k}\frac1{\mu_q}>1\\
+ &\hspace{40mm}\Longrightarrow\quad |f(1)|\le M_0 e^{-l}.
+ \end{split}
+\]
+Indeed $B(0)\le e^{-k}$. Passage from $e^{-q}$ to $e^{1-q}$ costs distance at least $1/(e\mu_q)$ by the displayed bound. Sum successive first passage lengths. The proof works with only $j<k$ in the maximum and bounds through order $k$ on the path. For zero initial derivatives and a divergent sum choose arbitrarily large $l$ and then $k$.
+
+\head{Initial errors}
+Write superscripts for translation derivatives and set $F_\alpha=T^{-1}(C^{(\alpha_3)}Y^{(\alpha_4,\ldots,\alpha_r)})$. II.2 gives
+\[
+ |f^{(j)}(0)|\le\sum_{|\alpha|=j}\binom{j}{\alpha}
+ \sqrt{Q(F_\alpha,F_\alpha)\,D_4(A^{(\alpha_1)},B^{(\alpha_2)})}.
+\]
+\caveat{This controls a specified path. A global stability rate would require uniform estimates over paths.}
+\loc{The Taylor argument proves the version used here, including the truncated maximum.}
+
+\topic{II.2c}{An explicit Green bound}{A nonzero defect and a non-Gaussian control}
+\lead{At Green order two the derivative test can hold while the initial exchange identity fails. This separates the two hypotheses of II.2a.}
+For a real scalar with covariance $C_{ij}=|x_i-x_j|^{-2}$ sum two Green colors with normalization $1/\sqrt2$. In the four-point function both noncrossing pairings have coefficient one. The crossing coefficient is the average of $2\delta_{ab}-1$ over four color choices, hence zero. Subtracting the noncrossing pairings in $CABD$ from those in $ABCD$ cancels $C_{AB}C_{CD}$. Thus $f=C_{AD}C_{BC}-C_{CA}C_{BD}$. Place $A,B,C,D$ at times $1,2,-1,-2-s$ on one line. Then
+\[
+ f(s)=\frac1{9(3+s)^2}-\frac1{4(4+s)^2},\qquad f(0)=-17/5184 .
+\]
+Differentiation gives the explicit majorant
+\[
+ M_j=(1/81+1/64)(j+1)!\,3^{-j},\qquad
+ \mu_j=(j+1)/3 .
+\]
+Its reciprocal ratios have divergent sum. The nonzero initial value survives small normalized nonnegative smearings by continuity.
+
+\head{Product tests at every even order}
+For $2m$ translated supports separated by at least $d>0$ let $v$ bound relative speeds and $R=d/(2\max(1,v))$. At any real parameter the complex quadratic $(x+z u)\cdot(x+z u)$ has both roots of modulus $|x|/|u|$ for $u\ne0$. On $|z|\le R$ its modulus is at least $d^2/4$ by factorization. The constant case is immediate. Choose the analytic inverse-power branch positive at zero.
+
+In the dressed two-color model of T-II, line 1553, each $X$ contraction is bounded by $(2/d)^3$ and each optional $Z$ contraction by $4\kappa/d^2$. With $P_m(b)=\sum_{l=0}^m (2m)!\, b^l/[(2m-2l)!\,2^l l!]$, Cauchy's estimate gives
+\[
+ M_j=2(2m-1)!!(2/d)^{3m}P_m(4\kappa/d^2)
+ \left(1+\prod_i\|f_i\|_1\right)j!R^{-j}.
+\]
+The normalized color sum per fixed $X$ matching is at most one in absolute weight. Dropping color restrictions on optional matchings only increases the bound. The factor two covers both orders. For the free real scalar use $(2/d)^{2m}$ and $P_m(0)$. Thus $\mu_j=j/R$ in both smeared bounds.
+\loc{T-II Section 5 and Appendix A. These examples verify regularity alone. Green order two fails S6. The dressed example makes no scattering claim.}
+
+\topic{II.3}{Local comparison of charge frames}{A sufficient test}
+Assume the finite-frame branch of N1--N2. Let $X=(x_1,\ldots,x_l)$ be a distant charge row with $XX^*=I$ and $\beta(a)=X(I_l\otimes a)X^*$. T-II Theorem 4.2 identifies RL with triviality of the actual exterior action $\beta$.
+
+For an observable symmetry $h$ use $r_h=1$ for charge preservation and $-1$ for reversal. For cyclic charges require the corresponding exterior formula $\beta^{r_h}$. Let $Y$ be the appropriate remote frame relative to $h(a)$, with $YY^*=I$. Pad with zeros as needed.
+
+\result{Theorem II.3}
+For each finite list of local contractions and each $h$, suppose there is a unital completely positive map $\Phi$ from a unital $C^*$-algebra containing the relevant operators and products into $B(\HH)$ such that on this list
+\[
+ \max\{\norm{\Phi(a)-h(a)},\norm{\Phi(\beta(a))-h\beta(a)}\}\le\eps,
+ \qquad \norm{\Phi^{\rm row}(X)-Y}\le\delta .
+\]
+Then
+\[
+ \norm{h\beta(a)-\beta^{r_h}h(a)}\le2\eps+2\delta+2\sqrt{2\delta}.
+\]
+Arbitrarily small errors on every list imply $h\beta h^{-1}=\beta^{r_h}$ even when the maps vary with the lists.
+
+\prooftext Use the \src{https://doi.org/10.1090/S0002-9939-1955-0069403-4}{Stinespring representation} $\Phi(b)=V^*\pi(b)V$. Write $V_l=I_l\otimes V$, $W=V^*\pi^{\rm row}(X)V_l$, $L=\pi^{\rm row}(X)^*V$. Then $L$ is isometric and $L_0=V_lW^*$ is its projection onto the range of $V_l$. Hence
+\[
+ \|L-L_0\|^2=\|I-WW^*\|\le2\delta .
+\]
+Replacing $L$ twice by $L_0$ in $L^*\pi_l(I_l\otimes a)L$ costs at most $2\sqrt{2\delta}$ and gives $W(I_l\otimes\Phi(a))W^*$. Replace $W$ by $Y$ and $\Phi(a)$ by $h(a)$. Include the first comparison on $\beta(a)$ and use the exterior formula for $Y$. Pass by norm density. \hfill$\square$
+\caveat{The bound is independent of row length. Entrywise control is a different assumption. An exact symmetry lift gives zero error. Strict enlargement of the model class remains open.}
+\loc{T-II Axiom 4.1, Theorem 4.2 and Corollary 4.3.}
+
+\topic{II.3b}{Which candidates need to commute?}{Quantitative exclusion}
+Let $G$ be the observable net automorphisms preserving regions and commuting with the designated spacetime symmetry. Include vacuum preservation only when known. Let $\mathcal B\subseteq G$ independently contain the actual $\beta$. For parity restrict to $b^2=\id$, and for cyclic grading to $b^d=\id$ when justified in T-II.
+
+\result{Criterion}
+After the arbitrary-accuracy test II.3 it suffices for RL that
+\[
+ \mathcal B\cap\{b:h b h^{-1}=b^{r_h}\text{ for every tested } h\}
+ \subseteq\{\id\}
+\]
+With charge preservation, centralizer elements of order other than two need not obstruct the parity test.
+
+\head{Finite separation}
+For finite lists $H_0$ of symmetries and $F$ of local contractions and an excluded class $\mathcal B_{\rm bad}$ put
+\[
+ \Delta=\inf_{b\in\mathcal B_{\rm bad}}
+ \max_{\substack{h\in H_0\\a\in F}}\|h b(a)-b^{r_h}h(a)\|
+\]
+If $\Delta>2\eps+2\delta+2\sqrt{2\delta}$ and all comparisons pass with these bounds, the actual action lies outside this class. Combine the witnesses for finitely many candidates. More generally, on a point-norm compact excluded class where each point fails some comparison, a finite open subcover and minimization give a positive gap. Composition and inversion are continuous here by isometry.
+
+\head{Surviving twists}
+An allowed central involution can leave an ambiguity. The $P$ of T-II Theorem 3.3 reverses only the second species and changes a mixed exchange sign. With unchanged observable algebra and vacuum the closure and polar decomposition of the Tomita operator agree. The common modular structure of V cannot eliminate this example.
+\caveat{If nonidentity candidates accumulate at the identity the gap may vanish. Choosing the candidate class after observing the desired conclusion is circular.}
+\loc{T-II Theorems 3.3 and 4.2. The class must include the actual exterior action on independent grounds.}
+
+\topic{II.4}{From exchange to one sector}{Charge transport}
+In a faithful field extension take unitaries $x,y$ implementing the same charge in spacelike separated regions. Require $\rho=\ad x|_{\mathfrak A}$ to be a localized, covariant, transportable automorphism, read in the irreducible observable vacuum representation. The fields themselves need not preserve that space. Assume $\sigma=\ad y|_{\mathfrak A}$ is localized in the other region, $t=yx^*\in\mathfrak A$, and $xy=\eta yx$ with $\eta=\pm1$. RL can supply localization.
+
+\result{Proposition II.4}
+The last step of T-II Corollary 5.7 for this single charge needs no separate commutativity of the entire gauge group. Indeed $t\rho(a)t^*=\sigma(a)$, the automorphisms commute and the DHR exchange operator is
+\[
+ \varepsilon(\rho,\rho)=t^*\rho(t)=xy^*xyx^*x^*=\eta I .
+\]
+Surjectivity gives the standard left inverse $\rho^{-1}$, dimension one and phase $\kappa_\rho=\eta$. The link to rotation needs the further sector hypotheses of T-II Theorem 3.2. A general multiplet need not satisfy the single-charge assumptions.
+
+\head{Reading the connected comparisons}
+The shared quartic term is $-\kappa_{\rm int}J$. At fixed two-point data a fourth-order term cannot repair a negative linear direction for involutive wrong-statistics reflection. For the adjusted reflection test the vacuum--quadratic adjoint defect. A rectangular $Q_{13}$ must be inspected in the complete Gram matrix.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule Model & Green 2 $D^2$ & Twist $D^2$ & Both triangle ratios\\\midrule
+Free & 2 & 4 & 1\\
+Quartic tree $1/1024$ & 2.43131 & 4 & 1\\
+Dressed Wick product $1/4$ & 0.90183 & 4 & 1\\\bottomrule
+\end{tabular}
+\end{center}
+For $q>0$ under II.1 this is $D^2=D_4/q$. A tree truncation yields ratios of specified forms only. The three-color control violates L.
+\loc{T-II lines 1484--1558 and Appendix A, T-I lines 3389--3404. For the field-net version of spin and statistics see III.4c.}
+\end{document}
