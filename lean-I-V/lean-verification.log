@@ -217,6 +217,7 @@ $ lake env lean -j2 -DwarningAsError=true -DautoImplicit=false qa/AxiomAudit.lea
 'LeanIV.Tier3.BOR' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LeanIV.Tier3.HalfSided' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LeanIV.Tier3.AZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanIV.Tier3.ProperFactorIII1' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LeanIV.Tier3.Geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LeanIV.Tier3.normalLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LeanIV.Tier3.FieldNet' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -234,17 +235,6 @@ $ lake env lean -j2 -DwarningAsError=true -DautoImplicit=false qa/AxiomAudit.lea
 'LeanIV.greenDiverges' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LeanIV.flippedGuess' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LeanIV.binaryFromDistance' depends on axioms: [propext, Classical.choice, Quot.sound]
-exit 0
-176 declarations | 124 explicit theorems | 34 inherited | 90 added
-Allowed foundational dependencies only. Distinct nonempty dependency lists and counts
-{'propext, Classical.choice, Quot.sound': 169, 'propext': 4}
-Without dependencies 3
-Proof-map statement anchors checked 124/124.
-
-Additional kernel replay against imports
-Aggregate replay exited with signal 11 during development. Separate processes were used for every module containing declarations.
-The root imports modules only. The Bridge result includes its final cross-module proofs.
-$ LEAN_NUM_THREADS=1 lake env leanchecker -v LeanIV.Common
 replaying LeanIV.Common
 exit 0
 $ LEAN_NUM_THREADS=1 lake env leanchecker -v LeanIV.Part1
@@ -281,13 +271,13 @@ f8a34d0afaab0c5dfd6833f131a622b1d10fd54cb61f57a699d7328516bce452  LeanIV/Part2.l
 5c3c8c02e5aea29f886df0642d0def3822aa0db0d50b9ca2b2777b18bd5e464f  LeanIV/Part3.lean
 28d5a1dc94f09363bd74b3b75a5a5d75135c130fdf12d990b40cbb48bfa0a271  LeanIV/Part4.lean
 2284ab7fe10b7728605045f1aba606bcb218c1cf55e56550e25c3966cbd230c7  LeanIV/Part5.lean
-42db73489c3ad9dc7bc012a44ea68c7cd856eca42632506d088f7b9529bf3277  LeanIV/Tier3Interfaces.lean
-e1f996e5d1b9c489e9ebcd895db16bf318b3464a42a2b3f9d5565a8208793c7a  PROOF_MAP.md
-52e9daecb49f80b125b9a06b8a25ebd1cf61f2efd6feaae87b8cf4fa51e60ba5  README.md
+31560298951a3ce4bdae667eeb311862beb53592f0d5ab5fa3ceaa2c52db1125  LeanIV/Tier3Interfaces.lean
+b41c81994118d788c462504d631d569d4b57abbe2e4dc055e60240caa1596cd7  PROOF_MAP.md
+357fac57d937595bf3c5b12432332044e23660d871bf18ea0b86c2475af60503  README.md
 83fbfd37c71668329088b2520b9ace7f3417487aabad5b3c60b0bcdbc1f6dce3  lake-manifest.json
 9015a777c367bcf5ae84ccd8e817ebf227716c2d38c678013c459c7e0ebee975  lakefile.toml
 582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a  lean-toolchain
-eab4b4ca609368a2c84b12e5da97701daff8e4ee924c9562194b650bcb1ddb47  qa/AxiomAudit.lean
+fcd21bfa7bfba73c8ecc4b26a317a964377172435c6a50a2e1cf7ed670aa735b  qa/AxiomAudit.lean
 9ad64d4cf895d14774d4782a4dd3e85a87bc0d7f5af52ed39ee8a84e23924b92  qa/protected.json
 5762c1673b4130483fc5cad5916a451026d3d2eaa8cc6ee2b9a2c2a60c6834be  tools/protect.py
 4c2f520487f6079f8b609b0a1d3eec61305f6dd4cbe1019060a2b60b2bd042de  verify.py

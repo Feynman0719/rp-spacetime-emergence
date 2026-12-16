@@ -13,7 +13,7 @@ This repository contains the **v1.0 integrated five-part research edition** (`fi
 | Directory | Contents | Verification |
 |---|---|---|
 | [`final-I-V/`](final-I-V/README.md) | Complete 5-part manuscript (`v1.0`): Reading Edition (71 pp), Integrated Edition (523 pp), 5 separate volumes, LaTeX sources, proof index, assumptions ledger, audit report, and primary-source check | `64/64` SHA-256, `7/7` independent PDF rebuilds |
-| [`lean-I-V/`](lean-I-V/README.md) | Lean 4.36.0 + Mathlib formalization of **124 theorems** (34 inherited from Part V + 90 new across Common U, Parts I–V, and Bridge) | `0` `sorry`, `0` custom axioms (`176/176` `#print axioms` reports, `8/8` kernel replays) |
+| [`lean-I-V/`](lean-I-V/README.md) | Lean 4.36.0 + Mathlib formalization of **124 theorems** (34 inherited from Part V + 90 new across Common U, Parts I–V, and Bridge) | `0` `sorry`, `0` custom axioms (`177/177` `#print axioms` reports, `8/8` kernel replays) |
 
 ---
 

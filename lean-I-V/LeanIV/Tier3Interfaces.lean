@@ -68,13 +68,17 @@ structure HalfSided (S : Semantics H) (N M : Alg H) (Ω : H) (D : Flow H) : Prop
   modular : ∃ J, S.modular M Ω D J
   inward : ∀ r ≥ 0, transport (D.act r) N ⊆ N
 
-/-- Bounded vector state specialization. The log predicate refers to the
-closure of the difference on the common logarithm domain. -/
+/-- Bounded vector state specialization of Araki--Zsidó Theorem 2.1.
+The log predicate refers to the closure of the difference on the common logarithm domain. -/
 structure AZ (S : Semantics H) : Prop where
   reconstruction : ∀ N M Ω D, HalfSided S N M Ω D →
     ∃ T : Flow H, S.positiveEnergy T ∧ S.logGenerator N M Ω T ∧
       (∀ a, T.act a Ω = Ω) ∧ transport (T.act 1) M = N ∧
       ∀ r a x, D.act r (T.act a x) = T.act (Real.exp r * a) (D.act r x)
+
+/-- Local scaling + trivial-centralizer argument (Part V, S05--S06), separated from
+the cited Araki--Zsidó theorem `AZ`. -/
+structure ProperFactorIII1 (S : Semantics H) : Prop where
   typeOfProperFactor : ∀ N M Ω D, HalfSided S N M Ω D → S.factor M → N ≠ M →
     S.typeIII₁ M ∧ S.typeIII₁ N
 
@@ -152,6 +156,7 @@ structure NSV : Prop where
     IsLUB (range fun i => ‖D i (x+h)‖ / (Real.exp 1 ^ i*M i)) C →
     C ≤ max B (Real.exp (-(q:ℝ))) * Real.exp (Real.exp 1*μ*|h|)
 
+/-- Abstract binary quadratic lower bound; Araki relative entropy is not formalized here. -/
 structure Pinsker (loss : ℝ → ℝ) : Prop where
   binary : ∀ p ∈ Icc (0:ℝ) 1, 2*(p-1/2)^2 ≤ loss p
 

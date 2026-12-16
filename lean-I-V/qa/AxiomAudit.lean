@@ -159,6 +159,7 @@ import LeanIV
 #print axioms LeanIV.Tier3.BOR
 #print axioms LeanIV.Tier3.HalfSided
 #print axioms LeanIV.Tier3.AZ
+#print axioms LeanIV.Tier3.ProperFactorIII1
 #print axioms LeanIV.Tier3.Geometry
 #print axioms LeanIV.Tier3.normalLocal
 #print axioms LeanIV.Tier3.FieldNet

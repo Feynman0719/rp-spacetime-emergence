@@ -115,7 +115,7 @@ The shared reference is [final-I-V](../final-I-V/PROOF_INDEX.md). A V code such 
 | `V.G03/01` | [`PartV.balanceRank`](LeanIV/Part5.lean#L149) | Two rank-one summands equal to a nonzero scalar identity force dimension two when n ≥ 2. |
 | `V.G06/01` | [`PartV.lorentzBoost`](LeanIV/Part5.lean#L165) | Quadratic invariance of the boost in null coordinates. |
 | `V.D05/01` | [`PartV.shellInvariant`](LeanIV/Part5.lean#L172) | Mass-shell scalar identity in a positive light-cone coordinate. |
-| `V.H03/01` | [`PartV.remoteFuture`](LeanIV/Part5.lean#L195) | Characterize the remote future given the analytic and frequency uniqueness inputs. |
+| `V.H03/01` | [`PartV.remoteFuture`](LeanIV/Part5.lean#L195) | Characterize the remote future given the analytic and frequency uniqueness inputs (satisfiable on the subspace orthogonal to fixed vectors). |
 | `V.R03/01` | [`PartV.windowSign`](LeanIV/Part5.lean#L244) | Sign of the scalar time-window expression. |
 | `V.H05/01` | [`PartV.uniformPrediction`](LeanIV/Part5.lean#L257) | Trivial intersection of decreasing closed subspaces iff uniform correlations with their unit balls vanish. |
 | `V.G09/01` | [`PartV.equiangular`](LeanIV/Part5.lean#L306) | Real equiangular configuration at prescribed overlap. |
@@ -132,7 +132,7 @@ The shared reference is [final-I-V](../final-I-V/PROOF_INDEX.md). A V code such 
 | `V.G26/01` | [`PartV.twoTimes`](LeanIV/Part5.lean#L584) | Two times and closedness extend a time predicate under the given operations. |
 | `V.G26/02` | [`PartV.pulseDilation`](LeanIV/Part5.lean#L600) | Apply dilation and the time extension argument to pulse products. |
 | `V.O30/01` | [`PartV.squareParity`](LeanIV/Part5.lean#L642) | Scalar parity identity for the partial bilinear forms. |
-| `V.O32/01` | [`PartV.innerBall`](LeanIV/Part5.lean#L655) | Inner ball inclusion with the supplied fixed point property. |
+| `V.O32/01` | [`PartV.innerBall`](LeanIV/Part5.lean#L655) | Inner ball inclusion with the supplied fixed point property (applied on finite-dimensional subspaces). |
 | `V.O35/01` | [`PartV.programOrthogonality`](LeanIV/Part5.lean#L674) | Orthogonality constraint for programs under the stated inner product identities. |
 | `V.G32/01` | [`PartV.residualIdentity`](LeanIV/Part5.lean#L702) | A commuting vacuum-preserving operator fixes every translated word and is the identity by density. |
 | `V.G34/01` | [`PartV.polarMultiplication`](LeanIV/Part5.lean#L731) | Multiplication law under the stated polar decomposition data. |
@@ -172,13 +172,13 @@ The shared reference is [final-I-V](../final-I-V/PROOF_INDEX.md). A V code such 
 
 ## Interface register
 
-See [the typed structures](LeanIV/Tier3Interfaces.lean). Each locator below identifies an input contract. Only NSV has a witness in this project.
+See [the typed structures](LeanIV/Tier3Interfaces.lean). Each locator below identifies an input contract. Only `NSV` has a witness (`LeanIV.verifiedNSV`); all other contracts are uninhabited (`Prop`-valued signatures not imported by `Common` or `Part1`–`Part5`).
 
 | Contract | Structure | Supplied mathematical content |
 |---|---|---|
 | @TT | [TT](LeanIV/Tier3Interfaces.lean#L51) | Standard pair, normalized modular group, antiunitary involution and commutant |
 | @BOR | [BOR](LeanIV/Tier3Interfaces.lean#L57) | Positive energy, fixed vector and inward translations imply the rescaling and reflection laws |
-| @AZ | [AZ](LeanIV/Tier3Interfaces.lean#L73) | Half-sided inclusion, common standard unit vector and the additional proper factor branch for type III₁ |
+| @AZ | [AZ](LeanIV/Tier3Interfaces.lean#L73) | Half-sided inclusion reconstruction (Araki–Zsidó Theorem 2.1); the local type III₁ branch (S05–S06) is separated into [ProperFactorIII1](LeanIV/Tier3Interfaces.lean#L82) |
 | @GL | [«GL»](LeanIV/Tier3Interfaces.lean#L112) | All-open modular covariance and normal locality on the restricted representation, spacelike cone cyclicity, grading and full turn |
 | @LMR | [LMR](LeanIV/Tier3Interfaces.lean#L122) | Free irreducible infinite-spin wedge intersections and their localization properties |
 | @deJeu | [DeJeu](LeanIV/Tier3Interfaces.lean#L163) | Joint moments, coordinate Carleman sums, determinacy and the L² approximation consequence |
