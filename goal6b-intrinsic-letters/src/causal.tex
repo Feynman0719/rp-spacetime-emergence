@@ -1,0 +1,65 @@
+
+\subsection{Can the laboratory use only chronological Hamiltonian kicks?}
+
+The question changes if the first argument of $S$ must be the earliest interaction. Write \emph{chronological data} for $R$ and $S$ with their arguments at strictly increasing times. Antisymmetry recovers all of $R$ and allows either ordering of the last two arguments of $S$. Simultaneous times are limits. There is an exact spectral boundary for the universal validity of this more restrictive protocol.
+
+\begin{lemma}[A missing set of frequencies]\label{lem:hole}
+Let $\nu$ be a finite complex measure on $\R$. If $\int\exp(\ii t p)\rd\nu(p)$ vanishes for $t<0$, either $\nu=0$ or its absolutely continuous density is nonzero at Lebesgue almost every point of $\R$.
+\end{lemma}
+\begin{proof}
+For $z$ off the line set $F(z)=\int(p-z)^{-1}\rd\nu(p)$. The integral of the vanishing transform at $-t$ against $\exp(\ii z t)$ for $t>0$ gives $F(z)=0$ for $\im z>0$ by Fubini. Consequently
+\[
+       F(x-\ii y)=-2\pi\ii(P_y*\nu)(x),\qquad
+          P_y(s)=\frac{y}{\pi(s^2+y^2)},\qquad y>0 .
+\]
+If this also vanishes, the approximate identity gives $\nu=0$. Otherwise $|F|$ in the lower half-plane is bounded by the positive harmonic function $2\pi P_y*|\nu|$. At almost every boundary point the non-tangential limit of the convolution is the absolutely continuous density. To recall the estimate, at a Lebesgue differentiation point subtract the density there times Lebesgue measure. The residual variation on centered intervals of radius $r$ is $o(r)$, including the singular part by measure differentiation. For $|x-x_0|\le Cy$ split into a central interval of radius $(2C+2)y$ and dyadic annuli. If the variation is at most $\epsilon r$ through radius $r_0$, the near terms sum to $O_C(\epsilon)\sum_{j\ge0}2^{-j}$, while the fixed exterior contributes $O_{r_0,C}(y)$ by finiteness and the integrable tail against Lebesgue measure.
+
+Map the disk to that half-plane taking zero to a point where $F\ne0$. Radial approaches are non-tangential away from the pole and boundary null sets correspond off the pole. The circle averages of the positive part of the logarithm of the modulus are bounded by the harmonic majorant at the center. The full averages are bounded below by the log modulus at the center, by the submean inequality for the logarithm of an analytic function. Equivalently factor out the finitely many zeros inside a smaller circle and use the harmonic mean value property for the zero-free factor, taking circles avoiding zeros. Fatou's lemma applied to the negative part excludes zero boundary values on any set of positive measure. This proves the claim without assuming an integrable operator kernel.
+\end{proof}
+
+\begin{theorem}[Exact scope of the chronological protocol]\label{th:causal}
+On a fixed positive simple-vacuum laboratory, chronological data determine every named system satisfying \eqref{eq:total} up to gauge if and only if the absolutely continuous spectral multiplicity of $H$ is zero on a positive-Lebesgue-measure subset of $(0,\infty)$. In particular the protocol is universal on $\mathfrak C_m$ for $m>0$ and is not universal on $\mathfrak C_0$. Independently of this spectral condition it suffices for a given list that
+\begin{equation}\label{eq:past}
+       \cl{\Span_{\R}\{T(t)X_i\Om:i\in I,\ t<0\}}=\Ho
+                       \quad\text{as real Hilbert spaces}.
+\end{equation}
+This last test can be made on the linear-response Gram completion.
+\end{theorem}
+\begin{proof}
+The linear law identifies the columns and time as in Theorem~\ref{th:tomo}. For fixed $B,C$ the mean of $\ii[B,C]$ is known. Its remaining column is tested by imaginary pairings against all earlier columns. Condition \eqref{eq:past} is unaffected by moving the cut to any real time and gives uniqueness by nondegeneracy of the imaginary pairing. Real and imaginary parts of the complex span, with multiplication by $\ii$ in the Gram completion, give a test of real density using real projection errors.
+
+If a vector $\eta\in\Ho$ annihilates all earlier columns under that pairing, each function $\im\ip{\eta}{T(t)X_i\Om}$ vanishes for $t<0$. Its Fourier measure is a linear combination of a spectral matrix measure and its conjugate reflection, so its absolutely continuous density vanishes on the positive-measure set in the hypothesis. Lemma~\ref{lem:hole} and then Lemma~\ref{lem:positive} give orthogonality to every complex column at all times. Condition \eqref{eq:total} proves $\eta=0$. Thus \eqref{eq:past} holds and the rest of the reconstruction applies.
+
+\emph{Counterexample when no frequencies are missing.}
+By spectral multiplicity choose a reducing summand $L^2((0,\infty),\rd p)$ with multiplication by $p$. Use one real column $f(p)=c(1+p)^{-2}$ of norm less than $1/3$. Its time translates are complex total in this summand by Fourier uniqueness. Start with $X=|f\rangle\langle\Om|+|\Om\rangle\langle f|$. We construct a nonzero self-adjoint Hilbert--Schmidt change on this summand which is invisible to all chronological measurements of the stated orders.
+
+Choose a nonzero real smooth symmetric $g$ compactly supported in $(0,\infty)^2$, extended by zero. For cyclic $(i,j,k)$ in $(1,2,3)$ set
+\begin{equation}\label{eq:lost}
+ d_i(t_1,t_2,t_3)
+   =g(t_i-t_j,t_k-t_j)-g(t_i-t_k,t_j-t_k).
+\end{equation}
+These three real functions sum to zero by symmetry. They transform by permutation of indices times the permutation sign, and $d_i=0$ whenever $t_i$ is earliest. They are nontrivial, since when $t_j$ is earliest only the first term can be nonzero. Denote their Fourier densities on the plane $\nu_1+\nu_2+\nu_3=0$ by $\widehat d_i$, using Lebesgue measure on any two frequency coordinates and positive exponential for synthesis. They are Schwartz in those coordinates by compact smoothness in the differences.
+
+Let $W_{ijk}$ denote the change of the three-point function with order $i,j,k$, where each slot is a translate of the same letter. Prescribe the density of $W_{123}$ by
+\begin{equation}\label{eq:sectorinv}
+    w(-p,p-q,q)=
+      \begin{cases}
+        \widehat d_3(-p,p-q,q) & p>q>0,\\
+        -\widehat d_1(-p,p-q,q)& q>p>0,\\
+        0 &\text{otherwise}.
+      \end{cases}
+\end{equation}
+It is zero outside the sector with negative first and positive last frequency. Reality and the sign under reversal $1\leftrightarrow3$ give $w(-q,q-p,p)=\overline{w(-p,p-q,q)}$. Hence
+\[
+                 K(p,q)=w(-p,p-q,q)/(f(p)f(q))
+\]
+is a Hermitian Hilbert--Schmidt kernel by rapid decrease. A middle block change $K$ produces precisely this ordered density, since the exponential is $\exp(\ii p(t_2-t_1)+\ii q(t_3-t_2))$. The two outer columns are unchanged. All other orders are permutations of this function.
+
+To verify the inverse, expand the change of $S$ for outer $1$ as
+$-W_{123}+W_{132}+W_{231}-W_{321}$ and take cyclic permutations for the other two. Where only $\nu_1$ is negative, the only possible orders are $123,132$. Their densities are $\widehat d_3,-\widehat d_2$, respectively. The three changes are therefore exactly $\widehat d_1,\widehat d_2,\widehat d_3$. Cycle and use conjugation for the opposite sign sectors. Boundaries have measure zero. Thus the changes are the functions \eqref{eq:lost}, proving both invisibility and nonvanishing of $K$. Scale the change by a sufficiently small positive number to keep a contraction.
+
+On the remaining nonvacuum space add countably many self-adjoint vacuum-to-vector letters with a total list of small columns supported there. A mixed third moment cannot see the change since it requires both outer columns in the chosen summand and the changed middle letter. Global linear totality holds. An intertwiner of the two named systems would fix all columns and their time translates and hence be identity. This is impossible. The construction establishes the sharp universal statement for laboratory systems. It does not claim two different local nets with identical chronological data.
+\end{proof}
+
+\sthead{Which measurement restores universality?}
+One may use unordered double commutators, impose the observed real-density test, or use the selective control in Proposition~\ref{prop:forward}. In particular the obstruction at zero mass concerns the range of admissible instruments. The example does not imply failure for every massless local sample.

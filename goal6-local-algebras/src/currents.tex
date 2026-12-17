@@ -1,0 +1,58 @@
+\subsection{Physical energy of the helicity tower}
+
+The trace bound gives an energy upper estimate for each of the conformal examples. The reverse bound requires sufficiently many bounded preparations at controlled \emph{physical} energy, uniformly even for large helicity. A separate time-axis argument supplies these.
+
+\begin{inputthm}[Time-axis test spaces]\label{in:current}
+We use \cite[\S4.2, in particular (4.5) and its angular decomposition]{LM} for the paired free field of integer helicity $h\ge1$. In the real one-particle space localized in the diamond of a time interval $I$, spatial derivatives of order $j-h$, $j\ge h$, of the time-axis field strengths with real time tests in $C^\infty_c(I)$ include a spin-$j$ family of $2j+1$ angular components. In one of the two real tensor families choose a normalized angular basis. On each component the one-particle squared norm and time generator form are
+\begin{equation}\label{eq:current}
+ \int_0^\infty p^{2j+1}|\hat f(p)|^2\rd p,\qquad
+ \int_0^\infty p^{2j+2}|\hat f(p)|^2\rd p .
+\end{equation}
+Here $p$ is the positive energy and time translations multiply by $\exp(\ii pt)$. Distinct $j$ and distinct angular components are orthogonal for both forms. In (4.5) the two-point kernel has degree $2h$ and the derivatives add $2(j-h)$ powers. The sphere integral yields the positive spin-$j$ form on the symmetric traceless tensors. Restriction to one real angular copy and normalization absorb the overall constant. The time-axis smearings are localized one-particle vectors. Equivalently one obtains them by spatial mollifiers at the origin with the indicated derivatives. The Fourier multipliers are uniformly bounded before the derivatives, and rapid decay of each fixed time test on the massless shell gives convergence. No bound uniform in $j$ for the mollification is needed.
+\end{inputthm}
+
+\begin{theorem}[Matching energy and modular powers]\label{th:currents}
+In the integer-helicity systems of \crefvi{cor:oscillate}, the lower and upper physical energy dimensions also equal four plus the corresponding species exponents. In particular the full integer tower of \tref{th:char} has
+\[
+   \log\nu(\Theta_{\beta,O})\asymp\beta^{-4},\qquad d_{\rm en}=d_2=5 .
+\]
+Here both exponents exceed the localization dimension by one.
+\end{theorem}
+\begin{proof}
+For the upper bound use the fixed interval estimate \eqref{eq:confupper} and the proof of \eqref{eq:stair}, changing the energy unit by a constant. For the full tower use \tref{th:char} directly. For a fixed general diamond take enclosing and enclosed ball diamonds in the physical time frame. Translations have no effect on the energy index.
+
+For the lower bound fix a time interval strictly inside the smaller diamond. For an integer $q\ge1$ place $4q$ disjoint subintervals of length $c_I/q$ in it, with $c_I>0$ fixed and small. Take $L^2$-normalized real scaled translates of a fixed nonzero smooth derivative of a compact bump, one per subinterval. On their real span each $g$ has a smooth compact primitive $G$ and satisfies
+\begin{equation}\label{eq:moments}
+       \|G\|_2\le Cq^{-1}\|g\|_2,\qquad
+       \|g'\|_2\le Cq\|g\|_2.
+\end{equation}
+These follow by scaling and disjoint supports, since each primitive returns to zero at its interval's end. For $q\le j<2q$ impose at most $j$ real conditions
+\[
+           \int t^l g(t)\rd t=0,\qquad l=0,\ldots,j-1 .
+\]
+The dimension is still at least $2q$. Now $g=f^{(j)}$ with $f\in C^\infty_c(I,\R)$. Indeed integrate $g(s)(t-s)^{j-1}/(j-1)!$ from the left up to $t$. The polynomial tail to the right vanishes by the moment conditions.
+
+On each angular component of Input~\ref{in:current}, the two expressions become $\int_0^\infty p|\hat g|^2\rd p$ and $\int_0^\infty p^2|\hat g|^2\rd p$. The first is at least $c q\|g\|_2^2$. Indeed Plancherel and $\hat g=\pm\ii p\hat G$ give
+\[
+ \int_{\R}|p|^{-1}|\hat g(p)|^2\rd p\le\|G\|_2\|g\|_2
+ \le C q^{-1}\|g\|_2^2 .
+\]
+Use Cauchy--Schwarz with the reciprocal weight and then the even modulus of a real test. We use the unitary time Fourier normalization. The second expression is at most $C' q^2\|g\|_2^2$ by \eqref{eq:moments}. Thus the mean energy on the real span is at most $C'' q$ with constants independent of $h,j,q$. The norm lower bound gives injectivity.
+
+Take a real subspace of dimension $q$ on which the imaginary inner product vanishes, using the skew-form argument of \sref{sec:thermal}. A real orthonormal basis is then complex orthonormal. The \emph{whole complex span} has mean energy at most $2C'' q$, since
+\[
+ \|H_1^{1/2}(u+\ii v)\|^2
+   \le2\big(\|H_1^{1/2}u\|^2+\|H_1^{1/2}v\|^2\big),\qquad
+ \|u+\ii v\|^2=\|u\|^2+\|v\|^2
+\]
+on this real subspace, with $H_1$ the one-particle energy. Orthogonality of angular components holds for both the inner product and the energy form. For each pair of helicities with $1\le h\le q$ the number of available modes is therefore at least
+\[
+       q\sum_{j=q}^{2q-1}(2j+1)=3q^3 .
+\]
+For each scalar copy use the scalar cells of \sref{sec:thermal} at length proportional to $1/q$. Counting both signs in $N(q)$ changes only a constant. The combined orthonormal real modes number at least $c q^3N(q)$ and have the uniform compression estimate.
+
+Take $q=\lfloor\eta/\beta\rfloor$ with fixed, sufficiently small $\eta>0$. The centered Weyl contractions and \lref{lem:prep} now give
+$\log\nu\ge c'\beta^{-3}N(\eta/(2\beta))$ for small $\beta$, since the per-mode base in \eqref{eq:many} is uniformly greater than one. This is the lower bound required in \eqref{eq:stair}. For the full tower $N(q)=2q+1$. For the general case take logarithmic lower and upper limits as in \crefvi{cor:oscillate}.
+\end{proof}
+
+The time-axis argument uses an explicit supply of field-strength modes. Knowing only a generating series for $L_0$ would not justify the physical-energy lower bound. The failure of a universal heat dimension here persists for the Banach nuclear norm itself.

@@ -1,0 +1,143 @@
+\section{Selecting bounded interactions by their response to boosts}\label{sec:selection}
+
+\subsection{A growth test on the same probes}
+
+Passing C1--C3 identifies the rest family and all its transports. First we give a growth test that can be applied to any trial operator. We then exploit how the static assignment was generated. Theorem~\ref{th:rest} and Corollary~\ref{cor:staticletters} will remove an apparent need for an extra localization test on the retained channels.
+
+With origin fixed, define a radius from commutators with the \emph{measured} pulses. For a bounded operator $X$ let $d_0(X)$ be the infimum of the $R>0$ such that
+\begin{equation}\label{eq:reach}
+     [X,X_i(t)]=0\quad\text{if}\quad
+           |x_i|>R+r_i+|\tau_i+t|,\qquad i\in I_* .
+\end{equation}
+The empty infimum is infinite. Use full operator commutation, obtainable from the response reconstruction. Define the following two costs, in length units,
+\begin{equation}\label{eq:costs}
+ \begin{split}
+    d_{\rm dyn}(X)&=\sup_{u,\ r\in\R}
+             \ee^{-|r|}\, d_0\big(\ad D_u(r)X\big),\\
+    d_{\rm true}(X)&=\inf\{R>0:X\in B(D_R)\}.
+ \end{split}
+\end{equation}
+Here and below $u$ ranges over spatial unit vectors. The first test measures how far a commutator can still be seen after a change of frame. It uses the same distant lab probes and modular groups at the origin. No intersection over tilted wedges occurs in its definition.
+
+\begin{theorem}[A transport criterion for bounded localization]\label{th:reach}
+With C1--C3,
+\[
+            d_{\rm dyn}(X)\le d_{\rm true}(X)\le2d_{\rm dyn}(X).
+\]
+In particular a bounded interaction can be placed in some bounded double cone exactly when its first cost is finite. For $s=1$ the costs agree. The geometric argument gives a preliminary factor two. The exact equality for the generated system is proved in \secref{sub:rest}.
+\end{theorem}
+\begin{proof}
+Condition \eqref{eq:reach} at $R$ is equivalent to
+\[
+                X\in C_R:=\bigcap_u M(-Ru+W_u).
+\]
+Indeed the opposite rest wedges have inequalities $-x\cdot u>R+|t|$. The union of their strictly contained lists is exactly the list in \eqref{eq:reach}, by maximizing over the unit vector. Take commutants and use C1. In particular $B(D_R)\subseteq C_R$. A boost of rapidity $r$ sends $D_R$ inside $D_{\ee^{|r|}R}$. This follows from the boost matrix by splitting the spatial component along the boost, or by writing the transformed vector as the sum of its transformed time and spatial parts and using $|\sinh r|+\cosh r=\ee^{|r|}$. Thus $d_{\rm dyn}\le d_{\rm true}$.
+
+Fix $R>d_{\rm dyn}(X)$ and take an arbitrary wedge containing $D_{2R}$. After normalizing the defining affine forms it has inequalities
+\[
+       n_1\cdot x+t>q_1,\qquad n_2\cdot x-t>q_2 ,
+\]
+where $|n_1|=|n_2|=1$, $n_1+n_2\ne0$ and $q_i\le-2R$. This follows by transporting the two independent null forms of a rest wedge. Their infima on the ball of $|t|+|x|$ are $-2R$. Write $n_1=\gamma^{-1}u+v\tanh r$, $n_2=\gamma^{-1}u-v\tanh r$ for orthogonal unit directions $u,v$, $\gamma=\cosh r$, $r\ge0$. To get them, take the normalized sum and difference and use $\tanh r=|n_1-n_2|/2$. Equal normals need just the identity. After the boost along $v$ of rapidity $r$, the inequalities become
+\[
+             u\cdot x'+t'>\gamma q_1,\qquad
+             u\cdot x'-t'>\gamma q_2 .
+\]
+In particular this rest wedge contains the minimal rest wedge of direction $u$ at distance $\ee^r R$ outward from the origin, since $\ee^r\le2\gamma$. By the strict choice of $R$, $\ad D_v(r)X$ belongs to $C_{\ee^r R}$ and hence to that wedge algebra. Transport back and intersect. This proves $X\in B(D_{2R})$, giving the bound by decreasing $R$. In rank one all wedges are rest wedges and $C_R=B(D_R)$, so the unboosted test suffices.
+\end{proof}
+
+\begin{corollary}[An exact directional refinement]\label{cor:exactreach}
+For $s\ge2$ one can replace the factor two by one when the response retains a directional component. Let $d_u(X)$ be the infimum of $R>0$ for which \eqref{eq:reach} holds with $|x_i|$ replaced by $-u\cdot x_i$. Then
+\[
+       d_{\rm true}(X)=
+          \sup_{\substack{u\perp v\\r\in\R}}
+                 \frac{d_u(\ad D_v(r)X)}{\cosh r}.
+\]
+\end{corollary}
+\begin{proof}
+The one-sided test is membership of $M(-Ru+W_u)$. For $x$ in $D_R$ the two transformed forms $u\cdot x'\pm t'$ under a transverse boost have lower bound $-\cosh(r)R$ since each divided by $\cosh r$ has unit spatial normal and time coefficient $\pm1$. This proves one inequality. The same decomposition of the two normals in the preceding proof, now starting from $D_R$, proves the reverse for any radius strictly greater than the displayed supremum. The refinement is an exact re-expression of wedge membership. Its independent content as a criterion is limited. The undirected growth test only uses the scalar reach at each frame.
+\end{proof}
+
+\sthead{What stability means here.}
+The finite-cost operators form an increasing union of algebras, closed under sums, products and adjoints. The cost of a sum or product is bounded by the larger cost, by \eqref{eq:reach}. At any fixed radius the closed version of the commutation test is strongly closed on bounded sets. Robustness under unconstrained norm-small errors does not follow. The totality conditions below are conditions on this restricted set of interactions.
+
+\subsection{From selected lab channels to an alphabet for each setting}
+
+For $i\in I_*$ put $Y_i=\ad U(-a_i)X_i$ using the geometric translations. Let $b_i=d_{\rm dyn}(Y_i)$. Discard $b_i=\infty$. The inequality $b_i\le r_i$ will follow from rest generation below. For the generating theorem only finiteness on enough channels is used. All quantities can be computed after the reconstruction in \sref{sec:clock}. For $R>0$ define
+\begin{equation}\label{eq:spanaccepted}
+   H_R^{\rm det}=\cl{\Span_\C\{\Om,\ V(g)Y_i\Om:
+           b_i<R,\ g\text{ in the connected Poincar\'e cover}\}},
+   \qquad H_\infty^{\rm det}=\cl{\bigcup_m H_m^{\rm det}} .
+\end{equation}
+The vector test at infinity will be called \mrk{C5}. It asks for $H_\infty^{\rm det}=\HH$. Test \mrk{C6} asks for some $Y_i\ne0$ with $b_i<R$ for each $R>0$. Its stronger version asks for $H_R^{\rm det}=\HH$ for every $R>0$. In these formulas all channels have been centered.
+
+\begin{theorem}[Letters selected from the measured interactions]\label{th:alphabet}
+Assume the simple-vacuum output of Theorem~\ref{th:clock}. Then
+\[
+             H_\infty^{\rm det}\subseteq E_{\Loc}\HH .
+\]
+C5 implies joint generation and C6 implies nonscalarity of every bounded diamond. Under C5 the full wedge at $u$ is generated by the \emph{time-zero} family
+\begin{equation}\label{eq:alphabet}
+    \mathcal X_u=
+     \{\ad V(g)Y_i:\ b_i<R<\infty,\quad
+                           g\cl{D_{2R}}\subset W_u\}.
+\end{equation}
+Only nonzero retained channels are needed. The formula uses a base list, measured reach and transports, without importing a wedge unit ball. If $s=3$ it has the joint, relabelling and pulse properties used in V.5b, with the clocks in \eqref{eq:rays}.
+\end{theorem}
+\begin{proof}
+By Theorem~\ref{th:reach}, $Y_i$ lies in $B(D_{2R})$ for each $R>b_i$. The joint space is covariant. This gives the first inclusion and both assertions about C5 and C6, using separation and the possibility of fitting an arbitrarily small diamond inside any nonempty one.
+
+Let $N$ be generated by \eqref{eq:alphabet}. We have $N\subseteq M_u$. For any fixed $g,i,R$ in the finite-cost range, the translated compact footprint $a+g\cl{D_{2R}}$ fits in $W_u$ for an open set of translations $a$. If a vector is orthogonal to $N\Om$, its pairings with $U(a)V(g)Y_i\Om$ vanish there. Positive energy extends the vanishing to all $a$. Indeed along any future timelike direction there is a positive generator, and Lemma~\ref{lem:positive} extends the zero interval to the line. Iterate through a timelike basis. Setting $a=0$ and using C5 proves cyclicity of $N$.
+
+The subgroup $D_u(r)$ preserves the footprint condition for every $r$, so $N$ is modular invariant. We recall the equality argument. On $N\Om$ the Tomita maps agree. This dense domain, invariant under $\Delta_{M_u}^{\ii t}$, is a core for $\Delta_{M_u}^{1/2}$ by Gaussian convolution as in Lemma~\ref{lem:current}. The closed Tomita operators and conjugations therefore agree. Conjugating $N\subseteq M_u$ by their common conjugation gives $N'\subseteq M_u'$, which proves equality.
+
+Inward null translations send the alphabet into itself at positive displacements. As the displacement tends to zero the letters converge strongly-star. Thus its future at $a$ is exactly $\ad U_u(a)M_u$. The alphabet transports under the rotations of the cover. All products are evaluated in one representation. In $s=3$ the null group has only the vacuum fixed by Theorem~\ref{th:spectrum}, applied to the reconstructed representation. Standardness, duality, positive time and nontriviality yield the two record tests as detailed below. Commuting translations, their geometric boost action and the actual product law give the three pulse comparisons in V.3 and the tests in V.5. Each setting has a countable generating sublist by separability, for example restrict the open footprint conditions to a dense countable set of group parameters, taking rational $R$. The rotation-covariant list is recovered using bounded strong-star limits.
+\end{proof}
+
+\begin{proposition}[A stronger local test and exact saturation]\label{prop:saturated}
+Strong C6, namely $H_R^{\rm det}=\HH$ for every $R>0$ with the full group in \eqref{eq:spanaccepted}, implies that every double cone is cyclic. In the saturated version, allowing all bounded centered self-adjoint trial operators on the common space, finiteness of the cost tests gives exact criteria for joint generation and for nonscalarity at every scale.
+\end{proposition}
+\begin{proof}
+It is sufficient that for every $\epsilon>0$ the span of $\Om$ and all translated and spatially rotated columns with $b_i<\epsilon$ be dense. For a chosen diamond take $\epsilon$ so small that translated rest diamonds of radius $2\epsilon$ fit inside on an open set of translations, for all spatial rotations. Extend zero pairings exactly as in Theorem~\ref{th:alphabet}. This restricted version uses rotations, with no large boost of the footprint.
+
+For the full version of \eqref{eq:spanaccepted} there is an additional point. For each $i$ fitting strictly inside a given rest diamond after translation, the fitting condition persists for boosts in an open neighborhood of the identity. Orthogonality extends to all translations of these small boosts. In general smooth Lorentz matrix coefficients need not admit analytic continuation, so we use a bounded-region real-space argument. Each self-adjoint localized column belongs to the real fixed spaces of every containing wedge. For a boost direction $u$ both translated opposite rest wedges at a finite distance contain its localization. After applying $\exp(-\beta H_{\rm geom})$, $\beta>0$, the column has an analytic orbit in a strip about the real axis under the corresponding pure boost. More precisely its \emph{damped} orbit has this property by the two opposite inequalities in Lemma~\ref{lem:stripprobe} below. This holds after every fixed Lorentz transport since the localization remains bounded.
+
+Here are the propagation details. Inside the closed complex vacuum orbit of the chosen diamond take the largest closed translation-invariant subspace, the intersection of its translates. The open-translation argument puts each fitting column and all its translates there. This subspace reduces translations. Suppose a Lorentz-transformed column belongs there for all Lorentz elements in an open set $G_0$. For any $g\in G_0$ and any coordinate boost $\Lambda_u$, the columns for $\Lambda_u(t)g$ belong there at small $t$. After damping the original column at $g$, the resulting real-parameter boost orbit still belongs there for small $t$, since the damped orbit at $t$ is the undamped vector acted on by a conjugated bounded function of translations. By strip analyticity and testing the orthogonal complement, the damped orbit stays there for every real $t$. Let $\beta\downarrow0$. This enlarges the open set to $\bigcup_t\Lambda_u(t)G_0$. Iterate over finite products. The boosts generate the connected cover in rank three, and the connected Lorentz group in rank one. Starting with every $b_i<\epsilon$ and taking the strong C6 test gives cyclicity. This proves the claimed stronger test with all of \eqref{eq:spanaccepted}.
+
+Finally, when arbitrary bounded trials are allowed, Theorem~\ref{th:reach} identifies the union of finite-cost algebras with the increasing union of $B(D_R)$. Complexification and subtraction of means thus give $H_\infty^{\rm det}=E_{\Loc}\HH$. Arbitrarily small costs on nonzero centered trials are equivalent to arbitrarily small nonscalar diamonds by the two bounds. This saturation is an exact test of an already reconstructed family. It supplies no independent choice of a measuring interaction.
+\end{proof}
+
+\begin{lemma}[Analytic boost orbit of a damped column]\label{lem:stripprobe}
+Let $\xi=X\Om$, $X=X^*\in B(D_R)$ in the reconstructed system. For any $\beta>0$ and unit $u$, the orbit $U(\Lambda_u(t))\exp(-\beta H_{\rm geom})\xi$ extends holomorphically to a strip about the real axis. The result holds for any bounded localization by enlargement.
+\end{lemma}
+\begin{proof}
+Write $D_u(t)=\exp(\ii t K_u)$, $a_\pm=\mp Ru$ and $\xi_\pm=U(-a_\pm)\xi$. The two opposite wedge Tomita conditions put $\xi_\pm$ in $\Dom\exp(\mp\pi K_u)$ respectively. For $z=t+\ii y$ continue the real-parameter orbit by
+\[
+   \exp\!\left(-\beta(\Lambda_u(-z)P_{\rm sp})^0
+                +\ii P_{\rm sp}\cdot\Lambda_u(z)a_\pm\right)
+                 \exp(\ii z K_u)\xi_\pm ,
+\]
+using the plus sign above and the minus sign below the axis. Here $P_{\rm sp}$ denotes the joint spacetime momentum, with the Minkowski product in the exponent. Covariance gives the identity for real $z$. On a future momentum $p$ the modulus of the multiplier is bounded by
+\[
+   \exp[-(\beta\cos y-R|\sin y|)(\Lambda_u(-t)p)^0].
+\]
+In a small enough strip it is at most one, and all momentum factors from differentiation on smaller compact strips are absorbed by the exponential bound. Spectral integration gives holomorphy on the two open sides and continuous boundary values. They agree on the axis, so scalar Morera applied to matrix elements and local boundedness give vector analyticity. This is the strip argument of \cite[4.12]{A} with only one boost direction.
+\end{proof}
+
+\subsection{Checking the first steps of the earlier chain}
+
+For each setting with simple positive ray, let $M=M_u$, $N=\ad U_u(a)M$, $a>0$. Inward motion and \eqref{eq:borchers} give
+\[
+       \Delta_M^{\ii t}N\Delta_M^{-\ii t}
+          =\ad U_u(a\ee^{-2\pi t})M\subseteq N\quad(t\le0).
+\]
+Equality $N=M$ would make all positive shifts normalizers by nesting and iteration, and their inverses as well. Then they would commute with the modular unitaries by standard-pair covariance, contradicting nontrivial scaling. Their fixed vectors are the vacuum line. A member of the modular centralizer has modular-invariant vacuum vector. The norm of the change of that vector under a ray shift is unchanged when the parameter is scaled toward zero by modular conjugation of the shift, hence vanishes. Separation gives a scalar centralizer, in particular a factor.
+
+\begin{inputthm}[Negative half-sided modular inclusion]\label{in:az}
+For an inclusion $N\subset M$ in their common cyclic separating vector representation with the displayed negative half-sided condition, the positive closure of $(\log\Delta_N-\log\Delta_M)/(2\pi)$ on the intersection domain generates $V_a$ with
+$\Delta_N^{\ii t}\Delta_M^{-\ii t}=V_a(1-\ee^{-2\pi t})$. In the proper factor case at hand the type is $\hsm$ \cite[Thms.~2.1, 2.2(2),(4)]{AZ}. The common faithful normal state is finite, and there is no central summand of equality.
+\end{inputthm}
+
+Transport of the modular group identifies the left side directly with $U_u(a(1-\ee^{-2\pi t}))$. The two groups coincide near zero and hence everywhere. The new positive generator is $aA_u$. This proves the normalization, with no subtraction on an unspecified operator domain. Input~\ref{in:pred} now gives H05 and R05 on every indicated setting. In rank one both rays must still be checked for a simple vacuum. They have it in the massive examples in \sref{sec:models}. A chiral theory could fail this condition.
+
+\sthead{What C5 does not assume.}
+C5 asks for a total span of specifically measured, transported columns with controlled growth of the far responses. It can fail even if the ambient theory contains other local operators. Conversely the unrestricted saturation criterion is logically equivalent to joint cyclicity. One should not count that equivalence as a derivation of C5 from passivity or stationarity.

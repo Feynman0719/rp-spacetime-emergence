@@ -1,0 +1,67 @@
+\subsection{Modular nuclearity for a polynomial mass tower}
+
+The quantitative estimate in \pref{prop:scalarupper} controls an index at $p=1$. A separate argument gives stronger summability for the modular map of an infinite tower. We include the direct Bose estimate used here. Compare the general second-quantization result in \cite[Thm.~3.3(a)]{LS}.
+
+\begin{lemma}[From a real singular system to a modular map]\label{lem:bosereal}
+Let $K\subset L$ be closed real subspaces of a one-particle space with $L$ standard. Write $\delta,J$ for the modular data of $L$ and put $T=\delta^{1/4}|_K$, regarded as a real-linear operator. Suppose $\|T\|<1$ and its singular values $s_j$ are in $\ell^p$ for $0<p\le1$. Then
+\[
+          R_+(K)\longrightarrow\F_+,\qquad
+          x\longmapsto\Delta_{R_+(L)}^{1/4}x\Om
+\]
+is $p$-nuclear.
+\end{lemma}
+\begin{proof}
+Use the convention $W(f)=\exp(\ii(a^*(f)+a(f)))$, so that $W(f)\Om=\exp(-\|f\|^2/2)\epsilon(\ii f)$ for the unnormalized exponential vector $\epsilon(v)=\bigoplus_{n\ge0}v^{\otimes n}/\sqrt{n!}$. Changing between this and displacement notation multiplies the labels by $\ii$. For $f\in L$, $J\delta^{1/4}f=\delta^{1/4}f$ since $J\delta^{1/2}f=f$ and $J\delta J=\delta^{-1}$. Thus $T$ takes values in a $J$-real form. In a real singular system $Te_j=s_j u_j$ the $e_j$ are real orthonormal in $K$ and the $u_j$ are \emph{complex} orthonormal. The kernel is zero by injectivity.
+
+By Input~\ref{in:free}, the coefficient on the occupation vector of the $u_j$ with finitely supported occupation list $m$ is, at $W(f)$ for $f\in K$,
+\[
+       \ee^{-\|f\|^2/2}\prod_j
+          \frac{(\ii s_j\Re\ip{e_j}f)^{m_j}}{\sqrt{m_j!}} .
+\]
+To bound this functional take complex parameters on the finite support of $m$, and define
+\[
+ h_z=\tfrac12\sum_j\bar z_j e_j,\quad k_z=\tfrac12\sum_j z_j e_j,\quad
+ \Phi_z(x)=\ee^{-\ip{h_z}{k_z}}\ip{\epsilon(h_z)}{x\epsilon(k_z)} .
+\]
+This is entire in $z$ by the exponential vector expansion and conjugate linearity in the first vector. Its norm is bounded by $\exp(\|h_z-k_z\|^2/2)=\exp(\sum_j(\Im z_j)^2/2)$. Indeed the difference is $-\ii\sum_j(\Im z_j)e_j$, so only the real Gram form enters. The Weyl displacement formula gives
+\[
+    \Phi_z(W(f))=\ee^{-\|f\|^2/2}\exp\big(\ii\sum_j z_j\Re\ip{e_j}f\big).
+\]
+For example commuting the annihilation exponential through $\epsilon(k_z)$ gives the factor $\exp(\ii\ip f{k_z})$ and the other factor is $\exp(\ii\ip{h_z}f)$. The desired coefficient functional is therefore the Taylor coefficient of $\Phi_z$ multiplied by $\prod_j s_j^{m_j}\sqrt{m_j!}$. This identity extends from Weyl polynomials to the von Neumann algebra. Taylor coefficients are normal by the vector expansion. The modular map has norm at most one by Cauchy--Schwarz between $x\Om$ and $\Delta^{1/2}x\Om$. Its vector pairings are normal, first on test vectors in $\Dom\Delta^{1/4}$ by moving the power, then on all vectors by norm approximation. The same argument shows there is no component outside the Fock space of the closed complex span of the $u_j$.
+
+Cauchy's estimate on circles of radii $\sqrt{m_j}$ for positive entries bounds the coefficient norm by
+\[
+ \prod_{m_j>0}s_j^{m_j}\sqrt{m_j!}\,(\ee/m_j)^{m_j/2}
+       \le\prod_{m_j>0}s_j^{m_j}\sqrt{\ee m_j}.
+\]
+The last inequality follows from $\log(n!)\le\int_1^n\log x\rd x+\log n$. The sum of the $p$th powers of these bounds is at most
+\[
+ \prod_j \left(1+\sum_{n\ge1}(\ee n)^{p/2}s_j^{pn}\right)
+       \le\exp\big(C_{p,\|T\|}\textstyle\sum_j s_j^p\big),
+\]
+since $\|T\|<1$. The vacuum coefficient is included. Expansion in the orthonormal occupation basis is the required decomposition.
+\end{proof}
+
+\begin{proposition}[Scalar towers with a gap]\label{prop:massmod}
+For independent real scalars with $m_j\ge m_*>0$ and $\#\{j:m_j\le A\}=O((1+A)^a)$ for some finite $a\ge0$, the modular map of a compactly nested pair of double cones is $p$-nuclear for every $0<p\le1$. This includes the mass spectra in \tref{th:heat} and Example~\ref{ex:jumps}.
+\end{proposition}
+\begin{proof}
+Choose a time frame in which the smaller diamond has a time-zero ball as base. Let $K\subset L$ be the corresponding real one-particle subspaces. With $h=\bigoplus_j\omega_{m_j}$, covariance and a positive time collar give $\exp(\ii t h)K\subset L$ for $|t|<r$. For a unit $f\in K$, $J_L f$ lies in the symplectic complement of $L$. Thus $\ip{J_L f}{\exp(\ii z h)f}$ in the upper half-plane has real boundary values on that interval. Reflect across the interval. On the circle of radius $r/2$ the bound is one, improved to $\|\exp(-rh/4)f\|$ on arcs of relative length $2/3$. At zero the value is $\|\delta_L^{1/4}f\|^2$. The same logarithmic submean estimate as in \pref{prop:collar} yields
+\[
+     \|\delta_L^{1/4}f\|\le\|\exp(-rh/4)f\|^{1/3}
+                              \le\exp(-r m_*/12)<1 .
+\]
+If the real-linear damping on $K$ has a rank-$n$ approximant of error $\epsilon$, the latter inequality with $\epsilon^{1/3}$ holds on unit vectors in the kernel of that approximant. Use the orthogonal projection onto the complement of the kernel to get a rank-$n$ approximation to the modular map on the one-particle space. It suffices to prove faster than polynomial decay for the damping errors.
+
+Fix $\beta=r/4$. For a single mass $m$ the real data in \eqref{eq:scalarphase} are an orthogonal sum in the real scalar product. With a spatial cutoff $\chi\in C_c^\infty$ equal to one near the closed ball, the damped components, up to the factor $\ii$ for the second, are restrictions of the integral operators with kernels
+\[
+ C\,\ee^{-\beta\omega_m(p)}
+   \omega_m(p)^\tau \hat\chi(p-q)\omega_m(q)^{-\tau},
+ \qquad \tau=-1/2,\ 1/2,\qquad p,q\in\R^3 .
+\]
+This follows by inserting $\chi$ on the original tests and extends by closure. For fixed $\beta>0$ these kernels have uniformly bounded Schwartz seminorms for all $m\ge m_*$. Indeed the ratio of the two frequencies in either order is at most $1+|p-q|/m_*$, derivatives of positive order of $\omega_m$ are uniformly bounded by differentiation and homogeneity away from zero, and $1/\omega_m\le1/m_*$. Derivatives of the factors leave only polynomial bounds times rapid decay in $p$ and $p-q$.
+
+On the two cubes $[-A,A]^3$ in $p,q$, split the $p$ cube into cubes of side at most $1/A$ and use Taylor polynomials of degree $l-1$ in $p$ about each center. This gives rank $O_l(A^6)$ for $A\ge1$ with kernel $L^2$ error $O_l(A^{3-l})$ by the uniform remainder. Outside the cubes the $L^2$ tail is rapidly decreasing by the seminorm bounds. Kernel $L^2$ norm bounds operator norm. Restricting to real subspaces at most doubles the rank. Retain the species $m\le A$, at total rank $O_l(A^{6+a})$. The omitted direct sum has norm at most $\ee^{-\beta A}$. The error of the retained sum is the supremum of the separate errors, up to a constant from the two real components. Taking $l$ arbitrarily large gives faster than polynomial decay in rank, by choosing $A$ proportional to $n^{1/(6+a)}$ with a sufficiently small constant for fixed $l$.
+
+The preceding one-particle estimate therefore gives singular values in every $\ell^p$, and \lref{lem:bosereal} proves the result. Independently the same damping estimate, strict by the gap, meets the hypothesis of \cite[Thm.~3.3(a)]{LS} for $X_1=\exp(-\beta h)$. That route gives $p$-nuclear energy maps and hence modular nuclearity by \pref{prop:collar}.
+\end{proof}

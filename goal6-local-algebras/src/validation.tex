@@ -1,0 +1,181 @@
+\clearpage
+\section{Checks, model comparisons and limits}\label{sec:checks}
+
+\subsection{Which conclusions distinguish the examples?}
+All dimensions in the next table refer to a four-dimensional realization. A dash marks a missing logarithm or the absence of an applicable estimate as indicated below. The cyclic column concerns \emph{every} nonempty double cone on the specified vacuum space. In the tensor rows the second factor is invisible to bounded observables.
+
+\begin{center}\small
+\setlength{\tabcolsep}{3.4pt}
+\begin{tabularx}{\linewidth}{@{}Yccccc@{}}
+\toprule
+System & $P_{\cs}\ne0$ & Cyclic & $d_B$ & $d_W$ & $d_{\rm en}$\\
+\midrule
+Real free scalar, any fixed mass & No & Yes & 4 & 4 & 4\\
+Free Dirac, graded field or even vacuum net & No & Yes & 4 & 4 & 4\\
+Free Maxwell field strength & No & Yes & 4 & 4 & 4\\
+One continuous-spin Bose field & Yes & No & 0 & 4 & ---\\
+Scalar $\otimes$ continuous spin & Yes & No & 4 & 4 & 4\\
+Massive deformed scalar of Theorem~\ref{th:massive} & No & No & 0 & 4 & ---\\
+Scalar $\otimes$ massive deformed scalar & No & No & 4 & 4 & 4\\
+Countably many equal massive scalars & No & Yes & 4 & 4 & ---\\
+Scalars with $m_j=m_*j^{1/\gamma}$ & No & Yes & 4 & 4 & $4+\gamma$\\
+Integer helicity tower & No & Yes & 4 & 4 & 5\\
+\bottomrule
+\end{tabularx}
+\end{center}
+For scalar intersections $\nu=1$. For identical infinitely repeated species the map is noncompact. For the helicity tower the two different arguments of Theorems~\ref{th:char} and \ref{th:currents} give $d_2=d_{\rm en}=5$. The bounded rows with a hidden factor are nontrivial. Their joint projection is proper. Both scalar-only rows have $E_{\Loc}=P_\Om$. In the remaining rows it is the identity. In every row $d_\vac,d_\R,d_\Delta$ from \sref{sec:incidence} agree with $d_B$.
+
+\subsection{Finite tests of visibility and nuclearity}
+In a finite matrix experiment take $\HH=\C^v\otimes\C^l\otimes\C^h$ with the first factor algebra and a vector of full Schmidt rank $v=l$ on the first two factors, tensored with a pure hidden vacuum. Use the normalized trace as the preparation. Independent matrix-unit orbit and reduced-density calculations give the following values.
+\begin{center}\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+$(v,l,h)$ & $\dim\HH$ & $\rank E$ & $q_*$ & $q$ & $L(1)$\\
+\midrule
+$(1,1,4)$ & 4 & 1 & $3/4$ & $3/4$ & $3/4$\\
+$(2,2,1)$ & 4 & 4 & $3/4$ & $0$ & $1/4$\\
+$(2,2,3)$ & 12 & 4 & $11/12$ & $2/3$ & $2/3$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The Schmidt probabilities in the two-dimensional rows are $3/4,1/4$. The score is $\Tr[(\rho_{\rm ext}-t\omega_{\rm ext})_+]$ for the two reduced density matrices, obtained by diagonalizing their weighted difference. A fixed-region $L(1)$ can be positive even for a cyclic vector. The equality $q=1-\rank E/\dim\HH$ here depends on the tracial preparation.
+
+The matrix-norm test uses the maximally entangled vacuum of Proposition~\ref{prop:finite}. All $24$ parameter pairs have matching primal and dual values, also after extension by a hidden factor of dimension three. In particular $\nu=\sqrt2$ and $\Tr\exp(-\beta H)=2$ at $k=2$, $q=\exp(-\beta)=1/3$.
+
+\clearpage
+\subsection{Checks on two independent scales}
+\begin{center}
+\normplot
+\end{center}
+\noindent\textbf{Figure 1.} The heat trace and Banach nuclear norm in Proposition~\ref{prop:finite}. The dashed line marks the transition between two optimal decompositions. The traces in this plot refer to the unextended finite model.
+
+\begin{center}
+\growthplot
+\end{center}
+\noindent\textbf{Figure 2.} The change in $\log Z$ after successive halvings of $u$ in Theorem~\ref{th:char}. The scalar and the helicity tower have the same inclusion dimension. Their slopes approach three and four, respectively, before adding one.
+
+\medskip
+\noindent For $u=1/128$, the results from \texttt{data/heat.csv} are as follows. The last column uses $1+\log_2(\log Z(u)/\log Z(2u))$. The scale $g=a u$ has the same dyadic ratio.
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+System & $p$ & $u^p\log Z(u)$ & Limit & Effective dimension\\
+\midrule
+Real scalar & 3 & 2.164646453 & 2.164646467 & 4.00000007\\
+Maxwell & 3 & 4.329095299 & 4.329292935 & 4.00019427\\
+Integer tower & 4 & 8.295397586 & 8.295422041 & 5.00001276\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\clearpage
+\subsection{Recalculation and error bounds}
+The two series used by \texttt{verify.py} are $\sum_{k=1}^K z(ku)/k$ and $\sum_{n=1}^J b_n[-\log(1-\ee^{-nu})]$. The first uses the rational functions of \sref{sec:conformal}, the second individual multiplicities. With $b_n\le C n^{p-1}$, $x=\exp(-u)$, $K=\lceil66/u\rceil$, $J=\lceil92/u\rceil$, and $r=x(1+1/(J+1))^{p-1}<1$, the respective omitted positive tails are bounded by
+\[
+ \frac{z((K+1)u)}{(K+1)(1-x)},\qquad
+ \frac{C(J+1)^{p-1}x^{J+1}}{(1-x^{J+1})(1-r)} .
+\]
+The first bound follows by summing a geometric majorant using $n\ge1$. For the second use $-\log(1-y)\le y/(1-y)$ and the decreasing ratio of consecutive $n^{p-1}x^n$. Calculations use $65$ decimal working digits. The tail estimates are mathematical truncation bounds. The evaluation itself is ordinary multiprecision arithmetic, without directed-rounding certification.
+
+\head{What is tested}
+\begingroup
+\fontsize{10.4}{12.4}\selectfont
+\begin{itemize}
+\item Exact integer tip and wedge tests in $d=2,3,4,5$ check the lower-bound construction, with $390625$ different bounded strings and $625$ wedge strings in the $d=4$, $m=4$ example. A separate boost Gram calculation gives $1+\rank R=4$. The maximum over all configurations is not computed.
+\item The little-group calculation checks the rotation and translation law and the constant-mode Bessel coefficient. For $N$ equally spaced angles, powers of $\cos\theta$ below degree $N$ integrate exactly by the finite geometric series. The integral and the discrete average of the exponential therefore differ by at most $2\exp(|x|)|x|^N/N!$ using Taylor remainders. This is a representation check. The LMR localization theorem is external.
+\item On a four-momentum grid, the two annihilation tests leave four repeated-momentum null vectors at each of $n=2,3,4$. The respective difference ranks are $6,16,31$. The continuum proof uses an almost-everywhere conclusion unavailable on that grid. A separate finite Fock calculation compares the warped matrix elements with the deformed sector kernels and the sine-derivative errors. Orthogonal packet tests check the multiplicity threshold.
+\item The state metric is tested on five diagonal algebras on eight atoms. Nearest vectors come from clipping the block coefficients to unit disks. The residual has zero gain against the support function of the entire product of disks, an independent optimality test. On the nested four-algebra chain the total variation is $0.516511060349$. The two incomparable bipartitions give distance $0.132598221132$, strictly larger than their height difference. The boost shift of Lemma~\ref{lem:strip} is checked symbolically.
+\item Symbolic Clifford calculations test the Dirac boost Jacobian and imaginary-rapidity norm at massive and massless momenta. Scalar cell bounds, even-subset sums and the two polynomial species counts check the inequalities used for $d_{\rm en}$. The tabulated species sums are factors in bounds, with no claim of equality to an infinite-volume nuclear norm. For Example~\ref{ex:jumps}, \texttt{oscillation.csv} gives species exponents at a mass and in a gap. They test the input to Corollary~\ref{cor:oscillate}.
+\item Polynomial bumps with two continuous derivatives give an exact finite test of the moment counts and primitive tails in \tref{th:currents}. Each of $4q$ cells has zero integral, so the moment rank in these examples is $j-1$. The proof needs only rank at most $j$ and uses smooth bumps. A complex pair orthogonal over the reals tests \lref{lem:bosereal}.
+\item The order-three twist check uses all nine degrees, six finite sites, and a separate charge-occupation sum giving $r_0=0.570902026306$. Finite Fock blocks test \eqref{eq:weighted} at the level of the generator conjugation and the field commutator. A 64-mode cutoff tests the concentration and determinant steps in \pref{prop:scalarupper}.
+\item For 3.10 the program checks positive rational Schur complements through degree ten at selected costs. At $n=128$, $C=1$, $M=4$, \eqref{eq:sdprate} gives $U_n(C)\ge0.8480$. These are feasibility and lower certificates, without optimizing a numerical semidefinite program.
+\end{itemize}
+\endgroup
+
+\clearpage
+\subsection{Two independent checks of the preparation budget}
+For Counterexample~\ref{ce:budget}, retain both lists of powers through degree $n$, merging the common constant. This gives $2n+1$ vectors and a strictly positive Gram matrix $G$. The first block of \eqref{eq:sdp} can be checked by the Schur complement
+\[
+                 C^2G-K^*G^{-1}K\ge0 .
+\]
+In this example $G$ and $K/\sqrt{12}$ are rational, because the translation has two affine pieces on rational half-intervals. The second block at $u=0$ reduces to $K_{\cdot 0}=g$. With the completion of 3.10, one convenient choice of integer budget is
+\[
+ C=1+\left\lfloor \sqrt{\Tr\big((G^{-1}K)^2\big)}\right\rfloor .
+\]
+Indeed $K$ here is Hermitian, and the trace is the squared Hilbert--Schmidt norm of $G^{-1/2}KG^{-1/2}$. Its square root dominates the operator norm. The verifier independently checks strict positivity of the Schur complement by successive positive rational pivots. The budgets below are sufficient for the displayed completion. There is no assertion of optimality.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Maximum degree $n$ & 1 & 2 & 3 & 4 & 5 & 6\\
+\midrule
+Merged dimension & 3 & 5 & 7 & 9 & 11 & 13\\
+Feasible cost for zero error & 6 & 10 & 81 & 471 & 13744 & 666162\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For large $n$ the argument of Proposition~\ref{prop:costgrowth} gives a lower certificate without inverting the increasingly ill-conditioned Gram matrices. The second test in the table uses $M=1$ in \eqref{eq:sdprate} and solves the inequality for the price of a zero residual. The displayed lower bounds are rounded down from the numerical evaluations.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Maximum degree $n$ & 64 & 128 & 256 & 512\\
+\midrule
+Frequency cutoff for $C=1$ & 2 & 4 & 8 & 16\\
+Lower bound on $U_n(1)$ & 0.6955 & 0.8480 & 0.9240 & 0.9620\\
+Lower bound on $\log_{10} C$ if $U_n(C)=0$ & 9.76 & 38.20 & 113.90 & 303.38\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The two calculations address opposite directions. A small finite residual without an independent cost estimate is compatible with absence of all nonscalar preparers. Conversely any lower certificate at a fixed budget remains valid upon increasing the word list. The calculations can be repeated from \texttt{gram.csv}, \texttt{gram\_bounds.csv} and group 15 in the verifier. They use no floating-point optimization solver.
+
+\clearpage
+\subsection{A test with six fixed wedges}
+\begin{center}
+\pairedplot
+\end{center}
+\noindent\textbf{Figure 3.} Spatial sections at $t=0$ in the paired tests of \sref{sec:spin}. The axes are the coordinate axes. Each pair cuts out one slab $|x^i|<R$. Arrows mark directions that remain unrestricted. The cube on the right strictly contains the time-zero ball of $D_R$.
+
+\head{Why geometry alone is insufficient}
+Even a bounded geometric intersection does not identify the corresponding operator intersection. The proof for three pairs uses both the support of a time derivative and the low-energy Casimir estimate. For the comparison with two pairs, an unbounded common edge gives access to timelike momenta in a restricted representation. Merely fitting a spacelike cone into the tube would not work.
+
+\head{A differential check for the six-wedge argument}
+Group 16 constructs the boost products from rational Lorentz matrices, with $\delta=\log(1+1/n)$ and $y=(1,1,1,1,2,1)$ in \eqref{eq:sixdet}. At $n=256$ the differential determinant divided by $\delta^9$ is $1.00001520$ for coordinate axes and $1.00001976$ for the axes $e_1,(3,4,0)/5,(1,2,2)/3$. The exact leading coefficient computed from brackets is one in both bases. A finite rotation average tests the real-column identity of Lemma~\ref{lem:prism}. Two of the four reflection checks fail when that average is omitted. The finite rotations do not model Haar integration on the noncompact group.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+$n$ in $\delta=\log(1+1/n)$ & 4 & 16 & 64 & 256\\
+\midrule
+Coordinate axes & 1.05079597 & 1.00368075 & 1.00024040 & 1.00001520\\
+Oblique axes & 1.06657784 & 1.00478783 & 1.00031254 & 1.00001976\\
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent The entries are the rescaled determinants in \texttt{directions.csv}. The full differential is formed by conjugating each boost generator by the preceding factors. Rational values of $\exp(\delta)$ make those matrices exact. Only the normalization and decimal display use high-precision arithmetic.
+
+\clearpage
+\subsection{Two checks of the projection experiment}
+\head{A nontracial modular calculation}
+Use Hilbert--Schmidt matrices with left multiplication by $M_n(\C)$, $n=2,3$, and vacuum proportional to $D=\diag(1,\ldots,n)$. The graph of $S$ consists of $(xD,x^*D)$ as $x$ ranges over all matrices. Since $S(E_{ij})=(i/j)E_{ji}$ on matrix units, $\Delta(E_{ij})=(i/j)^2E_{ij}$. The independently computed graph projection compressed to the first summand must therefore act by $j^2/(i^2+j^2)$. Group 18 verifies this on both real and imaginary parts by exact rational Gram inversions. It also verifies the zero extension with a two-dimensional spectator.
+
+As intermediate algebras take the diagonal algebra and its conjugate by a real rotation with cosine $3/5$ and sine $4/5$ in the first two coordinates. The commutator of their real projections has rank two for both $n$. With the scalar algebra below and the full algebra above, the calculation checks the compression and polarization used in \eqref{eq:realchange}. Thus commutation between the two intermediate projections would be an unjustified assumption even in a matrix example.
+
+\head{A geometric calibration of the exponent}
+Independently, use real $L^2$ of Minkowski coordinate space, in volume units with $D_1$ of volume one. Use multiplication by the indicator of a moving diamond as its real projection. This is a test of the dependence on both tips. It is a classical model without the positive-energy or wedge assumptions.
+
+Near a chosen diamond take probes whose squares on a fixed enclosing compact set are $1$, $c+x^\mu$ for all $\mu$, and $c+x^0 x^i$ for $1\le i<d$, using $c$ large enough and zero outside that compact set. Up to a known linear change these $2d$ responses give the volume, first moments and mixed second moments. Write $a$ for the center, $(\gamma,v)$ for the axis and $r$ for radius, with $\gamma=\sqrt{1+|v|^2}$. At rest the time and spatial variances in $D_1$ are
+\[
+ T=\frac{2}{(d+1)(d+2)},\qquad X=\frac{d}{(d+1)(d+2)}.
+\]
+Indeed the time slices have relative weight $(1-|t|)^{d-1}$ and coordinate variance $(1-|t|)^2/(d+1)$ by radial integration. The boost of the covariance matrix therefore gives the moment vector
+\[
+      \left(r^d,\ r^d a,\ r^d\left(a^0 a^i+\frac{r^2\gamma v_i}{d+1}\right)_{i=1}^{d-1}\right).
+\]
+In the variables $(r,a,v)$ at $(1,0,0)$ its Jacobian determinant is $d/(d+1)^{d-1}$, hence $4/125$ in four dimensions. The last block is the derivative of a multiple of $\gamma v$. Its extra determinant factor away from rest is $\gamma^{d-3}(1+2|v|^2)$ by splitting along and across $v$. Group 18 differentiates the boosted moments before using these formulas, at rest and at $|v|=3/4$, for $d=3,\ldots,6$. See \texttt{readings.csv} for the centered results.
+
+\head{Formal scope}The Lean 4 project proves the exterior vector, countable-preparation and diagonal criteria for star subalgebras of bounded operators. It includes polynomial reduction, Lorentz rigidity, the state metric, shell gap, isotropic modes, a lower bound for countable nuclear decompositions, finite spectral concentration and the invariant coherent margin. The audit covers $120$ named results in $20$ modules, including the two matrix tests in quadratic form, the fixed-cost bounds, estimates for paired wedges, \eqref{eq:realchange} and the angular counts of \tref{th:axisequal}.
+
+\head{Limits of the checks}The kernel audit does not certify modular theory, Wigner disintegration, scattering, field affiliation or an entire reconstruction. The proof index and the assumptions ledger identify the analytic arguments and external hypotheses. Checking finite examples cannot establish the continuum claims. No priority or independent peer-review claim is made.

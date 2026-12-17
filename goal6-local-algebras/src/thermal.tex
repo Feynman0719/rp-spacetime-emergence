@@ -1,0 +1,176 @@
+\section{Energy nuclearity and the cost of extra species}\label{sec:thermal}
+
+For a fixed nonempty bounded diamond and physical Hamiltonian put
+\[
+ \Upsilon_O(\Lambda)=\log\nu(\Theta_{1/\Lambda,O}),\qquad
+ d_{\rm en}=1+\lim_{\Lambda\to\infty}
+             \frac{\log\Upsilon_O(\Lambda)}{\log\Lambda}
+\]
+when the maps are nuclear and the logarithm is eventually defined. For scalar algebras $\Upsilon=0$ and the index has no dimension reading. The Hamiltonian and a positive energy unit enter here, unlike in \eqref{eq:patterns}. Multiplying the unit by a fixed constant leaves a limiting exponent unchanged. In the examples one can sandwich any fixed open diamond between smaller and larger ball diamonds in a common time frame, possibly translated. Nuclearity is monotone under restriction and translations commute with $H$.
+
+\begin{theorem}[Energy growth in four dimensions]\label{th:heat}
+For one ordinary real scalar of fixed $m\ge0$, a finite free Dirac field of $m\ge0$ (also on the parity-even vacuum space), and the free Maxwell field, $d_{\rm en}=4$. More precisely, as $\beta\downarrow0$ there are constants $c,C>0$ depending on the model and region such that
+\[
+ c\beta^{-3}\le\log\nu(\Theta_{\beta,O})\le
+  C\beta^{-3}.
+\]
+A countable real scalar multiplet with $m_j=m_*j^{1/\gamma}$, $m_*>0,\ \gamma>0$, instead has
+$\log\nu(\Theta_{\beta,O})\asymp\beta^{-(3+\gamma)}$, hence $d_{\rm en}=4+\gamma$. This is a cyclic four-dimensional model with finite species count below each fixed mass, quantitative energy nuclearity and split for bounded compact inclusions.
+\end{theorem}
+
+\subsection{A lower bound on the nuclear norm itself}
+\begin{lemma}[Orthogonal preparations]\label{lem:prep}
+Let $a_j$ be contractions in a Banach space unit ball and $e_j$ an orthonormal family of length $L$ in the target Hilbert space. Then
+\[
+ \sum_{j=1}^L|\ip{e_j}{T a_j}|\le\sqrt L\,\nu(T).
+\]
+Suppose the preparations are indexed by subsets $S$ of $N$ modes and $a_S\Om=r^{|S|}e_S$, $0<r\le1$, with $\ip{e_S}{H e_S}\le E|S|$ as a form bound. Then
+\begin{equation}\label{eq:many}
+ \nu(\Theta_{\beta,O})\ \ge\
+ \left(\frac{1+r\ee^{-\beta E}}{\sqrt2}\right)^N.
+\end{equation}
+If only even subsets are used and $N\ge1$, the right side times $2^{-1/2}$ is a lower bound.
+\end{lemma}
+\begin{proof}
+For a rank-one term the sum is at most $\|\ell\|\sum_j|\ip{e_j}v|\le\|\ell\|\sqrt L\|v\|$ by Cauchy--Schwarz and Bessel. Sum and take the infimum. Jensen's inequality in the spectral measure of $e_S$ bounds its heat expectation below by $\exp(-\beta E|S|)$. Sum over all subsets and use $L=2^N$. For even subsets the numerator is $((1+t)^N+(1-t)^N)/2$ with $t=r\ee^{-\beta E}\le1$ and $L=2^{N-1}$.
+\end{proof}
+
+\head{Bosonic mode preparation}Suppose $u_1,\ldots,u_N$ are complex orthonormal one-particle vectors in the local real space with mean one-particle energy at most $C_E/\lambda$. Under Fock factorization the Weyl operators for these modes act in distinct factors. Normalize the Weyl amplitude so that $W(tu_j)\Om$ is a coherent unit vector of mean occupation $t^2$ and vacuum overlap $\mu=\exp(-t^2/2)$. For each selected mode take the contraction
+\[
+ a_j=(W(tu_j)-\mu\one)/(1+\mu),\qquad
+ r=\|a_j\Om\|=\sqrt{(1-\mu)/(1+\mu)} .
+\]
+Select, for instance, $t=2$, so $r>\sqrt2-1$. Its normalized excitation has zero vacuum component and mean occupation $t^2/(1-\mu^2)$. Products over subsets give orthogonal vacuum vectors after normalization. The energy estimate for products requires care because the one-particle energy may mix distinct modes. On their finite span its form is a positive matrix with diagonal bounded by $C_E/\lambda$. Below we either bound the entire compression by $C_E/\lambda$, or choose the real orthonormal modes so the compressed form is diagonal. In the former case the many-particle form on the generated Fock space is bounded by $(C_E/\lambda)N_{\rm part}$ sector by sector. Thus $E=C_Et^2/(\lambda(1-\mu^2))$ suffices.
+
+\head{Scalar modes}Pack at least $c_O\lambda^{-3}$ disjoint cubes of side $\lambda$ in a smaller fixed ball for $\lambda$ small, by placing a Cartesian grid in an inscribed cube. Use translated $L^2$-normalized real copies of a fixed smooth bump supported in the unit cube, rescaled to these cubes. On their real or complex span $\|\nabla f\|_2\le C\lambda^{-1}\|f\|_2$ by disjoint support. For $m\lambda\le1$ this gives
+\[
+ \ip{\hat f}{\omega_m\hat f}\le C'\lambda^{-1}\|f\|_2^2,\qquad
+ \ip{\hat f}{\omega_m^{-1}\hat f}\ge (C')^{-1}\lambda\|f\|_2^2,
+\]
+by Cauchy--Schwarz twice. The vectors $\omega_m^{-1/2}\hat f$ thus have energy quotient at most $C'/\lambda$ on the entire complex span. Their Gram matrix for real tests is real by Fourier symmetry, and they are independent. Real orthonormalization gives the required modes without changing the energy bound. For the tower repeat the construction for every $m_j\le1/\lambda$ on orthogonal species. The number of modes then has order $\lambda^{-3-\gamma}$, with the same $C'$.
+
+\head{Maxwell modes}Take a compactly supported real vector bump $g$ with nonzero curl in the unit cube. In the same grid scale it so its curls $f_i=\nabla\times g_i$ have unit $L^2$ norm. Every linear combination $f=\nabla\times g$ of these curls satisfies $\|g\|_2\le C\lambda\|f\|_2$ and $\|\nabla f\|_2\le C\lambda^{-1}\|f\|_2$. For $w=|\mathbf p|$,
+\[
+ \|w^{-1}\hat f\|_2\le\|g\|_2,\quad
+ \ip{\hat f}{w^{-1}\hat f}\le C\lambda\|f\|_2^2,\quad
+ \ip{\hat f}{w\hat f}\ge (C\lambda)^{-1}\|f\|_2^2.
+\]
+The last inequality again uses Cauchy--Schwarz. The electric energy quotient $\|w\hat f\|_2^2/\ip{\hat f}{w\hat f}$ is at most $C''/\lambda$. Real orthonormalization works as for the scalar.
+
+\head{Fermi modes}Use real ($C_0$-fixed) compact spinor data on the grid. On the real span of their images $v=\sqrt2P f$, $\|v\|=\|f\|$ and $\ip{v}{\omega_m v}\le C\lambda^{-1}\|v\|^2$ by the same derivative bound and commutation of $P$ with $\omega_m$. At least half the real dimension survives as an imaginary-inner-product isotropic subspace. Indeed choose a nonzero vector, keep its skew orthogonal complement, and pass to the quotient by its line. At most two dimensions are lost per step. Lifting the inductively obtained isotropic subspace and including the chosen vector proves the claim. A real orthonormal basis there is complex orthonormal. The local fields $a^*(v_j)+a(v_j)$ are self-adjoint unitaries. Their ordered products on the vacuum give normalized Slater vectors with energy equal to the sum of the diagonal expectations, whether or not the compression is diagonal. Products of even length are available in the even net. This gives the lemma with $r=1$.
+
+In all cases take $\lambda=L\beta$ with a fixed sufficiently large numerical $L$. Then $r\ee^{-\beta E}>\sqrt2-1$ uniformly. Taking logarithms of \eqref{eq:many} proves all lower estimates in \tref{th:heat}. They bound the nuclear index itself without equating it to a thermodynamic partition function.
+
+\subsection{Upper bounds and their assumptions}
+
+\begin{proposition}[A localized scalar estimate with polynomial damping]\label{prop:scalarupper}
+Let $h=\bigoplus_j h_j$, $h_j(p)=\sqrt{|p|^2+m_j^2}$, on independent real Bose fields with $s=1$ or $3$ spatial dimensions, $m_j\ge m_*>0$. For a fixed ball use the local Cauchy algebra in \eqref{eq:scalarphase}. For $0<\beta\le1$,
+\begin{equation}\label{eq:scalarupper}
+ \log\nu(\Theta_{\beta,D_R})\le C\beta^{-s}\sum_j\ee^{-\beta m_j/2}
+\end{equation}
+when the sum is finite. For a fixed finite multiplet, integer $r>s$ and $0<\eps\le1$, put $X=(1+\eps h)^{-r}$. The map $x\mapsto\Gamma_+(X)x\Om$ has logarithmic nuclear norm at most $C_r\eps^{-s}$. For any given $0<p_0\le1$ the latter map is $p_0$-nuclear for all sufficiently large $r$.
+\end{proposition}
+\begin{proof}
+Here and in \sref{sec:phase}, $\Gamma_+$ denotes Bose second quantization. For an individual mass abbreviate $h_j$ to $h$ and write $E_\tau$ for the complex projection onto the closed span of $h^\tau\hat f$ for tests in the ball, $\tau=\pm1/2$. Complex conjugation in position space preserves both subspaces. The real local space is the conjugation-real part for $\tau=-1/2$ plus the conjugation-imaginary part for $\tau=1/2$. These statements follow by splitting tests into real and imaginary parts. The proof of \pref{prop:ball} works also for $s=1$ at positive mass.
+
+We use the Buchholz--Jacobi determinant bound as stated in \cite[Thm.~3.2, (3.5)]{LS}. For this real-space decomposition take a bounded positive contraction $X$ commuting with the conjugation. If $XE_\tau$ are trace class and strictly contractive, the logarithmic nuclear norm is at most
+\[
+       2\sum_{\tau=\pm1/2}\sum_k -\log(1-s_k(XE_\tau)),
+\]
+where $s_k$ are singular values. The hypothesis on the Fock domain is automatic for a contraction. This bound applies to the whole direct sum with its direct-sum projections. We estimate the sum over singular values before summing species.
+
+Let $w=(1+\eps h)^r$, $r>s$. For a real smooth compact cutoff $\rho=1$ near the closed ball put $T=h^\tau\rho h^{-\tau}$, with $\rho$ acting in position space. This is bounded uniformly in the mass. Its momentum kernel is a constant times $(h(p)/h(q))^\tau\hat\rho(p-q)$, and the ratio in either order is at most $1+|p-q|/m_*$. In particular $TE_\tau=E_\tau$. The factorization
+\[
+ w^{-1}E_\tau=(w^{-1}T w^{1/2})(w^{-1/2}T)E_\tau
+\]
+uses two Hilbert--Schmidt operators. The squared norm of each is at most $C\int w(p)^{-1}\rd p\le C'\eps^{-s}$, since $w(q)/w(p)\le(1+|p-q|)^r$. The identities first hold on tests and the kernels give the bounded extensions. Hence $\sum_k s_k(w^{-1}E_\tau)\le C\eps^{-s}$.
+
+It is important to count singular values close to one. If $0<\delta\le1/8$, then
+$1-(1+\eps h)^{-2r}\ge4\delta$ on $\eps h\ge8\delta$, by $r\ge1$ and $1-(1+8\delta)^{-2}\ge4\delta$. Each normalized right singular vector with $s_k\ge1-\delta$ is in $E_\tau\HH_1$ and has at least half its squared norm in $\eps h<8\delta$, since $1-s_k^2\le2\delta$. Here $\HH_1$ is the one-particle space. Thus
+\[
+ \#\{k:s_k\ge1-\delta\}\le 2\|\one_{\{\eps h<8\delta\}} E_\tau\|_2^2
+ \le 2\|\one_{\{\eps h<8\delta\}}T\|_2^2\le C(\delta/\eps)^s
+\]
+by the same kernel bound. Values below $7/8$ contribute at most a constant times the trace norm. The others, grouped by $2^{-l-1}<1-s_k\le2^{-l}$, contribute at most $C\eps^{-s}\sum_{l\ge3}(l+1)2^{-ls}$. This proves the asserted polynomial damping estimate. Strict contraction holds by the gap.
+
+For the heat bound choose $\eps=\beta/(2r)$. Pointwise
+$\ee^{-\beta h}\le \ee^{-\beta m_j/2}w^{-1}$.
+Factoring by a multiplication contraction bounds the singular values by the same scalar times those already estimated. Convexity gives $-\log(1-a t)\le a[-\log(1-t)]$ for $0\le a\le1$. Summing the species proves \eqref{eq:scalarupper}, including trace class and the uniform strict contraction required for the direct sum.
+
+For the last assertion approximate the kernel of $w^{-1}T$ on $[-A,A]^{2s}$, $A\ge1$, by Taylor polynomials of degree $l-1$ on output cubes of side at most $1/A$. At fixed $\eps$, the derivatives are bounded by the ratio estimate, the positive gap and rapid decay of $\hat\rho$. This gives rank $O_l(A^{2s})$ and Hilbert--Schmidt error $O_{\eps,l}(A^{s-l})$ there. Off the box, $|p|>A/2$ costs $O_\eps(A^{s/2-r})$ by integrating $w(p)^{-2}$, and the remaining part has $|p-q|>A/2$, with faster than polynomial decay. Thus choosing $l>s+2s/p_0$ and $r>s/2+2s/p_0$ gives singular values in $\ell^{p_0}$ by the rank bound. Restricting to the real space adds the two components and at most doubles each complex rank upon realification. The real-restriction criterion of \cite[Thm.~3.3(a)]{LS} now gives $p_0$-nuclearity. It requires the same strict contraction and the stated real singular-value sum.
+\end{proof}
+
+For a single positive mass this gives the claimed order without a logarithmic loss. For $m_j=m_*j^{1/\gamma}$,
+\[
+ \sum_{j\ge1}\ee^{-a j^{1/\gamma}}
+ \le\int_0^\infty \ee^{-a x^{1/\gamma}}\rd x
+ =\Gamma(1+\gamma)a^{-\gamma}.
+\]
+Apply this at $a=\beta m_*/2$. The free direct-sum identity of Input~\ref{in:free} identifies the local algebra. Finite products of localized single-species preparations are total. In particular a noninteger excess $\gamma$ is compatible with $d_B=d_W=4$ and bounded split by Input~\ref{in:split}.
+
+\begin{proposition}[An explicit spinor estimate]\label{prop:carupper}
+For the finite-component free CAR model of Proposition~\ref{prop:dirac}, the maps $\Theta_{\beta,O}$ are $p$-nuclear for every $0<p\le1$, and $\log\nu(\Theta_{\beta,O})\le C_O\beta^{-3}$ for $0<\beta\le1$. The result holds also on the even vacuum space.
+\end{proposition}
+\begin{proof}
+For a time-zero ball $C$ let $T=\one_C\exp(-\beta\omega_m)|_{P\mathcal K}$ with range in the full Cauchy data space. It has summable singular values $s_i$ with $\sum_i s_i=O_C(\beta^{-3})$. In fact choose a smooth cutoff $\chi=1$ on $C$ inside a larger cube, and expand the output of $\chi\exp(-\beta\omega_m)$ in the cube Fourier basis including a finite spin index. The row at frequency $k\in c\mathbb Z^3$ has norm at most
+\[
+ C\|\ee^{-\beta\omega_m(\mathbf p)}\hat\chi(\mathbf p-k)\|_2
+ \le C'\ee^{-\beta |k|/2}+C_l(1+|k|)^{-l}
+\]
+for every $l$. Split according to $|\mathbf p|\ge |k|/2$ and use Schwartz decay on the other part. The row decomposition bounds the trace norm by the sum of row norms, which is $O(\beta^{-3})$ by counting lattice shells. Input and output restrictions are contractions. At each fixed $\beta>0$ keeping $|k|\le J$ has rank $O((1+J)^3)$ and error smaller than every inverse power of $J$ as $J\to\infty$, by summing the tail. The singular-value variational principle therefore gives $\sum_i s_i^p<\infty$ for all $p>0$.
+
+Take a complete orthonormal system $u_i$ diagonalizing $T^*T$, including its kernel, and put $v_i=\exp(-\beta\omega_m)u_i$. For an operator $x$ define the odd derivation
+\[
+ \delta_i x=a(v_i)x-\Gamma x\Gamma\,a(v_i).
+\]
+On the ball algebra it agrees with the same expression using $\Psi(\one_C C_0v_i)$ in place of $a(v_i)$. Indeed $\Psi(C_0v_i)=a(v_i)$ and the complementary part graded-commutes by disjoint Cauchy supports. The identity extends to the von Neumann algebra by normality. The localized expression maps the algebra into itself and has norm at most $4\|\one_Cv_i\|=4s_i$ by \eqref{eq:diracCAR}. We use the loose constant four to avoid any field normalization issue.
+
+For an ordered finite subset $I$, the coefficient of the normalized exterior product of $u_i$, $i\in I$, in $\Theta_{\beta,O}x$ is the vacuum expectation of the corresponding successive $\delta_i$ applied to $x$. Move the heat to the test vector and annihilate its $v_i$ in the dual pairing. At each step the subtracted term kills $\Om$. Thus the coefficient functional has norm bounded by $\prod_{i\in I}4s_i$. The Fock basis expansion is a nuclear decomposition with
+\[
+ \nu(\Theta_{\beta,O})\le\prod_i(1+4s_i)\le\exp(4\sum_i s_i).
+\]
+The identical subset sum with $p$th powers is finite at every fixed $\beta$. Restriction and even-space projection are contractions, using Lemma~\ref{lem:even} for the intersection. This proves the claim.
+\end{proof}
+
+The massless scalar and Maxwell upper bounds follow from the conformal estimate \eqref{eq:confupper} and the explicit trace calculation in \sref{sec:conformal}. This finishes \tref{th:heat} subject to that independent calculation. It also verifies bounded split in the physical examples by Input~\ref{in:split}. For the field CAR inclusions one may equivalently use the modular route with Proposition~\ref{prop:collar} and the local factor property \cite[\S III]{DH} in its massive setting. No assertion about arbitrary charged superselection sectors follows.
+
+\subsection{An exactly solvable finite nuclear norm}
+
+The following finite calculation tests both the norm convention and the assertion about an invisible second factor. There is no Minkowski covariance assumption in this example.
+
+\begin{proposition}[A thermal matrix algebra]\label{prop:finite}
+Let $\HH=M_k(\C)$ with Hilbert--Schmidt inner product, $k\ge2$. Represent $M_k(\C)$ by left multiplication, with domain norm the operator norm. Let $\Om=\one/\sqrt{k}$, $P_0$ the Hilbert--Schmidt projection onto this unit vector, $P_1=1-P_0$, $H=P_1$, and $q=\exp(-\beta)$. Then $T_q(a)=\exp(-\beta H)a\Om=(P_0+qP_1)a/\sqrt{k}$ has Banach nuclear norm
+\begin{equation}\label{eq:finite}
+ \nu(T_q)=
+ \begin{cases}
+  \sqrt{1+(k-1)(k+1)^2q^2},&0\le q\le1/(k+1),\\[2pt]
+  [1+(k^2-1)q]/\sqrt{k},&1/(k+1)\le q\le1 .
+ \end{cases}
+\end{equation}
+The endpoints denote continuous extensions. The ordinary heat trace is $1+(k^2-1)q$.
+\end{proposition}
+\begin{proof}
+For any contraction $S$ from Hilbert--Schmidt space to the operator-norm domain,
+$|\Tr(ST_q)|\le\nu(T_q)$, by evaluating the trace on each rank-one term. Here $\Tr$ is the trace on the $k^2$-dimensional vector space. For $r=\min(1,(k+1)q)$ take
+\[
+ S=\alpha(P_0+rP_1),\qquad \alpha=\sqrt{k}/\sqrt{1+(k-1)r^2}.
+\]
+Test $\|Sx\|_{\rm op}$ against pairs of unit vectors, hence against rank-one matrices $uv^*$ of Hilbert--Schmidt norm one. Their $P_0$ component has norm at most $1/\sqrt{k}$. The Hilbert--Schmidt norm of $S^*(uv^*)$ is at most
+$\alpha\sqrt{1/k+(1-1/k)r^2}=1$, so $S$ is contractive. Its trace pairing is $\alpha[1+(k^2-1)rq]/\sqrt{k}$, the claimed lower value in both ranges.
+
+For an upper decomposition choose a random unit vector $v$ by selecting a uniform coordinate vector with probability $1/(k+1)$ and a vector of independent uniform fourth roots of unity divided by $\sqrt{k}$ otherwise. Write $P_v=vv^*$. Then
+\[
+ \mathbb E P_v=\one/k,\qquad
+ \mathbb E[\Tr(P_v a)P_v]=(a+\Tr(a)\one)/(k(k+1)).
+\]
+Indeed the phase average of $v_i\bar v_j v_l\bar v_h$ vanishes unless the multisets $\{i,l\}$ and $\{j,h\}$ agree. For distinct indices the surviving weight is $1/(k(k+1))$. For all indices equal the coordinate-vector term doubles it. Expanding the trace gives the formula.
+
+Consequently
+\[
+ T_q(a)=\mathbb E\!\left[\Tr(P_v a)
+     \big(\Om+\sqrt{k}(k+1)q(P_v-\one/k)\big)\right].
+\]
+The functional has norm one and the two vector terms are orthogonal, with total squared norm $1+(k-1)(k+1)^2q^2$. This gives equality up to the transition. At $q=1$ use the $k^2$ entry functionals of norm one and their matrix units divided by $\sqrt{k}$. This gives $k^{3/2}$. The dependence on $q$ is affine and the nuclear norm is convex, so linear interpolation between $1/(k+1)$ and $1$ gives the matching second upper bound. This proves \eqref{eq:finite}.
+\end{proof}
+
+The preparation is cyclic and separating for the matrix algebra, and the heat generator has a simple vacuum. Appending a factor with only scalar bounded data and its own unique zero-energy vector leaves \eqref{eq:finite} unchanged by the isometry argument of Counterexample~\ref{ce:phase}, while losing joint cyclicity in the enlarged space. The example tests maps, without requiring the artificial matrix Hamiltonian to transport a physical net.

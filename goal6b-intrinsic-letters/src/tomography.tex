@@ -1,0 +1,63 @@
+\section{Reconstructing interactions from response data}\label{sec:tomo}
+
+\subsection{Data and identifiability}
+
+Assume \eqref{eq:total}. For a pulse $A=X_i(t)$ write $a=A\Om$, and similarly for $B,C$. In addition to the means, consider only the real responses
+\begin{equation}\label{eq:kicks}
+       R(A,B)=\ii\vac([A,B]),\qquad
+       S(A,B,C)=-\vac([A,[B,C]]) .
+\end{equation}
+The arguments may have \emph{any} real time labels, with rational labels sufficient by continuity. The order of the commutator is a separate control. These are the first derivative of $\vac(\ad\exp(\ii uA)B)$ and the mixed derivative of $\vac(\ad\exp(\ii uA)\ad\exp(\ii vB)C)$. The input is stronger than a table available only with nested ordering fixed by three strictly increasing times. We give a different forward-time protocol below. No thermal or finite-multiplicity inversion formula is assumed.
+
+\begin{theorem}[A complete invariant from responses]\label{th:tomo}
+For positive lab time with simple vacuum, centered bounded self-adjoint channels and \eqref{eq:total}, the data \eqref{eq:kicks} determine the named system $(\HH,\Om,T,(X_i)_i)$ up to one unitary equivalence. They determine all ordered words and their strong limits when those limits are specified. On a fixed bare experiment equality of the data is exactly membership in one $\G$-orbit of named families. The second response is needed in general.
+\end{theorem}
+
+We prove the theorem in three steps. The diagonal step is important in the presence of degeneracy and continuous spectrum. We do not assume that a bounded operator has an integrable kernel in energy coordinates.
+
+\begin{lemma}[One-sided recovery]\label{lem:positive}
+If $f(t)=\ip{\eta}{T(t)\xi}$ with $\eta\perp\Om$ or $\xi\perp\Om$, its imaginary part determines $f$ uniquely. If $f$ is specified as a complex function on an open interval it is also unique without the orthogonality requirement.
+\end{lemma}
+\begin{proof}
+In the first assertion $f$ is the Fourier transform, with positive exponential, of a finite complex measure $\mu$ supported in $[0,\infty)$ with no atom at zero. The transform for $2\ii\im f$ has measure $\mu-\overline{\mu(-\,\cdot\,)}$. Restrict to the open positive half-axis and use Fourier uniqueness. In the second assertion the transform has a bounded analytic continuation to the upper half-plane, continuous to the line, by spectral integration. For a difference vanishing on an interval, extension by reflection across that interval and analytic uniqueness give zero everywhere.
+\end{proof}
+
+\sthead{Step 1. Columns.}
+Apply the first assertion to $\vac(A\alpha_s B)$ using $R(A,\alpha_s B)=-2\im\vac(A\alpha_s B)$. We obtain the full complex Gram kernel of the vacuum columns. Complete its formal span modulo null vectors, adjoining the orthogonal unit vacuum. By \eqref{eq:total} this is the actual space and shifts of labels give $T$. Next use the same lemma with $B$ replaced by the bounded self-adjoint $\ii[B,C]$. Its mean is $R(B,C)$, and the correlations with $a$ are obtained from $S(A,\alpha_s B,\alpha_s C)$. Hence $[B,C]\Om$ is known, including its vacuum component. These constructions use a realization of the exact data. Positivity of a proposed finite table alone is not an existence test.
+
+\begin{lemma}[Off-diagonal energy blocks]\label{lem:blocks}
+On the Hilbert space of Step 1, $\Ind_{I}(H) X_i \Ind_J(H)$ is determined whenever $I,J$ are disjoint ordered bounded half-open intervals of the form $[a,b)$. They may be adjacent.
+\end{lemma}
+\begin{proof}
+Here and below $\Ind$ is the spectral indicator. Write $X=X_i$ and $E(B)=\Ind_B(H)$. Take first an output projection $P_l=E([0,l])$ and any channel translate $Y$ with $y=Y\Om$. The known vector function
+\begin{equation}\label{eq:blockcut}
+    P_l[X,\alpha_t Y]\Om=P_l X T(t)y-P_l T(t)Y T(-t)X\Om
+\end{equation}
+has first term with input frequencies and second term with no frequencies strictly above $l$. For a rigorous cutoff let $\phi$ be Schwartz with $\hat\phi(p)=\int\phi(t)\ee^{\ii tp}\rd t$ smooth and supported compactly in $(l,\infty)$. Integrate \eqref{eq:blockcut} against $\phi$. In the second term approximate both spectral exponentials by step multipliers from partitions of mesh $h$, using lower endpoints and first truncating high input energies. The error tends to zero by strong spectral convergence and the integrable majorant. Each resulting finite difference frequency is at most $l$, so the integral is zero. The first term gives $P_l X\hat\phi(H)y$. This determines $P_l X E(J)y$ by bounded smooth approximation to the indicator when the lower endpoint of $J$ is above $l$. Approximate the lower endpoint from below and make the value at the upper endpoint zero to retain exactly the chosen atoms.
+
+As $l$ increases to the common boundary from below, the lower output interval is filled without including its right endpoint. Restrict further on the left to the desired $I$. Totality and boundedness determine the block on $\Ho$, and its action on $\Om$ is known from Step 1. Taking adjoints for self-adjoint $X$ recovers the reverse blocks.
+\end{proof}
+
+\begin{proposition}[Recovering the diagonal by averaging]\label{prop:diag}
+Put $E_j=\Ind_{[jh,(j+1)h)}(H)$, $H_h=\sum_{j\ge0}jh E_j$, for $h>0$. For $L>0$ and centered $Y=X_k(t)$ define
+\begin{align}
+   D_{L,h}(X)&=\sum_{j\ne k}
+       (1-\sinc(Lh(j-k)))\,E_j X E_k,\qquad
+     \sinc(r)=\begin{cases}\sin(r)/r&r\ne0,\\1&r=0,\end{cases}\label{eq:schur}\\
+   v_{L,h}&=D_{L,h}(X)y+
+       \frac1{2L}\int_{-L}^L[\alpha_t X,Y]\Om\rd t .\label{eq:diagonal}
+\end{align}
+The sum is a strong limit of square corners. Then
+\begin{equation}\label{eq:diagerror}
+      \|v_{L,h}-Xy\|\le
+      Lh\|X\|\|y\|+\|Y\|\,\|\sinc(LH)X\Om\|.
+\end{equation}
+The right side tends to zero when $L\to\infty$ and $Lh\to0$.
+\end{proposition}
+\begin{proof}
+For a self-adjoint $K$ write $\Phi_L^K(X)$ for the strong average of $\ad(\ee^{\ii tK})X$ over $[-L,L]$. With $K=H_h$, $D_{L,h}(X)=X-\Phi_L^{H_h}(X)$ by taking square spectral corners. These converge strongly on increasing finite unions of energy cells by boundedness, also for the adjoint. No diagonal blocks are used in the resulting sum. Since $\|T(t)-\ee^{\ii tH_h}\|\le h|t|$, the difference of the two averages is bounded in norm by $Lh\|X\|$. The commutator average in \eqref{eq:diagonal} is $\Phi_L^H(X)y-Y\sinc(LH)X\Om$. This gives \eqref{eq:diagerror}. The last term tends to zero by spectral dominated convergence since $X$ is centered. 
+\end{proof}
+
+\begin{proof}[Conclusion of Theorem~\ref{th:tomo}]
+Lemma~\ref{lem:blocks} supplies the first term of \eqref{eq:diagonal} on every column. Step 1 supplies the second. The limit recovers $X$ on a total domain, including $\Om$ by Step 1. The only possible bounded extension is the actual $X$. Thus the unitary determined by the Gram kernel intertwines the named operators and time group. Conversely an intertwining vacuum unitary preserves both responses. The examples below show sharpness.
+\end{proof}

@@ -1,0 +1,195 @@
+\subsection{An exact exponent from finitely many real projections}\label{sub:real}
+
+There is a second state measurement with a sharp exponent even across a possible threshold. It makes no use of the radius in its definition. Work on the same bounded vacuum space, now regarded as a real Hilbert space with scalar product $\Re\ip\cdot\cdot$. For an algebra $N$ put
+\begin{equation}\label{eq:realq}
+ L_N=\cl{N_{\rm sa}\Om},\qquad P_N=\operatorname{proj}_{\R}L_N,\qquad
+ q_\eta(N)=\|P_N\eta\|^2,\qquad p_\eta(N)=\frac{q_\eta(N)}{1+\|\eta\|^2}.
+\end{equation}
+These data are intrinsic. For $\eta=b\Om$ the numerator is
+\[
+ \vac(b^* b)-\inf_{x=x^*\in N}\vac((b-x)^*(b-x)),
+\]
+and continuity in the probe gives the general case. Equivalently one can use real Gram matrices of finite lists of self-adjoint elements and take a supremum. The real projection is essential. On cyclic diamonds every \emph{complex} orbit projection would be the identity.
+
+Let $\Xi=(\xi_j)$ be any norm-dense sequence in $H_{\Loc}$. A finite reading is a convex combination of finitely many of the $p_{\xi_j}$ with nonnegative rational weights. For $m$ such readings $F=(F_1,\ldots,F_m)$, let $\mathcal R(F)=\{F(N):N\in\scrB\}\subset [0,1]^m$. Define
+\begin{equation}\label{eq:realdef}
+ \begin{aligned}
+ v_{\R}&=\inf_{\Xi}\sup\big(\{0\}\cup
+     \{m:\exists F\ \text{of length }m,\ \operatorname{vol}_m^*\mathcal R(F)>0\}\big),\\
+ h_{\R}&=\inf_{\Xi}\sup_{n\ge1}\dim_{\rm H}
+       \mathcal R(p_{\xi_1},\ldots,p_{\xi_n}),\qquad d_{\R}=\tfrac12 v_{\R}.
+ \end{aligned}
+\end{equation}
+Here $\operatorname{vol}_m^*$ is ordinary outer Lebesgue volume. These prescriptions quantify only over vectors, rational averages, the unlabelled family and the state. GNS transport preserves them. The infima prevent very irregular probes from increasing the dimension. This experiment uses finitely many responses at a time. Evaluating one response exactly can still require a limit in the algebra, and measuring volume requires access to the whole family.
+
+\begin{theorem}[An unrounded dimension from the bounded state]\label{th:real}
+In the setting of Theorem~\ref{th:metric}, one nonscalar bounded algebra suffices for
+\[
+                    v_{\R}=h_{\R}=2d,\qquad d_{\R}=d.
+\]
+For \emph{each} dense sequence, $2d$ finite readings already have an image containing a compact set of positive $2d$-dimensional volume. There exists a dense sequence for which every finite response image has Hausdorff dimension at most $2d$. In the scalar case both exponents are zero.
+\end{theorem}
+
+\head{Upper bound}
+Use the same $(z,r)$ parameterization as for \tref{th:metric}. Write $P(z,r)=P_{N(z,r)}$ and use $q_\eta(z,r)$ accordingly. The projections increase with $r$ and transform by conjugation under the group. For a dense sequence of smooth probes each finite list of normalized responses is uniformly Lipschitz in $z$ on compact boxes, independently of $r$. Indeed the action can be moved to the probe, and the squared norm difference is bounded by the sum of the two norms times the distance. At fixed $z$ all the responses are nondecreasing in $r$. For $n$ probes their $\ell^1$ distance along this chain is the increment of their sum, with range in $[0,n]$. Use the same grid and sorting argument as for \tref{th:metric}. On each parameter box the number of sets of diameter $3\epsilon$ needed is at most $C\epsilon^{-2d}$. This gives $h_\R\le2d$. Since finite linear combinations are Lipschitz on any finite response space and a set of positive $m$-volume has Hausdorff dimension at least $m$, one always has $v_\R\le h_\R$. A scalar family has constant responses. It remains to prove the lower bound for an arbitrary dense sequence.
+
+\begin{lemma}[No common direction of increase]\label{lem:signed}
+Suppose $r$ is strictly larger than a radius of nontriviality. At every $z$ and for each nonzero direction $u$ in the $k=2d-1$ center and axis coordinates there are smooth probes giving opposite strict signs of $D_z q_\eta(z,r)u$. The probes may be selected from one countable set independent of $(z,r,u)$.
+\end{lemma}
+\begin{proof}
+For $L=L_{B(D_r)}$ consider the derivative at zero of
+\[
+                  t\longmapsto\|\operatorname{proj}_{U(\exp tX)L}\eta\|^2
+\]
+on smooth vectors, for a Lie algebra element $X$. It is linear in $X$ by moving the group action to $\eta$. If nonnegative for all such probes, the function is nondecreasing for all times, by using translated probes. Density then gives $L\subset U(\exp tX)L$ for $t\ge0$. Indeed the projected norm of a vector of $L$ must stay at its full value. A zero derivative for every probe gives invariance for all times.
+
+The derivative of a spatial rotation vanishes by covariance of the centered diamond. Rotate $X$ by the finite group of diagonal spatial sign changes of determinant one. The same sign condition holds for each conjugate by rotation invariance of $L$. Their average has zero spatial translation and boost part, since the spatial dimension is at least two. Its derivative is that of the time translation part alone. No nonzero time translation generator can have a derivative of this sign on all probes. In fact no nonzero translation semigroup can send $L$ into itself. Use the two smooth vectors with different velocities constructed in Lemma~\ref{lem:cube}. The wedge bounds of Lemma~\ref{lem:boost} hold also on smooth vectors in $L$, since it lies in the real fixed space of every containing wedge. For translates through arbitrary positive multiples of $a$, bounded boost expectations would again give $\mathbf a h=a^0\mathbf p$ for both vectors. This argument applies to the inverse semigroup when $L\subset U(\exp tX)L$. Thus the average derivative is zero. All its nonnegative summands, including the original derivative, vanish identically.
+
+Remove the rotation component of $X$, which has zero derivative. The remaining translation and boost generator must preserve $L$. A pure translation was just excluded. For a nonzero boost part, shift the origin as in Lemma~\ref{lem:cube}. The shifted real space lies in the fixed spaces of all wedges containing a larger centered diamond and is invariant under the boost with an edge translation. The proof of Lemma~\ref{lem:strip} applies to each of its vectors. Indeed the only use of the original algebra there was to put the vector in the fixed spaces of the moving wedges, which follows here from covariance and invariance of the real space. Thus a centered smooth nonzero vector of positive energy expectation would be boost invariant, which is impossible.
+
+The derivative in $z$ is the derivative just considered with the probe transported back and $X=g(z)^{-1}Dg(z)u$. For nonzero $u$ this is no pure rotation. A pure rotation would fix the origin and $e_0$ to first order, whereas the point $g(z)0$ and the transformed axis determine $z$ smoothly. This excludes one weak sign, and negating $u$ excludes the other. Finally take a countable dense subset of the smooth vectors for the norm consisting of the Hilbert norm plus the norms of all first derivatives in a fixed Lie basis. Such a set exists by embedding in a finite product of separable spaces. The derivative is continuous in that norm, also at fixed $g(z)$ by conjugating the generators. This proves the last claim.
+\end{proof}
+
+\Needspace{5\baselineskip}
+\begin{lemma}[A common set for small increments]\label{lem:good}
+Fix a compact box $Z$ of center and axis parameters with nonempty interior and a radius interval $[a,b]$ of positive length, with $a$ above a radius of nontriviality. Let $\eta_i$, $i\ge1$, be the countable probes from Lemma~\ref{lem:signed}, taken also norm-dense. From an arbitrary dense list $\Xi$ choose $\xi_{ij}\in\Xi$ with $\|\xi_{ij}-\eta_i\|\le2^{-i-j}$, $j\ge1$. There is a compact $S\subset Z\times[a,b]$ of positive volume with the following property. At $(z,r)\in S$, for all $0<s<r<t$,
+\begin{equation}\label{eq:growthgood}
+      q_\eta(z,t)-q_\eta(z,s)\le L(\eta)(t-s)
+\end{equation}
+for each indicated vector, with bounds $L_i=A2^i(1+\|\eta_i\|^2)$ on $\eta_i$ and $l_{ij}=A2^{-i-j}$ on $\eta_i-\xi_{ij}$ for one finite $A$.
+\end{lemma}
+\begin{proof}
+For fixed $z,\eta$ remove the open intervals $(s,t)$ with positive rational endpoints and increment greater than $L(t-s)$. Their union has length at most $3\|\eta\|^2/L$. Indeed in a finite subcollection keep a longest interval and discard those meeting it, and iterate. Tripling the retained intervals about their centers covers the union. The disjoint intervals have total increment at most $\|\eta\|^2$ by monotonicity. Pass to the countable union by increasing finite lists. Each removal is relatively open in the product box since at fixed endpoints the response is continuous in $z$. Integrating the length estimates and summing bounds the total removed volume by $6\operatorname{vol}_k(Z)/A$. Choose $A>6/(b-a)$. The complement is compact with positive volume. Enclosing real endpoints by rational ones and using monotonicity gives \eqref{eq:growthgood}. No differentiability in $r$ has been assumed.
+\end{proof}
+
+\begin{proof}[Lower bound in \tref{th:real}]
+\emph{Controlling a probe replacement.}
+In a slightly enlarged compact box with positive radii there is a constant $C\ge1$ such that
+\begin{equation}\label{eq:coneorder}
+      r'-r\ge C|z'-z|\ \Longrightarrow\
+               N(z,r)\subseteq N(z',r').
+\end{equation}
+Indeed the tips are the center plus and minus $r$ times the unit timelike axis. At fixed radius their changes have Euclidean norms at most a constant times $|z'-z|$. A radius increment moves both in the required time directions by a timelike vector with time minus spatial length bounded below by a positive constant times that increment on the compact box. Use the tip order of \sref{sec:incidence} and isotony.
+
+Take $S$ from Lemma~\ref{lem:good}. For $x=(z,r)\in S$ and nearby $x'=(z',r')$ put $\delta=|x'-x|>0$ and
+\[
+  P_\pm=P(z,r\pm 2C\delta),\quad A_0=P_+-P_-,\quad
+               T=P(z',r')-P(z,r).
+\]
+Both middle projections lie between $P_-$ and $P_+$. Hence $A_0$ is an orthogonal projection, $T=A_0TA_0$ and $\|T\|\le2$. Write $\Delta q_\eta=q_\eta(x')-q_\eta(x)$. For $\eta=\eta_i$, $\xi=\xi_{ij}$, the real polarization identity gives
+\begin{equation}\label{eq:realchange}
+ \begin{aligned}
+ |\Delta q_\eta-\Delta q_\xi|
+ &\le 2\|A_0(\eta-\xi)\|\big(2\|A_0\eta\|+\|A_0(\eta-\xi)\|\big)\\
+ &\le 8C\delta\sqrt{l_{ij}}\big(2\sqrt{L_i}+\sqrt{l_{ij}}\big).
+ \end{aligned}
+\end{equation}
+Here $\|A_0 v\|^2=q_v(z,r+2C\delta)-q_v(z,r-2C\delta)$. In particular $|\Delta q_{\xi_{ij}}|\le 8C\delta(\sqrt{L_i}+\sqrt{l_{ij}})^2$. Just approximating a probe in norm would have given an error independent of $\delta$. The small increment estimate gives the factor $\delta$ needed below.
+
+\emph{Finding $k+1$ independent readings.}
+Take a point $x_*=(z_*,r_*)\in S$ every neighborhood of which meets $S$ in positive volume. Otherwise finitely many zero-volume intersections cover $S$. At this point $P(z_*,r)$ is strongly continuous in $r$ by \eqref{eq:growthgood} on the dense $\eta_i$ and the squared-increment identity. Covariance gives the same assertion for $P(0,r)$ at $r_*$. For each smooth probe the $z$ derivatives of $q_\eta$ are consequently continuous at $x_*$ as functions of both variables, by moving $g(z)$ to the probe in the quadratic form.
+
+The gradients $D_zq_{\eta_i}(x_*)$ have a finite subfamily whose maximum on any unit direction is strictly positive. This follows by the sign lemma and compactness of the unit sphere. This finite convex hull contains a ball around zero. Indeed its support function has a strictly positive minimum on that sphere. A point of smaller norm outside the hull would be strictly separated from it by the vector from its nearest point in the hull, contrary to that minimum. Inside the ball take $k+1$ gradients forming a simplex about zero, for instance a small multiple of $e_1,\ldots,e_k,-\sum e_i$. Express them as convex combinations of the selected gradients and use the same coefficients to form $k+1$ functions $G_l$ from the corresponding $q_{\eta_i}$. We have
+\[
+       \max_l D_zG_l(x_*)u\ge c|u| \quad(u\in\R^k)
+\]
+for some $c>0$, by the explicit simplex and compactness. In a neighborhood of $x_*$ all these derivatives differ from their values there by less than $c/2$ in norm.
+
+Take any two points $x,x'$ sufficiently close to $x_*$ in $S$, interchanging them so that $r'\ge r$. Choose $w$ of length $(r'-r)/C$ pointing along $z'-z$, with arbitrary direction if the latter vanishes. By \eqref{eq:coneorder}, $N(z'+w,r)\subseteq N(z',r')$. Integrate along the segment at fixed $r$ from $z$ to $z'+w$, still in the derivative neighborhood. Taking the maximizing gradient at $x_*$ in the segment direction gives
+\[
+ \max_l (G_l(x')-G_l(x))
+   \ge \tfrac c2\big(|z'-z|+(r'-r)/C\big)\ge \tfrac{c}{2C}\delta .
+\]
+This uses the radius increment to allow a further center or axis displacement. It works even when the radius response has jumps elsewhere.
+
+\emph{Using only the supplied list.}
+For the finitely many chosen $i$ take $j$ so large that \eqref{eq:realchange} has coefficient below $c/(4C)$. Replace their $q_{\eta_i}$ by the corresponding $q_{\xi_{ij}}$ throughout the combinations. The maximum increment retains at least $c\delta/(4C)$. Express each row as a positive constant times a convex combination of $p_{\xi_{ij}}$ by absorbing $1+\|\xi_{ij}\|^2$ into its coefficients and dividing by their sum. These finitely many rescalings preserve a strictly positive lower constant. The normalized coordinates are Lipschitz on a small closed neighborhood intersected with $S$ by the bound following \eqref{eq:realchange}. Thus row coefficients can be approximated by nonnegative rational weights of sum one while retaining half the lower constant. Indeed the increment error is at most the row $\ell^1$ error times the maximum Lipschitz constant times $\delta$.
+
+The resulting readings are Lipschitz with Lipschitz inverse on this compact patch of positive volume in $k+1=2d$ variables. The image has positive $2d$-volume. Otherwise cover it by cubes of arbitrarily small total volume. The preimages have diameters at most a fixed multiple of their side lengths and hence are covered by cubes of arbitrarily small total volume as well. This contradiction proves $v_\R\ge2d$ for arbitrary $\Xi$ and finishes the proof.
+\end{proof}
+
+\head{Interpretation}
+For $d=4$ eight averaged projection readings can have a solid eight-dimensional range in the measure sense. Its interior need not be inferred. For the smooth list in the proof every nine readings have zero nine-dimensional volume. On a bounded coordinate box the number of mesh-$\epsilon$ cells meeting the selected range is at least a constant times $\epsilon^{-8}$ on the positive-volume patch, by volume. For smooth probes the grid upper bound is also of this order for eight readings with such a patch. The numerical dimension is intrinsic even though the proof uses Minkowski coordinates. For the two collapsed examples in \sref{sec:obstructions} all real responses are constant. For their visible scalar tensor products the responses in the bounded vacuum representation are those of the scalar.
+
+\begin{corollary}[Only bounded modular resolvents are needed]\label{cor:resolve}
+Let $H_N=[N\Om]H_{\Loc}$ and take the modular operator $\Delta_N$ on $H_N$, using the faithful restriction to that space. Form
+\[
+   R_N=(\one+\Delta_N)^{-1}\oplus 0_{H_N^\perp},
+   \qquad q^\Delta_\eta(N)=\ip{\eta}{R_N\eta}.
+\]
+Use the family of these bounded operators on the common $H_{\Loc}$ in \eqref{eq:realdef}, replacing $p_\eta$ by $q^\Delta_\eta/(1+\|\eta\|^2)$. Denote the resulting exponents by $v_\Delta,h_\Delta$ and put $d_\Delta=v_\Delta/2$. Then
+\[
+           v_\Delta=h_\Delta=v_\R=h_\R,\qquad d_\Delta=d_\R.
+\]
+In particular even one nonscalar bounded algebra gives $d_\Delta=d$ for $d\ge3$. Only the joint positioning of the resolvents is required. The list of their abstract spectra is a weaker datum.
+\end{corollary}
+\begin{proof}
+The restriction is faithful since $\Om$ is separating for $N$. Write $S_N$ for its closed Tomita operator in $H_N$. The graph in the real Hilbert space $H_{\Loc}\oplus H_{\Loc}$ is
+\[
+ \mathcal G_N=\cl{\{(x\Om,x^*\Om):x\in N\}}.
+\]
+With $P_{\mathcal G_N}$ the real orthogonal projection,
+\begin{equation}\label{eq:res}
+ \begin{aligned}
+ \|P_{\mathcal G_N}(\eta,0)\|^2
+  &=\sup_{x\in N}\big(2\Re\ip\eta{x\Om}
+                          -\vac(x^*x+xx^*)\big)\\
+  &=q^\Delta_\eta(N)
+   =\tfrac12(q_\eta(N)+q_{\ii\eta}(N)).
+ \end{aligned}
+\end{equation}
+The first identity is completion of the square on a real closed subspace. For the resolvent use the graph norm squared $\|(\one+\Delta_N)^{1/2}\psi\|^2$ on $\Dom S_N$. In the supremum substitute $(\one+\Delta_N)^{1/2}\psi$, which ranges over $H_N$, and complete the square again. For the last equality write $x=a+\ii b$ with $a,b$ self-adjoint. The two real graph components $(a\Om,a\Om)$ and $(\ii b\Om,-\ii b\Om)$ are orthogonal. Their squared norms are twice the corresponding one-space squared norms. The sign of $\ii\eta$ is immaterial.
+
+All upper bounds, compact-set estimates and probe replacements in Theorem~\ref{th:real} apply to the graphs with probes $(\eta,0)$. They are nested by isotony and covariant by the doubled unitaries. Strong continuity at the selected radius is needed only on vectors of the form $(\eta,0)$ and follows there by the same increment identity. These probes need not span the doubled space.
+
+It remains to establish the sign lemma on this restricted list of probes. For every $\psi\in H_{\Loc}$ we have
+\begin{equation}\label{eq:inversegraph}
+ \sup_{\eta\in H_{\Loc}}\big(2\Re\ip\eta\psi-q^\Delta_\eta(N)\big)=
+ \begin{cases}
+ \|\psi\|^2+\|S_N\psi\|^2,&\psi\in\Dom S_N,\\
+ +\infty,&\text{otherwise}.
+ \end{cases}
+\end{equation}
+A component perpendicular to $H_N$ gives an unbounded linear functional on the kernel of $R_N$. On $H_N$ complete the square on each spectral cutoff $\Delta_N\le n$, taking $\eta=(\one+\Delta_N)\one_{[0,n]}(\Delta_N)\psi$ there. Increasing the cutoff gives the claimed lower bound, possibly infinite. For $\psi\in\Dom S_N$ the corresponding upper bound follows by pairing $(\one+\Delta_N)^{-1/2}\eta$ with $(\one+\Delta_N)^{1/2}\psi$.
+
+Now set $N=B(D_r)$. A nonnegative derivative for the generator $X$ on all smooth probes gives $R_N\le V(t)R_NV(t)^*$ for $V(t)=U(\exp tX)$, $t\ge0$, by translating probes along the flow. By \eqref{eq:inversegraph}, for $\psi\in L_N$ and $t\ge0$,
+\[
+    V(-t)\psi\in\Dom S_N,\qquad \|S_NV(-t)\psi\|\le\|\psi\|.
+\]
+Here $S_N\psi=\psi$ on $L_N$. The wedge Tomita operator of every containing wedge extends $S_N$ by graph inclusion. The last inequality therefore implies the boost expectation bounds of Lemma~\ref{lem:boost} for the transformed smooth vectors. Indeed the exponential integral used there need only be at most the squared norm. This excludes a nonzero one-sided time translation exactly as in Lemma~\ref{lem:signed}.
+
+After the same rotation average the derivative vanishes for all probes, and the preceding domain and norm bounds hold for every real $t$. Remove the rotation part and shift the origin as before. For a boost with an edge translation, transport these bounds back from the fixed containing wedge to the moving wedges of Lemma~\ref{lem:strip}. The resulting vector is in every indicated $\Dom\exp(-\pi K_b)$ with norm after application at most its original norm. The strip proof uses exactly these inequalities, and again excludes a nonzero boost. This proves both signs for the graph readings and completes the proof by the same finite simplex construction.
+\end{proof}
+
+\begin{proposition}[Computing the dimension probes from records]\label{prop:recordres}
+Extend $R_{B(O)}$ by zero to the full wedge Hilbert space. In the finite program of Theorem~\ref{th:twoblocks} for a target $\eta$ impose the additional block
+\[
+          \begin{pmatrix}G&(K^*)_{\cdot0}\\ ((K^*)_{\cdot0})^*&v\end{pmatrix}
+          \ge0
+\]
+and minimize $u+v$, with optimum $w_n(C,O,\eta)$. Then
+\begin{align}
+ \ip\eta{R_{B(O)}\eta}
+   &=\|\eta\|^2-\inf_{C\in\N,\ C\ge1}\sup_n w_n(C,O,\eta),\label{eq:recordres}\\
+ \mathop{\rm s\!-\!lim}_{j\to\infty}R_{B(D_j)}
+   &=E_{\Loc}-\tfrac12 P_\Om .\label{eq:reslimit}
+\end{align}
+For $\|\eta\|\le1$ the limit along $D_j$ of the first formula's right side is unchanged by fixing $C=1$. The second formula uses the assumptions of \tref{th:blind}. In particular the same record source supplies the joint missing weight and the resolvent dimension.
+\end{proposition}
+\begin{proof}
+The adjoint column consists of the matrix elements of $x^*\Om$ against the list. The proof of 3.8 applies verbatim with the additional block, bounding $u,v$ separately by $\|\eta\|^2$ on an optimal sequence since the zero operator is feasible. Thus the increasing limit is
+\[
+       \min_{x\in B(O),\ \|x\|\le C}
+                 \big(\|\eta-x\Om\|^2+\|x^*\Om\|^2\big).
+\]
+Removing the budget last gives \eqref{eq:recordres} by \eqref{eq:res}. For the real response instead impose $K=K^*$ in the original program, since the resulting bounded form on the dense span is then self-adjoint. The bounded vacuum space itself is available by Corollary~\ref{cor:reference} and complex polarization of the joint squared distances. Thus dense probe lists can be taken in that space.
+
+Put $E=E_{\Loc}$. For any bounded-region operator, $y=x\Om$ belongs to $E\HH$ and $\|x^*\Om\|^2\ge|\ip\Om y|^2$. Hence the displayed objective is at least the minimum over $y\in E\HH$ of $\|\eta-y\|^2+|\ip\Om y|^2$. Orthogonal decomposition at the vacuum line gives minimizer $y=E\eta-\tfrac12 P_\Om\eta$ and value $\|(\one-E)\eta\|^2+\tfrac12\|P_\Om\eta\|^2$.
+
+For $\|\eta\|\le1$ the rank-one operator $|y\rangle\langle\Om|$ is a contraction on $E\HH$ achieving exactly this value. Use the faithful restricted matrix union of \tref{th:unit} to approximate it strongly together with its adjoint by local contractions. For example apply self-adjoint unit-ball density to the two-by-two matrix with this operator and its adjoint off diagonal, and extract one entry. Both vacuum vectors are thus approximated with budget one. This proves the limiting quadratic formula, first for the unit ball and then by homogeneity for the unrestricted resolvents. These positive contractions increase by graph inclusion. Convergence of the forms implies strong convergence since the squared norm of their difference from the upper limit on a vector is bounded by the difference of the forms there.
+\end{proof}
+
+\head{Two support tests}
+The support projection of $R_{B(O)}$ on the ambient space is exactly $E_O$ by spectral calculus, even for a noncyclic region. Its eigenvalue on $\Om$ is $1/2$. For faithful $\sigma$, nontriviality at $O$ is thus equivalent to $\sigma(R_{B(O)})>\sigma(P_\Om)/2$. Joint cyclicity is equivalent to $\lim_j\sigma(R_{B(D_j)})=1-\sigma(P_\Om)/2$. These tests and \eqref{eq:dual} use different functions of the records.
+
+In particular model-independent upper bounds on a modular nuclear norm and the common family of bounded modular resolvents have different uses. The first may be insensitive to a loss of states. The second recovers dimension whenever the bounded family is nontrivial, even on its own vacuum representation. In order to see dimension through complete collapse we next retain the wedges.

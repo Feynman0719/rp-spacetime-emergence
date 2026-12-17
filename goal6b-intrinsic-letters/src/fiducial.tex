@@ -1,0 +1,81 @@
+\subsection{The smallest binary generating set at time zero}
+
+Can the reverse encoding be ruled out simply by requiring a few elementary outcomes? There is a sharp negative answer even if one requires copies of the \emph{same} two-outcome detector. Here the task is to generate a specified wedge at time zero, without taking time translates first. In Section~\ref{sec:tomo} the task will instead be recovery of an unknown list of laboratory interactions.
+
+\begin{theorem}[Three equally spaced axial orientations]\label{th:three}
+In every ordinary four-dimensional system \mrk{W} let $M=M(W_z)$, and let $\alpha_\theta$ in this subsection be the axial rotation of spin-cover parameter $\theta$ and physical angle $2\theta$. There is a self-adjoint unitary $B\in M$ with $\vac(B)=0$ such that
+\[
+                M=\{B,\ \alpha_{2\pi/3}(B),\ \alpha_{4\pi/3}(B)\}'' .
+\]
+Two binary observables cannot generate $M$ at time zero. Two unrestricted bounded self-adjoint contractions suffice and one cannot suffice. The three displayed orientations are the same three spatial angles as $0,120,240$ degrees, ordered according to the chosen lift. The orbit can be chosen analytic in operator norm on any preassigned finite strip of the complex angular parameter.
+\end{theorem}
+
+We give the operator details because an abstract bound on the number of generators does not provide the assertion about axial rotations.
+
+\begin{lemma}[Projections and generators in a type III factor]\label{lem:twogen}
+In a separably acting type III factor $N$ every nonzero projection is equivalent to one by a partial isometry in $N$. Any nonzero corner has two positive invertible contractions generating it as a von Neumann algebra, with both lower bounds at least $1/3$.
+\end{lemma}
+\begin{proof}
+A nonzero projection $p$ is infinite by the type III condition. Choose $v$ in the corner with $v^*v=p$ and $r=p-vv^*\ne0$. The projections $v^j r(v^*)^j$, $j\ge0$, are orthogonal copies of $r$ under $p$. Any nonzero projection $e$ contains a nonzero subprojection equivalent to part of $r$. Indeed $\cl{Nr\HH}=\HH$, since the subspace reduces both $N$ and its commutant and gives a nonzero central projection. Use the polar decomposition of a nonzero element of $eNr$. A maximal orthogonal family of these subprojections sums to one and is countable by separability. Map them into the separate copies of $r$ and sum the partial isometries strongly to obtain an isometry $w$ with range under $p$. Put $f=\sum_{j\ge0}w^j(1-p)(w^*)^j$. The summands are orthogonal since $ww^*\le p$. Then $wf+(1-f)$ has initial projection one and final projection $p$.
+
+It therefore suffices to construct the two generators for $N$ itself. Split one into countably many nonzero orthogonal projections $p_i$, $i\ge0$, absorbing any residual projection into the first. Choose isometries $v_i$ with $v_iv_i^*=p_i$. Let $x_i$ be strong-star dense in the self-adjoint unit ball of $N$, possible on a separable space. Take
+\[
+        a=\sum_{i\ge0}2^{-i-1}p_i,\qquad
+        b=\frac13\left(\sum_{i\ge0}v_i x_i v_i^*
+                         +L+L^*\right),\qquad
+        L=\sum_{i\ge0}v_{i+1}v_i^* .
+\]
+All sums converge strongly by orthogonality. These are self-adjoint contractions. The spectral projections of $a$ recover $p_i$. The successive off-diagonal blocks of $3b$ give the matrix units $v_{i+1}v_i^*$, thus all $v_i v_j^*$. Transport the diagonal blocks to the first corner to get $v_0 x_i v_0^*$. They generate the entire first corner by density. Matrix units and strong convergence of finite square corners now give $N$. Replacing $a,b$ by $(2+a)/3,(2+b)/3$ gives the stated bounds.
+\end{proof}
+
+\begin{lemma}[An angular generator and the fixed algebra]\label{lem:angular}
+The fixed algebra $N=M^\alpha$ is a type $\hsm$ factor. The occurring integer angular indices, defined by $\alpha_\theta(x)=\exp(\ii j\theta)x$, form $q\mathbb Z$ for $q=1$ or $2$. There is a unitary of index $q$ in $M$, and $N$ and any such unitary generate $M$.
+\end{lemma}
+\begin{proof}
+The simple positive null translation and the wedge boost are as in Sections~\ref{sec:gauge} and \ref{sec:selection}. In particular the wedge is a nonabelian type $\hsm$ factor by the half-sided argument in the last subsection of Section~\ref{sec:selection}. The axial circle acts strongly continuously on vectors, leaves the wedge invariant and commutes with the inward null translations. It acts nontrivially on $M$. Pointwise fixation of $M$ implies fixation of $M\Om$, hence identity on $\HH$, impossible for a nontrivial spatial rotation by translation faithfulness.
+
+For $x\in M$ its angular coefficients are the strong integrals of $\exp(-\ii j\theta)\alpha_\theta(x)$ against normalized circle measure. Their Fej\'er sums converge strongly-star to $x$. Indeed the nonnegative summation kernels have integral one and are bounded off each neighborhood of zero by a constant divided by the summation length, by the geometric series formula. Apply this to each continuous vector orbit and its adjoint. If $N$ were scalar, each nonzero coefficient would be proportional to a unitary, since both squared moduli lie in $N$. Each index space would be at most one-dimensional by multiplication with such an adjoint. The indices would form a subgroup of $\mathbb Z$, and all coefficients would be powers of a single unitary times scalars, or just constants. This would make $M$ abelian.
+
+On the invariant Hilbert space of the axial circle the vacuum is cyclic for $N$, by averaging approximants from $M\Om$. It is separating, and restriction to that space is a faithful normal representation. The inward ray restricts to a positive group with the same simple fixed line and a nontrivial orthogonal complement. It preserves $N$ inward. The argument of Section~\ref{sec:selection} applies to this standard algebra and ray using the Borchers relations for this pair. In particular the inclusion is proper and the modular centralizer is scalar. Input~\ref{in:az} gives the stated type. This argument does not require a prior factoriality assumption on $N$.
+
+Now the partial isometry in the polar decomposition of a nonzero angular coefficient has the same index by uniqueness, and has both supports in $N$. By Lemma~\ref{lem:twogen} one can multiply it on either side by elements of $N$ to give a unitary of that index. Explicitly, for partial isometry $v$ take isometries $s,t$ onto its initial and final projections. Then $t^*vs$ is unitary. Products and adjoints show the index set is a nonzero subgroup $q\mathbb Z$, $q>0$. The angle $2\pi/q$ fixes every coefficient, hence every operator. By the faithfulness argument its physical angle $4\pi/q$ must be an integer multiple of $2\pi$. This gives $q=1,2$. A unitary of index $q$ removes the index of any other coefficient by a power, proving generation.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{th:three}]
+\emph{Lower bounds.}
+One self-adjoint operator generates an abelian algebra. Two projections $p,r$ have $(p-r)^2=p+r-pr-rp$ commuting with both. If they generate a factor this is scalar. Compress to $p$ and $r$ to see that $prp$ and $rpr$ are scalar multiples of $p$ and $r$. The polynomial span reduces to $1,p,r,pr$, since $rp$ is a linear combination of these as well. A finite-dimensional space is weakly closed, so the dimension is at most four. A two-outcome observable generates the algebra of its single spectral projection. These facts and Lemma~\ref{lem:twogen} prove all the lower bounds and the unrestricted upper bound.
+
+\emph{Two angular components in one corner.}
+Choose $0<p<1$ in $N$, put $p'=1-p$, and choose positive invertible $h,k$ generating $pNp$ as in Lemma~\ref{lem:twogen}. There are partial isometries $v,w$ of index $q$ with
+\[
+           v^*v=vv^*=p,\qquad w^*w=p,\quad ww^*=p' .
+\]
+For example sandwich the unitary of Lemma~\ref{lem:angular} between an isometry onto the final projection and the adjoint of one onto $p$, both in $N$. Take
+\begin{equation}\label{eq:axialY}
+        Y=\epsilon(w h+w v k)\in p'Mp,\qquad 0<\epsilon\le1/16 .
+\end{equation}
+The two summands have indices $q,2q$, nonzero and distinct modulo three. Write $f(t)=(1-\sqrt{1-4t})/2$ and define a projection relative to $p,p'$ by
+\begin{equation}\label{eq:axialP}
+             P_0=\begin{pmatrix}
+                p-f(Y^*Y)&Y^*\\ Y& f(YY^*)
+                  \end{pmatrix}.
+\end{equation}
+Here $\|Y\|\le1/8$, $f-f^2=t$ and $Y f(Y^*Y)=f(YY^*)Y$ by polynomial approximation. These give $P_0^2=P_0=P_0^*$. Also $\|P_0-p\|\le1/8+f(1/64)<1/4$.
+
+\emph{Reading three orientations.}
+Average $\alpha_{2\pi j/3}(P_0)$ over $j=0,1,2$. The off-diagonal blocks vanish by \eqref{eq:axialY}. The average commutes with $p$ and has distance less than $1/4$ from $p$. Its spectral projection above $1/2$ is exactly $p$. Take the lower left blocks of the three given projections and invert the three-point Fourier transform. This recovers $w h$ and $w v k$. Their absolute values give $h,k$. Their polar parts give $w,wv$, hence $v$. In particular the generated algebra contains $pNp$. Every coefficient in $pMp$ of index $jq$ becomes fixed on multiplication by $v^{-j}$ in the corner. The Fej\'er argument therefore gives $pMp$. The partial isometry $w$ then provides the other three corners, so the three projections generate $M$.
+
+\emph{Balancing the probabilities.}
+The faithful normal state on the diffuse algebra $N$ has projections of masses $1/4$ and $3/4$ by the splitting argument of Proposition~\ref{prop:gap}. By equivalence of nonzero projections and of their complements there are unitaries in $N$ sending $p$ to these two projections. Connect the unitaries within $N$ by a norm-continuous path, using a bounded self-adjoint logarithm of their quotient. Since $P_0$ is within $1/4$ of $p$, some unitary $u$ on this path gives $\vac(uP_0 u^*)=1/2$. The simultaneous conjugation commutes with rotations and preserves $M$. Take $B=2uP_0u^*-\one$.
+
+Finally, for any fixed strip $|\im\theta|<s$, the two finite series for $\alpha_\theta(Y)$ and $\alpha_\theta(Y^*)$, continued with opposite index signs, have norm bounded by $2\epsilon\exp(2qs)$. Choose $\epsilon$ small enough that the product norm is strictly below $1/4$ uniformly. The power series for $f$ converges in norm there. This proves the angular regularity. It gives no energy band limit for the setting clock.
+\end{proof}
+
+\begin{corollary}[Size of an exactly relabelled alphabet]\label{cor:orbit}
+In four dimensions a literally rotation-invariant family at one axis with separate all-time totality must have at least continuum many distinct letters. A single binary fiducial observable and its rotation addresses suffice for the whole reverse family. The same is true of the massive deformation, the canonical infinite-spin example and the tensor examples.
+\end{corollary}
+\begin{proof}
+An axial orbit that is not constant contains continuum many operators, by taking the real or imaginary part of a distinguishing continuous matrix coefficient. If every orbit is constant then the axial rotations also fix every shifted letter since they commute with the setting clock. They fix the vacuum and hence a total set of word vectors, impossible by translation faithfulness. Conversely at $u$ take every rotation of $B$ in Theorem~\ref{th:three} by a lift sending $z$ to $u$. The three generators at a fixed frame already generate $M_u$ and hence give its translated futures by inward motion and strong continuity. The full orbit is exactly relabelled. It is given by bounded strong-star limits over a countable dense set of angles. In fact the other angles can be obtained within the generated algebra because those three generate it. Apply V.5b on this represented family.
+\end{proof}
+
+The countable generating convention in G11 and G30 is compatible with this conclusion. The finite triple need not be closed under the entire circle. No assertion is made that one setting, deprived of axial rotations but supplied with all its time shifts, requires three initial operators. The bound is exact for generation \emph{at} time zero. The freedom to manufacture the fiducial observable inside a given wedge is precisely why a binary-outcome restriction alone cannot explain the origin of physical letters.

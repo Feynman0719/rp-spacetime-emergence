@@ -1,0 +1,123 @@
+\section{A modular trace with a measurable scale}\label{sec:conformal}
+
+\subsection{The conformal input}
+Let $I_0\isub I$ be symmetric intervals about zero on the time axis, and let $N=B(D(I_0))$, $M=B(D(I))$, where the two endpoints are the tips. Work on a common cyclic space on which the pairs are standard. Consider the closed bounded extension
+\[
+   T_{M,N}=\cl{\Delta_M^{1/4}\Delta_N^{-1/4}} .
+\]
+It acts on Hilbert space. Its trace norm is distinct from the Banach nuclear norm of $\Xi_{M,N}$. There need not be equality in the corresponding upper bound.
+
+\begin{inputthm}[Conformal trace formula]\label{in:bdl}
+Use the time-axis M\"obius covariant net assumptions in \cite[\S6]{BDL}, namely isotony on proper circle intervals, positive-energy covariance, invariant unit vacuum, full generated algebra and scalar common intersection. In the applications the modular flows are the geometric interval flows. Write $L_0$ for the positive rotation generator, $H$ for line translation, and $u=\log(|I|/|I_0|)>0$. Then
+\begin{equation}\label{eq:L2}
+ \|T_{M,N}\|_1=\Tr\ee^{-uL_0}=Z(u),\qquad
+ \nu(\Xi_{M,N})\le Z(u).
+\end{equation}
+The singular values are the eigenvalues of $\ee^{-uL_0}$ in the trace-class case. This uses the unitary factorization of \cite[Prop.~3.1 and \S3]{BDL} after a common M\"obius change of intervals, and the factor bound in its Proposition 5.3. For a fixed inner and larger interval, their Proposition 6.1 and the chain in \S6.2 yield, for some $c>0$ and all sufficiently small $\beta>0$,
+\begin{equation}\label{eq:confupper}
+   \nu(\Theta_{\beta,D(I_0)})\le Z(c\beta).
+\end{equation}
+For $0<\lambda<1/4$ the energy parameter and trace argument are
+\[
+ \beta=|I|\tan(2\pi\lambda),\qquad
+ s=2\operatorname{arsinh}\big(\sin(2\pi\lambda)\sinh(u/2)\big).
+\]
+The ratio $s/\beta$ tends to $2\sinh(u/2)/|I|>0$, so any smaller positive $c$ works by monotonicity. Larger $\beta$ use the contraction semigroup. We need no exact small-$\beta$ coefficient in the energy bound.
+\end{inputthm}
+
+Whenever zero is simple for $L_0$ and its first positive eigenvalue is $a$, the second singular value supplies the dimensionless scale
+\begin{equation}\label{eq:gap}
+ g(T)=-\log(s_2(T)/s_1(T))=a u,\qquad
+ d_2=1+\lim_{g(T)\downarrow0}\frac{\log\log\|T\|_1}{\log(1/g(T))}.
+\end{equation}
+Thus once the interval family is specified, only the two modular operators and the state are needed for the scale and the count. All pairs in that family with $u\downarrow0$ give the same limit when it exists. This says nothing about paths of arbitrary nonconcentric regions. Scalar-only data have no second singular value. In \eqref{eq:spectator} the reduced data, whenever the visible factor is conformal, give exactly its trace. Applying this formula to a massive visible scalar without conformal input would be unjustified.
+
+\subsection{Free conformal fields and a counterexample}
+
+\begin{inputthm}[Integer finite helicity]\label{in:hel}
+In four dimensions the vacuum free fields of finite integer helicity used here give the M\"obius interval systems of Input~\ref{in:bdl}. The single-helicity restriction at $h\ge0$ has, for each $j=h,h+1,\ldots$, an irreducible lowest-weight $j+1$ M\"obius representation with spin-$j$ multiplicity $2j+1$. Its weights are $j+1,j+2,\ldots$, each once before multiplicity. Use one copy for the real scalar and the conjugate pair for $h>0$ \cite[\S3, Thm.~4.2, Cor.~4.3, Props.~5.4--5.5]{LM}. The full Bose Hamiltonian is its differential second quantization. These applications also satisfy bounded split by \cite[Thm.~5.6]{LM}.
+\end{inputthm}
+
+\begin{lemma}[From one-particle heat to Fock heat]\label{lem:heat}
+Suppose the one-particle energy levels $n\ge1$ have nonnegative multiplicities $b_n$ with $b_n\le Cn^{p-1}$ and $b_n/n^{p-1}\to b>0$ for an integer $p\ge1$. For a bosonic vacuum Fock space,
+\begin{equation}\label{eq:heatformula}
+ \log Z(u)=\sum_{k\ge1}\frac{z(ku)}{k},\qquad
+ z(v)=\sum_{n\ge1}b_n\ee^{-vn},\qquad
+ \lim_{u\downarrow0}u^p\log Z(u)=b(p-1)!\zeta(p+1).
+\end{equation}
+\end{lemma}
+\begin{proof}
+Finite-mode summation of the geometric series for each occupation number gives the product $\prod_n(1-\ee^{-un})^{-b_n}$. Increase the truncation, take the logarithm and use positive termwise expansion. To control $z$, compare $v\sum_{n\ge1}(vn)^{p-1}\ee^{-vn}$ to the integral of $x^{p-1}\ee^{-x}$. The error is bounded by $v$ times the integral of the absolute derivative by summing interval estimates. For $0<v\le1$ this also gives a uniform bound. A finite initial segment is negligible after multiplication by $v^p$, and squeezing the remaining coefficients gives $v^pz(v)\to b(p-1)!$. For $v\ge1$ use $z(v)\le C'\ee^{-v/2}$, by summability of $n^{p-1}\ee^{-n/2}$. Thus $u^p z(ku)/k\le C'' k^{-p-1}$, proving finiteness and the limit by dominated convergence.
+\end{proof}
+
+\begin{theorem}[Exact modular exponents and coefficients]\label{th:char}
+For one real conformal scalar and for the free Maxwell field the modular count \eqref{eq:gap} gives $d_2=4$. For the countable tower with one scalar and one paired field for every positive integer helicity it gives $d_2=5$ despite $d_B=d_W=4$.
+\end{theorem}
+\begin{proof}
+A single helicity contributes $\sum_{j=h}^{n-1}(2j+1)=n^2-h^2$ for $n>h$, zero otherwise. Counting both signs for each positive helicity gives the following table. Put $q=\exp(-v)$.
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}Ylll@{}}
+\toprule
+System & $b_n$ & $z(v)$ & Leading $\log Z(u)$\\ \midrule
+Real scalar & $n^2$ & $q(1+q)/(1-q)^3$ & $2\zeta(4)u^{-3}$\\
+Maxwell & $2(n^2-1)$ & $2q^2(3-q)/(1-q)^3$ & $4\zeta(4)u^{-3}$\\
+Integer tower & $(4n^3-n)/3$ & $q(1+6q+q^2)/(1-q)^4$ & $8\zeta(5)u^{-4}$\\
+\bottomrule
+\end{tabularx}
+\end{center}
+Indeed $n^2+2\sum_{h=1}^{n-1}(n^2-h^2)=(4n^3-n)/3$. Apply $q\,d/dq$ successively to $q/(1-q)$ to get the rational functions. Lemma~\ref{lem:heat} then gives the last column with ratio tending to one. The first excitation $a$ is one, two and one respectively. Input~\ref{in:bdl} gives the stated exponents and the energy upper bounds needed in \tref{th:heat} for the first two systems.
+
+For the tower, take the ordinary vacuum tensor product or equivalently the direct sum of the real one-particle nets followed by Bose quantization. Finite-support tensors of local vacuum orbits are total. Real intersections are coordinatewise, so the bounded net is the product of the component bounded nets by Input~\ref{in:free}. The direct sum M\"obius representation and its Fock lift are strongly continuous by density of finite vectors. Modular groups tensorize by the real-subspace formula and geometric covariance persists. The generated circle algebra is full since it contains the finite-factor global algebras, whose commutant on the vacuum tensor product is scalar. For example its compression to every finite set of factors with reference vacuum elsewhere is the commutant of a full matrix-operator algebra and hence scalar, with the same vacuum value. The common interval intersection is scalar by locality and the generated algebra, or by taking finite-factor slices. This verifies the interval hypotheses. The single scalar factor already ensures arbitrarily small nontrivial algebras. Apply Theorems~\ref{th:bounded} and \ref{th:wcount} for the last equality.
+\end{proof}
+
+\head{A finite conformal comparison}For $n_0$ real scalars and $n_h$ copies of a paired helicity-$h$ field, finitely many nonzero, the coefficient at $u^{-3}$ is $2\zeta(4)(n_0+2\sum_{h>0}n_h)$ when at least one field is present. This follows by adding the one-particle multiplicities. For any other conformal interval system the singular-value formula remains conditional on Input~\ref{in:bdl}. A heat-growth law is additional spectral information. The tower and \tref{th:heat} exhibit two distinct ways to alter it while preserving the localization counts.
+
+\subsection{Separating species growth from dimension}
+
+\begin{proposition}[A correction within two free classes]\label{prop:species}
+Let $N(L)$ count the spin-zero massive species with mass at most $L$, including multiplicities, in the positive-gap scalar model. Alternatively let $N(L)$ count helicities of absolute value at most $L$, with signs and multiplicities, in a Bose sum of the integer conformal systems above. Assume at least one species, $N(L)<\infty$ at finite $L$, and
+\[
+ \lim_{L\to\infty}\log N(L)/\log L=\gamma\in[0,\infty).
+\]
+Then $d_{\rm en}=4+\gamma$ in the massive case and $d_2=4+\gamma$ in the conformal case. In both classes $N$ can be read from the joint Poincar\'e representation. Subtracting its exponent gives the inclusion dimension for the specified class.
+\end{proposition}
+\begin{proof}
+For any $\delta>0$, write $a=\gamma+\delta$. In the massive case $N(L)\le C_\delta L^a$ for all $L>0$ because of the gap, and $N(L)\ge L^{\gamma-\delta}$ for large $L$. The scalar preparation proof gives
+$\log\nu\ge c\beta^{-3}N(1/(L_{\rm cell}\beta))$ for a sufficiently large fixed numerical constant $L_{\rm cell}$. For the upper bound use
+\[
+  \sum_j\ee^{-t m_j}=\int_0^\infty t\ee^{-tx} N(x)\rd x
+       \le C_\delta\Gamma(1+a)t^{-a}.
+\]
+This equality follows by integrating separately for $x\ge m_j$ and summing. Taking $t=\beta/2$ in \eqref{eq:scalarupper} gives $\log\nu\le C'_\delta\beta^{-3-a}$. Send $\delta$ to zero in the logarithmic bounds.
+
+In the helicity case the formula for one sign gives, counting multiplicities,
+\[
+ b_n=\sum_{|h|<n}(n^2-h^2)=\int_0^n 2xN(x)\rd x,
+ \qquad \tfrac34 n^2 N(n/2)\le b_n\le n^2N(n).
+\]
+Hence for small $u>0$ summing $1/u\le n\le2/u$ gives $\log Z(u)\ge z(u)\ge c_\delta u^{-3-\gamma+\delta}$. The upper estimate $b_n\le C n^{2+a}$ gives $z(v)\le C'v^{-3-a}$ by the integral comparison in Lemma~\ref{lem:heat}, whose derivative bound also holds for this positive real power. Summing over $k$ proves the matching exponent. The direct sum construction, standardness and modular covariance are as in Theorem~\ref{th:char}. Each first level has finite multiplicity and the one-particle spectrum has a least occupied level. Thus the singular-value scale differs from $u$ by a fixed positive factor.
+
+In the massive sum a fixed positive invariant mass has zero spectral projection on every sector of particle number at least two. Fix the other momenta, whose sum is future timelike. In their rest frame a specified total mass fixes the energy of the remaining particle, a shell-measure null set. Fubini and the countable species sum give the assertion. Thus positive mass atoms and their irreducible multiplicities recover $N$. In the conformal case the nonzero massless sheet contains only one-particle states because collinearity of two null momenta is a product null set. The little-group weights there give $N$. These corrections use the verified free-particle interpretation. They make no assertion about a continuum of interacting masses.
+\end{proof}
+
+\begin{corollary}[Oscillating species counts]\label{cor:oscillate}
+In the two classes of \pref{prop:species}, replace existence of $\gamma$ by $N(x)\le C(1+x)^A$ with some finite $A\ge0$. The lower and upper limits defining the respective heat dimensions equal four plus the corresponding lower and upper limits of $\log N(x)/\log x$. In particular split and cyclic models in four dimensions can have no single heat exponent.
+\end{corollary}
+\begin{proof}
+Write $L=1/\beta$ and $Y(L)=\log\nu$ in the massive case, $L=1/u$ and $Y(L)=\log Z$ in the helicity case. We claim that for large $L$
+\begin{equation}\label{eq:stair}
+ c L^3 N(L/C_0)\le Y(L)
+     \le C_1 L^3 N(KL\log L)
+\end{equation}
+for suitable fixed positive constants. The lower bounds follow from the cell estimate and the helicity estimate over $L\le n\le2L$ as before. For the upper bounds fix $K>4(A+5)$ and put $X=K L\log L$. In the massive estimate \eqref{eq:scalarupper} the summands up to mass $X$ are bounded by one. Above $X$ they equal $\exp(-m_j/(2L))$. Remove a factor $\exp(-X/(4L))$ and sum $\exp(-m_j/(4L))$ using the counting integral of \pref{prop:species}, which gives $O((1+L)^A)$. This tail is bounded.
+
+For helicities the levels $n\le X$ contribute at most $N(X)$ times the full scalar logarithmic trace, by $b_n\le n^2N(n)$. Above $X$ the tail is at most
+\[
+ C'\ee^{-X/(2L)}\sum_{n\ge1}n^{2+A}\ee^{-n/(2L)}=O(L^{3+A-K/2}).
+\]
+This proves \eqref{eq:stair}. Both changes $L\mapsto L/C_0$ and $L\mapsto K L\log L$ are eventually continuous and increasing onto a half-line, with their logarithms asymptotic to $\log L$. Taking the two limits in the displayed comparison proves the claim, also for $g=a u$.
+\end{proof}
+
+\begin{example}[A split theory without a heat dimension]\label{ex:jumps}
+Start at $M_1=4$, put $M_{j+1}=M_j^{j+1}$, and place $M_j$ independent real scalars of mass $M_j$ at each step. Then $N(x)\le2x$ for $x\ge4$, since consecutive scales at least double. At $x=M_j$ the counting exponent tends to one. At $x=M_{j+1}/2$ it tends to zero since $N(x)\le2M_j$. Hence the lower and upper energy dimensions are four and five. Yet the nuclearity bound \eqref{eq:scalarupper} is at most of order $\beta^{-4}$ for $\log\nu$ by the counting integral with $A=1$. Split follows from Input~\ref{in:split}. Every bounded orbit is cyclic by the vacuum product argument. All five localization dimensions are four. One can equally put $M_j$ paired helicities at each $M_j$ for the oscillating modular exponent. In that case \eqref{eq:confupper} and the polynomial character bound give bounded split.
+\end{example}

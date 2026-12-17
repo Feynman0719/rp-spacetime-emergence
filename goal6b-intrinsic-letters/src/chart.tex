@@ -1,0 +1,90 @@
+\Needspace{8\baselineskip}
+\section{Finding settings without labels for space}\label{sec:chart}
+
+\subsection{A test made of temporal comparisons}
+
+The second positive experiment now starts from a countable list of bounded interactions as in \sref{sec:setting}. In particular no interval algebras, wedges, spatial partition, axis assignment, channel ordering or rotation action are supplied. A single self-adjoint contraction on $\ell^2(I)\otimes\HH$ with selectable diagonal blocks $X_i$ would be one implementation. The ability to address those blocks contains the information in the whole list. Compressing it into one operator does not remove a physical input.
+
+Use only the zeros of the linear response in \eqref{eq:kicks} to construct the following chart. Write
+\begin{equation}\label{eq:mask}
+         m_{ik}(s)=\Ind_{\{R(X_i,\alpha_s X_k)\ne0\}} .
+\end{equation}
+Keep initially those $i$ for which some $k\ne i$ has a nonzero response somewhere and a zero response throughout a nonempty open interval. Both requirements can be tested on rationals by continuity, using rational open subintervals. Denote the surviving set by $I_1$. In particular a pulse whose orbit has only real analytic matrix coefficients is discarded, since time can be moved to that pulse. A pulse with zero vacuum column is discarded as well.
+
+\begin{definition}[Containment inferred from response]\label{def:chart}
+For distinct $i,j\in I_1$ take
+\begin{align}
+  \mathcal T_{ij}
+   &=\{t\in\bbQ: m_{ik}(s-t)\le m_{jk}(s)\
+                 \text{for all }k\in I_1\setminus\{i,j\},\ s\in\bbQ\},\label{eq:order}\\
+  I_{ij}&=\Int\cl{\mathcal T_{ij}}\ \subset\R .\notag
+\end{align}
+If $I_{ij}$ is nonempty require an open interval, allowing infinite endpoints at this stage. Let $w_{ij}$ be half its length, with zero for the empty set, and $w_{ii}=0$. Write $c_{ij}$ for the midpoint of a nonempty bounded interval. Define
+\begin{equation}\label{eq:radii}
+                 r_j=\sup_{i\in I_1} w_{ij},\qquad
+                 I_*=\{j\in I_1:0<r_j<\infty\}.
+\end{equation}
+All subsequent comparisons use $I_*$ unless stated otherwise. Require common larger channels $k$ with $w_{ik},w_{jk}>0$ for all distinct $i,j$. Write $C_{ij}$ for this set. Define
+\begin{align}
+ \tau_i-\tau_j &= c_{jk}-c_{ik}\qquad(k\in C_{ij}),\label{eq:offset}\\
+ d_{ij} &=\tfrac12\left(\sup_{k\in C_{ij}}(w_{ik}-w_{jk})
+                 -\inf_{k\in C_{ij}}(w_{ik}-w_{jk})\right),\quad d_{ii}=0.\label{eq:metric}
+\end{align}
+Require consistent differences, with a common origin arbitrary. Require finite distances, and for one reference $o\in I_*$ require the kernel
+\begin{equation}\label{eq:gram}
+      G_{ij}=\tfrac12(d_{io}^2+d_{jo}^2-d_{ij}^2)
+\end{equation}
+to be positive semidefinite on finite lists and of finite positive rank $s$. Use one Euclidean realization $x_i$ of this Gram kernel. Channel positions may coincide.
+\end{definition}
+
+If a requirement fails the chart is not certified. The following two checks complete the test.
+\begin{enumerate}
+ \item The pairs $(x_i,r_i)$ are dense in $\R^s\times(0,\infty)$. There is no density condition on $\tau_i$ since arbitrary time shifts are available.
+ \item For distinct accepted channels,
+ \begin{equation}\label{eq:intervals}
+       I_{ij}=\{t\in\R: |t+\tau_i-\tau_j|+d_{ij}+r_i<r_j\}.
+ \end{equation}
+\end{enumerate}
+Set $a_i=(\tau_i,x_i)$. The inferred support of $X_i(t)$ is $a_i+th+D_{r_i}$. This is first a prediction of support. It becomes an operator assertion only after the further tests of \sref{sec:clock} and \sref{sec:selection}. A false channel can have the very same mask as a true one by Counterexample~\ref{ce:linear}.
+
+\begin{theorem}[Calibration by widths]\label{th:chart}
+If the surviving finite channels are a dense list of open rest diamonds with arbitrary time offsets and the rational order test is inclusion for distinct members, then \eqref{eq:offset}--\eqref{eq:gram} recover the actual differences of centers in time, the spatial distances and the spatial dimension. In this statement no discarded input may give an artificially larger value in \eqref{eq:radii}. In particular the conclusion holds if the order is exact also for any additional larger objects and none is contained in a bounded diamond. Conversely a passing chart realizes \eqref{eq:intervals} uniquely up to common Euclidean isometry and time origin among such dense charts.
+\end{theorem}
+\begin{proof}
+A rest diamond is a translated open ball for the norm $|(t,x)|_1=|t|+|x|_2$. Inclusion after a time translation holds exactly when the distance of the centers plus the smaller radius does not exceed the larger radius. The triangle inequality proves sufficiency. For necessity take points of the first ball approaching its boundary along the ray away from the second center, with arbitrary ray for coincident centers. This proves the assertion even at tangency. Taking the interior of the closure of rational times discards singleton equalities, including any irrational singleton. It gives \eqref{eq:intervals}.
+
+For an actual larger ball the half-width is the larger radius minus the smaller radius and the spatial distance. There are arbitrarily small balls centered arbitrarily near a given center, so \eqref{eq:radii} returns its true radius. Positive half-width midpoint is $\tau_j-\tau_i$. Taking differences through a common outer ball gives \eqref{eq:offset}. On $C_{ij}$,
+\[
+         w_{ik}-w_{jk}=r_j-r_i+|x_j-x_k|-|x_i-x_k|.
+\]
+The last difference lies between $-d_{ij}$ and $d_{ij}$ and approaches both endpoints by choosing large outer balls centered near $x_j$ and $x_i$. Thus \eqref{eq:metric} removes even the unknown radii.
+
+For a passing table give formal finite linear combinations of symbols $v_i$ the quadratic form $G$, quotient by its null space and identify the resulting real inner product space with $\R^s$. Indeed the rank is the supremum of the ranks of the finite principal matrices. The images have the prescribed distances by subtracting two columns, and $v_o=0$. Any other realization gives the same isometry on their span by polarization. Density makes that span full. This proves both directions.
+\end{proof}
+
+\begin{figure}[htbp]
+\centering\supportpanel
+\caption{A common spatial cross-section through two rest centers. The interval comes from the response comparison. Its midpoint is a timing offset. Its length contains the distance, which the range over common outer channels isolates.}
+\label{fig:support}
+\end{figure}
+
+\sthead{How much direction information is used.}
+An $s$-dimensional finite witness needs at least $s+1$ centers including its reference, by the rank bound for centered differences. Such witnesses exist by density. They certify a lower bound only. Ruling out all larger ranks requires the whole kernel or an independent prior upper bound. An array on one line of equal spatial position has zero width spread in \eqref{eq:metric}, irrespective of its time resolution. The two-axis test of \sref{sec:axes} uses additional spectral structure of a much smaller candidate class.
+
+\subsection{Stability of calibration and instability of exact zeros}
+
+\begin{proposition}[Errors after interval extraction]\label{prop:width}
+On a true dense finite-radius table assume estimates of all half-widths have uniform absolute error $\epsilon$. For midpoints assume the same error where both the inferred and true intervals are used. Use shared outer channels with both estimated widths strictly above $\epsilon$. Then the radius error is at most $\epsilon$, any inferred time difference has error at most $2\epsilon$, and the spatial distance error from the spread is at most $2\epsilon$. If all true distances in a selected matrix of $N$ nonreference centers and its reference are at most $D$, its Gram operator error is at most $6N\epsilon(D+\epsilon)$.
+\end{proposition}
+\begin{proof}
+Suprema preserve a uniform error. The retained outer channels are true outer channels and still approximate both extrema, since arbitrarily large ones may be used at either center. A difference of two widths or two midpoints costs at most $2\epsilon$. The half-range costs at most the same error. A squared distance error is bounded by $4\epsilon(D+\epsilon)$. Insert the three squared distances in \eqref{eq:gram}, then bound the operator norm by $N$ times the maximum entry. The min--max principle therefore protects any positive eigenvalue above this error and gives a threshold for a rank lower bound. No exact upper bound on rank follows from near-zero measured eigenvalues alone.
+\end{proof}
+
+\begin{counterexample}[Destruction of every response gap]\label{ce:mask}
+Suppose the off-diagonal complex pairings $C_{ij}(t)=\ip{X_i\Om}{T(t)X_j\Om}$ are nonzero for all distinct $i,j$ and all nonzero rational $t$. Such dense samples are available in the positive models of \sref{sec:sampling}. For all positive $\lambda$ outside a countable set, the arbitrarily small bounded change $H\mapsto H+\lambda Q$ discards every channel at the first step, despite finite-time continuity of all fixed moments.
+\end{counterexample}
+\begin{proof}
+The new pairings are $\ee^{\ii\lambda t}C_{ij}(t)$ because the columns are centered. At each nonzero rational $t$ the imaginary part is nonzero except on a discrete set of $\lambda$. Take the countable union over pairs and times. No open zero interval remains. Proposition~\ref{prop:duhamel} supplies the finite-time conclusion.
+\end{proof}
+
+On a fixed finite set of samples whose nonzero responses have a known minimum magnitude $\eta$, perturbation error strictly below $\eta/2$ permits thresholding at $\eta/2$. This recovers those samples only. Proposition~\ref{prop:width} begins after an interval error has been established. Neither result permits replacing the universal quantifier in \eqref{eq:order} by an arbitrary finite scan. The next constructions concern exact data.

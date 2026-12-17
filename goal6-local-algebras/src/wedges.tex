@@ -1,0 +1,84 @@
+\section{Dimension from wedge measurements}\label{sec:wedges}
+
+This construction still works when the entire bounded family consists of the identity algebra. Its input is the \emph{unlabelled family} $\mathscr W$ of all wedge algebras and the common vector state. Take their joint vacuum representation. Form the group $\Gr$ of finite products of their modular unitaries, without taking a topological closure. Define a family of actions by
+\begin{equation}\label{eq:intrinsicT}
+ \tl=\{\ad g:\ g\in\Gr,\quad g(hgh^{-1})=(hgh^{-1})g\ \text{for every }h\in\Gr\}.
+\end{equation}
+Only its action on $\mathscr W$ will be used. Define
+\begin{align}
+ P_{\mathscr W}(n)
+ &=\max_{\substack{M_i\in\mathscr W,\ S_i\in\tl\\1\le i\le n}}
+   \#\{(\one_{\{S(M_i)\subseteq S_i(M_i)\}})_{i=1}^n:S\in\tl\},\label{eq:wcount}\\
+ d_W&=\lim_{n\to\infty}\log P_{\mathscr W}(n)/\log n .\notag
+\end{align}
+Common-state isomorphisms transport modular groups because the GNS unitary intertwines $x\Om\mapsto x^*\Om$ on each wedge core and then the polar decompositions. Thus \eqref{eq:wcount} is intrinsic to these data.
+
+\begin{lemma}[Selecting the translations]\label{lem:g}
+Under \eqref{eq:wedge} with $d\ge3$ and the other assumptions of \sref{sec:setting}, $\tl$ acts on the wedges exactly by translations.
+\end{lemma}
+\begin{proof}
+Translations are faithful. If $U(a)=\one$, every momentum in the joint spectral support obeys $p\cdot a\in 2\pi\mathbb Z$. There is a nonzero momentum in the support by uniqueness of the vacuum and nontriviality. On its connected Lorentz orbit the pairing would be constant. Rotating a point with nonzero spatial part forces $\mathbf a=0$, and varying the energy by boosts gives $a^0=0$.
+
+The modular unitaries generate the image of the connected Poincar\'e cover. The finite-product argument in \tref{th:noIS} gives the Lorentz part in any $d$ in question. A translated boost multiplied by the inverse untranslated boost gives $U((1-\Lambda)a)$. A fixed boost of nonzero rapidity makes $1-\Lambda$ invertible on its two-plane. These planes together span all translations.
+
+Let $g$ act on translations by $gU(x)=U(Lx)g$. Then $U(x)gU(x)^{-1}=U(x-Lx)g$. Commuting with this conjugate implies, by cancellation and faithfulness,
+\[
+ L(x-Lx)=x-Lx .
+\]
+To prove $L=1$, let $z=x-Lx$. Since $Lz=z$ and $L$ preserves the Lorentz product, $Lx\cdot z=x\cdot z$, so $z^2=0$. Also $x\cdot z=0$ follows by expanding $(x-z)^2=x^2$. Taking $x=e_0$ shows $Le_0=e_0$, since a null vector orthogonal to $e_0$ vanishes. Now $e_0\cdot(x-Lx)=0$ for every $x$, so all these null differences vanish. Thus $g$ is a translation times a lift of the identity Lorentz transformation. The latter acts trivially on the family by covariance, even if it acts on vectors. Conversely translations commute with all their conjugates. This proves the assertion without differentiating a reconstructed boost matrix.
+\end{proof}
+
+\subsection{The binary score is exactly separated}
+For two concrete von Neumann algebras $A,M$ let
+\[
+ b(A,M)=\sup_{\substack{\rho_1,\rho_2\ {\rm normal\ states\ on}\ \mathcal B(\HH)\\
+              \rho_1|_M=\rho_2|_M,\quad 0\le e\le\one,\ e\in A}}
+       |(\rho_1-\rho_2)(e)| .
+\]
+The score is between zero and one and is monotone in $A$. For fixed $M$ it is lower semicontinuous for strongly continuous unitary conjugations of $A$ since it is a supremum of continuous functions. If $A\subseteq M$ it is zero. If $M\subsetneq A$ it is one. To see the latter statement, the distance of a self-adjoint $x$ to $M$ is its norm on the preannihilator of $M$, by ultraweak closure and Banach space duality. Hermitian symmetrization after a phase change preserves the tested real value. Such a normal functional of norm at most one has positive and negative parts of equal mass at most $1/2$ as it annihilates the identity. Normalize these to states, which agree on $M$, and use $e=(x+\one)/2$ for $\|x\|\le1$. This gives $b(A,M)\ge\dist(x,M)$, as in U.4. In a proper closed real subspace $M_{\rm sa}$ of $A_{\rm sa}$ the supremal distance from the unit ball is one. Indeed, subtracting a near-best approximant from a point outside and normalizing makes the distance arbitrarily close to one. Self-adjoint symmetrization gives the same distance to $M$.
+
+\begin{proposition}[Parallel wedge score]\label{prop:score}
+Write $M=\A(W_R)$ and $\alpha_a=\ad U(a)$. Then
+\[
+ b(\alpha_a M,M)=
+ \begin{cases}
+ 0 & a^1+a^0\ge0,\quad a^1-a^0\ge0,\\
+ 1 & \text{otherwise}.
+ \end{cases}
+\]
+In particular parallel wedge inclusions reflect geometric inclusion. Covariance gives the criterion for every oriented wedge.
+\end{proposition}
+\begin{proof}
+Edge translations preserve $M$, and the first line follows from isotony. An inward nonzero boundary shift is proper. Equality would give a vacuum-preserving normalizer commuting with $\Delta_M^{\ii t}$ by Tomita functoriality. The boost scales the nonzero null displacement, contradicting faithful translations. Hence a purely outward boundary shift gives a strict superalgebra and score one.
+
+Suppose the first null coordinate $a_+=a^1+a^0$ is negative. Drop the edge component. Under boosts of rapidity $s\to+\infty$ the null pair becomes $(\ee^s a_+,\ee^{-s}a_-)$. The score is unchanged, since this boost preserves $M$. For all sufficiently large $s$ add a nonnegative inward first coordinate to set the first coordinate to $-1$. This can only decrease the score by isotony. The resulting displacements converge to the pure outward shift $(-1,0)$. Lower semicontinuity implies that the original score is at least one. The other negative coordinate is handled by $s\to-\infty$ and interchanging the coordinates.
+\end{proof}
+
+\begin{theorem}[Wedge information count]\label{th:wcount}
+For $d\ge3$ in the stated class,
+\begin{equation}\label{eq:wbounds}
+   \big(\lfloor n/d\rfloor+1\big)^d
+    \le P_{\mathscr W}(n)\le (2n+2)^d,\qquad d_W=d .
+\end{equation}
+The same count results if inclusion is replaced by the rule $b<1/2$. In the binary experiment of U.4 with visibility $0<s\le1$, the optimal success probabilities are $1/2$ and $(1+s)/2$. Thus the measurements have a fixed optimal-score gap.
+\end{theorem}
+\begin{proof}
+By \lref{lem:g}, the variable action can be written $\alpha_a$ and each reference action $\alpha_{a_i}$. By \pref{prop:score} each test says that $a-a_i$ belongs to a closed wedge through zero. This is a conjunction of two affine inequalities in $d$ variables. Apply \lref{lem:sign}.
+
+For the lower bound use independent future null covectors $\ell_j(t,\mathbf x)=t+u_j\cdot\mathbf x$ with the spatial directions of \eqref{eq:nullgrid}. Their companion covectors are $\tilde\ell_j=-t+u_j\cdot\mathbf x$. Take $m=\lfloor n/d\rfloor$ and solve $\ell_j(a)=r_j+1/2$ independently for $r_j\in\{0,\ldots,m\}$. Choose $C$ larger than all absolute companion values at this finite collection. For direction $j$ and each $1\le l\le m$, take $M_{jl}=\A(W_{u_j})$ and reference translation $a_{jl}$ satisfying $\ell_j(a_{jl})=l$ and $\tilde\ell_j(a_{jl})=-C$. The two linear equations are independent. The second test always passes, so inclusion reports $r_j\ge l$. This gives $(m+1)^d$ distinct strings. Padding the list and taking logarithms proves the limit. The score and success assertions follow from \pref{prop:score} by swapping the states if necessary.
+\end{proof}
+
+\head{Information and calibration}The score gap concerns an optimized normal-state experiment. No finite list of available states is guaranteed to attain its supremum. Even for exact bits, a lower bound on the number of patterns seen in one sample is only a lower bound on the maximum in \eqref{eq:wcount}. On the common-frame realizations of III.T4.2, both $d_W$ and, under the small-region hypothesis, $d_B$ therefore equal $1+\rank R$. In V.5c the pure infinite-spin net gives $(d_B,d_W)=(0,4)$, while the visible scalar and its tensor product both give $(4,4)$. No test of these two integers distinguishes their joint cyclicity.
+
+\begin{corollary}[The interacting two-dimensional comparison]\label{cor:twoD}
+For Input~\ref{in:twist} and Counterexample~\ref{ce:intrepeat}, with both orientations retained, $d_B=d_\vac=d_\R=d_\Delta=d_W=2$. The energy dimension is two for the first and undefined for the second.
+\end{corollary}
+\begin{proof}
+There are two independent null forms already in $1+1$ dimensions. To justify use of the preceding proofs, the following replacements address the steps that used rotations.
+
+First, translations are faithful since the spectrum contains the positive mass-one hyperbola. A linear function $a^0\cosh s-a^1\sinh s$ taking only values in $2\pi\mathbb Z$ must vanish identically, as seen by differentiating at zero twice. The boosts form the whole connected Lorentz group and $1-\Lambda$ for a nonidentity boost is invertible. Lemma~\ref{lem:g}, \pref{prop:score} and the two-null-form count in \tref{th:wcount} now apply.
+
+Second, inside every $D_\rho$ we can arrange a centered nonzero self-adjoint probe with smooth vacuum vector and zero mean spatial momentum. In the first free doublet take a real even nonzero Cauchy bump supported strictly inside the interval, apply its Weyl operator and average over the three rotations as in \tref{th:twist}. Take the self-adjoint part and center. The two-particle component is nonzero because the average of the three real tensor squares has a nonzero trace on the mode plane. The vector is even in space. It is smooth since the one-particle wave functions are rapidly decreasing and smooth, the boost uses rapidity translation in invariant measure, and the exponential vector series with all polynomial particle-number factors converges locally uniformly with every fixed group derivative. In more detail, differentiating a tensor of degree $n$ to order $k$ produces at most $C_k(1+n)^k$ terms of norm at most $C_k^n$ on a compact group neighborhood, with denominator $\sqrt{n!}$. These vectors belong to the twisted space with the same representation. In the repeated example use the first copy.
+
+The signed boost step of \lref{lem:order} thus starts with $v=0$ for either sign, with no rotation needed. This proves order reflection. The two-tip count gives $d_B=2$. At any one fixed radius distinct centers and axes give distinct diamonds, hence distinct algebras. The continuous injection in \lref{lem:cube} then follows immediately from order reflection and the distance formula. The remaining parts of Theorem~\ref{th:metric} give $3\le h_\vac\le4$. For the real projections of Theorem~\ref{th:real}, order reflection holds even for inclusion of the real spaces $L_N$. Indeed their vectors are fixed by the Tomita operator in each containing wedge, so the boost inequality and the same localized probes prove this claim as well. Consequently a one-sided inclusion of $L_{B(D_r)}$ under a Poincar\'e flow would give an inclusion of the corresponding open diamonds of equal volume. This forces equality, since any strict failure of reverse containment gives an open difference outside the closure. Preserving both tips in the connected $1+1$ group forces the identity. Thus the first paragraph of Lemma~\ref{lem:signed} already excludes either derivative sign for a nonzero tangent, without the rotation average. For Corollary~\ref{cor:resolve} the inequality between resolvents also implies the geometric inclusion by the same probes. By \eqref{eq:inversegraph} the wedge domain and norm bounds required in \lref{lem:boost} still hold. Thus the projection and resolvent proofs apply with $k=3$. Finally apply \tref{th:twist} and Counterexample~\ref{ce:intrepeat}.
+\end{proof}

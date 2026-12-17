@@ -1,0 +1,147 @@
+\Needspace{8\baselineskip}
+\section{From a measured chart to clocks and wedges}\label{sec:clock}
+
+\subsection{The tests on the calibrated detector array}
+
+This section gives one sufficient construction in spatial ranks $s=3$ and $s=1$. For $s=3$ it also characterizes the indicated transports on realizable static data. A chart of a different rank is reported as such. It is never compressed to rank three by projection. Only in this section do we use half-spaces, constructed from the measured distances.
+
+For each rest wedge $W=a+W_u$ in the chart, form
+\begin{equation}\label{eq:static}
+       M(W)=\{X_i(t): i\in I_*,\ t\in\R,\ 
+                       a_i+th+\cl{D_{r_i}}\subset W\}'' .
+\end{equation}
+Containment here is strict on the compact closure. Rational times inside the allowed open sets suffice. The scalar test is
+$(x_i-\mathbf a)\cdot u>r_i+|\tau_i+t-a^0|$. There is no input list of wedge operators. The assignment is isotone and $T(b)$ sends it to the assignment shifted by $bh$. Write $M_u=M(W_u)$, $D_u(r)=D_{M_u}(r)$ when standard.
+
+\begin{definition}[Static and dynamical checks]\label{def:checks}
+Use the following tests, all on the common space of the recovered channels.
+\begin{enumerate}[label=\textup{C\arabic*.}]
+ \item The algebras in \eqref{eq:static} are standard and opposite rest wedges are commutants.
+ \item Choose orthonormal axes $e_1,\ldots,e_s$ in the chart and one number $\rho>0$. Write $c=\cosh\rho$, $b=\sinh\rho$. For every rest wedge $W$ require
+ \begin{equation}\label{eq:tilt}
+ \begin{aligned}
+       T_{j,\pm}(t)&=D_{e_j}(\pm\rho)T(t)D_{e_j}(\mp\rho),\\
+       \ad T_{j,\pm}(t)M(W)&=M(W+t(ch\pm b e_j)) .
+ \end{aligned}
+ \end{equation}
+ \item In spatial rank three, replace the factors of any word of at most $36$ coordinate boosts by the corresponding $D_{e_j}(r)$. Whenever the geometric product is a spatial rotation $R$, including the identity, the unitary product sends $M(W)$ onto $M(RW)$ for every rest wedge.
+\end{enumerate}
+The last check is empty in rank one. There is an optional time calibration on one centered wedge,
+\begin{equation}\label{eq:cal}
+          \mathrm{C4}\qquad J_{M_u}T(t)J_{M_u}=T(-t).
+\end{equation}
+\end{definition}
+
+The coordinate axes in C2--C3 are an auxiliary choice. One may test existence of a frame. A passing frame will yield the same output up to the chart isometry, as proved below. C2 uses only two tilts per basis direction, but arbitrary clock durations. It is enough to test the durations on any dense additive subgroup, since $M(W+t q)$ is defined by strict tests on compact probe supports. Indeed for $t_n\to t$, a generator strictly in the limiting wedge belongs to every sufficiently late one. For the other inclusion use the same argument on the opposite and C1. We do not restrict C3 to finitely many choices of its real parameters.
+
+\begin{proposition}[A response implementation of C1]\label{prop:static}
+Let $K(W)$ be the closed real span of $\Om$ and the individual columns of \eqref{eq:static}. A sufficient test for C1 is
+\[
+      \cl{K(W)+\ii K(W)}=\HH,\qquad K(W')=K(W)^\sharp,
+\]
+together with operator commutation of the two lists for $W,W'$. Then $K(W)=L(M(W))$. The polar data for each such wedge can be computed from the two-point real spaces. Commutation still has to be checked.
+\end{proposition}
+\begin{proof}
+Both algebras are cyclic by the first test. Commutation gives separation for each by cyclicity of the other. With $M=M(W)$, $N=M(W')$ we have
+\[
+     K(W)\subseteq L(M)\subseteq L(N)^\sharp\subseteq K(W')^\sharp=K(W).
+\]
+Symplectic double complement is real closure. Thus $L(N)=L(M')$, giving the same Tomita operator and modular conjugation for $N$ and $M'$. The inclusion $N\subseteq M'$ conjugates to $N'\subseteq M$, hence $M'\subseteq N$. The algebra test can be performed on matrix elements on a total domain by Theorem~\ref{th:tomo}.
+\end{proof}
+
+\begin{theorem}[Recovery from the three tests]\label{th:clock}
+On the bare ground-state experiment, a passing chart and C1--C3 give a covariant wedge system extending \eqref{eq:static}, with exact modular boosts. It has positive-energy translations $U$, unique invariant vacuum and a strongly continuous representation of the connected Poincar\'e cover. The original time has the unique decomposition
+\begin{align}
+ T(t)&=\uclock(t)Z(t),\qquad \uclock(t)=U(th),\label{eq:clockint}\\
+ \uclock(t)&=T(t/2)J_{M_u}T(-t/2)J_{M_u} .\label{eq:clockrecover}
+\end{align}
+Here $Z$ fixes the vacuum, normalizes every wedge separately and commutes with the reconstructed spacetime representation. Calibration C4 is equivalent to $Z=1$. If an extension in \mrk{W} has the supplied rest wedge assignment and clock, all three tests and C4 hold and the extension is unique. Without C4 the physical time in \eqref{eq:rays} is the recovered $\uclock$, and the distinction must be retained.
+\end{theorem}
+
+We prove the theorem in stages. Throughout, preservation of algebras in C2 and C3 is tested setwise. A phase equality on vectors is not inserted in these tests.
+
+\subsection{Eliminating the undetected commutators}
+
+Let $\mathfrak I$ be the group of vacuum-fixing unitaries normalizing each rest wedge algebra. It commutes pointwise with each modular unitary and conjugation for these algebras by transport of the closed Tomita graphs. $T(t)$ normalizes $\mathfrak I$. We will use the following two elementary facts about positive generators.
+
+\begin{lemma}[A positive group on an abelian algebra]\label{lem:abelian}
+If a strongly continuous unitary group $V(t)=\ee^{\ii tK}$ with $K\ge0$ normalizes an abelian von Neumann algebra $A$, it commutes with $A$ pointwise.
+\end{lemma}
+\begin{proof}
+Average any self-adjoint element in the group action against a smooth real compact kernel. The average $x\in A$ is norm differentiable under the action by differentiability of the kernel in $L^1$. Its derivative $y\in A$ commutes with $x$. Thus the derivative of $\ad V(t)(\exp(\ii m x))$ at zero is $\ii m\exp(\ii m x)y$ for every integer $m$. For $\xi\in\Dom K$ differentiate $V(t)\exp(\ii mx)\xi$ using the product with $V(t)\xi$. This proves domain invariance and
+\[
+              \ee^{-\ii mx}K\ee^{\ii mx}\xi=(K+my)\xi .
+\]
+Positivity for both signs and all integers forces the form of $y$ to vanish on the dense domain, so $y=0$. The entire orbit of the average is constant since its derivative is zero at every time. An approximate identity in the averaging variable gives the original element strongly. Decomposition into self-adjoint parts finishes the proof.
+\end{proof}
+
+\begin{lemma}[Central discrepancies vanish]\label{lem:central}
+Suppose $V(t)$ has nonnegative generator, and for a unitary $B$ the unitaries
+$C(t)=B V(t)B^*V(-t)$ commute with $B$ and with every $V(s)$. Then $C(t)=1$ for all $t$.
+\end{lemma}
+\begin{proof}
+The product law makes $C$ a strongly continuous group. It strongly commutes with $V$. Iteration gives $B^m V(t)B^{-m}=C(t)^m V(t)$ for all integers $m$. In the joint spectrum of the generators $(k,l)$ of $(V,C)$ this requires $k+ml\ge0$ for every integer, simultaneously outside a null set. Thus $l=0$.
+\end{proof}
+
+\begin{lemma}[Commuting laboratory and tilted groups]\label{lem:tilts}
+The groups $T,T_{j,\pm}$ commute pairwise at all times. Each rotation word satisfying C3 commutes with $T$.
+\end{lemma}
+\begin{proof}
+All the indicated time groups have positive generators and translate the indexed rest wedges. Their actions on $\mathfrak I$ are those of $T$ at the same time because the modular factors commute with $\mathfrak I$. Their pairwise commutators preserve every rest wedge and fix the vacuum. They also commute with $\mathfrak I$ because the actions on it commute. Hence those commutators lie in the group center of $\mathfrak I$. The von Neumann algebra generated by this center is abelian and normalized by $T$, so commutes with $T$ by Lemma~\ref{lem:abelian}. It commutes with all modular factors and thus all the tilted groups. Apply Lemma~\ref{lem:central} with one fixed unitary from the second group. For a rotation word $R_*$ the element $R_*T(t)R_*^*T(-t)$ again lies in the group center since time displacements are unchanged geometrically and $R_*$ commutes with $\mathfrak I$. Use the same lemmas.
+\end{proof}
+
+\subsection{Extracting time and the signed spatial generators}
+
+Define products of the now commuting groups by
+\begin{equation}\label{eq:canonical}
+ \begin{aligned}
+ B_j(t)&=T_{j,+}(v)T_{j,-}(v)T(-2v), & v&=t/(2(c-1)),\\
+ S_j(t)&=T_{j,+}(w)T_{j,-}(-w), & w&=t/(2b).
+ \end{aligned}
+\end{equation}
+These act on the rest family by displacements $th$ and $te_j$, respectively. Each commutes with $\mathfrak I$ since its total signed time there is zero. Consequently $B_i(t)B_j(-t)$ is central in $\mathfrak I$.
+
+\begin{lemma}[A finite length for testing returns]\label{lem:return}
+In spatial rank three C3 implies the same condition for all lengths. Arbitrary spatial rotations are products of the coordinate boosts.
+\end{lemma}
+\begin{proof}
+Let $K_i$ denote the coordinate Lorentz boost matrices in the Lie algebra. Use the three one-parameter groups generated by the $K_i$ and the three generated by $\ad_{\rm grp}(\exp K_i)K_j$ for $i<j$, where $\ad_{\rm grp}$ here means matrix conjugation. The latter generators are $\cosh(1)K_j+\sinh(1)[K_i,K_j]$ by multiplying the matrices. The six form a basis, since the three brackets are independent rotations. The product map in these six parameters has invertible differential at zero. It gives a smooth local section $s(g)$ of words of length at most $3+3\cdot3=12$ on an identity neighborhood. Finite products of that neighborhood cover the connected group.
+
+Work in the group of unitary words generated by $D_{e_j}(r)$ modulo its intersection with $\mathfrak I$. This is a group quotient since that intersection is central there. Use a star on words for the replacement of boosts by their unitaries. The class of $s(g)_*$ is locally multiplicative. Indeed $s(g)s(h)s(gh)^{-1}$ has length at most 36, so its replacement is in $\mathfrak I$ by C3. A short coordinate boost and its section give the same class by the length-13 comparison.
+
+For a path from the identity multiply the classes of sections of successive increments $g(t_i)^{-1}g(t_{i+1})$ on a fine partition. Require all increments inside each subinterval to lie in the section neighborhood. This is possible by compactness and gives the same class on every refinement by local multiplication. The class is invariant under homotopy fixing endpoints. Subdivide the parameter square finely enough that all increments within any small rectangle lie in the neighborhood. Multiplication along either pair of sides gives the diagonal increment. Interchange the two paths across each rectangle, with constant endpoint paths. A concatenated coordinate word has exactly its own class by the short-boost comparison.
+
+For an endpoint rotation the path can be deformed with endpoints fixed to a rotation path. Write $g=L(v)R$ with $L(v)$ the pure boost taking $h$ to $gh=(\sqrt{1+|v|^2},v)$, and replace $v$ along the path by $(1-\lambda)v$, $0\le\lambda\le1$. The decomposition is continuous, since the spatial block of $L(v)$ is $1+vv^T/(1+\sqrt{1+|v|^2})$. Each small rotation increment now has a section of length at most 12 acting geometrically by C3. Their product acts by the endpoint rotation, and the original replacement differs by a unitary preserving each rest wedge. This proves the assertion. Noncontractible rotation loops need not give the identity unitary at this step.
+\end{proof}
+
+\begin{proposition}[One time representative]\label{prop:clock}
+All $B_j$ of \eqref{eq:canonical} are identical. Write their common group as $\uclock$ and put $Z(t)=T(t)\uclock(-t)$. Then $Z(t)\in\mathfrak I$, and
+\[
+        D_{e_j}(\pm\rho)\uclock(t)D_{e_j}(\mp\rho)
+                   =\uclock(ct)S_j(\pm bt).
+\]
+The group $U(a)=\uclock(a^0)\prod_j S_j(a^j)$ has joint spectrum in the closed future cone. Its translation-invariant vectors are exactly the vacuum line.
+\end{proposition}
+\begin{proof}
+In rank one equality is automatic. Otherwise a quarter-turn sending $e_i$ to $e_j$ and $e_j$ to $-e_i$ is represented by a word by Lemma~\ref{lem:return}. By that lemma and the argument of Lemma~\ref{lem:tilts} it commutes with $T$. It transports the relevant modular groups by covariance of standard pairs. Since $D_{-e_i}(r)=D_{e_i}(-r)$ by C1, conjugation interchanges $B_i$ and $B_j$. It also fixes their quotient which lies in $\mathfrak I$. The quotient thus squares to the identity at all times, hence is trivial by halving time. Formula \eqref{eq:canonical} gives
+$T_{j,\pm}(t)=T(t)\uclock((c-1)t)S_j(\pm bt)$. Because $Z(t)\in\mathfrak I$ it commutes with the modular factors. This proves the displayed identity.
+
+Use $D=D_{e_j}(\rho)$. The inverse identity yields $\ad D(\uclock(ct)S_j(-bt))=\uclock(t)$. Solving for the second group and using $c^2-b^2=1$ gives
+\[
+       \ad D(S_j(t))=\uclock(bt) S_j(ct).
+\]
+Each transverse $S_k$ normalizes $M_{e_j}$ by the tested action and fixes the vacuum, hence commutes with $D$. This proves the boost formula on the translations at the one rapidity, and hence at all its integer multiples. In addition $D$ commutes with $Z$. All groups in \eqref{eq:canonical} commute with $T$, so $\uclock,S_j,Z$ have a joint spectral calculus. If their generators have joint spectral variables $p^0,l_1,\ldots,l_s,z_0$, positivity of every $D^m T(t)D^{-m}$ in the sense of its generator gives
+\[
+       \cosh(m\rho)p^0+\sinh(m\rho)l_j+z_0\ge0,\qquad m\in\mathbb Z .
+\]
+Divide by the hyperbolic cosine and use both infinities. This proves $p^0\ge |l_j|$. In rank three every spatial rotation word transports $\uclock,S_j$ geometrically as an action on the algebras. To infer the \emph{full} cone we do not assume that these spatial components already rotate as unitaries. Instead use the continuous boosts obtained next.
+
+\sthead{The translation theorem used here.}
+For a standard algebra $M$ and a strongly continuous positive-generator group $V(t)$ fixing $\Om$ and satisfying $\ad V(t)M\subseteq M$ for $t\ge0$, the Borchers relations are
+\begin{equation}\label{eq:borchers}
+             \ad D_M(r)V(t)=V(\ee^r t),\qquad J_M V(t)J_M=V(-t).
+\end{equation}
+This is the positive half-sided translation implication \cite[eqs.~(2.2)--(2.6)]{LL}, \cite[S02--S03]{IV}, applied to the real standard space of $M$. We use it first on $M_{e_j}$ for $\uclock(t)S_j(t)$, then on its commutant for $\uclock(t)S_j(-t)$. The two groups have nonnegative generators by the preceding argument. Both inclusions follow by their already proved action on rest wedges. Thus the two light directions scale oppositely at every rapidity. Addition and subtraction give the continuous geometric boost action on $U$, using transverse normalization as above.
+
+The joint translation spectrum is consequently invariant under every coordinate boost and hence under every connected Lorentz transformation by Lemma~\ref{lem:return} in rank three. Nonnegative energy then implies the full cone, since a spatial rotation and boost would give negative energy at a spacelike point. This also follows directly from $p^0\ge|l_1|$ in rank one. Equation~\eqref{eq:borchers} reverses $\uclock(t)$ under $J_{M_{e_j}}$ and preserves its kernel space. On that space $T(t)=Z(t)$. The conjugation commutes with $Z(t)$ because $Z(t)$ fixes this standard pair. The restriction of the positive generator of $T$ is therefore carried to its negative by the antiunitary, so vanishes. Simplicity of the original vacuum gives the kernel assertion. The vacuum is fixed by each factor throughout.
+\end{proof}

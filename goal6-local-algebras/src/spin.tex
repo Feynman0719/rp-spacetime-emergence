@@ -1,0 +1,112 @@
+\section{Excluding continuous spin at the representation level}\label{sec:spin}
+
+\subsection{Two distinct projections}
+In four dimensions use the massless nonzero part of the joint translation spectrum. The Wigner decomposition there uses the double cover of the Euclidean little group in two dimensions. In an irreducible fibre the translation part of that little group has spectral radius $\kappa=0$ for finite helicity and $\kappa>0$ for continuous spin \cite[\S4]{LMR}. Define $P_{\cs}$ as the central projector of the Poincar\'e representation onto the latter fibres, with the zero-momentum vacuum and massive fibres excluded. This definition counts direct integrals, even when no single $\kappa$ occurs as a summand. On separable spaces the type-I decomposition in this description is an external representation-theoretic input.
+
+\begin{proposition}[Exact spectral filter]\label{prop:spectral}
+For a fixed faithful preparation, $\sigma(P_{\cs})=0$ is equivalent to absence of continuous-spin subrepresentations. Equivalently, all prepared vectors in a total list have zero spectral weight on the massless fibres with $\kappa\in[1/n,n]$ for every integer $n\ge1$. Finite little-group dimension in almost every nonzero massless momentum fibre is sufficient. A mass gap above the vacuum is also sufficient.
+\end{proposition}
+\begin{proof}
+Faithfulness detects a nonzero projection. Countable exhaustion of the positive radii gives the second formulation. In a finite-dimensional unitary representation the commuting translations have a finite joint spectrum invariant under rotations. Its only possible point is the origin. The gap excludes the whole massless sheet away from the vacuum, since Lorentz covariance would put arbitrarily small positive energies in the spectrum. The projection can in principle be read from the representation determined by all translation and modular boost coefficients. The generator of a single time flow does not specify the little group.
+\end{proof}
+
+\head{A bounded version of the filter}In the induced representation based at a fixed standard null momentum, denote the two-dimensional normal translation subgroup of the little group by $V(a)$. On the inducing space average it with the normalized Gaussian of variance $s^2>0$ in each direction. The joint spectral theorem gives the bounded operator
+\[
+  D_s=\one-\int_{\R^2}\frac{\exp(-|a|^2/(2s^2))}{2\pi s^2} V(a)\rd^2 a,
+  \qquad D_s(\kappa)=1-\exp(-s^2\kappa^2/2).
+\]
+The second formula is scalar on each radius by the elementary Fourier transform of a Gaussian. The average commutes with rotations and little translations. Hence it extends fibrewise on the induced space, independently of the section used for transport. Set it to zero on the vacuum and all massive parts. Its support projection is $P_{\cs}$, so already $\sigma(D_s)=0$ at one fixed $s>0$ is an exact filter. This uses disintegration of the \emph{joint} representation. A single laboratory null rotation on arbitrary momenta is not the fibrewise operation. On the circle at radius $\kappa$ the little translations multiply by $\exp(\ii\kappa a\cdot(\cos\theta,\sin\theta))$. Their constant-vector coefficient is the angular average $J_0(\kappa|a|)$ used in the checks. A positive cutoff in radius alone could miss a sector at smaller $\kappa$.
+
+No uniform finite bound on the dimension of the global energy interval $\one_{[0,L]}(H)\HH$ is intended. This interval is infinite dimensional as soon as it contains a shell patch of positive measure. Even one helicity or one massive scalar has that property. An infinite collection of identical finite-helicity species has no continuous spin but has infinite fibre multiplicity. In the massive deformation the stable one-particle shell has multiplicity one. Its entire joint representation, including the multiparticle part, agrees with the free scalar.
+
+\begin{inputthm}[Longo--Morinelli--Rehren]\label{in:lmr}
+We use \cite[\S5, Thm.~8.5(a)]{LMR} in four dimensions. A positive-energy representation of the connected Poincar\'e cover acts covariantly on an isotone family of cyclic standard real wedge subspaces $L(W)$. Their modular unitaries are exactly the wedge boosts, and $ZL(W')\subset L(W)'$ for $Z=(1+\ii U(2\pi))/(1+\ii)$. If $\bigcap_{W\supseteq O}L(W)$ has dense complex span for some double cone, the representation contains no infinite-spin subrepresentation. The theorem is applied below to auxiliary standard subspaces, not directly to a possibly noncyclic double-cone algebra.
+\end{inputthm}
+
+\subsection{The joint local space has no continuous-spin part}
+
+We need the consequence of III.4b that $C=U(2\pi)$ agrees on $H_{\Loc}$ with the grading $\Gamma$ (the identity in the ordinary case). For the graded version assume a vacuum-preserving involutive grading commuting with $U$, preserving the wedges and giving normal graded commutation for opposite wedges, with the same standardness and modular boosts. This is the restricted-net use of Guido--Longo \cite[Prop.~2.4, Thms.~2.10--2.11]{GL} in III.4b--c. If $C=\Gamma$ is already known on the ambient space, this step is unnecessary.
+
+\begin{lemma}[A modular restriction for real subspaces]\label{lem:restriction}
+Suppose $S=J\Delta^{1/2}$ is the Tomita operator of a standard wedge. Let $L$ be a closed real subspace of $\operatorname{Fix}S$, invariant under every $\Delta^{\ii t}$. On $K=\cl{L+\ii L}$ it is standard, with modular group $\Delta^{\ii t}|_K$.
+\end{lemma}
+\begin{proof}
+The intersection $L\cap\ii L$ is zero because $S$ is antilinear. The operator on $L+\ii L$ taking $u+\ii v$ to $u-\ii v$ is closed in $K$ by taking the half-sum and the difference of both coordinates of a convergent graph pair. It is the restriction of $S$ to this domain. The complex space $K$ reduces $\log\Delta$ by invariance under the unitary group.
+
+For $\epsilon>0$ the operator $G_\epsilon=\exp(-\epsilon(\log\Delta)^2)$ is an integral of $\Delta^{\ii t}$ with real Gaussian weights. It preserves $L$ and $\Delta^{1/2}G_\epsilon$ is bounded. Approximate a vector of $K$ by vectors of $L+\ii L$ and then apply $G_\epsilon$. This gives graph approximation to each regularized vector. For a vector of $K\cap\Dom\Delta^{1/2}$ let $\epsilon\downarrow0$ and use dominated convergence for both graph coordinates. Closedness shows that the real-subspace Tomita operator has this whole domain and agrees there with $S$. Since $\Delta^{1/2}$ has dense range in $K$ on that domain, $J$ maps $K$ to itself and is onto by involutivity. The polar decomposition gives the assertion.
+\end{proof}
+
+\begin{proposition}[The restricted net used in III.2b and III.4b]\label{prop:restricted}
+In the setting above, $C=\Gamma$ on $H_{\Loc}$. Moreover $H_{\Loc}=\HH$ if and only if for every wedge $W$ the join of $B(D)$ for $\bar D\subset W$ equals $\A(W)$.
+\end{proposition}
+\begin{proof}
+For every open $R$ let $\mathcal N(R)$ be the join of the $B(D)$ with $\bar D\subset R$. Their common invariant space $H_{\Loc}$ reduces every $\mathcal N(R)$ since the bounded algebras form a directed system. Use the restricted algebras on that space. They are isotone, Poincar\'e covariant and graded. Normal commutation for spacelike separated opens follows on generators. Indeed, for two diamonds $D(a,b),D(c,d)$ with mutually spacelike compact closures, $b-c$ and $d-a$ lie outside the closed future cone. Find future null linear functionals $\ell,k$ with $\ell(b)<\ell(c)$ and $k(d)<k(a)$. For a vector outside the cone one may minimize $t+\mathbf u\cdot\mathbf x$ over $|\mathbf u|=1$. The functionals cannot be proportional by the strict inequalities and the tip orders. Choosing intermediate levels gives two opposite wedges separating the diamonds. To see that these are wedges, take the two independent future null normals to a back-to-back pair by going to the rest frame of their sum, and translate to the simultaneous level set. The claimed commutation thus follows from the wedge assumption. Passing to joins is valid by bounded strong density and the normal parity projections.
+
+Every spacelike cone as in \cite[\S2]{GL}, as well as every wedge, contains translates of any fixed closed bounded diamond for an open set of translations. For a cone this follows by scaling a ball in its interior. By \lref{lem:positive} the restricted vacuum is cyclic for each such algebra. For a wedge it is also separating, since $\mathcal N(W)\subset\A(W)$ and the vacuum lies in the restricted space. The restriction on $\mathcal N(W)$ is faithful and normal. Apply \lref{lem:restriction} to $L=\cl{\mathcal N(W)_{\rm sa}\Om}$, invariant by the geometric boosts. On the restricted space this is the real fixed space of the restricted algebra's Tomita operator, since graph approximation by algebra vectors followed by half-sums with their Tomita images approximates every fixed vector by self-adjoint ones. Thus its modular unitaries are the restricted boosts. They move the restricted algebra of \emph{every} open $R$ geometrically.
+
+These are the spacelike-cone cyclicity, normal commutation and modular covariance assumptions of \cite[\S2, Prop.~2.4 and Thm.~2.11]{GL}. The implementing representation there agrees with the given restriction, since both agree on all lifted wedge boosts, which generate the group by the finite-product argument below. Hence $C=\Gamma$ on $H_{\Loc}$. On a vacuum line this is immediate.
+
+If $H_{\Loc}=\HH$, \lref{lem:restriction} also identifies the two modular conjugations for $\mathcal N(W)$ and $\A(W)$ on the full space. Calling the common conjugation $J$, Tomita's theorem gives $\mathcal N(W)'=J\mathcal N(W)J\subset J\A(W)J=\A(W)'$. This reverses the original inclusion after taking commutants. Conversely, recovery of even one wedge suffices by its cyclicity and the definition of $H_{\Loc}$.
+\end{proof}
+
+\begin{theorem}[Projection obstruction without individual cyclicity]\label{th:noIS}
+Under the preceding four-dimensional hypotheses,
+\begin{equation}\label{eq:nois}
+ P_{\cs}E_{\Loc}=0,\qquad
+ E_{\Loc}\le\frac{\one+C\Gamma}{2},\qquad
+ \dist(\xi,H_{\Loc})\ge
+ \max\{\|P_{\cs}\xi\|,\tfrac12\|(\one-C\Gamma)\xi\|\}.
+\end{equation}
+In particular the spectral filter is necessary for joint cyclicity. It is insufficient even with a single massive scalar shell, the correct central rotation and the free wedge modular data.
+\end{theorem}
+\begin{proof}
+The central estimate follows from Proposition~\ref{prop:restricted}. We prove the first statement with fixed-size subspaces. For $r>0$ set
+\[
+ \begin{split}
+ K_r&=\cl{\Span_\C\{B(gD_r)\Om:g\in G\}},\\
+ L_r(W)&=\cl{\Span_\R\{B(gD_r)_{\rm sa}\Om:gD_r\subset W,\ g\in G\}},
+ \end{split}
+\]
+where $G$ is the connected Poincar\'e cover. The spans are over the indicated sets of vectors. $K_r$ reduces $U$ and the grading, lies in $H_{\Loc}$, and contains $\Om$. For each $g$ the set of translations moving $\cl{gD_r}$ into $W$ contains a nonempty open set. By \lref{lem:positive}, any vector orthogonal to $L_r(W)$ is orthogonal to all translates of every vector in $B(gD_r)_{\rm sa}\Om$. Self-adjoint decomposition gives $\cl{L_r(W)+\ii L_r(W)}=K_r$.
+
+Each $L_r(W)$ lies in $\operatorname{Fix}S_W$ and is invariant under the modular group, by exact boosts and covariance. Thus \lref{lem:restriction} applies. Isotony and covariance are immediate from the defining family. For opposite wedges, two self-adjoint homogeneous local operators give a real vacuum pairing if they commute and a purely imaginary one if both are odd. Mixed parities give zero. Multiplication of the odd vector by $-\ii$ therefore gives symplectic orthogonality. This is precisely the twist of Input~\ref{in:lmr} because $C=\Gamma$ on $K_r$.
+
+It remains to get a cyclic \emph{real-subspace} intersection on $K_r$. Choose $R>r$, take $a=a^*\in B(D_r)$, and let $\zeta\in K_r$ be orthogonal to $\bigcap_{W\supseteq D_R}L_r(W)$. Then $f(g)=\ip{\zeta}{U(g)a\Om}$ vanishes on a neighborhood of the identity, since $g\cl{D_r}\subset D_R$ there. We detail why this open zero set extends to the group. Right multiplication by a timelike translation flow admits the half-plane argument of \lref{lem:positive}. Right multiplication by the boost of any fixed wedge $Y$ containing $D_r$ admits a one-sided strip of height $\pi$ in rapidity, since $a\Om\in\Dom\Delta_Y^{1/2}$ and $U(\Lambda_Y(s))=\Delta_Y^{-\ii s/(2\pi)}$. Spectral integration gives analyticity in the strip and continuity to the real line. For every point of an open zero set, the flow thus gives zero for all real parameters. The union of its right translates is again open, so the process can be iterated.
+
+The timelike translations generate all translations. Translate wedges of the coordinate boost directions until they contain $D_r$ and then undo the translation by group multiplication. These boosts generate the connected Lorentz cover. Indeed their infinitesimal brackets give the rotations, and the span of all conjugates of the generating infinitesimals by finite products is invariant under each such bracket by differentiation. A basis of conjugates gives a product map with invertible differential at zero, hence an open subgroup, necessarily the whole connected group. Thus $f$ vanishes for all $g$. Varying $a$ yields $\zeta=0$ in $K_r$.
+
+Input~\ref{in:lmr} now applies on each $K_r$. A central type projector restricts to each reducing subrepresentation, so $P_{\cs}K_r=0$. Their closed span is $H_{\Loc}$. This proves the first relation, and the distance estimates follow by orthogonal projection. The last claim uses \tref{th:massive}.
+\end{proof}
+
+\head{Why the intermediate spaces matter}We did not assume that the closed orbit of one fixed bounded algebra is invariant under all larger algebras. Nor did we commute intersection with taking real vacuum vectors. The auxiliary intersection can be much larger. In the massive deformation the real wedge spaces are unchanged, while their operator intersections are scalar.
+
+\begin{corollary}[When the spectral filter alone is exact]\label{cor:fock}
+Consider the canonical Bose functor applied to an orthogonal sum of a finite-spin one-particle wedge system whose bounded real intersections have dense complex span at each radius and a countable sum of canonical irreducible continuous-spin Bose systems. Let $P_f$ project onto the first one-particle summand. For every double cone
+\[
+ E_O=E_{\Loc}=\Gamma_+(P_f)
+       =\one_{\F_+(\HH_f)}\otimes P_{\Om_\infty}.
+\]
+In this class the filter of \pref{prop:spectral} is equivalent to individual cyclicity everywhere. A nonzero finite part is exactly what is needed for nontriviality.
+\end{corollary}
+\begin{proof}
+An orthogonal sum of the indicated real wedge subspaces intersects coordinatewise. For the continuous-spin summands each intersection is zero by \cite[Thms.~6.1, 8.5]{LMR}. The free CCR lattice formula \cite[Prop.~9.1]{LMR} takes their intersection to the algebra generated by the intersected real space. Symmetric Fock factorization and totality of exponential vectors give the formula. Any nonzero continuous-spin summand appears already in the one-particle sector. In its absence the first summand gives cyclicity by the stipulated standardness, so \tref{th:noIS} proves the converse. The vacuum-only case is understood separately. The analogous single-field Fermi intersection uses the CAR formula of the same theorem and the grading. No direct-integral interchange beyond the stated sum is needed.
+\end{proof}
+
+The missing projection usually exceeds the continuous-spin projector. In the pure massless infinite-spin Fock example, two noncollinear massless momenta sum to a timelike one. Collinearity has product measure zero by the spherical measure on the shell. Thus the two-particle sector is missed despite having zero $P_{\cs}$ weight. In the massive example all of $\Om^\perp$ is missed with $P_{\cs}=0$.
+
+\subsection{A positive route using a mixed Gaussian record}
+
+\begin{proposition}[A sufficient record law]\label{prop:gauss}
+Suppose each wedge has identified generating unitaries $X_W(z)$, including adjoints by $z\mapsto-z$. Let the labels $z$ range densely in specified closed real subspaces $K(W)$ of a complex one-particle space. Assume their total complex span is dense, and all finite ordered records, with arbitrary choices of wedges, obey
+\[
+ \vac(X_{W_1}(z_1)\cdots X_{W_n}(z_n))
+  =\exp\left(-\tfrac12\|\textstyle\sum_j z_j\|^2
+       -\ii\sum_{i<j}\Im\ip{z_i}{z_j}\right).
+\]
+Assume the given transports send these labels covariantly to the transported subspaces. Then the wedge system with transports is unitarily the corresponding Weyl system. In particular for the one-particle sums of Corollary~\ref{cor:fock} the absence of a continuous-spin summand suffices. It suffices to specify the one-particle vectors up to a joint Gram kernel with the indicated real spans and transports.
+\end{proposition}
+\begin{proof}
+On symmetric Fock space take the Weyl normalization $W(z)W(y)=\exp(-\ii\Im\ip z y)W(z+y)$, $\vac(W(z))=\exp(-\|z\|^2/2)$. Sending record products on the vacuum to the corresponding Weyl products preserves every Gram entry by the formula with reversed adjoints. It thus defines an isometry on the linear span after removal of null vectors. The source span is dense since the generated von Neumann algebra has cyclic vacuum. The target span is dense by strong continuity of Weyl unitaries, the product law and the exponential-vector argument of Counterexample~\ref{ce:three}. The extended unitary intertwines each letter by left multiplication and intertwines the transports on this dense set by covariance. Taking von Neumann closures identifies the wedge families. For Gram data alone, quotient the complex formal span by its null space and complete. Isometric transport of the kernel extends to the completion, giving the same argument.
+\end{proof}
+
+Only a joint law works in this proposition. In the deformation example one-field vacuum vectors agree and \eqref{eq:four} detects the failure of a common scalar field. For a tensor product a Gaussian family describing only the visible factor fails the generation assumption. The exterior test applies with no Gaussian assumption.

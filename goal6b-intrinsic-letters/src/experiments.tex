@@ -1,0 +1,189 @@
+\clearpage
+\section{Numerical and formal checks}\label{sec:experiments}
+\noindent The calculations distinguish three questions. Can a finite inverse actually recover the off-vacuum blocks? Can a finite simulation suggest an incorrect continuum inference? Which parts survive translation to formal statements with all quantifiers explicit? The recorded run of \texttt{verify.py} contains 69 groups and 1378 rows of data. The CSV files record rounded values. Checks act on the unrounded quantities.
+
+\subsection{Inverting the ordered response}
+
+Take energies $0,1,1,2,3,3,3$ and six independently drawn centered self-adjoint contractions. Use the best conditioned square subsets of their columns at each energy, maximizing the smallest singular value. That value can also be obtained from the measured Gram matrices. Use the seven gaps $2\pi j/7$, $1\le j\le7$. The normalized inverse Fourier matrix has $\kappa=1$. A measurement routine constructs the real arrays by time evolution and commutators. A separate inverse receives the two arrays, spectrum, gaps and basis indices. It builds positive square roots of the sub-Gram matrices and the upper triangle of energy blocks including the full degenerate diagonal. Only after this step are the original operators used to check a single common unitary.
+
+Across the base case and ten perturbations the maximum entry error is less than $5\cdot10^{-12}$ after that alignment. Selected data follow. The last two columns use the operator norm and \eqref{eq:finiteerror} respectively, comparing a changed system to the base system in their canonical gauges.
+\begin{center}\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Change&Size&$\epsilon_1$&$\epsilon_2$&Distance&Upper bound\\
+\midrule
+$QXQ$ only&$10^{-4}$&0&$6.47\cdot10^{-6}$&$2.03\cdot10^{-5}$&0.00812\\
+$QXQ$ only&$10^{-2}$&0&$6.47\cdot10^{-4}$&$2.03\cdot10^{-3}$&0.812\\
+All blocks except mean&$10^{-4}$&$9.31\cdot10^{-6}$&$1.26\cdot10^{-5}$&$4.40\cdot10^{-5}$&0.259\\
+All blocks except mean&$10^{-2}$&$9.31\cdot10^{-4}$&$1.27\cdot10^{-3}$&$4.40\cdot10^{-3}$&26.1\\
+\bottomrule
+\end{tabular}
+\end{center}
+The upper bounds are rounded upwards. Even with $\sigma$ near $0.12$, the last bound exceeds the trivial diameter two. The guarantee is local in accuracy. A small perturbation of a column can change the gauge used for a whole degenerate space.
+
+\sthead{How small should a kick be?}
+In \texttt{kicks.csv} the target is $0.17011115$ to eight decimals. Reducing the step from $10^{-2}$ to $10^{-3}$ lowers the actual noiseless bias from $1.15\cdot10^{-5}$ to $1.15\cdot10^{-7}$. For an adverse $10^{-7}$ error in each reading the combined bound rises from $0.00154$ to $0.101$ (upper rounding). The selective experiment separately checks the unnormalized success-weighted signal. The finite decoder in \texttt{single\_mark.csv} checks two decoded channels from one bounded coupling.
+
+\noteBox{Limits of this inverse.}{These tests assume exact energy labels and do not handle model truncation, uncertain multiplicities or a continuum of frequencies. An exact finite matrix experiment cannot exhibit a proper future.}
+
+\clearpage
+\subsection{How chronology and warping hide different information}
+\noindent For the sector inversion \eqref{eq:sectorinv}, periodize $g(x,y)=h(x)h(y)$ with period four, where $h(x)=\exp(4-1/[x(1-x)])$ for $0<x<1$ and zero elsewhere in the period. Apply $\partial_{t_1}\partial_{t_2}\partial_{t_3}$ to all three responses to remove the Fourier axes. This symmetric differentiation respects the permutation rule. At $(1/4,0,11/20)$ the target is $-h''(1/4)h'(11/20)-h'(1/4)h''(11/20)\simeq141.444815$. Use 16384 samples of $h$ and the sector rule for the positive modes.
+
+\begin{center}
+\chronopanel
+\end{center}
+\noindent\textsf{\small\color{muted}The estimates before enforcing a contraction are read from \texttt{chronological.csv}. The ordered trials use positive gaps below one. The periodic construction need not vanish for long waits.}
+
+\smallskip
+At cutoff 256 the largest leakage on those five trials is $2.27\cdot10^{-7}$. The Hilbert--Schmidt rescaling for a small bounded perturbation reduces the reordered signal itself to $3.70\cdot10^{-7}$. We compare the rescaled Fourier sum to explicit finite matrix commutators at two triples. Exact invisibility at every ordered triple is a result of the continuous construction in Theorem~\ref{th:causal}.
+
+\begin{center}
+\warppanel
+\end{center}
+\noindent\textsf{\small\color{muted}A different mechanism in \texttt{warp.csv}. A fixed two-particle readout sees the change. All first responses of the paired operators remain equal under the deformation.}
+
+\smallskip
+Use mass one, longitudinal momenta $-1.2,-0.25,0.25,1.2$ and at most three particles, hence 35 states. Multiply matrix entries by the skew phase between their total momenta. Compare the two-particle column independently with the symmetrized sine formula \eqref{eq:warpsine}. The readout is fixed from the normalized commutator column at $\kappa=0.45$. There $S=-1.17529$ to five decimals. The first response at wait $0.37$ stays at $-0.140926$ to six decimals. Replacing both fields by sine quotients exposes a free cutoff defect, recorded separately in \texttt{bounded\_warp.csv}. The finite matrices supply no wedge-locality test.
+
+\clearpage
+\subsection{Field integrals and recovery of rank}
+
+\sthead{Scalar experiment.}
+Take the indicator of the unit ball, a limit of smooth positive profiles, with gain $g=1/2$. Its self-overlap at displacement $s$ is $V(s)=\pi(4+s)(2-s)^2/12$ on $[0,2]$ and zero above two. This follows by adding two spherical caps of height $1-s/2$. For separation $d>0$ and $t>0$, the massless imaginary part is
+\[
+ \frac{g^2}{4d}\int_{|d-t|}^{d+t}s V(s)\rd s .
+\]
+Indeed the light sphere contributes the angular average of $V$ at radius $t$ times $g^2t/2$. The substitution $s^2=d^2+t^2-2dt\cos\theta$ gives the formula. For positive mass add the radial tail of Section~\ref{sec:sampling}. Compare independently to the imaginary part of
+\[
+ \frac{g^2}{4\pi^2}\int_0^\infty
+ \frac{p^2}{\sqrt{p^2+m^2}}
+ \left(\frac{4\pi(\sin p-p\cos p)}{p^3}\right)^2
+ \sinc(pd)\,\ee^{\ii t\sqrt{p^2+m^2}}\rd p .
+\]
+For $p>P$ bound $|\sin p-p\cos p|$ by $p(1+1/P)$ and $|\sinc(pd)|$ by $1/(pd)$. The omitted integral is bounded by $4g^2(1+1/P)^2/(3dP^3)$. This controls the cutoff only. The comparison uses $P=500$, 24 Gauss points per unit interval, a 48-step tail recurrence and 48-point quadrature on each cap regime. All 60 comparisons at $m=0,0.8,1.5$ satisfy the displayed budget plus $10^{-12}$. The quadrature errors are empirical.
+
+An independent 42-level oscillator check tests the complex covariance of the bounded sine-plus-cosine pulse at twelve phases. It caught a sign error during development. With $C=\bar f g$ and $a=(|f|^2+|g|^2)/2$ the centered expectation is $\ee^{-a}(\ee^C-1)/(1+\sqrt2)^2$. Both the real and imaginary parts enter the comparison. This is a sensitive test even when the same zeros would be inferred from a wrong sign.
+
+\sthead{Two axes.}
+The angular calculation uses $110$ Laguerre and $96$ Legendre nodes before radial reduction, then a separate 65-decimal computation after radial reduction. For $a=1,2,3$, all weights and four pairs $(b,t)$ per weight, the absolute discrepancies from the formula in Theorem~\ref{th:axis} are below $10^{-11}$ and $10^{-53}$ respectively. Exact Gaussian rational arithmetic gives the span ranks $1$ versus $3,5,7$ at the selected imaginary waits. The Maxwell test separately integrates the spin-one polarizations.
+
+\sthead{Calibrating a finite array.}
+Use $s+2$ centers including a redundant point, radii $1/512$ and $3$, and rational times of step $1/256$ on $[-4,4]$. The simulator places two remote witness channels for each ordered pair. The estimator uses only Boolean responses to those witnesses. It recovers all sampled inclusion windows. The maximum distance errors at ranks $1,3,5$ are $0,0.000826,0.001107$ with upward rounding. The Gram eigenvalue threshold of Proposition~\ref{prop:width} returns precisely those ranks. Only rank three uses the four-dimensional massless detector formula. The other two use synthetic support data. This controlled test does not find optimal witness locations or certify unsampled zeros.
+
+\sthead{Identical, or just apparently identical, detectors.}
+For Proposition~\ref{prop:energyerror} use $D=d=1$ and opposite errors $+\eta,-\eta$. At $s=12$, $h=0.05$ and $\eta=10^{-11}$ the ratio interval lies in $[0.4249,0.4329]$, isolating $12$. At $h=0.02$ it includes neighboring dimensions. Smaller steps amplify errors. For Counterexample~\ref{ce:plane} use $f(r)=\exp(1-1/(1-r^2))$ inside the unit ball and zero outside. Compare two radial Fourier integrals, then evaluate the bounded four-pulse word by all $3^4$ Weyl terms. Use gain $0.2$, 160 radial and 88 angular nodes, and momentum cutoff 30. At masses $0,0.8,2$ the planar words agree within $10^{-13}$. Raising the fourth center by $0.1$ along the derivative direction changes the comparison by $2.46\cdot10^{-7}$ at zero mass. These are tests at a common cutoff. The planar identity at all orders uses the transverse measure calculation.
+
+\clearpage
+\subsection{Experiments with few outcomes}
+
+\noindent It matters which operations accompany a binary measurement. The scripts compare several settings and include failure cases. All the matrices below are finite. None has nontrivial half-sided dynamics. The constructions test different resource claims.
+
+\sthead{Three rotations on a fixed wedge.}
+In \texttt{axial\_generator.csv} work with twelve-dimensional matrices, a tracial state and an order-three rotation. Each half has three charge labels and two internal components. The shift of charge is cyclic. The two positive contractions in the first corner have a diagonal and a mixing part within each charge. We use both nonzero character conventions. For each gain $1/16,1/32,1/64,1/128$ the calculation forms the two diagonal corrections by spectral calculus. It retrieves the corner projection by thresholding the averaged projections, takes the three-point Fourier transform and extracts both positive operators and both partial isometries by polar decomposition.
+
+An independent test stacks the commutator matrices $P_j\otimes1-1\otimes P_j^{\mathsf T}$ for row-wise vectorization. The numerical nullity drops from six for two projections to one for all three. For the three projections the smallest retained singular value drops from about $0.00888$ to $0.00111$ across the indicated range of gains. Thus exact generation can have poor conditioning. The finite fixed algebra has a center. It tests only the decoding identities. The type conclusion of Lemma~\ref{lem:angular} requires a separate proof.
+
+\sthead{One laboratory observable at strict bandwidth.}
+In \texttt{binary\_band.csv} and \texttt{binary\_read.csv} use nineteen pairs of active blocks of dimension two and a ground state on the first summand. Include the passive summand and close the last graph at the upper boundary, giving dimension 154. The two spectral projections both have rank 77 and vacuum weight $1/2$. At $m=8$ and $w=8.0001$ the largest nonzero transfer is $8.0000195$. With simple finite energies, the word space reduces every energy projection. Repeatedly adding all adjacent energy nodes in the matrix support of $B$ therefore tests cyclicity. All 154 nodes are reached in 21 steps. This finite termination has no counterpart for a strictly band-limited observable on $\mathfrak C_m$.
+
+The decoder receives the binary matrix with fixed spectral addresses. It uses the inverse square root in Theorem~\ref{th:binary}, and recovers one six-dimensional target acting on both summands with entry error below $3\cdot10^{-11}$ for six choices of links. Changing a target by a positive rank-one term of norm $0.1$ changes only high sites in the specified example. The script tests equality of several short word vectors, in addition to checking the changed support.
+
+\sthead{One laboratory observable with a tail.}
+In \texttt{word\_depth.csv} use two energy cells and $k=2,\ldots,6$. The exact finite spectral orbit of a vector space is obtained by adjoining all its distinct spectral projections. This routine checks that both operators act identically on each preceding layer, that length $k$ is total, and that the least residual on the half-cell agrees with $2\sin(\pi/(4k-2))$ for the minus sign. At $k=2$ and $\tau=10^{-4}$ the chosen fifth moment changes by $1.72\cdot10^{-8}$, whereas the gauge distance is at least $0.9992$ by Proposition~\ref{prop:depthgap}. This compares an individual moment and a rigorous lower bound. The uniform upper bound on all moments of fixed length is proved separately in Theorem~\ref{th:depth}.
+
+\clearpage
+\subsection{What a short window costs}
+\sthead{Short windows at fixed probability.}
+The file \texttt{short\_window.csv} tests \eqref{eq:twowindows} on a three-dimensional target. Double it by the second-moment block in Theorem~\ref{th:binaryfuture}, then double again by \eqref{eq:projaverage}. Start with energies $0,1,3$ and shift each new copy by $L$ and $L^3$, respectively. Use $\tau=2\pi/L$, $\epsilon=2\pi/L^3$ and integrate each matrix element exactly before rounding. At $c=1/2$, $\eta=0.4$ and $L=16384$ the norm error on the initial corner is $0.000106$ rounded up. Taking both widths equal to $\tau$ gives an error above $0.83$. The calculation tests a noncommuting target and separately brackets the probability correction on a tilted vector. It varies high energies explicitly. It cannot realize the modular rescaling on the full algebra.
+
+\sthead{Reading a vector with two times.}
+For \texttt{window\_cost.csv} fix energies $0,1,2$ and denote their unit vectors by $\Om,e_1,e_2$. Let $B$ exchange $\Om$ with $v=(e_1+e_2)/\sqrt2$ and fix $w=(e_1-e_2)/\sqrt2$. Use a target reflection exchanging $\Om$ with $w$. Its column is orthogonal to $\Om,B\Om$. This suffices for the telescoping estimate of Proposition~\ref{prop:windowcost} in this finite control. For $0<b\le1$,
+\[
+  \delta_B(b)^2=2-\cos b-\cos(2b),\qquad
+  e^{-3\ii t/2}B_t\Om=\cos(t/2)v-\ii\sin(t/2)w .
+\]
+Use the two times $t=b/4$ and $s=3b/4$. Inverting the two coefficients recovers $w$ with absolute coefficient sum
+\[
+             \frac{\cos(t/2)+\cos(s/2)}{\sin((s-t)/2)}
+                       \sim \frac8b .
+\]
+The script also solves the complex linear system directly, and checks separate random words of lengths $1$ through $24$ at each width. Both the lower bound and this particular cost grow as the inverse width, even for exact vector recovery. The constants need not agree. No operator reconstruction outside the tested column is claimed for this pair of times.
+
+\begin{center}\costpanel\end{center}
+
+\sthead{Two tests of the role of the ambient algebra.}
+For Theorem~\ref{th:ternary}, take a three-level marker tensored with dimension $d=2,3,4$ in tracial coordinates, with energies $0,1,2$ on the first factor. Three times of spacing $2\pi/5$ on the uniform marker projection give commutant dimension $d^2$. Adding the encoded second projection reduces it to one. In \texttt{ternary.csv} even the three translates of the single three-outcome letter give that reduction. For Theorem~\ref{th:generic}, take $d=1,\ldots,6$ and $c=0.1,0.5,0.9$. Recover the matrix coefficients from $2E_{\max}+1$ equispaced phases with $L=1$. At $d=6,c=0.5$ the compressions have span dimension $36$ for powers of three and only $12$ for equally spaced energies. The latter comparison leaves the generated algebra undecided. A uniform packet of half-width $10^{-5}$ in place of each positive energy preserves the former rank.
+
+\clearpage
+\subsection{What the preparation can hide}
+
+\sthead{A residual symmetry.}
+For Theorem~\ref{th:marks} take two excited energies, each with multiplicity four, above a simple vacuum. Give $k$ general pure preparations with nonzero vacuum overlaps, $0\le k\le4$. In each excited eigenspace their projections have rank $k$ in this example. The marked orbit therefore has dimension $1+2k$. A commuting operator and its adjoint preserve the vacuum line, hence the operator acts on every prepared vector by its vacuum scalar. Its two unused blocks are arbitrary. The commutant has complex dimension $1+2(4-k)^2$. In \texttt{preparations.csv} a direct matrix nullity computation gives $33,19,9,3,1$ in order. A single density with distinct eigenvalues and a Fourier eigenbasis gives dimension one. The single stationary vacuum preparation leaves dimension $33$.
+
+\sthead{Information in small eigenvalues.}
+To isolate the discontinuous step of Theorem~\ref{th:statecode} take $n=4,6,\ldots,26$ and energies $0,\ldots,n-1$. Give the two sign spaces of each successive block
+\[
+         R(c)=\begin{pmatrix} c & \sqrt{1-c^2}\\ \sqrt{1-c^2}&-c\end{pmatrix}
+\]
+the corresponding consecutive normalized geometric eigenvalues $2^{-j}/(1-2^{-n})$, positive sign first. Use $c=0$ except in the last block, where the two versions use $0$ and $1/6$. Read three times the top left entry there by diagonalizing each density and alternating the signs. The answer changes by $1/2$. At $n=26$ the trace distance in the convention $\|\rho-\rho'\|_1$ is $2.49\cdot10^{-9}$, and the corresponding weighted difference with $h_0(E)=1+E^2$ is $1.50\cdot10^{-6}$. These finite codes demonstrate the spectral readout. They do not implement the whole infinite address space.
+
+\begin{center}\densitypanel\end{center}
+
+\sthead{A spectral phase at two scales.}
+In \texttt{gauge\_tail.csv} take a maximally entangled two-qubit vacuum, $H=1-P$, a first-qubit flip and a second-qubit diagonal sign. A 48-node Gaussian quadrature checks the spectral phase in Theorem~\ref{th:escape}. At $L=256$ the flip changes in norm by $4.79\cdot10^{-5}$. No finite boost can rescale this nonzero finite spectrum. Separately, at $r=2\log L$ on a positive ray with probability $\ee^{-p}\rd p$, the squared distance of the rescaled multiplier from $-1$ is
+\[
+   \frac4L\int_0^\infty\sin^2\big(\pi\ee^{-s^2}/2\big)\ee^{-s/L}\rd s
+              \le\frac{\pi^2\sqrt\pi}{2\sqrt2\,L}.
+\]
+Truncation at $s=10$ costs at most $\pi^2\exp(-200)/(40L)$ by the Gaussian tail estimate. The separate test \texttt{transfer\_offset.csv} uses $K=G/c+k_0$ with $k_0>0$ to check the shifted lower cutoff in Theorem~\ref{th:weight}.
+
+\clearpage
+\subsection{Rest generation and a weak odd signal}
+
+\sthead{A shrinking angular cap.}
+For Lemma~\ref{lem:propagate}, \texttt{rest\_frame.csv} computes determinants in the ten displacement and Lorentz coordinates. In homogeneous coordinates start with $K_u+aH^{\rm mat}$ for four choices $(u,a)$. Take $(e_1,2),(e_1,2+d)$ and $(xe_1+ze_j,2)$ for $j=2,3$, with $x=(1-d^2)/(1+d^2)$ and $z=2d/(1+d^2)$. Add their six pairwise brackets. In the second calculation replace each bracket by the conjugated tangent at rapidity $\log(1+d)$. Both determinants are nonzero in exact rational arithmetic for $d=2^{-j}$, $1\le j\le6$. The latter frame's condition number rises from about $247$ to $5.13\cdot10^6$. This illustrates the locality of the open-chart argument. It gives no uniform noise tolerance.
+
+\sthead{A long boost.}
+For five cosines of the two axes and seven rapidities, \texttt{rest\_moment.csv} conjugates the affine matrices directly and compares the resulting time margin and boost length with the proof. At $r=5$ the excess radial factor is $74.21$ before subdivision and below $1.000382$ at $32768$ steps. The limit itself is proved in the paper and Lean. The compact containment calculation in \texttt{rest\_tips.csv} tests both boost signs at expansion factors through $10^9$ and speeds through $0.999999$. The extremal transverse distances are attained parallel or antiparallel to $v$. With $\epsilon=(1-|v|)/6$ the smaller squared timelike margin at the last speed is $1/12000000000000$ by exact arithmetic.
+
+\sthead{Rank and parity.}
+A single truncated oscillator in \texttt{odd\_columns.csv} illustrates Counterexample~\ref{ce:oddlist}. Use $n$ levels from zero, $H$ equal to level number, $q=a+a^*$ and $Y=\sin(\lambda q)$ with $\lambda=0.9/\|q\|$. Functional calculus gives back $q$ by the arcsine. Its quarter-period translate gives the other quadrature, hence $a$ and $a^*$ and all matrix units by the simple spectrum of $a^*a$. Every $Y(t)\Om$ nevertheless has odd parity.
+
+At $n$ times $2\pi j/n$ the column matrix is a diagonal matrix of entries $Y_{l0}$ times an unnormalized unitary Fourier matrix. Every odd $l<n$ has a nonzero entry. Indeed its first term has modulus $\lambda^l/\sqrt{l!}$. A path of length $l+2k$ contributing to the next terms must traverse each of the first $l$ edges upward and has $k$ downward steps. Its weight is at most $\sqrt{l!}(n-1)^k$ and there are at most $\binom{l+2k}{k}$ paths. The relative sum of all later absolute terms is therefore at most
+\[
+     \sum_{k\ge1}\frac{l!}{k!(l+k)!}(\lambda^2(n-1))^k
+       \le \exp(0.81/(l+1))-1<1 ,
+\]
+since $\|q\|\ge\sqrt{n-1}$. The rank is exactly $\lfloor n/2\rfloor$. At $n=16$ default double-precision rank detection returns six instead of eight. At 65 decimal digits the smallest positive singular value is about $3.39\cdot10^{-19}$, computed by the position recurrence through degree $79$ with truncation error below $\ee/81!$ for the column. The discrepancy in numerical rank has a different cause from the exact absence of all even entries.
+
+\sthead{Three kicks.}
+In \texttt{odd\_warp.csv} take the four odd matrices $A,A,A,B$ from the 35-state calculation at times $-0.9,-0.2,0,0.05$, with the original gains. All words through length three in these slots agree between the free and twisted cases to $2\cdot10^{-11}$. For $\kappa=0.45$ the change in third response is $0.2288034$, by both nested commutators and eight ordered words. The last commutator's squared column norm is already $0.000363899$ at zero twist. The truncated modes lack the exact spacelike support used in Theorem~\ref{th:oddwarp}.
+
+\clearpage
+\subsection{Formal boundary and reproducibility}
+
+\noindent A fresh Lean 4.36.0 run compiles 38 modules and audits 324 named theorems. Gram and Depth construct Hilbert-space unitaries from total column and word data. Hierarchy handles Lie products under an explicit spectral hypothesis, stabilization and compression error. Reference, LongWait and Spectral prove blindness bounds for short words, both calibrated response formulas, finite pulse identities and local error estimates. ClockTest proves the irrational phase bound given spectral addition. We use the pinned Mathlib in \texttt{lean/PROOF\_MAP.md}, disable automatic implicit variables and treat warnings as errors. The observed dependencies are \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}P{.19\linewidth}Y Y@{}}
+\toprule
+\textbf{Step}&\textbf{Finite or abstract kernel}&\textbf{Separate mathematical obligation}\\
+\midrule
+Symmetry&Stabilizers, vacuum corners and Hilbert space separation&Modular covariance, direct integrals, equivalence of field representations\\
+Response&Column and commutator identities, order of information, matrix inequalities&Boundary uniqueness, spectral disintegration and the infinite inverse\\
+Costs&Norm bounds, support estimates and finite reconstruction errors&Transfer kernels, density of smoothed letters and Fourier inversion\\
+Axes&Multiplicities and algebra of transfer factors&Identification of the lowest modes and the joint representation on two axes\\
+Transport&Connected paths, boost subdivision, radius and two-tip inequalities&The local flow chart, holomorphic strips, modular inclusions and covariance\\
+Adversaries&Inclusions of spans and phase identities&Nonlocality of the continuum deformation and infinite-spin localization\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\sthead{What the other controls test.}
+For Counterexample~\ref{ce:amplification}, \texttt{blind\_words.csv} uses a rectangular isometry from five to seven levels. The extra two dimensions are invisible through all twelve tested lengths. Only infinite multiplicity allows the same ambient type. The degenerate average retains the entire equal-energy block. Qubits and paths test blindness at different orders. Additional controls cover dephasing, vector perturbations, response zeros, dyadic budgets, comparison graphs, signed time, grading and the two exterior optimizations in Part VI A. The charge table, circle character and spectator projection test finite identities only.
+
+\sthead{Reproduction.}
+From the release directory, \texttt{python3 -B -Werror verify.py} recomputes and compares every CSV table. Run \texttt{python3 -B lean/audit.py} to rebuild the proof modules and inspect their dependencies. The full replay in \texttt{qa/reproduce.py} also rebuilds both papers and checks links, destinations, counts and the release documentation. The manifest covers the release files except itself. Scratch products are outside the manifest.
+
+\noteBox{Interpretation.}{Numerical stability of a finite inverse, algebraic validity of a formal lemma and validity of a continuum physical hypothesis are different claims. Each entry of the proof index states which evidence is available. The remaining physical question is the origin of the accessible interactions.}

@@ -1,0 +1,67 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{vi-style}
+\hypersetup{pdftitle={Bounded local algebras and dimension from a state and a family of wedges}}
+\setcounter{tocdepth}{2}
+\numberwithin{equation}{section}
+\begin{document}
+\mast{TECHNICAL PAPER}{Bounded local algebras and dimension\\from a state and a family of wedges}{Exterior measurements, a massive counterexample and two counting laws}
+
+\noindent\textbf{Abstract.}
+In a vacuum representation of a covariant wedge net, one faithful normal preparation suffices to test joint cyclicity of the bounded intersections. Its optimal excess response on products of exterior wedge observables must tend to zero as the excluded double cone grows. A second, low vacuum probability test gives the exact missing weight for each region. A nonlinear test gives the exact joint deficit at unit cost. Finite semidefinite programs use overlaps of single-wedge words. No trial operator in the intersection is needed.
+
+We show why spectral information alone cannot replace these tests. In the geometric modular setting the locally generated subspace has zero continuous-spin weight. In the canonical infinite-spin Bose field, intersections for two pairs of opposite wedge directions remain cyclic. Three independent pairs have scalar intersection. For a massive scalar deformation we prove that every bounded intersection is scalar, although all wedge modular operators, conjugations and the full Poincar\'e representation agree with the ordinary massive theory. The proof uses two directions of exterior fields and particle parity. Fixed finite records converge to the free ones in a zero-deformation limit.
+
+Under ordered asymptotic completeness with one isolated massive shell, detection of the full shell suffices. At finite multiplicity a single prepared particle gives a positive threshold on the exterior test. The infimum of cyclic radii is recovered up to the question of attainment.
+
+Inclusion patterns of bounded algebras grow with exponent $2d$ if arbitrarily small diamonds are nontrivial. If one is nonscalar, $2d$ averaged bounded modular resolvent readings have joint range of positive $2d$-volume. A matching upper bound uses smooth probes. A modular wedge count has exponent $d$ even when all bounded algebras collapse. Free fields in different even dimensions can have identical time-axis diamond systems, vacuum and time translations.
+
+\medskip
+\noteBox{The key separation}{Excluding continuous spin is necessary for joint cyclicity. In the full class allowed by V.5b it is insufficient even with a mass gap, a single scalar particle and the geometric modular data. An upper bound on the number of bounded excitations can hold when no such excitation exists.}
+\noindent\textsf{\bfseries\color{ink}Where to find the conclusions}\par\smallskip
+\noindent\begin{tabularx}{\linewidth}{@{}Yl@{}}
+\toprule
+Question & Main statements \\ \midrule
+What exactly can records certify? & \ref{th:missing}, \ref{th:blind}, \ref{th:twoblocks}, \ref{th:unit}\\
+What is missed by spectral data? & \ref{th:massive}, \ref{th:instability}, \ref{th:noIS}\\
+How many wedge directions are needed? & \ref{prop:pairmass}, \ref{th:six}, \ref{cor:six}\\
+When is a single particle sufficient? & \ref{th:shell}, \ref{cor:oneparticle}, \ref{ce:bls}\\
+Which dimension is identified? & \ref{th:bounded}, \ref{th:metric}, \ref{th:real}, \ref{cor:resolve}, \ref{th:wcount}\\
+What can a single time axis lose? & \ref{lem:angular}, \ref{th:axisequal}\\
+\bottomrule
+\end{tabularx}
+\vfill
+\noindent\footnotesize\textsf{Companion to Parts I--V, v1.0\quad \textbar\quad Option A\quad \textbar\quad Research edition, December 2026}\\
+\textsf{The accompanying proof index distinguishes direct arguments, external inputs and Lean lemmas.}
+\normalsize
+
+\clearpage
+\begingroup
+\renewcommand{\contentsname}{Reading guide}
+\fontsize{8.80}{9.18}\selectfont
+\setlength{\parskip}{0pt}
+\tableofcontents
+\endgroup
+\input{src/setting}
+\input{src/obstructions}
+\input{src/exterior}
+\input{src/records}
+\input{src/dual}
+\input{src/spin}
+\input{src/directions}
+\input{src/phase}
+\input{src/twist}
+\input{src/scattering}
+\input{src/warping}
+\input{src/incidence}
+\input{src/metric}
+\input{src/responses}
+\input{src/wedges}
+\input{src/fields}
+\input{src/thermal}
+\input{src/bose}
+\input{src/conformal}
+\input{src/currents}
+\input{src/line}
+\input{src/validation}
+\input{src/references}
+\end{document}

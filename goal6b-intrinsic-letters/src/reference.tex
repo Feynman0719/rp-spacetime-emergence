@@ -1,0 +1,171 @@
+\subsection{Combining transfer regularity and chronological access}
+
+The negative example in Theorem~\ref{th:causal} used slow polynomial tails. It is important to ask whether the smoothness available to actual localized observables would rule out that mechanism. We first record a bound that also quantifies a limitation of any fixed smooth detector.
+
+\begin{lemma}[Transfer of a word from the vacuum]\label{lem:wordtail}
+For a family of self-adjoint contractions $D_i$ on the laboratory put
+\[
+  b(\lambda)=\sup_{i}\sup_{E\ge0}
+       \|\Ind_{[E+\lambda,\infty)}(H) D_i \Ind_{[0,E]}(H)\| .
+\]
+Here the supremum is over all names and all nonnegative energies. For any product $W$ of $j\ge1$ time translates from this family and $\Lambda>0$,
+\[
+          \|\Ind_{[\Lambda,\infty)}(H)W\Om\|\le j b(\Lambda/j).
+\]
+Uniform norm continuity at zero of the adjoint time orbits implies $b(\lambda)\to0$.
+\end{lemma}
+\begin{proof}
+At step $l$ from the right insert a projection to $[0,l\Lambda/j)$ after the action, starting with $P$ at step zero. At most $b(\Lambda/j)$ in norm is discarded at each step. Earlier errors are multiplied by contractions, and time shifts preserve the block norm. The last projected vector has no high component. For the last assertion first average each letter over $[-d,d]$ with common small $d$. This costs at most the uniform modulus on that interval. By \eqref{eq:box} the new block norm is at most $1/(d\lambda)$. Send $\lambda$ to infinity and then $d$ to zero.
+\end{proof}
+
+\begin{theorem}[Sharp chronological test with a fixed transfer weight]\label{th:regchron}
+Fix the bare laboratory and $F$ of Theorem~\ref{th:weight}. Give each letter an individual finite constant in \eqref{eq:transfer} with $K=H$. On this class chronology suffices through every order in Theorem~\ref{th:allorders} if either
+\begin{enumerate}
+ \item the absolutely continuous multiplicity vanishes on a set of positive measure in the positive half-axis, or
+ \item $\int_1^\infty F(p)p^{-2}\rd p=\infty$.
+\end{enumerate}
+If both fail, chronological responses through order two need not even identify a list satisfying \eqref{eq:total}. The counterexample can use norm-smooth letters satisfying the prescribed bounds.
+\end{theorem}
+\begin{proof}
+Only the second sufficient condition is new. A nonzero Fourier measure vanishing in the sense of Lemma~\ref{lem:hole} has absolutely continuous density $w$ satisfying
+\[
+                    \int_\R\frac{\log|w(p)|}{1+p^2}\rd p>-\infty .
+\]
+Indeed the proof there bounds the integrals of the negative logarithm on circles. Fatou gives integrability of its boundary values against the transported circle law, a Poisson density comparable to $(1+p^2)^{-1}$. The positive part is controlled by $|w|$.
+
+In the outer-variable step of Theorem~\ref{th:allorders} a block $X$ with $j$ slots is a finite sum of products of $j$ letters, with finitely many fixed transfer constants. By Lemma~\ref{lem:wordtail} the high tails on both $X\Om$ and $X^*\Om$ are bounded by $C\exp[-F(\Lambda/j)]$. By Cauchy--Schwarz the total variation of either corresponding spectral matrix measure above that threshold has the same bound with a changed constant. To see this, sum over disjoint sets and use orthogonality of the projections for both vectors. Thus the signed measure of the difference on $|p|\ge\Lambda$ obeys that estimate. As in Theorem~\ref{th:weight} it follows that
+$\int \exp(F(|p|/j)/2)|w(p)|\rd p<\infty$.
+Using $\log|w|\le\exp(F(|p|/j)/2)|w|-F(|p|/j)/2$ contradicts logarithmic integrability. This proves the required half-line uniqueness. All later steps of the time-order argument apply, since the brackets introduced by joining adjacent slots are finite blocks with fixed relative displacements.
+
+For the converse repeat the construction \eqref{eq:lost}--\eqref{eq:sectorinv} on one simple Lebesgue summand. Set
+\[
+     G(p)=1+F(p)+\log^2(1+p),\qquad f(p)=c\exp[-G(p)] ,
+                       \quad p>0 ,
+\]
+with small $c>0$. Use $g(s,t)=a(s)a(t)$ for a real compact smooth probability density supported strictly inside $(0,\infty)$ satisfying
+\[
+                   |\widehat a(p)|\le C\exp[-6G(2|p|)] .
+\]
+The translated box construction of Theorem~\ref{th:weight} with the indicated rescaled weight gives this bound, since the weight has finite logarithmic integral. Every summand of the Fourier density used in \eqref{eq:sectorinv} is a product of two such transforms at two of the three frequencies $-p,p-q,q$. For $M=\max(p,q)$, at least one of any two has modulus at least $M/2$, by the zero sum. Thus the kernel after division by $f(p)f(q)$ satisfies $|K(p,q)|\le C'\exp[-4G(M)]$. It is still nonzero and Hermitian by the same inverse.
+
+The rank-two letter from $f$ satisfies the transfer estimate because its only upward transition at positive separation starts at the vacuum, and $\|\Ind_{[\lambda,\infty)}f\|\le C''\exp[-F(\lambda)]$ by the extra logarithmic square. For the kernel use the Hilbert--Schmidt norm on $M\ge\lambda$, extracting $\exp[-F(\lambda)]$ and integrating the square of the remaining bound. All polynomially weighted kernels and vector tails are square integrable, giving norm smoothness by differentiation. Use compact-energy total columns in the other summands. This verifies all new requirements without changing the chronological cancellations.
+\end{proof}
+
+Thus on the threshold-zero time type the transfer weights that by themselves guarantee universal chronology are exactly the weights that force scalarity inside a physical rest wedge. This comparison concerns a \emph{uniform claim about the whole class of instruments}. The negative examples just built are laboratory operators, not pairs of local nets. Specific massless arrays can pass by a completely different mechanism, as in Corollary~\ref{cor:earlysamples}.
+
+\subsection{A reference chosen before the unknown experiment}\label{sub:independent}
+
+The binary codes above can be programmed with a target answer. A different question is whether a \emph{fixed} reference, chosen before seeing the system of unknown interactions, can measure any of them once independently made available. Unlike the coding problem, the input here includes the physical ability to insert an unknown $X$ or to read it out. We fix a family of known bounded self-adjoint reference contractions $D_i$. Use $\mathcal K_j$ for their word spaces alone, including all time shifts and the vacuum. All operators act on the given common Hilbert space. A known reference may also be specified up to a common unitary, in which case the recovered operators use the same convention.
+
+\begin{theorem}[The least response order of a fixed reference]\label{th:reference}
+The least response order sufficient to identify \emph{every} additional self-adjoint contraction $X$ by mixed measurements with this reference is
+\[
+             2\min\{j:\mathcal K_j=\HH\},
+\]
+where no finite order suffices if the set is empty. All orders suffice exactly when $\mathcal K_\infty=\HH$. The upper bounds use at most one occurrence of $X$ per record, and no comparison between different unknowns is required. The lower bounds allow any number of occurrences. This holds for independent time labels in \eqref{eq:allcomm}. It holds also in strictly chronological order if the reference orbits are entire in norm or if the laboratory satisfies the missing-frequency hypothesis in Theorem~\ref{th:causal}. No analyticity of the unknown is required in the first alternative.
+\end{theorem}
+\begin{proof}
+If $\mathcal K_j=\HH$, the matrix elements of $X$ between the corresponding word vectors determine it. They use moments through length $2j+1$. Inspect the proof of Theorem~\ref{th:allorders}. Each required measured bracket uses a sublist of the original slots with no repetitions beyond those in that list, since every use of a commutator merges disjoint blocks. Hence one occurrence suffices, and the missing-frequency proof also preserves this count. For entire reference orbits use stationarity to hold the one unknown slot fixed at zero. In each bracket order the allowable strict chronological times of the remaining slots contain a product of open intervals. Successive analytic uniqueness recovers the unrestricted data. Pure reference moments are known. The same argument on the increasing union treats infinite order.
+
+Conversely suppose $\mathcal K_{j-1}\ne\HH$ and choose a unit vector $\psi$ in its orthogonal complement. Compare $X=0$ with $X=|\psi\rangle\langle\psi|$. Every translate of the projection kills $\mathcal K_{j-1}$ since that space reduces time. In a word of length at most $2j$ containing the unknown, the two exterior strings of reference letters have total length at most $2j-1$. At least one has length at most $j-1$, so the word has zero vacuum mean in both cases. Thus response order $2j-1$ cannot suffice. This argument even permits equal-time products and all complex moments. For $\mathcal K_\infty\ne\HH$ choose $\psi$ perpendicular to it to defeat all orders at once. The two choices have different norms and are inequivalent under any gauge. They are tests on arbitrary unknowns, with no promise of localization. If a nonzero unknown is required in both experiments use two different nonzero multiples of the projection.
+\end{proof}
+
+\sthead{First consequence on $\mathfrak C_m$.}
+A finite reference cannot have $\mathcal K_1=\HH$ by spectral multiplicity. In contrast one known reflection with $\mathcal K_2=\HH$ exists by Theorem~\ref{th:depth}. Fix its terminal action to be the identity, independently of any unknown. Thus among finite reference families the optimal response order is exactly \emph{four}, even for chronological measurements at zero threshold. One balanced binary reference suffices. Its entire time orbit disqualifies it from the response-gap screen of \sref{sec:chart}. It is an instrument for identification, not a proposed localized letter. A countable reference can bring the order down to two. We give such a construction next.
+
+\begin{proposition}[Two fixed waits and an exact norm comparison]\label{prop:tomometer}
+Take the known controls
+\[
+          D(e)=|e\rangle\langle\Om|+|\Om\rangle\langle e|
+\]
+for a countable dense subset of the unit sphere of $\Ho$ consisting of compact-energy vectors. Such a subset exists by spectral truncation and separability. Use any fixed $a,b>0$. One may keep a single unknown at time zero, use $A=\alpha_{-a}D(e)$ before it and $B=\alpha_b D(f)$ after it. For $X=X^*$ of mean $m_X$,
+\begin{align}
+ R(A,X)&=-2\im\ip{T(-a)e}{X\Om},\label{eq:probeone}\\
+ S(A,X,B)&=-2\re\ip{T(-a)e}{(X-m_X\one)T(b)f}.\label{eq:probetwo}
+\end{align}
+These two real functions and the mean identify $X$ in the reference frame. For the difference of two unknowns write $Z=X-Y-\vac(X-Y)\one$. Let $r,s$ denote half the suprema of the absolute response differences in the two equations. Then
+\begin{equation}\label{eq:metersnorm}
+ r=\|Z\Om\|,\qquad s=\|QZQ\|,\qquad
+ \max(r,s)\le\|Z\|\le\frac{s+\sqrt{s^2+4r^2}}{2}.
+\end{equation}
+The upper bound is attained. So is the lower bound when $\dim\Ho\ge2$.
+\end{proposition}
+\begin{proof}
+Set $u=T(-a)e$ and $v=T(b)f$. The two outside terms in the expansion of the double commutator are $\ip u{Xv}$ and its conjugate. The two subtracted terms are $m_X\ip uv$ and its conjugate. This proves \eqref{eq:probetwo}, and \eqref{eq:probeone} is direct. Stationarity puts all three slots at nonnegative times by one common shift. The two unit spheres after translation are densely sampled including all phases, giving the two norm equalities by complex duality. In the decomposition $\C\Om\oplus\Ho$, the absolute quadratic form on a vector of component norms $c,d$ is bounded by $2rcd+sd^2$. Taking its maximum on $c^2+d^2=1$ gives the upper bound. It is attained by a rank-one excited block of size $s$ in the direction of the off-diagonal column of norm $r$. Choose the rank-one block orthogonal to that column for the lower bound. Scale examples if needed to keep the individual operators contractions. Add $|\vac(X-Y)|$ for an upper bound on $\|X-Y\|$.
+
+For explicit entries take a compact-energy orthonormal basis $e_j$ and include $e_j,\ii e_j$ among the names. Such a basis is obtained by Gram--Schmidt on a total compact-energy sequence. The two phases in the early slot give the real and imaginary parts separately. In left and right bases $T(-a)e_j,T(b)e_j$ a $p$ by $q$ centered block has operator error at most $\epsilon\sqrt{pq/2}$ for absolute errors $\epsilon$ per second response, by its Hilbert--Schmidt norm. The corresponding first-column bound is $\epsilon\sqrt{p/2}$. The dimension-free comparison in \eqref{eq:metersnorm} uses the \emph{whole dense sphere}, not just a basis.
+\end{proof}
+
+\begin{proposition}[Why the finite smooth reference cannot give this stability]\label{prop:refunstable}
+Suppose $H$ is unbounded and $b(\lambda)\to0$ for the reference in Lemma~\ref{lem:wordtail}. For $X_\Lambda=\Ind_{[\Lambda,\infty)}(H)$ and the zero unknown, all complex word differences of lengths at most $n\ge2$ are bounded uniformly in the named slots and times by
+\[
+                       (n-1)^2 b(\Lambda/(n-1))^2 .
+\]
+The corresponding response differences are at most $2^{n-1}$ times that bound. No fixed order then has a uniformly continuous inverse into operator norm, even for the norm of the unknown. This includes every finite norm-continuous reference.
+\end{proposition}
+\begin{proof}
+Take $\Lambda>0$. If there is an occurrence of the projection, use the strings outside the first and last occurrences to produce the two vacuum vectors. Insert the projection on both vectors, using its square if it occurs just once. Either an empty exterior gives zero, or each projected vector has norm at most $(n-1)b(\Lambda/(n-1))$ by Lemma~\ref{lem:wordtail} and monotonicity. Everything in between is a contraction. Expand the nested bracket for the response bound. Yet $X_\Lambda$ commutes with time and has norm one. Conversely the controls of Proposition~\ref{prop:tomometer} have $b(\lambda)=1$ at every $\lambda>0$ for unbounded $H$, by approximation of a unit high-energy vector. Uniform precision there is a strong control resource.
+\end{proof}
+
+A single fixed reference with four kicks and a countable family with two therefore solve different control problems. Neither theorem postulates a wedge or needs the target to construct the reference. Both require access to the unknown interactions. An experiment measuring only the reference at all times supplies no evidence about which other interactions actually exist.
+
+\begin{corollary}[Rank at each order with one unknown slot]\label{cor:refrank}
+In finite dimension put $\mathcal K_{-1}=0$, $L_i=\mathcal K_i\ominus\mathcal K_{i-1}$ and $d_i=\dim_\C L_i$. The real rank on Hermitian unknowns of the measurements in Theorem~\ref{th:reference} through order $l$ with exactly one unknown slot, including its mean, is
+\[
+                          \sum_{i+j\le l} d_i d_j .
+\]
+\end{corollary}
+\begin{proof}
+They are equivalent to the blocks of the unknown between $L_i,L_j$ for $i+j\le l$. Indeed bracket expansion uses only the corresponding word matrix elements, absorbing the time of the unknown into the exterior reference strings by stationarity. Conversely Theorem~\ref{th:allorders} recovers these matrix elements with just one unknown slot. The inverse on differences is linear since each product of lower means uses the unknown at most once. The two block indices can be interchanged. Each diagonal block has real dimension $d_i^2$ and each unordered off-diagonal pair contributes $2d_i d_j$. These choices are independent on Hermitian matrices. Restricting to contractions preserves the dimension of the linear span.
+\end{proof}
+
+\clearpage
+\subsection{A complete small experiment}
+Take energies $0,1,1,2,2$, $\Om=e_0$ and
+\[
+   f,h=(e_1\pm e_3)/\sqrt{2},\qquad
+   g,k=(e_2\pm e_4)/\sqrt{2}.
+\]
+One reflection exchanges $\Om,f$ and $h,g$, fixing $k$. Time translates of $f$ span $e_1,e_3$. The second application reaches $g$, whose translates complete the space. Thus $(d_0,d_1,d_2)=(1,2,2)$. Put the unknown at time zero modulo $2\pi$. Give each reference slot five equally spaced phases in one period. Add full periods to make times strictly increasing. Each variable has frequencies from $-2$ to $2$, so this grid loses no coefficient by discrete Fourier orthogonality. For $l=0,\ldots,4$ the exact ranks are $1,5,13,21,25$. The computation in \texttt{fixed\_reference.csv} checks them by singular values from a real Hermitian basis. It compares the trace calculation of the measurement rows with direct nested derivatives. At order four there are $\sum_{j=0}^4(j+1)5^j=3711$ observations and the recovered coefficient vector has Euclidean error below $10^{-12}$.
+
+\begin{center}
+\small
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+Order & Records & Real rank & Nullity & Smallest positive singular value & Condition ratio\\
+\midrule
+0 & 1 & 1 & 24 & 1.00000 & 1.00\\
+1 & 11 & 5 & 20 & 1.00000 & 2.24\\
+2 & 86 & 13 & 12 & 0.57479 & 15.13\\
+3 & 586 & 21 & 4 & 0.57479 & 54.00\\
+4 & 3711 & 25 & 0 & 0.44716 & 234.65\\
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent These are cumulative counts. The last column divides the largest singular value by the smallest positive one in Hilbert--Schmidt coordinates, with no row normalization. At orders below four the ratio applies only to the detected subspace.
+
+\sthead{Small coupling.}
+Vary the same reference by taking
+\[
+        f=c e_1+t e_3,\qquad h=t e_1-c e_3,\qquad
+        c=\sqrt{1-t^2},\qquad 0<t<1 .
+\]
+The span argument is unchanged. Take the unknown $X=|e_2\rangle\langle e_2|$ versus zero. For a length-five word with one unknown to contribute it must have two reference letters on each side. The overlap of a time shift of $f$ with $h$ is at most $2ct$. Hence after two letters the $e_2$ component has magnitude at most $\sqrt2\,t$ since only the image of $h$ contributes. Each term has absolute value at most $2t^2$. The fourth response has at most sixteen terms, so the signal is bounded by $32t^2$, uniformly in time. No lower order detects this projection. At fixed dimension the choice of the reference therefore matters even when every exact rank is unchanged.
+
+\begin{center}
+\small
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+$t$ & Rank & Condition ratio & Largest signal on grid & $32t^2$\\
+\midrule
+$2^{-1}$  &25& $3.29\cdot10^2$ & $1.357$ & $8.000$\\
+$2^{-4}$  &25& $1.07\cdot10^3$ & $2.816\cdot10^{-2}$ & $1.250\cdot10^{-1}$\\
+$2^{-7}$  &25& $6.87\cdot10^4$ & $4.416\cdot10^{-4}$ & $1.953\cdot10^{-3}$\\
+$2^{-10}$ &25& $4.40\cdot10^6$ & $6.901\cdot10^{-6}$ & $3.052\cdot10^{-5}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent The selected rows of \texttt{reference\_condition.csv} use the order-four design above. The deterioration is consistent with the uniform bound, which was proved without interpolation.
+
+\sthead{Fixed waits.}
+For comparison \texttt{reference\_waits.csv} tests ten seven-dimensional matrices with $a=0.317$, $b=0.463$. For $r=0.24$, $s=0.41$ the two extremizers of \eqref{eq:metersnorm} give centered norms $0.41$ and approximately $0.5206343$. The inversion uses a basis and its phases. The test of the suprema evaluates additional unit vectors in the maximizing directions.

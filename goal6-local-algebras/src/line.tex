@@ -1,0 +1,94 @@
+\subsection{Different spacetimes with identical data on a whole time axis}\label{sub:line}
+
+The obstruction to a universal thermal dimension is stronger than unequal growth powers at fixed dimension. Even complete knowledge of the algebras for \emph{all} diamonds based on one time axis, their products, the state and the physical time translations does not identify the dimension. The following example does not rely on a hidden sector. Every individual diamond has cyclic vacuum in both realizations.
+
+For an open bounded interval $I$ on a time axis write $D(I)$ for the diamond with its endpoints as tips. Let
+\[
+ \mathcal C_n=L^2(\R_+,p^{2n-1}\rd p),\qquad
+ \mathcal C_n(I)=\cl{\{\hat f|_{\R_+}:f\in C_c^\infty(I,\R)\}}^{\,\mathcal C_n}
+ \quad(n=1,2,\ldots),
+\]
+where the closure is real, $\hat f(p)=\int\exp(\ii pt) f(t)\rd t$, and time translations multiply by $\exp(\ii pt)$. A fixed positive Fourier normalization makes no difference to these spaces.
+
+\begin{inputthm}[Time-axis real systems in four dimensions]\label{in:line}
+The four-dimensional massless free field with paired integer helicities $\pm h$, $h\ge1$, has a single complex unitary identification of its one-particle space, physical time translations and all real diamond spaces on the axis with
+\begin{equation}\label{eq:pairedaxis}
+         I\longmapsto\bigoplus_{j\ge h}\mathcal C_{j+1}(I)^{\oplus 2(2j+1)} .
+\end{equation}
+This is the combination of \cite[Prop.~3.5, \S3.5, first part of \S4, Cor.~4.3 and \S6]{LM}. More explicitly the interval net is isotone, local and cyclic with the indicated positive-energy M\"obius action and interval modular dilations. On the circle these hypotheses determine the real-subspace system up to covariant unitary equivalence. The current of lowest weight $n$ there has exactly the real supported spaces above. The decomposition of the restricted representation gives $2(2j+1)$ copies of lowest weight $j+1$. The direct sum of their current nets has the same five properties, coordinatewise. This yields the real-space conclusion, which would not follow from agreement of the rotation eigenvalue list alone.
+\end{inputthm}
+
+\begin{lemma}[A scalar in higher even dimension]\label{lem:angular}
+Let $D=4+2a$ for an integer $a\ge0$ and $s=D-1$. A real free massless scalar in $D$ dimensions satisfies the wedge assumptions and has cyclic diamond intersections. On a time axis its one-particle real diamond system with time translations is unitarily equivalent to
+\[
+ I\longmapsto\bigoplus_{\ell\ge0}
+     \mathcal C_{\ell+a+1}(I)^{\oplus d_{\ell,s}},
+ \qquad
+ d_{\ell,s}=\frac{2\ell+s-2}{s-2}\binom{\ell+s-3}{s-3}.
+\]
+\end{lemma}
+\begin{proof}
+\emph{Which diamond subspace is used.}
+On the massless shell use $\rd^s\mathbf p/(2|\mathbf p|)$, the scalar Lorentz action by pullback, and the closed real span of positive-frequency restrictions of real tests in a wedge. For clarity the modular normalization works in all these dimensions. In the right wedge write $U(\Lambda(t))=\exp(\ii tK)$ and $(Jv)(p)=\overline{v(-jp)}$ with $j$ the edge reflection. The antiunitary $J$ commutes with the boost group, hence sends $K$ to $-K$. Thus $S=J\exp(-\pi K)$ is a closed antilinear involution on its dense domain, whose real fixed space has complex span the domain by taking half-sums and differences with $S$. For each wedge test $f$ the function $\hat f(\Lambda(-z)p)$ extends to $0\le\Im z\le\pi$ in shell norm by the imaginary part bound and compact-support integration by parts in Lemma~\ref{lem:prism}, now in $D$ dimensions. Near zero the shell measure is locally finite. At $\ii\pi$ the boundary value is $J f^+$. Applying spectral cutoffs proves $S f^+=f^+$.
+
+The real test space after closure is invariant under the boosts and has dense complex span by the proof of Lemma~\ref{lem:positive}, which uses only the nonzero shell and local bumps. The Gaussian graph-core argument of Lemma~\ref{lem:restriction} therefore identifies its Tomita operator with $S$ on the whole one-particle space. The proof of that lemma applies verbatim to this closed involution with the displayed polar factors. Reflection by $J$ takes the real tests to those in the opposite wedge, so the opposite space is the symplectic complement. Indeed for a standard real space the Tomita operator of the complement is the adjoint involution. This follows from the defining real pairings on its real core and the decomposition of vectors into two real parts. Its fixed space here is $J\operatorname{Fix} S$. The free functor gives standard dual wedges and exact boosts. The future spectrum and unique vacuum follow from positive one-particle energies almost everywhere. The ball-identification proof of Proposition~\ref{prop:ball} holds unchanged for spatial dimension $s\ge3$, since both Fourier weights and their inverses are locally integrable. Hence the real space of $D(I)$ is exactly the closure of the restrictions of real spacetime tests in $D(I)$. It is cyclic by the same positive-energy argument.
+
+\emph{Angular decomposition.}
+On the sphere $S^{s-1}$ use a real orthonormal basis of restrictions of homogeneous harmonic polynomials of each degree $\ell$. We recall the count. On homogeneous polynomials give the monomials $x^\alpha$ squared norm $\alpha!$ and make them orthogonal. The adjoint of the Laplacian is multiplication by $|x|^2$, which is injective. Thus each space of degree $\ell$ is the direct sum of its harmonic part and $|x|^2$ times the degree $\ell-2$ space. The dimension difference is
+$\binom{\ell+s-1}{s-1}-\binom{\ell+s-3}{s-1}=d_{\ell,s}$,
+with the second term zero for $\ell<2$. Restriction to the sphere is injective on homogeneous polynomials. Different harmonic degrees are orthogonal by Green's identity on the unit ball, since the exterior normal derivative there multiplies the restriction by its degree. Iteration gives all polynomial restrictions, dense on the sphere by polynomial approximation. In particular degree $\ell$ harmonics are orthogonal to every polynomial of degree below $\ell$.
+
+\emph{The real support condition.}
+Write the null momentum as $(p,p\theta)$ with $p>0$. The measure is proportional to $p^{s-2}\rd p\,\rd\theta$. In one angular coordinate $Y_\ell$, the restriction of a test $g$ in $D(I)$ has radial coefficient $\widehat G(p)$ with
+\[
+     G(u)=\int_{S^{s-1}}\int_{\R^s}Y_\ell(\theta)
+                   g(u+\theta\cdot x,x)\rd x\,\rd\theta .
+\]
+The real smooth function $G$ has compact support in $I$, since $t-\theta\cdot x\in I$ on the diamond with a uniform margin on compact sets. The moments of $G$ of orders $k<\ell$ vanish. Substituting $t=u+\theta\cdot x$ introduces the angular polynomial $(t-\theta\cdot x)^k$. Thus $G=f^{(\ell)}$ with $f$ real smooth and compactly supported in $I$, by the primitive argument of \tref{th:currents}, or $f=G$ at degree zero. The radial coefficient is $(-\ii p)^\ell\hat f(p)$.
+
+Conversely any such coordinate is obtained by applying the homogeneous harmonic differential operator of $Y_\ell$ to a real spatial mollifier of the origin and multiplying by $f(t)$, with the real sign $(-1)^\ell$ if needed for the Fourier convention. The supports are in $D(I)$ eventually. On the shell the mollifier converges to the constant one in Fourier variables with a uniform bound, and $\hat f$ has rapid decay. This gives convergence in shell norm to precisely the selected harmonic component. Finite sums and closure give equality of the real spaces. Finally multiplication by $(-\ii p)^\ell$ and the fixed measure normalization identify the radial space with weight $p^{s-2+2\ell}=p^{2(\ell+a+1)-1}$ unitarily with this component. These identifications preserve time translations and are independent of $I$.
+\end{proof}
+
+\begin{theorem}[Indistinguishable time axes in different dimensions]\label{th:axisequal}
+For every integer $a\ge1$ compare the following two independent-field vacuum systems.
+\begin{enumerate}
+\item In $D=4+2a$ dimensions take $2(2a+1)$ real massless scalar fields.
+\item In four dimensions take, for each integer $h\ge a$, exactly $\binom{h+a-1}{2a-1}$ independent pairs of helicities $\pm h$, with no other fields.
+\end{enumerate}
+There is one unitary $V$ from the first system to the second such that, for every bounded open interval $I$ and every real time $t$,
+\begin{equation}\label{eq:axisunitary}
+   V\Om_D=\Om_4,\qquad
+   V\ee^{\ii tH_D}V^*=\ee^{\ii tH_4},\qquad
+   V B_D(D(I))V^*=B_4(D(I)).
+\end{equation}
+The subscript on $B$ specifies the ambient realization. All five full-family localization dimensions $d_B,d_\vac,d_\R,d_\Delta,d_W$ are $D$ in the first and $4$ in the second. Both systems have bounded split, $d_2=d_{\rm en}=D$, and for the symmetric interval pairs
+\[
+                \log Z(u)\sim4(2a+1)\zeta(4+2a)\,u^{-3-2a}.
+\]
+\end{theorem}
+\begin{proof}
+Put $j=\ell+a$. In the first system the multiplicity of $\mathcal C_{j+1}$ is
+\[
+     2(2a+1)d_{\ell,3+2a}=2(2j+1)\binom{j+a}{2a}.
+\]
+In the second, by Input~\ref{in:line}, it is
+\[
+        2(2j+1)\sum_{h=a}^j\binom{h+a-1}{2a-1}
+         =2(2j+1)\binom{j+a}{2a}.
+\]
+The last identity telescopes by Pascal's formula. Both vanish for $j<a$. Match the copies at each $j$ using the fixed real systems of Lemma~\ref{lem:angular} and Input~\ref{in:line}. The resulting complex unitary preserves all the real interval subspaces simultaneously and intertwines time translations. Second quantization, with the lattice and direct-sum identities as in Corollary~\ref{cor:fock}, yields \eqref{eq:axisunitary}. Thus all ordered vacuum moments in this family agree after transport. So do the interval Tomita operators by their defining cores, all the relative modular singular values, and the energy nuclear norms for every positive damping parameter.
+
+The common lowest-weight counts give the rotation multiplicity at energy $n$ as the sum of these multiplicities for $a\le j<n$. Equivalently the harmonic dimension differences telescope. At $n=\ell+a+1$ the result is
+\[
+ b_n=2(2a+1)\left[\binom{\ell+s-1}{s-1}+\binom{\ell+s-2}{s-1}\right],
+ \qquad s=3+2a.
+\]
+It is asymptotic to
+$4n^{2a+2}/((2a)!(2a+2))$ by summing the leading polynomial, or by integral comparison. Lemma~\ref{lem:heat} proves the displayed coefficient. Here the first positive rotation energy is $a+1$. The four-dimensional species count through $q$ is $2\binom{q+a}{2a}$ for integer $q\ge a$. The upper trace bound and the lower bound of Theorem~\ref{th:currents} give $\log\nu\asymp\beta^{-3-2a}$. Transport this bound to centered diamonds in $D$ dimensions and sandwich general fixed diamonds as in \sref{sec:thermal}. Input~\ref{in:split} gives bounded split on both sides. All small intersections are cyclic and nonscalar, so Theorems~\ref{th:bounded}, \ref{th:metric}, \ref{th:real} and \ref{th:wcount} give the respective full-family dimensions, with the resolvent formulation from Corollary~\ref{cor:resolve}.
+\end{proof}
+
+\head{The first example}
+For $a=1$ the six-dimensional side consists of six real scalars. The four-dimensional side has $h$ copies of each helicity pair, beginning with one Maxwell pair. Their common multiplicity at rotation energy $n$ is $(n^4-n^2)/2$, by first differences and the value at $n=1$. Even the complete collection of centered inclusion experiments along the specified line, including their energy and modular data, cannot decide between four and six dimensions. In particular no improvement in precision or in the number of scales of those experiments alone will settle the question. The inclusion and state-metric invariants use the larger family obtained by allowing the tips to leave that line. The spatial transports, the rotations acting on the multiplicities and the other wedges are not part of \eqref{eq:axisunitary}.
+
+\head{Independent checks}
+Group 17 of the verifier compares the dimension differences, counts of helicity pairs and counts of rotation descendants for $a=1,\ldots,5$ through $j=50$ in \texttt{axis.csv}. With $x$ the last coordinate on the sphere, it also integrates the zonal polynomial $C_\ell^{(s-2)/2}(x)$ against $x^k(1-x^2)^{(s-3)/2}$ for $0\le k\le\ell\le10$. There are $275$ zero values at $k<\ell$ and $55$ positive controls at $k=\ell$. The real support statement uses the harmonic argument above for all degrees.

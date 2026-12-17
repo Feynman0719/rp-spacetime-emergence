@@ -1,0 +1,88 @@
+
+\subsection{Exact linear blindness for bounded generators of two different nets}
+
+The preceding failure of linear response was an abstract change of operator blocks. There is a stronger physical comparison using the massive scalar deformation itself. Here the statements about bounded operators require more than equality of two-point functions of unbounded fields.
+
+\begin{inputthm}[Warp of a bounded smooth letter]\label{in:warp}
+In the massive scalar Fock representation let $Q_u p=\kappa(\mathbf p\cdot u,p^0 u)$ with $\kappa>0$. For this subsection write $Q_{\!w}$ for a warp matrix to distinguish it from $1-P$. For a bounded operator smooth in norm under all translations the warp is a bounded operator preserving adjoints under the map $A\mapsto A_{Q_{\!w}}$. It obeys
+\begin{equation}\label{eq:warp}
+ A_{Q_{\!w}}=\int\ad U(Q_{\!w}p)(A)\rd E(p),\qquad
+ A_{Q_{\!w}}\Om=A\Om .
+\end{equation}
+The first expression is the right spectral integral of \cite[\S2, Lem.~2.2, Def.~2.3, (2.7)]{BLS}. The warp is linear, commutes with translations and uses the transformed skew matrix under a change of Lorentz frame. Warps of the smooth part of each free wedge, with its corresponding admissible matrix, generate the warped wedge. For the exponential phase $\chi(t)=\exp(\ii t)$ and this matrix, \cite[6.7--6.9]{A} identifies the warped wedge with the field-generated one of Input~\ref{in:massive}. We do not extend this identification to other phases.
+\end{inputthm}
+
+\begin{theorem}[Sharp response order for two reverse encodings]\label{th:warpletters}
+In the four-dimensional massive free scalar and its nonzero exponential deformation there exist paired reverse encodings by bounded self-adjoint contractions, satisfying \eqref{eq:total} in lab time, with the following properties.
+\begin{enumerate}
+ \item All means and all two-point functions agree exactly, across every pair of settings and with arbitrary spacetime transports. Each family generates its own true wedge futures. The represented bounded intersections are inequivalent.
+ \item Chronological second responses distinguish the two families. This remains true if both lists are required to have rapid transfer in the convergent regime of Theorem~\ref{th:weight} in rest time.
+ \item One can also give the two theories paired \emph{unlabelled detector lists} with the very same successful response chart, the same standard real spaces for its static tests and the same full linear law. The first gives the free local answer. In the second each channel is in an actual deformed wedge, but the static opposite operators inferred from the chart fail to commute.
+\end{enumerate}
+The last list for the deformed theory is not asserted to generate that theory by the false chart.
+\end{theorem}
+
+\begin{proof}
+\emph{Reverse encodings.}
+For each wedge take the pairs $(A,A_{Q_{\!w}})$ from Input~\ref{in:warp} with $A=A^*$. Center by the same mean and divide by a common positive bound on the two norms, with the bound at least one. All columns coincide exactly, hence so do columns after every common spacetime action, and all pairings in the first assertion. In particular this applies to different null setting clocks in the two slots. The warp generating assertion gives the deformed wedge. The smooth free part generates the free wedge and has a complex total vacuum orbit. For any self-adjoint member, convolution in translations by a smooth probability kernel supported inside the inward cone close to zero is smooth in norm, lies in the wedge and converges strongly to that member. Here the inward cone contains the open wedge in displacement space. This proves density and linear totality after centering. Inward translations and strong continuity identify every future. Rotational transport is implemented by taking the full paired lists and bounds depending only on the two norms. One may reduce a chosen wedge to a countable generating list retaining column totality by separability. Use a countable dense subset of each image in the product of the two strong-star unit balls, and use the full transported choices for the rotation action.
+
+For rapid transfer in rest time first apply a small common strictly inward spatial displacement. Then smooth both members by the same compact time probability kernel of Theorem~\ref{th:weight}, keeping all translates inside. Their vacuum columns remain identical by \eqref{eq:warp}. The averaged warped operator is in the deformed wedge by strong integration. Include a sequence of these displaced and averaged pairs tending to each original pair. This gives the same generated algebras and the same column density. Thus the first response fails even with this cost bound.
+
+A single lab intertwiner of the two lists would fix every centered column and the vacuum, hence be identity. Equality of operators would give equal wedges, contradicting \cite[2.5]{A} and cyclicity of the scalar diamonds. The distinction is at second order by Theorem~\ref{th:tomo} and is accessible in chronological order by Theorem~\ref{th:causal} since $m>0$. These comparisons can include finitely or countably many directions sufficient to detect inequality. In fact a common pair of nonparallel wedges already has different algebraic intersection by \cite[4.8]{A}.
+
+\emph{A wrong chart with exactly correct two-point data.}
+Fix a single $Q_{\!w}=Q_u$ for all the following twists. A compact diamond lies strictly in a translate of the right rest wedge of this orientation, regardless of its spatial location. First we construct two translation-smooth centered self-adjoint free operators, compactly localized strictly across a pair of opposite rest wedges, whose \emph{same-sign} warps fail to commute on $\Om$. Opposite signs would test a different assertion.
+
+Take a real smooth test $f$ with nonzero positive-frequency part $F=f^+$, supported in a small diamond. Use for $g$ a sufficiently distant pure spatial translate on the other side, $G(p)=\exp(\ii p\cdot a)F(p)$ with $a$ nonzero spacelike. The two-particle component of the vacuum commutator of the two same-sign deformed fields is
+\begin{equation}\label{eq:warpsine}
+    \sqrt2\,\ii\sin(p\cdot Q_{\!w}q)
+                   \big(F(p)G(q)-F(q)G(p)\big)
+\end{equation}
+up to an overall sign from ordering the created particles. Indeed creation of $p$ on input $q$ multiplies by $\exp(\ii p\cdot Q_{\!w}q)$, and symmetrization contributes the reversed term with inverse phase divided by $\sqrt2$. Subtract the two orders. The expression is nonzero in the two-particle space. The support has an open product on which both $F$ factors are nonzero. The phase $p\cdot Q_{\!w}q$ is a nonconstant real analytic function on the product shell, as seen with $q$ at rest and $p$ along $u$. The phase difference $(p-q)\cdot a$ is likewise nonconstant. Each corresponding zero set has empty interior by analytic uniqueness, giving an open subset on which neither factor vanishes.
+
+To pass to bounded interactions, take the real translation averages
+\[
+       A_{s,k}(f)=\int k(y)\ad U(y)
+                      \big(\sin(s\phi(f))/s\big)\rd y
+\]
+with a compact smooth real approximate identity $k$ of sufficiently small support and $s\ne0$. Use the analogous expression for $g$. These operators are norm smooth by differentiating $k$, and remain strictly on opposite sides. The compact-energy estimate in the proof of \cite[6.8--6.9]{A} gives
+\[
+       (A_{s,k}(f))_{Q_{\!w}} E(K)
+                  \longrightarrow \phi_{Q_{\!w}}(f_k) E(K)
+                        \quad(s\to0)
+\]
+in norm on each compact input momentum set $K$, followed by $k\to\delta_0$ giving $\phi_{Q_{\!w}}(f)E(K)$. Here $f_k$ is the convolution with $k$. This input uses the bounded number of particle sectors at fixed energy for $m>0$. It also applies to the second test because that test fits in some translated wedge of the same orientation. Pair the commutator with a compact-energy two-particle vector detecting \eqref{eq:warpsine}. Move the left operator in each product onto the test vector. Both factors now converge on compact-energy inputs, including the vacuum. Hence some fixed bounded pair already has a nonzero matrix element. Center and rescale with slack in both norms. The free pair commutes.
+
+Finally place these two primary choices in two additional diamond slots of the sampling construction. Use compactly smaller localized translation-smooth terms in all density tasks, possible by spacetime convolution in an arbitrarily small neighborhood of zero. Pair each term with its same-sign warp. For the random tails choose weights also summable against the warped norms. In the two specified slots take the tail sufficiently small in both norms to preserve the nonzero commutator matrix element. In each slot the weighted sum of the warped terms belongs to the deformed translate containing that slot. This argument only needs norm convergence of the two series and termwise equality of columns. The sampled free list retains all countable density and noncancellation properties of Theorem~\ref{th:sample}. Rescale both entries at each index by a common positive gain to keep contractions. Every column, every mask, every span of measured columns, hence also both real-space tests of Proposition~\ref{prop:static}, coincide. But C1 fails for the second list by the chosen pair. This proves the third assertion.
+\end{proof}
+
+The distinction at the level of vacuum commutators in the last construction even gives a direct second-response witness. Pair the nonzero column of $\ii[B,C]$ with the total list of earlier columns. The mean is zero, and the early real span is full by the gap argument in Theorem~\ref{th:causal}. One imaginary pairing must be nonzero. The order of the two late interactions may be interchanged and strictly separated by continuity. The free commutator vanishes on an open range of small relative times. No comparison of unbounded observables is needed in the final experiment.
+
+\subsection{What if both instruments see only odd letters?}
+
+\begin{theorem}[The first distinction can move to chronological order three]\label{th:oddwarp}
+For the same two physical theories there are paired bounded reverse generators for which all vacuum words through length three agree, for every order of time labels and every common spacetime transport. At length four some words differ. Even if one uses only Hamiltonian kicks in increasing laboratory time, the first distinguishing response order is exactly three. Each setting is separately total under words, but \eqref{eq:total} fails. The lists may again obey the convergent transfer bound of Theorem~\ref{th:weight}.
+\end{theorem}
+\begin{proof}
+Let $\Pi=(-1)^{N_{\rm part}}$ be scalar particle parity, which commutes with the spacetime representation and fixes $\Om$. It preserves every free wedge and commutes with the warp operation in the sense of conjugation, by \eqref{eq:warp}. Use only \emph{odd} self-adjoint smooth operators from the free wedge and their paired warps, with the same gains. Both systems have ordinary locality on opposite wedges. The sign symmetry here is internal and has no effect on that locality. The first and third moments vanish by parity, and all two-point functions agree by the column identity. The individual columns span densely in the odd space over $\C$, since the odd projection of the free wedge's cyclic orbit is dense there, and smoothing inward commutes with parity.
+
+\emph{Why these smaller lists generate.}
+For either wedge write $M$ for the full algebra and $N$ for the algebra generated by this list. The list is invariant under the wedge boost, by transformation of the warp matrix and invariance of the smooth class. We may use a countable sublist dense in the paired strong-star topology to generate the same two algebras. Put $\KK=\cl{N\Om}$. The restriction of $J_M$ leaves $\KK$ invariant. Indeed $\KK$ reduces the modular group, and $N\Om$ is a core on $\KK$ for the restriction of $\Delta_M^{1/2}$ by the Gaussian argument of Lemma~\ref{lem:current}. Thus the Tomita graph of the restricted $N$ is the restriction to $\KK$ of the graph for $M$. In the polar decomposition this identifies $J_M$ there, since the restricted square root has dense range. Consequently $J_M N J_M\subset M'$ acts cyclically on $\KK$ and preserves it.
+
+For every odd $x\in M$ we know $x\Om\in\KK$. Commuting through $J_M N J_M$ shows $x\KK\subseteq\KK$, and the adjoint has the same property. But $\KK$ contains the entire odd space, so its orthogonal complement is even. Every odd $x\in M$ must therefore annihilate $\KK^\perp$. Their common kernel is zero. Its projection belongs to $M$ as the meet of kernel projections, reduces every even operator because the product of an odd and an even operator is odd, and commutes with every odd operator by taking adjoints. This is a central projection in the factor $M$, different from one since the odd space is nonzero. Thus $\KK=\HH$. The modular core argument of Theorem~\ref{th:alphabet} now gives $N=M$. As before, include full rotation addresses. Restricting to the rapid-transfer approximants does not change generation if the limits of the displaced and smoothed pairs include every original pair.
+
+\emph{Detecting the change.}
+Take the two bounded sine averages giving the nonzero commutator column in the proof of Theorem~\ref{th:warpletters}. They are odd. Both compact supports fit strictly inside a common translated wedge of the chosen orientation. Translate the pair together so they fit inside its centered version. Thus the same sign of the warp is correct for both addresses in this one wedge. The free pair commutes. If using the transfer condition, further short time averages preserve oddness, strict spacelike separation and the nonzero warped column by bounded strong convergence. Denote the two deformed operators by $X,Y$. Choose a sufficiently small $\delta>0$ so that
+\[
+         Z=\ii[X,\alpha_\delta Y]\in M,\qquad Z\Om\ne0 ,
+\]
+while the corresponding free commutator is still zero. The strictly internal supports ensure membership, also under the small time shift, by translation covariance of the warps and the same margins for any additional averages. The squared column norm is a linear combination of length-four moments. This proves the word assertion.
+
+The even $Z$ has mean zero by two-point equality. It is nonscalar, so some odd generator $B$ of $M$ has $[B,Z]\ne0$ by factoriality. This commutator is nonzero on the vacuum by separation. By continuity $D=\ii[\alpha_s B,Z]$ still has a nonzero odd column for some $s<0$. The earlier columns $\alpha_t A\Om$ for $t<s$ span the odd space over the reals after closure. Indeed the proof of Theorem~\ref{th:causal} using the mass gap applies to the odd spectral subspace and its total columns. Thus some such $A,t$ give
+\[
+    \ii\vac([\alpha_t A,D])
+       =-\ii\vac([\alpha_t A,[\alpha_s B,[X,\alpha_\delta Y]]])\ne0,
+                 \qquad t<s<0<\delta .
+\]
+The same response is zero on the free side, and a common time displacement makes the experiment forward in time. All lower orders agree. This is a sharp comparison of these selected instruments. We have made no universal third-order identifiability assertion without \eqref{eq:total}.
+\end{proof}

@@ -1,0 +1,449 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{letters}
+\linespread{1.085}
+\renewcommand{\runname}{Reading paper}
+\hypersetup{pdftitle={Which observables can a clock select? A guide to Part VI B}}
+\newcommand{\nexttopic}[1]{\clearpage\section{#1}}
+\newcommand{\guide}[1]{\par\vfill\noindent{\sffamily\small\color{muted}\textbf{Proofs and checks}\enspace #1\par}}
+\begin{document}
+\mast{Reading paper \enspace / \enspace Option B}{Which observables can a clock select?}{The limits of a ground state and the additional information in probe responses}
+
+\noindent Suppose that we know the state of a system and its exact time evolution, including every spectral multiplicity. To form a record we still have to specify what an apparatus can couple to. Call a bounded self-adjoint operator used at the initial time a \emph{letter}. A record consists of the vacuum means of ordered products of shifted letters.
+
+\subsection*{Three conclusions}
+\begin{enumerate}
+ \item \textbf{The state and clock leave two ambiguities.} A symmetry prevents an equivariant choice of a concrete nontrivial standard future. Even after quotienting by all such symmetries, the same time experiment supports continuum many physically inequivalent spacetime systems. They can disagree about whether a single bounded region has any observable other than a scalar.
+ \item \textbf{Two response orders can identify a given apparatus.} Assume that the translated, centered vacuum columns of the accessible couplings span the excited space. A linear commutator response then determines those columns. A double commutator recovers the missing operator blocks, subject to a precise restriction if the kicks must be chronological.
+ \item \textbf{Geometry can be tested on a marked apparatus.} Relative response gaps give candidate radii, positions and a dimension. Operator commutation and modular transport test that assignment. The resulting rule selects generating letters and excludes the specified invisible fields as outputs.
+\end{enumerate}
+
+\noteBox{What a mark supplies.}{A mark is an independently identified interaction, a list of them or equivalent comparison data. Throughout, the reconstruction tests (Theorems 7.3 and 8.7) assume the ordinary wedge regime \textbf{W}, linear completeness \textbf{(L)}, exact access to the probe responses, and pre-specified marks—they test consistency without prior spacetime coordinates, rather than deriving couplings from the bare vacuum alone. If free to design that list after selecting a net, the range is exactly the ordinary four-dimensional class with joint cyclicity and nonscalar diamonds at all scales. The source of the mark remains a physical input.}
+
+\subsection*{How to use this paper}
+Pages 2--6 separate the no-go result, preparation costs, stability and the cost of learning a list. Pages 7--8 describe independent references. Page 9 treats the time-axis ambiguity. Pages 10--12 give the reconstruction procedure. Pages 13--14 describe model tests and a scalar detector. Page 15 tests the clock. Page 16 returns to Part V and U.6. Numbered results refer to \emph{Technical-VI-B}. References to Part VI A always name that part explicitly.
+
+\guide{Technical Sections 1 and 11. The proof index lists each statement, its inputs and the scope of the available checks. Research edition of 16 December 2026.}
+
+\nexttopic{What the bare experiment forgets}
+
+Take a separable Hilbert space of dimension greater than one, $H\ge0$, $\ker H=\C\Om$ for a unit vector $\Om$, $T(t)=\exp(\ii tH)$ and $\vac(X)=\ip{\Om}{X\Om}$. Let $P$ project onto the vacuum, $Q=1-P$. The bare gauge group consists of unitaries preserving the state and commuting with $T$. An irrelevant overall phase can be removed to fix $\Om$.
+
+\subsection*{Can a rule pick one concrete algebra?}
+A transported choice exists on an input isomorphism class exactly when its output fibre contains a point fixed by all the input symmetries. For an individual operator the fixed points are the bounded spectral functions of $H$. For a whole algebra the obstruction is stronger than this observation suggests.
+
+The gauge contains the actions of $F_\theta=Q+\ee^{\ii\theta}P$. For every $x$ in an invariant algebra the corner $QxP$ belongs to it by the identity
+\[
+             QxP=\frac13\sum_{j=0}^2\ee^{2\pi\ii j/3}
+                     F_{2\pi j/3}xF_{2\pi j/3}^* .
+\]
+The adjoint kills the vacuum. If the vacuum is separating, $QxP$ vanishes, so $x\Om$ is scalar times $\Om$ and separation gives $x=\vac(x)1$. If the vacuum is cyclic the same formula gives all rank-one maps by products and closure. Neither case permits a nontrivial invariant \emph{standard} algebra, where standard means cyclic and separating. Even for an unlabelled family of wedges, a wedge is identified by its parametrized modular boost acting on the faithful translations. The vacuum phase commutes with every such boost. A permutation of the wedges cannot avoid the obstruction.
+
+\subsection*{Can a rule at least identify a gauge orbit?}
+Take the ordinary wedge class of Section 1, with positive energy, a unique vacuum, covariance, standard wedges, opposite commutants and geometric modular boosts. In every spatial dimension $s\ge2$ the possible bare laboratory types consist precisely of the vacuum plus
+\[
+                        L^2((m,\infty),\rd E;\ell^2(\N)),\qquad H=E .
+\]
+The number $m\ge0$ is the lower invariant-mass threshold. Lorentz averaging fills each energy interval above it, with infinitely many disjoint angular sectors. Conversely a scalar of mass $m$ realizes this type. Adding a second scalar of any mass $M>m$ leaves this type unchanged, but its mass atom at $M$ changes the spacetime representation.
+
+\noteBox{Two distinct failures.}{For diffuse wedges, the real phase $F_\pi$ preserves even $U,J_W,\Delta_W$ and moves each algebra by unit distance between its operator-norm unit balls. The nets are conjugate. The positive-mass deformation of Part VI A, Theorem 2.5, preserves the same data and changes bounded intersections. Those nets are inequivalent.}
+
+\guide{Proposition 2.1, Theorems 2.2, 2.5--2.6, Input 2.7. The data in \texttt{vacuum\_phase.csv} test only the finite corner and commutator identities.}
+
+\nexttopic{What does an extra preparation buy?}
+
+There are two questions even when the experimenter supplies independent data. Can a concrete algebra be transported consistently? Does that supply specify which physical orbit is intended?
+
+\subsection*{A sharp test for the first question}
+Let $D_j$ be individually specified bounded operators. A normal state known on all laboratory operators supplies its density matrix as one such mark. Generate the algebra $\mathcal R$ from $T$ and these marks and project onto the closure of $\mathcal R\Om$ by $S$. Every relative phase of $S$ and $1-S$ preserves the data. The argument on page 2 now forces $(1-S)xS=0$ for a proposed invariant standard algebra. Cyclicity implies $S=1$.
+
+Conversely $S=1$ puts every rank-one operator in $\mathcal R$ by taking products with the vacuum projection. No residual unitary symmetry survives after fixing the vacuum phase. Any admissible output on that input can then be transported consistently. The choice among different admissible answers remains.
+
+In the spectral type on page 2 a finite collection of finite-rank preparations reaches only finite multiplicity in almost every energy fibre. Countably many pure preparations can reach the full space. One stationary normal state adds nothing there.
+
+\subsection*{Why one mixed preparation can be enough}
+Give a faithful mixed state the simple eigenvalues $2^{-j}$, $j\ge1$. Assign alternating signs to its ordered eigenvectors. This reads out a binary observable which can itself encode a prescribed list, as on page 6. Even an arbitrarily fast, fixed energy weight can have finite mean. This assumes knowledge of a full density operator, including its orientation.
+
+\begin{center}\densitypanel\end{center}
+
+\sthead{Two kinds of instability.}
+In the finite readout above a change in the last eigenvectors keeps moving the decoded block by $1/2$ as the trace error falls. There is also a general limitation \emph{within one gauge orbit}. Smooth phases of the energy, equal to one at the vacuum and tending to minus one at high energy, can move each norm-continuous coupling arbitrarily little. Boosts amplify the phase in a fixed wedge. Its unit ball moves by the maximum distance one, even though every transported vacuum word agrees.
+
+\guide{Theorems 2.9--2.11 and 4.15. The plot uses \texttt{density\_tail.csv}. Its weight is $1+H^2$. The finite illustration isolates the spectral readout. Only the continuum argument gives the wedge result.}
+
+\nexttopic{Prediction and stability after a letter is chosen}
+
+\noindent At a setting let the clock be $V(t)=\exp(\ii tG)$, the future $M_b$ the algebra generated by letters at times $t>b$, and $K_b$ the closed real span of centered Hermitian polynomial vacuum vectors there. For a fixed centered target $v$ the score of its best predictor is $\|P_{K_b}v\|$. The best squared error is $\|v\|^2-\|P_{K_b}v\|^2$.
+
+\subsection*{The useful part of the prediction test}
+With all-time cyclicity and a positive clock having just the vacuum fixed, decay of the score to zero for every polynomial target is equivalent to separation of the future. The earlier H05 and R05 also specify how to test clock positivity. This is effective for a \emph{given} record. All reverse encodings of V.5b already pass at the respective null clocks.
+
+Duplicate a letter with norm at most $1/2$ and add $\epsilon Q$ to one copy, $0<\epsilon\le1/2$. No two-point vacuum function changes, and the error at length $k$ is at most $k\epsilon$. Every future now contains the original cyclic algebra and the vacuum projection by subtraction. The products $xPy^*$ generate all bounded operators. Prediction no longer decays. An invertible substitution of records using at most $\delta$ time displacement each way sandwiches the new predictor between $K_{b+\delta}$ and $K_{b-\delta}$. This preserves remote decay.
+
+\subsection*{How smooth is too smooth?}
+For a generator $K$ let $P^K_I$ be its spectral projections. Test a nondecreasing weight $F\ge0$ by
+\[
+    \sup_{E\ge0}\|P^K_{[E+\lambda,\infty)}X P^K_{[0,E]}\|
+                   \le C_X\ee^{-F(\lambda)} .
+\]
+For $K=G$ or the physical rest energy of a wedge setting, divergence of $\int_1^\infty F(p)p^{-2}\rd p$ permits only scalar self-adjoint future members. The proof uses the logarithmic spectral bound H06. If the integral converges, short convolutions give norm-smooth dense lists in every reverse example. For $F(p)=p^\alpha$ the admissible range is $\alpha<1$ for positive $\alpha$. A strict band on all letters makes every future equal to the all-time algebra by analytic continuation.
+
+\subsection*{Perturbations have to be specified}
+A bounded Hamiltonian change of norm $\delta$ costs at most $2\delta\sum_j |t_j|$ for a fixed word of contractions at fixed preparation. Yet $G+\delta Q$ has a spectral gap and precludes every proper standard record on that clock. A bounded self-adjoint change \emph{inside a given future} produces an inner cocycle there for positive times and preserves proper inclusion. Stationarity of the old state needs a separate check. A full time-invariant reversible algebra of a dephasing model just gives a constant future.
+
+\guide{Input 3.1 through Proposition 3.9. See \texttt{prediction.csv}, \texttt{box\_transfer.csv}, \texttt{duhamel.csv} and \texttt{dephasing.csv}. A finite Hamiltonian cannot realize a proper future.}
+
+\nexttopic{Which observations determine the interactions?}
+
+Center the bounded self-adjoint laboratory channels $X_i$ by subtracting their measured means. Use the same clock $T$ and require
+\[
+    \mathrm{(L)}\qquad \cl{\Span_\C\{T(t)X_i\Om:\ i\in I,\ t\in\bbQ\}}
+                         =Q\HH .
+\]
+This is linear totality. Dense vectors obtained only after multiplying several channels would be a weaker hypothesis. For pulses $A,B,C$ at arbitrary time labels, measure
+\[
+                 R(A,B)=\ii\vac([A,B]),\qquad
+                 S(A,B,C)=-\vac([A,[B,C]]) .
+\]
+
+\subsection*{Why the first order loses information}
+$R(A,B)=-2\im\ip{A\Om}{B\Om}$. Positive frequencies and the absence of a zero atom recover the complex Gram kernel from its imaginary part. A change $X_i\mapsto X_i+QZQ$ by a bounded self-adjoint block preserves every column. It can destroy exact commutation. Even a qubit at energies zero and one exhibits the loss. With $X=\left(\begin{smallmatrix}0&c\\ c&d\end{smallmatrix}\right)$ the first-order law is independent of $d$, but $\vac(X^3)=c^2d$.
+
+\subsection*{How the second order restores the operator}
+Use the same positive-frequency reconstruction with the Hermitian observable $\ii[B,C]$. The resulting commutator columns determine matrix blocks from high input energy to low output energy. At output energy at most $l$, the second term of
+\[
+       [X,\alpha_t Y]\Om=X T(t)Y\Om-T(t)Y T(-t)X\Om
+\]
+has frequencies at most $l$. Filtering above $l$ isolates the first term there. Adjoints give the reverse blocks. A time average of the commutator and a sum over unequal energy cells recover the remaining blocks. At averaging time $L$ and cell width $h$, one error is at most $Lh$ for contractions. The other is bounded by $\|\sinc(LH)X\Om\|$. Let $L\to\infty$ with $Lh\to0$. This works even at degeneracy and without a matrix density in continuous energy.
+
+\noteBox{Order of operations.}{If the outer kick of $S$ must be earliest, this protocol works for \emph{every} list satisfying (L) exactly when the absolutely continuous spectral multiplicity vanishes on a positive-measure subset of the positive axis. A gap suffices. At zero threshold earlier columns dense over the reals still suffice for a given list. Alternatively add selective weak controls with measured success probabilities.}
+
+\sthead{Without (L).}
+At any length $n$, responses through order $n-1$ give all ordered words of that length if arbitrary bracket order is available. For a first bracket block $A$ and the remaining product $B$, expand $\vac([\alpha_t A,B])$ into products with one fewer block. Its negative frequencies give $\vac(AB)-\vac(A)\vac(B)$. Induction finishes the inverse. The missing-frequency condition above also permits chronological access at every order.
+
+\guide{Theorems 4.1, 4.11, 4.12 and 4.19. In a known seven-level test the aligned entry errors are below $5\cdot10^{-12}$. The continuous counterexample is an exact Fourier construction. Its finite truncation in \texttt{chronological.csv} only illustrates leakage.}
+
+\nexttopic{What does one letter cost?}
+
+One instrument with infinitely many calibrated settings can encode much more information than one linear response. The following minima concern specific operations. The separated tasks prevent a count of primitive couplings from being mistaken for an information bound.
+
+\begingroup\small
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}P{.32\linewidth}P{.25\linewidth}Y@{}}
+\toprule
+\textbf{Task}&\textbf{Resource}&\textbf{Why it matters}\\
+\midrule
+Generate a prescribed four-dimensional wedge at time zero&
+Three binary observables, or two unrestricted self-adjoint ones, are sharp.&
+Three axial rotations of one balanced detector suffice. Two projections generating a factor give dimension at most four.\\
+Generate one prescribed standard future with its simple ray clock&
+One balanced binary letter suffices in every short window.&
+Two successive short averages reveal a chosen corner through the difference of second and squared first moments.\\
+Meet (L) in the laboratory of page 2&
+Countably many channels are necessary and sufficient.&
+A finite list spans only finitely many directions in each infinite multiplicity fibre.\\
+Read a prescribed list via a fixed decoder and arbitrary ordered words&
+One balanced binary observable with transfer at most $w$, any $w>m$.&
+At $w\le m$ no letter of this bandwidth can excite the vacuum. The encoded control has a full raw future.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\endgroup
+
+\subsection*{Word length is a second resource}
+Let the word vectors through length $k$ span densely. Their Gram matrix uses moments through length $2k$. Inserting one more letter gives all its matrix elements, so $2k+1$ suffices. This length is sharp on the indicated class of single balanced binary detectors for every $k\ge2$. A strict band prevents finite $k$ on an unbounded spectrum. With a small nonzero transfer tail, $k=2$ and length five can already encode every countable list. This construction needs exact spectral access and can be arbitrarily ill-conditioned.
+
+For example, at $k=2$ with tail parameter $\tau$, two binary controls can agree through length four for all times. At length $l$ the change of any moment is at most $8l\tau$. Their operator distance after optimizing the bare gauge is at least $1-8\tau$.
+
+\sthead{Testing the depth.}
+On the cyclic completion, response order $2k+1$ tests whether the span has stopped at depth $k$. For binary letters, order $2k$ suffices because compressing a unitary detects the omitted component by norm loss. Both bounds are sharp. Small leakage controls fixed lengths only.
+
+\sthead{What generic means.}
+Within a prescribed standard future a strongly generic projection of fixed nontrivial probability generates that future from each initial interval of shifts. On the bare laboratory even a strongly generic balanced binary letter generates \emph{all} bounded operators in every open time interval. The topology and ambient set specify these density statements. They give no detector probabilities.
+
+\guide{Theorems 3.10, 3.14, 3.16, 3.18, 4.13, 4.15, 4.17 and 4.20, Propositions 3.17, 4.18 and 4.21. The one-projection result uses modular scaling. The polynomial cost for some targets diverges as the window shrinks.}
+
+\nexttopic{A reference chosen before the unknowns}
+
+An instrument can be calibrated independently of every interaction it will later measure. Suppose a bounded self-adjoint contraction $X$ is physically available for insertion or readout. Fix known self-adjoint controls $D_i$. Write $\mathcal K_j$ for the closed span of the vacuum and all vectors created from it with at most $j$ shifted controls alone.
+
+\subsection*{A sharp order for arbitrary unknowns}
+If $k$ is the first depth with $\mathcal K_k=\HH$, response order $2k$ suffices. One insertion of $X$ between two word vectors gives its matrix elements through length $2k+1$. The conversion on page 5 needs only one occurrence of $X$ in any measured record. Chronological data suffice when the controls have entire time orbits in norm. Fix the unknown at time zero by stationarity and continue in the other variables. No analyticity of $X$ is needed.
+
+To prove necessity take a unit $\psi\perp\mathcal K_{k-1}$ and compare $X=0$ with $|\psi\rangle\langle\psi|$. In any word of length at most $2k$, even with repeated unknowns, one exterior string of controls has length less than $k$. Every time translate of the projection kills that string on the vacuum, since $\mathcal K_{k-1}$ is time invariant. No such record distinguishes the choices.
+
+\noteBox{One fixed binary control.}{On the time type of page 2 a finite reference cannot have depth one. A single known reflection can have depth two and entire time dependence. Thus four chronological kicks are optimal among finite reference families. The apparatus supplies no unknown interaction on its own.}
+
+\subsection*{Two fixed waits with countably many controls}
+Use $D(e)=|e\rangle\langle\Om|+|\Om\rangle\langle e|$ for a dense countable subset of the excited unit sphere. Fix $a,b>0$, set $A=\alpha_{-a}D(e)$, $B=\alpha_b D(f)$, and center $Z=X-\vac(X)\one$. With $u=T(-a)e$, $v=T(b)f$,
+\[
+ R(A,X)=-2\im\ip{u}{Z\Om},\qquad S(A,X,B)=-2\re\ip{u}{Zv}.
+\]
+The half suprema $r,s$ of their absolute values are $\|Z\Om\|$ and $\|QZQ\|$. The same formulas apply to differences. The centered norm lies between $\max(r,s)$ and $(s+\sqrt{s^2+4r^2})/2$. This uniform estimate requires precision across the dense spheres. With unbounded energy any finite norm-continuous reference can miss a unit high-energy projection to arbitrary accuracy at every fixed order.
+
+\sthead{A finite check.}
+At energies $0,1,1,2,2$ a single reflection adds $1,2,2$ dimensions at depths zero, one and two. The ranks through response orders zero to four are $1,5,13,21,25$. A small rotation can keep rank 25 while reducing a projection signal quadratically.
+
+\guide{Theorems 4.23--4.24, Propositions 4.25--4.26 and Corollary 4.27. See \texttt{fixed\_reference.csv}, \texttt{reference\_waits.csv} and \texttt{reference\_condition.csv}.}
+
+\nexttopic{One binary reference with long waiting times}
+
+On the continuum laboratory of page 2 prescribe a unit excited column $f$. The reflections $R$ with $R\Om=f$ have identical linear responses. Their ability to read an unknown can differ completely. Some miss a nonzero projection at all orders. Others recover every self-adjoint $X$ with a uniform bound in operator norm.
+
+\subsection*{One scaled pattern}
+Use one calibrated reflection, with a separate measurement of $\vac(X)$. The following integer pattern has four kicks and a final readout. Only the scale $\ell$ changes.
+\begin{center}\patternpanel\end{center}
+Here $A,B,F,G$ are time shifts of the same $R$, and $X$ is inserted once. The fourth derivative is
+\[
+           \Phi_\ell(X)=\vac([A,[B,[X,[F,G]]]]).
+\]
+Let $C=[F,G]$. In both calibrations $C$ kills $A\Om,B\Om$. Assigning the remaining columns gives
+\begin{center}
+\small
+\begin{tabular}{@{}cccl@{}}
+\toprule
+$BA\Om$ & $C\Om$ & $CBA\Om$ & $\Phi_\ell(X)$\\
+\midrule
+$g$ & $2g$ & $-2\Om$ & $4(\ip g{Xg}-\vac(X))$\\
+$-\ii g$ & $0$ & $2g$ & $4\re\ip g{X\Om}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For a countable dense set of excited unit vectors $g$ these assignments can all be realized exactly. In an energy interval of length $2\pi$, integer time shifts move the Fourier basis by integer indices. Choosing disjoint sets of indices makes each required exchange part of the same reflection. For any prescribed $f$, even of compact energy, both rows occur as limits for a dense $G_\delta$ of such references in the strong topology. References missing whole subspaces are also dense.
+
+\noteBox{What stability costs.}{If two measured curves differ by at most $\delta$ at all scales, the norm of the difference after centering is at most $(1+\sqrt5)\delta/8$. The design needs arbitrarily large energy transfers. Restricting to bounded waits destroys uniform inversion. An arbitrarily small change in the Hamiltonian can reverse a signal at a sufficiently long wait.}
+
+\sthead{When $X$ can only be read.}
+Use only $A,B$ as finite kicks and read $X$ at zero. A pair of $\pi/2$ pulses prepares the first row's quadratic form. Four signed pairs of $\pi/4$ pulses recover the column after subtracting a known quadratic contribution. Uniform mean errors $\epsilon$ between two operators imply norm distance at most $4\epsilon$. One kick from finitely many finite-outcome controls cannot suffice. These gains involve products with up to four copies of the controls in an expectation.
+
+\sthead{Spectral threshold.}
+In infinite dimension stable recovery of arbitrary readouts at some fixed order by finitely many controls is possible exactly when time has a nonzero continuous part. Pure point orbits have compact closure. With only the vacuum eigenline the optimal order is four, including for the two-dimensional interacting example.
+
+\guide{Statements 4.28--4.33. The two inversions in \texttt{long\_rank.csv} each use 25 real rows after processing.}
+
+\nexttopic{One complete time axis and one more comparison}
+
+\noindent Consider a special promise from Part VI A, Theorem 11.12. The alternatives are six independent real massless scalars in six dimensions and, in four dimensions, $h$ copies of the pair of helicities $+h,-h$ for every integer $h\ge1$. A complete instrument on a timelike line gives all the algebras of diamonds with both tips on the line, the vacuum and physical time. A single unitary identifies these data. This is an obstruction at \emph{every} order of the one-line word law.
+
+\subsection*{A second line breaks this equivalence}
+Put two parallel lines at separation $b>0$ in the same representation, with synchronized times and a common time unit. For each line, recover its time M\"obius rotations from the modular groups of intervals. Let $P_0,P_b$ be their first positive rotation-energy projections. Each has rank six. At a real waiting time $t$, compare the six singular values of
+\[
+          P_0\,\ee^{\ii tH}P_b,\qquad
+          A=\left(\frac4{(2-\ii t)^2+b^2}\right)^2,\qquad
+          q=\frac{2-\ii(t+b)}{2-\ii(t-b)} .
+\]
+For the scalar model each equals $|A|$. For the tower each of $|A|/|q|, |A|, |A|\,|q|$ occurs twice. They differ between the two models for every $t\ne0$.
+
+\begin{center}
+\axisfigure
+\end{center}
+\noindent\textsf{\small\color{muted}At $b=2$ the upper and lower pairs separate as soon as the wait is nonzero. The vertical line marks $t=2$. The curves use the archived transfer values.}
+
+\sthead{A finite margin.}
+At $b=t=2$ the scalar values are $1/5$. The extreme tower values are $1/\sqrt5$ and $1/(5\sqrt5)$. Threshold the spread at $2/(5\sqrt5)$. An operator error below $1/(5\sqrt5)$ suffices, since the two extreme singular values each change by at most that error. Estimating the projections from noisy words is a separate problem.
+
+\sthead{A broader comparison principle.}
+If each of several settings is separately total, cross inner products between word bases along a spanning tree fix their common realization. A disconnected graph leaves a relative vacuum phase free unless further joint laws are supplied.
+
+\guide{Proposition 4.9, Theorem 5.2, Corollary 5.5. The count of two complete axes concerns the stated pair. It does not give a general dimension theorem for two small probes.}
+
+\nexttopic{Reconstructing a chart from temporal data}
+
+\noindent Start again with named channels and the clock. No position, direction, adjacency or support is supplied. Set $m_{ik}(s)=1$ if $R(X_i,\alpha_s X_k)\ne0$, zero otherwise. Retain $i$ if for some $k\ne i$ this response vanishes on an open interval and is nonzero elsewhere at least once. A channel with an analytic orbit or a vanishing column fails.
+
+\subsection*{Infer an order using a third probe}
+For distinct retained $i,j$ try all rational shifts $t$. Accept $t$ if
+\[
+       m_{ik}(s-t)\le m_{jk}(s)
+             \quad\text{for every other retained }k\text{ and all rational }s.
+\]
+Take the interior of the closure of the accepted times. Require a single interval or the empty set. Let $w_{ij}$ be its half-length, zero for empty, and $c_{ij}$ its midpoint when finite and nonempty. Set $w_{ii}=0$, $r_j=\sup_i w_{ij}$. Retain only $0<r_j<\infty$.
+
+\begin{center}
+\supportpanel
+\end{center}
+\noindent\textsf{\small\color{muted}Predicted containment after a time shift. The diagram interprets the interval once measured. No drawing of the two supports is required as input.}
+
+\subsection*{Recover relative coordinates}
+For each pair use common outer channels $k$ with both widths positive. Require consistent time differences $\tau_i-\tau_j=c_{jk}-c_{ik}$. Set
+\[
+    d_{ij}=\tfrac12\left(\sup_k(w_{ik}-w_{jk})-\inf_k(w_{ik}-w_{jk})\right),
+    \qquad G_{ij}=\tfrac12(d_{io}^2+d_{jo}^2-d_{ij}^2)
+\]
+relative to a reference $o$. The width difference removes the outer radius. In a dense array, larger balls centered near either of the two centers realize the two extrema in the limit. Require a positive semidefinite Gram kernel of finite spatial rank $s>0$. Realize it by points $x_i$, check density of $(x_i,r_i)$ and recheck every interval against $|t+\tau_i-\tau_j|+d_{ij}+r_i<r_j$.
+
+\sthead{Failure at finite precision.}
+After a uniform half-width error $\epsilon$ is certified, distance errors are at most $2\epsilon$ using sufficiently large common outer channels. An arbitrarily small global clock shift $\lambda Q$ can erase all exact gaps. A finite scan cannot certify the universal zero tests.
+
+\guide{Definition 6.1, Theorem 6.2, Proposition 6.3, Counterexample 6.4. The grid in \texttt{mask\_gram.csv} tests ranks 1, 3 and 5 with controlled witness locations.}
+
+\nexttopic{What turns a chart into a spacetime?}
+
+A diagram of inferred positions is insufficient. A chart must survive tests on the recovered operators. Here we describe the four-dimensional route, with $s=3$ verified by the preceding Gram kernel. Write $a_i=(\tau_i,x_i)$, $h=(1,\mathbf0)$, $u$ for a spatial unit vector and $D_R=\{(t,x):|t|+|x|<R\}$. The candidate rest wedge is $W_u=\{(t,x):x\cdot u>|t|\}$.
+
+\subsection*{Form an assignment from the measured pulses}
+For each translate $W$ of each rest wedge form
+\[
+             M(W)=\{\alpha_t X_i : a_i+th+\cl{D_{r_i}}\subset W\}'' .
+\]
+The closure of the indicated diamond must fit strictly inside. There is a physical constraint already in this formula. The \emph{same} operator must pass in every assignment which uses it.
+
+\begin{description}[style=nextline,leftmargin=2.4em,labelwidth=2.05em,font=\sffamily\bfseries\color{sea}]
+ \item[C1]Require cyclicity and separation for the vacuum and equality of opposite rest algebras with commutants. Test full operator commutation. Vacuum expectation of a commutator alone cannot establish this condition.
+ \item[C2]Let $D_u(r)=\Delta_{M(W_u)}^{-\ii r/(2\pi)}$. Choose one rapidity $\rho>0$. For each coordinate $j$ and both signs, conjugating $T(t)$ by $D_{e_j}(\pm\rho)$ must move every rest label by $t(\cosh\rho\, h\pm\sinh\rho\, e_j)$.
+ \item[C3]For a product of at most 36 coordinate boosts whose geometric product is a rotation, the corresponding modular word must send every rest label to its rotated label. All real rapidities are allowed. A local section of length 12 and subdivision of paths extend this check to every length.
+\end{description}
+
+\subsection*{Recover the clock, then test its interpretation}
+These three conditions give a unique geometric extension of the rest family in the stated class. Positivity removes internal commutators between tilted clocks. The Borchers relations turn one boost step into continuous transport of both null translations. A central extension result supplies a representation of the covering group. This uses substantial exact operator information.
+
+For one centered wedge with modular conjugation $J$ one obtains
+\[
+       T_{\rm geom}(t)=T(t/2)J T(-t/2)J,\qquad
+       T(t)=T_{\rm geom}(t)Z(t) .
+\]
+\mrk{C4} requires $JT(t)J=T(-t)$, exactly $Z=1$. A complex scalar of mass $m>0$ with laboratory energy $H_{\rm geom}+\mu Q_c$ and charge $Q_c$ passes C1--C3 at $0<|\mu|<m$ but fails C4. The product formula removes this charge rotation.
+
+\guide{Definition 7.1 and Theorem 7.3. In one spatial dimension the rotation test is empty and the lift uses the elementary boost product law. No general higher-rank lift is assumed.}
+
+\nexttopic{Selecting the bounded letters}
+
+\noindent The rest algebras of page 11 are generated by pulses that fit many rest wedges simultaneously. For the recovered system put
+\[
+ C_R(a)=\bigcap_{|u|=1}M(a-Ru+W_u),\qquad
+ B(O)=\bigcap_{W\supset O}M(W),\qquad D_R=\{(t,x):|t|+|x|<R\}.
+\]
+A priori the second intersection tests many more orientations. In the stated rank-three construction, and also in rank one, \textbf{rest generation makes the two agree}.
+
+\subsection*{An equivalence at the level of algebras}
+In the ordinary four-dimensional wedge class the following are equivalent.
+\begin{enumerate}
+ \item A rest wedge is generated by the $C_R(a)$ for $a+\cl{D_R}$ strictly inside.
+ \item All bounded intersections together have a cyclic vacuum.
+ \item Every wedge is generated by the $B(a+D_R)$ for laboratory rest diamonds strictly inside it.
+\end{enumerate}
+Then $C_R(a)=B(a+D_R)$. The proof first extends vacuum commutators along displaced boosts. Two one-sided holomorphic functions have a common strip. Subdivision removes a factor $\cosh(r/n)^n$ in the radius estimate as $n\to\infty$. For the converse, take sufficiently small regions deep inside a tilted wedge. Each modular image fits a laboratory rest diamond still inside. Modular invariance and joint cyclicity then give generation.
+
+\subsection*{What this removes}
+The strict assignment on page 11 gives the first condition directly. Thus C1--C3 already give joint cyclicity. Each retained $X_i(t)$ is localized in $a_i+th+D_{r_i}$. Nonscalarity holds at every scale since nonzero channels survive at arbitrarily small radii. Even the smallest radius for a bounded trial $X$, taken as an infimum, is read from the static commutators
+\[
+     \inf\{R>0:[X,X_i(t)]=0\text{ whenever } |x_i|>R+r_i+|\tau_i+t|\}.
+\]
+At setting $u$ take all transports by $g$ of the recentered pulses $\ad U(-a_i-th)X_i(t)$ for which $g\cl{D_{r_i}}\subset W_u$. These generate the wedge already at time zero. Under C4 use $t=0$ in this formula.
+
+\noteBox{Why individual columns still matter.}{C5 asks whether the recentered $t=0$ vacuum columns and their spacetime orbits together with the vacuum span densely. Sine probes in a scalar field can generate every wedge yet miss all even excitations in that linear test. Ordinary C6 requires nonscalarity at arbitrarily small costs and is automatic here. Strong C6 asks for the C5 span at every small radius and gives cyclicity in each diamond.}
+
+\guide{Theorem 8.7, Corollary 8.11 and Counterexample 9.11. The argument uses the full operator assignment and the modular action. An inferred radius from response zeros alone need not bound a true support.}
+
+\nexttopic{The tests on free, interacting and invisible fields}
+
+\noindent The positive statements below mean that \emph{there exist} samples of independently named bounded couplings with the asserted properties. In the proof one may start with a known net to exhibit the samples, then erase all support information. No theorem makes a particular laboratory supply these couplings.
+
+\begingroup\small
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}P{.285\linewidth}Y@{}}
+\toprule
+\textbf{Model}&\textbf{Outcome}\\
+\midrule
+Real free scalar, Maxwell field strength, parity-even Dirac vacuum&
+Dense samples pass the chart, C1--C5 and strong C6. The Maxwell comparison uses physical polarizations. The massive even Dirac threshold is $2m$.\\
+Full Dirac field&
+Requires marked parity and field access. Use even data for calibration and twisted opposite commutation for the field. Even observations alone miss the odd space.\\
+Two complex massive scalars in $1+1$ dimensions&
+An order-three charge twist gives nonidentity scattering and strictly local diamonds. The rank-one version passes with both simple lightlike clocks.\\
+Massive exponential deformation and continuous spin in $3+1$ dimensions&
+A channel assigned simultaneously to suitable rest wedges would have to be scalar. A product with a visible field leaves the hidden factor outside the joint span.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\endgroup
+
+\subsection*{A pair with exactly the same linear responses}
+For a bounded translation-smooth free wedge operator $A$, its warp $A_Q$ for the corresponding skew matrix satisfies $A_Q\Om=A\Om$. Use a common gain and the same means for the paired operators. There are generating lists in the massive models whose complete linear responses agree even between settings. The intersections differ. With (L), equality at second order would force an intertwiner fixing the total list of columns, hence the identity, which is impossible. The gap permits chronological comparisons. If both lists use only odd letters, they still generate their wedges. Now (L) fails, all cubic moments vanish by parity and the first distinguishing response is of order three.
+
+\begin{center}
+\warppanel
+\end{center}
+\noindent\textsf{\small\color{muted}A 35-state check of the two-particle phase. A fixed readout detects the changed commutator. The finite model does not prove the continuum localization result.}
+
+\guide{Theorems 9.3, 10.5 and 10.8--10.9. The early exclusions use Part VI A, 4.8 and 4.13.}
+
+\nexttopic{A scalar detector and a planar ambiguity}
+
+For the four-dimensional real scalar let $\phi(f)$ be the time-zero field smeared with a spatial test function and $\xi_f$ its one-particle column. For $\|\xi_f\|<1$ use a bounded centered coupling
+\[
+        X(f)=\frac{\cos\phi(f)+\sin\phi(f)-\exp(-\|\xi_f\|^2/2)}{1+\sqrt2}.
+\]
+Use dense positive smooth profiles filling balls and bounded offsets with pairwise irrational differences. Take $C$ to be the one-particle overlap at the chosen relative time and $a$ half the sum of the squared norms. The complex two-point expectation is $\ee^{-a}(\ee^C-1)/(1+\sqrt2)^2$. Both quadratures matter. The sine alone misses the even sectors in (L).
+
+\subsection*{Which times give a signal?}
+For mass zero, two profiles of radii $r_i,r_j$ with separation $d$ give a nonzero response exactly at $\big|d-|t|\big|<r_i+r_j$ for the indicated rational queries, where $t$ includes the offsets. A spherical wave meets both interiors. With positive mass the interior tail gives $d<|t|+r_i+r_j$ for suitable dense profiles chosen to avoid cancellations. In both cases a distant third ball can witness failed inclusion. The same measurements then support the calibration of page 10.
+
+\subsection*{Two identical radial probes suffice under a model promise}
+Assume one scalar in $s+1$ dimensions with $s\ge2$, two translated copies of the same nonzero radial profile and $d>0$. The logarithm of the normalized covariance recovers the one-particle spectral measures. Their threshold gives $m$. In the ratio of cross to diagonal measure the profile cancels. With $p=\sqrt{E^2-m^2}$, one minus the modulus of this ratio is
+\[
+       A p^2-Bp^4+O(p^6),\qquad
+       A=\frac{d^2}{2s},\qquad B=\frac{d^4}{8s(s+2)} .
+\]
+Thus $r=B/A^2$ gives $s=4r/(1-2r)$ and $d=\sqrt{2sA}$. This is an exact identification, with a separate interval test for observations at $p=h,2h$.
+
+\subsection*{If a common direction is hidden}
+In three spatial dimensions use $\sqrt{2\pi}\,\partial_3 f$ with a radial bump $f$. In five use $-f'(r)/r$. At every common mass their transverse momentum measures agree for translations in the first two directions. All ordered pulse moments agree throughout the plane. At a displacement making squared cosine $\zeta$ with the derivative axis the first ratio becomes
+\[
+             \frac5{14}\frac{1+4\zeta}{(1+2\zeta)^2}
+\]
+and matches the higher-dimensional value only at $\zeta=0$. Four noncoplanar sites therefore suffice, and fewer cannot distinguish these two families uniformly. This comparison uses much less information per site than the interval comparison of page 9.
+
+\guide{Theorems 9.6--9.7 and 9.10. The data files \texttt{radial\_interval.csv} and \texttt{plane\_words.csv} include inconclusive error intervals and off-plane controls.}
+
+\nexttopic{Can the laboratory clock be trusted?}
+
+\noindent With C1--C3 we have $T(t)=U(th)Z(t)$, where $Z(t)=\exp(\ii tK)$ preserves every wedge and commutes with the recovered representation. Calibration C4 is $K=0$. Let $J$ be the modular conjugation of one centered wedge. The time reversal discrepancy is
+\[
+          d(t)=\|JT(t)J-T(-t)\|=\|Z(2t)-1\|.
+\]
+For any two positive waits $s,t$ with irrational ratio there is a sharp test
+\[
+           \max(d(s),d(t))=
+              \begin{cases}0 & K=0,\\2 & K\ne0.\end{cases}
+\]
+A single prescribed wait $t$ can miss the charge rotation with coefficient $\pi/t$ in a complex scalar of mass greater than $\pi/t$.
+
+\sthead{Why two waits work.}
+The joint spectral support of momentum $p$ and charge $z$ is closed under addition. Prepare one column in each of two opposite wedges and separate the wedges far along their axis. Averaging the separation makes the characteristic function of the product converge to the product of the individual functions. Thus all positive integer multiples of an occurring charge are available. For a nonzero charge at least one of $sz/\pi,tz/\pi$ is irrational and its multiples approach the antipodal phase. A bounded correction must vanish.
+
+The norm in this test ranges over the entire Hilbert space. Positivity in every frame and the sign change of the charge under $J$ give $|z|\le\sqrt{p^2}$. Through geometric energy $L$ the discrepancy is at most $2|t|L$. A finite set of low-energy columns can miss the full discrepancy.
+
+\sthead{Where C4 follows.}
+The clock of a single real scalar, even with the specified exponential deformation, has no such correction. The same holds for the massless Bose examples and the massless even Dirac net. A charge shift can occur for the massive Dirac model and the interacting twist. In all cases a positive laboratory time of this form has no excited eigenvalue.
+
+\sthead{An arbitrarily weak perturbation.}
+In one copy of a continuous energy band $[a,a+w]$ take the unit vector $f(E)=1/\sqrt w$. Subtract $\epsilon|f\rangle\langle f|$ from $H$, with $0<\epsilon<a$. The vacuum is unchanged but the new excited eigenvalue is $a-w/(\exp(w/\epsilon)-1)$. It excludes every new C1--C3 assignment at ranks one and three. This global perturbation is outside every algebra separated by the vacuum. Local pulses inside a given future have the different conclusion on page 4.
+
+\guide{Statements 11.5--11.9. See \texttt{charge\_clock.csv}, \texttt{embedded\_line.csv} and \texttt{rounded\_time.csv}. The operator norm test has a gap of two. Obtaining a certified norm bound is a separate experimental requirement.}
+
+\nexttopic{The updated chain and the remaining premise}
+
+\noindent The reconstruction is conditional at every step. Its input is a simple positive-energy laboratory vacuum and a marked list on that space. One may measure the list using (L) and page 5, all words with ambient cyclicity or a reference on pages 7--8. Apply the following tests to the list itself.
+
+\begin{enumerate}
+ \item \textbf{Laboratory to geometry.} Infer a dense rank-three chart from response comparisons. Verify C1--C3 on the resulting algebras. Recover the spacetime action. Use C4 to identify the given time with geometric time, or explicitly keep the internal correction.
+ \item \textbf{Geometry to setting records.} Use the localized alphabet of page 12. Each setting $u$ uses its own shift $U(\lambda(h+u))$. Its positive generator $A_u$ has simple vacuum. The half-sided inclusions and H05, R05 give the standard type $\hsm$ futures. The setting sphere supports the projective control convention of V.3.
+ \item \textbf{Consistency with U.6.} Opposite shifts multiply to $U(2\lambda h)$, so $H_{\rm geom}=(A_u+A_{-u})/2$. The remaining pulse identities and modular returns follow from the reconstructed action. Rest generation supplies the joint local span for III.2 and III.2b. Strong C6 gives cyclicity in each diamond. Ordinary and graded conclusions about the covering center have different premises.
+\end{enumerate}
+
+\sthead{A check on the diagnosis.}
+Using a faithful normal preparation $\sigma$ built from a weighted total list, the exterior cost of Part VI A obeys $J_1(O;\sigma)<1-\sigma(P)$ exactly for a nonscalar intersection. Its limit along expanding diamonds is $\sigma(1-E_{\rm loc})$ with $E_{\rm loc}$ the joint local projection. This uses a supremum over the full exterior algebra.
+
+\noteBox{The minimum that survives.}{A datum identifying a target up to gauge must separate distinct target orbits over the same bare input. This is sufficient at the level of information. A concrete natural choice must also be fixed under the remaining stabilizer. The marked response law meets the orbit requirement for named lists under (L). Even all ordered moments can miss a hidden factor and cannot establish (L) on an unknown larger space. No proof here derives those interactions, a point field or an interacting four-dimensional theory from the vacuum.}
+
+\sthead{Evidence and sources.}
+The finite tests comprise 69 groups and 1378 rows. Lean 4.36.0 checks 324 local theorems, including the Hilbert-space identification from total word columns. The analytic lift, continuum applications and physical assumptions require separate review. For precise input statements see the ledger, in particular
+\Arx{math/0412061}{Araki--Zsid\'o},
+\Arx{funct-an/9401002}{Brunetti--Guido--Longo},
+\Arx{1505.01759}{Longo--Morinelli--Rehren},
+\Arx{1104.1948}{Lechner},
+\Arx{1005.2656}{Buchholz--Lechner--Summers} and
+\Arx{1301.6090}{Tanimoto}.
+
+\guide{Theorem 11.3, Counterexample 11.4 and Section 12. See \texttt{ASSUMPTIONS.md}, \texttt{PROOF\_INDEX.md} and the local Lean proof map for the distinction between inputs and results.}
+\end{document}

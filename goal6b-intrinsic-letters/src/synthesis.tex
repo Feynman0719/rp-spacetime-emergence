@@ -1,0 +1,115 @@
+\section{What remains of the primitive input}\label{sec:synthesis}
+
+\subsection{An exterior cross-check after reconstruction}
+
+There is an exact alternative to a positive test on a sublist of measured channels. It is useful for separating an incomplete supply of instruments from an incomplete bounded net. Choose a total sequence of unit vectors $\xi_k$ in the recovered space and any $w_k>0$ summing to one. For instance normalize nonzero word vectors at rational times, using known references if required for density. Include the vacuum and use geometric weights. Put $\sigma=\sum_k w_k\omega_{\xi_k}$. This is a faithful normal preparation since its zero test for $x^*x$ annihilates every column. With the \emph{reconstructed} commutants define
+\[
+    \E(O)=\bigvee_{W\supseteq O}M(W)',\qquad
+    J_C(O;\sigma)=\sup_{p\in\E(O)}
+       \left\{\sigma\big(1-(1+p^*p)^{-1}\big)-C^2\vac(p^*p)\right\},
+       \qquad C\ge1 .
+\]
+The supremum includes products between different exterior algebras. It is not a one-letter optimization.
+
+\begin{inputthm}[Fixed cost from Part VI A]\label{in:unit}
+For the ordinary standard wedge system above, \cite[3.12--3.13]{A} gives
+\begin{align}
+ J_C(O;\sigma)&=\min_{x_k\in B(O),\ \sum_k x_k^*x_k\le C^2\one}
+         \sum_k\|\sqrt{w_k}\xi_k-x_k\Om\|^2,\label{eq:JC}\\
+ B(O)\ne\C\one&\quad\Longleftrightarrow\quad J_1(O;\sigma)<1-\sigma(P),\label{eq:jstrict}\\
+ \lim_{n\to\infty}J_1(D_n;\sigma)&=\sigma(1-E_{\Loc}),\qquad
+ \inf_{C\ge1}J_C(O;\sigma)=\sigma(1-E_O),\label{eq:jlimit}
+\end{align}
+where $E_O$ projects onto $\cl{B(O)\Om}$. The column bound is for every finite prefix. The joint limit uses the positive-energy simple-vacuum system on the common Hilbert space. The scalar threshold uses faithfulness.
+\end{inputthm}
+
+\begin{proposition}[How to read a failure of the detector span]\label{prop:compare}
+In the four-dimensional ordinary output, vanishing of the first limit in \eqref{eq:jlimit} is necessary for C5, and equivalent to C5 for the saturated trial family of Proposition~\ref{prop:saturated}. The inequalities \eqref{eq:jstrict} at $D_{1/n}$ are necessary for C6 and equivalent to its saturated version. For a fixed supplied sublist the converse to the first implication can fail. All these numerical criteria are invariant under transport of the input, including the preparation.
+\end{proposition}
+\begin{proof}
+Use faithfulness, isotony, Theorem~\ref{th:alphabet} and saturation. The exterior formulas are preserved by transporting algebras, states and columns together. For a retained list see Counterexample~\ref{ce:oddlist}. For a strict sublist take a tensor product of two visible scalar theories with the full wedge assignment, and use only trials in the first factor. Their vacuum span under the full Poincar\'e group remains in $\HH_1\otimes\C\Om_2$, although the product has cyclic bounded algebras. This is an example about a restricted trial list after reconstruction. It is not a failure of Theorem~\ref{th:sample}. For a visible factor tensored with an invisible one, the first limit is exactly $\sigma(\one\otimes(1-P_2))>0$. For a pure invisible field the cost is $1-\sigma(P)$ at every radius by the scalar column minimum.
+\end{proof}
+
+No new exterior preparation has to be assumed in the mathematical reconstruction. The positive formula and supremum can be evaluated on the reconstructed Hilbert space. Operational preparation of arbitrary such vectors or control of the full optimization at finite accuracy is a different demand.
+
+\subsection{A conditional extension of U.6}
+
+\begin{theorem}[Selection, reconstruction and the residual choice]\label{th:master}
+Use a positive simple lab vacuum as in \sref{sec:setting}. Supply a marked list of bounded interactions on that space. For response data assume one of three protocols. Use two orders on the list with \eqref{eq:total} as in \sref{sec:tomo}, or Theorem~\ref{th:allorders} through all orders or a sufficient stopping order with $\HH_\infty=\HH$. Alternatively use Theorem~\ref{th:reference} or the calibrated measurements of Sections~\ref{sub:longwait} and \ref{sub:spectraltest} with known references. The following assertions concern the ordinary case.
+\begin{enumerate}
+ \item A passing temporal chart of rank three and C1--C3 determine, up to common unitary, origins and orthogonal frame, a unique extension of their rest wedge assignment in \mrk{W} with the internal correction \eqref{eq:clockrecover}. The test for identifying the original $H$ as the physical energy is C4.
+ \item Under (i) the alphabet \eqref{eq:restletters} generates each setting and gives the record and transport conclusions through V.5. Joint cyclicity and nonscalarity in every diamond follow. No extra C5 assumption is needed. Strong C6 gives cyclicity separately in every diamond.
+ \item The range of (i), even requiring C4 and \eqref{eq:total}, is exactly the ordinary four-dimensional \mrk{W} class with $E_{\Loc}=1$ and nonscalar diamonds at every scale. Requiring strong C6 restricts the range exactly to the class with cyclic diamonds at every scale. These are equalities of classes when one may design the detector. The tests can fail on a specified list for the same bare system.
+ \item No natural choice of a concrete standard alphabet, and no universally correct identification of its gauge orbit, follows from $(\HH,H,\vac)$ alone. For a prescribed target the irreducible information requirement is separation of the target orbits in each fibre. A concrete equivariant answer further requires the stabilizer condition of Proposition~\ref{prop:stabilizer}. For individually named operator or density marks this is the cyclicity test of Theorem~\ref{th:marks}. A single fully known density can encode the list by Theorem~\ref{th:statecode}, with a discontinuous readout. The separate concrete instability is Theorem~\ref{th:escape}. Within the linearly total protocol the named orbit is specified exactly by the response partition of Corollary~\ref{cor:mininfo}. In the all-word protocols of Theorems~\ref{th:single} and \ref{th:binary} one independent coupling is necessary and sufficient in the existential encoding sense stated there, even with two outcomes. With a fast tail in place of a strict band the finite-depth version is Theorem~\ref{th:depth}. Independently, Theorem~\ref{th:three} shows that even the reverse direction at a specified wedge can use only three rotations of a binary letter for generation before time shifts. With shifts on the given simple ray, one balanced binary letter suffices in every short initial window by Theorem~\ref{th:binaryfuture}.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+Recover the operators by Theorem~\ref{th:tomo}, \sref{sub:orders} or the reference protocols in Sections~\ref{sub:independent}--\ref{sub:spectraltest}. On $\mathfrak C_m$ a fixed binary reference attains the optimal fourth order among finite reference families. It can give stable readout at long waits, including with two finite pulses. Countably many controls allow stable second order at two waits. The references are auxiliary. Compute all comparisons between the recovered unknowns and test those unknowns separately, without adding controls to C1. Apply Theorems~\ref{th:chart} and \ref{th:clock} to the actual operators and the assumed tests. Corollary~\ref{cor:staticletters} gives the letters. We spell out the comparison to U.6 to avoid reversing its logic.
+
+\sthead{U.6, first step.}
+Use $p_u^{\rm set}=(1+u\cdot\boldsymbol\sigma)/2$ on $\C^2$ with the Pauli matrices, and let $\mathrm{SU}(2)$ act through the reconstructed rotations on \eqref{eq:restletters}. These are one-dimensional projections since $(u\cdot\boldsymbol\sigma)^2=1$ and the trace of $u\cdot\boldsymbol\sigma$ is zero. The conjugation action is the rotation action on the traceless Hermitian matrices. This parametrizes an already inferred sphere without adding a lab qubit. Evaluate all products on the reconstructed vacuum and use the separate clocks \eqref{eq:rays}. Bounds, positivity and continuity are inherited from the representation. Each setting separately is cyclic on the common space, and opposites have complementary centered real spaces by C1. The H05 and R05 checks in \sref{sec:selection} give the proper negative half-sided inclusions and type $\hsm$ futures, with G11. If the earlier projective control comparison is used, the rank is two in that convention. Here spatial rank was measured by \eqref{eq:gram}.
+
+\sthead{U.6, second step.}
+For orthogonal unit vectors $x,y,z$ use $a,b=(z\pm x)/\sqrt2$, $c,d=(z\pm y)/\sqrt2$. Opposite pulses multiply to $U(2th)$ independently of the axis. $U_x(t)U_{-x}(-t)=U(2tx)$ preserves $M_z$. Equal sums $a+b=c+d$ give the third pulse equality. These are the V.3 tests at every length. Measurability follows by strong continuity. The actual group product and antipodal commutation give the V.5 tests. Thus V.4 is checked in its own units. The representation and wedges were independently built in \sref{sec:clock}, so G17 and G30--G36 are also a consistency check of that construction.
+
+\sthead{U.6, third step.}
+Joint generation follows from (RG) by Theorem~\ref{th:rest}. The exterior criteria \eqref{eq:jstrict}--\eqref{eq:jlimit} provide a cross-check. This supplies III.2 and III.2b on the full space. In the ordinary case III.4b then gives trivial action of the covering center on the full local space. Without joint generation that last extension to the full representation is unjustified. For the scale conclusions use Corollary~\ref{cor:staticletters} and Proposition~\ref{prop:saturated}.
+
+\sthead{Reverse check and residual input.}
+The marked existence direction is Theorem~\ref{th:sample}. Counterexamples~\ref{ce:mask} and \ref{ce:badchart} show dependence on the lab marking and time, and Theorem~\ref{th:warpletters} separates even two fully admissible reverse encodings at the first two response orders. Theorem~\ref{th:oddwarp} proves why the linear density hypothesis matters even for generating lists. The negative and minimality statements now follow from \sref{sec:gauge}, Theorem~\ref{th:three}, Corollary~\ref{cor:mininfo} and the explicit encodings in \sref{sec:tomo}. In the binary decoder applying the rule to a given data set requires a valid code and the tests on the decoded list. An arbitrary binary observable need not meet these conditions.
+\end{proof}
+
+\sthead{U.6, fourth step remains separate.}
+Neither a charge sector, a field-domain or distributional extension, reflection positivity of new Euclidean data, an identification of point fields, nor contact terms follow from the chart. For a graded comparison one must apply the modified hypotheses of Proposition~\ref{prop:graded} and the relevant III.3 and III.4 conditions. The earlier requirements of U.3 and U.5 for other routes are unchanged. No nonperturbative four-dimensional interacting realization is asserted here.
+
+\sthead{Resolution of the circularity question.}
+Choosing a detector after seeing the net makes Theorem~\ref{th:sample} a reverse construction for exactly the two indicated classes. With independently fixed interactions the chart, commutation and transport tests can reject a proposal. The input consists of calibrated comparisons rich enough to infer a candidate geometry. The tests impose strong constraints on how the algebras implement that geometry. Passivity alone supplies neither these interactions nor a preference among inequivalent realizations.
+
+\clearpage
+\subsection{Which inference can be falsified?}
+
+Theorem~\ref{th:generic} allows a change in the entire future at arbitrary finite precision. Theorem~\ref{th:sample} fixes the interactions before making infinitely many exact comparisons.
+
+\begingroup\footnotesize\renewcommand{\arraystretch}{1.05}
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}P{.245\linewidth}Y Y@{}}
+\toprule
+\textbf{Observed obstruction}&\textbf{Conclusion at the specified input}&\textbf{Question left undecided}\\
+\midrule
+A named mark has a proper cyclic subspace with time&
+No concrete standard future can be selected equivariantly, by Theorem~\ref{th:marks}.&
+A convention could still choose an abstract orbit.\\
+A nonzero autocorrelation response has a strict band on the setting clock&
+Such a centered self-adjoint excitation cannot belong to a standard future on this clock.&
+It could serve as a laboratory control for a different alphabet.\\
+Linear data agree, but a nested commutator differs&
+The named systems differ. If a measured commutator violates a predicted opposite, C1 fails.&
+Different choices of detectors may realize equivalent nets.\\
+A certified spatial Gram minor has rank above three&
+The proposed dense comparison chart cannot have spatial rank three.&
+A sparse or anisotropic detector may need a different calibration.\\
+The common rest family fails an exact tilt or rotation return&
+There is no extension of this assignment with the stipulated transport of laboratory time.&
+Another interaction list or another calibration may work.\\
+C4 alone fails after C1--C3&
+The recovered clock has a nontrivial internal correction.&
+The corrected system can still be local.\\
+Measured finite-cost orbits miss some vectors&
+The tested list fails C5.&
+The algebra generated by products can still be cyclic, as in \ref{ce:oddlist}.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\endgroup
+
+
+\begin{counterexample}[What even all orders cannot certify]\label{ce:amplification}
+On $\mathfrak C_m$ let a named bounded lab family satisfy \eqref{eq:total}. There are lists converging to it pointwise strongly-star on the \emph{same} bare experiment, with exactly the same vacuum words of every order, that fail even all-time cyclicity. There is also an invisible-factor version with genuinely local measured letters for the calibrated four-dimensional examples.
+\end{counterexample}
+\begin{proof}
+On the multiplicity space in \eqref{eq:spectraltype} fix the first $n$ basis vectors and send each later one to its successor. Extend the resulting isometry fibrewise and fix $\Om$, obtaining $v_n$. Both $v_n$ and $v_n^*$ converge strongly to one by testing finite multiplicity support. They commute with time. Use the letters $v_n X_i v_n^*$. Products cancel adjacent $v_n^*v_n$ and all moments agree. The vacuum orbit remains in $v_n\HH\subsetneq\HH$, and strong-star convergence follows by boundedness. In particular the missing part survives comparing \emph{all} transition multiplicities of the completed record with those of the laboratory. Both time representations have infinite multiplicity.
+
+Alternatively tensor a calibrated visible model with a massive invisible deformation of mass above $m$. Supply the letters $X_i\otimes\one$ only. Every previously localized pulse retains its localization. The vacuum words and all shifts agree, including the cross comparisons. The physical rest-time type is again $\mathfrak C_m$ by Theorem~\ref{th:spectrum} and the joint mass threshold. Indeed the vacuum of the added factor preserves the visible support, and adding future momenta cannot decrease their invariant masses. Identify the two bare spaces by this equivalence. On the full product, even the entire bounded net misses the hidden excitations by the slice argument of Theorem~\ref{th:many}. The inferred wedges act only on the visible factor and fail C1 on the product. They pass on the cyclic record completion.
+\end{proof}
+
+In a representation of known finite spectral multiplicity almost everywhere, equality of the restricted and ambient time types would force a reducing subspace to be the whole space, by fibre dimensions. Here an independent completeness promise or access to the joint action on the ambient space is essential. After the word reconstruction of \sref{sub:orders}, cyclicity on the ambient laboratory is precisely the remaining completeness condition for transporting a passing test. It is necessary already for C1. For two orders without an auxiliary reference, \eqref{eq:total} is a stronger sufficient promise.

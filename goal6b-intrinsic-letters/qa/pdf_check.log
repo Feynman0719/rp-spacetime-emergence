@@ -1,0 +1,15 @@
+Part VI B | PDF and render checks
+Python 3.13.2 pypdf 6.7.5 Pillow 11.3.0
+pdftoppm version 26.11.0
+Technical-VI-B.pdf 537f5c54c4c03a73ce362b531dd0c4721edb2a73139a3f0109aa9489498a256c
+  All printed statement headings match their destinations.
+  112 A4 pages, 13 bookmarks, 14 embedded fonts
+  121 statement targets, 628 internal links, 9 distinct source URLs
+  Rendered all 112 pages at 110 dpi. Minimum clear edges in mm (left, top, right, bottom)
+  27.25 14.78 27.02 13.16
+K-VI-B.pdf abeb2b804d288b45e31eba8fdb3249a8f3932303cb00a7f995a28d78319b58ef
+  16 A4 pages, 15 bookmarks, 13 embedded fonts
+  0 statement targets, 0 internal links, 6 distinct source URLs
+  Rendered all 16 pages at 110 dpi. Minimum clear edges in mm (left, top, right, bottom)
+  27.02 14.78 27.25 13.16
+PASS  PDF checks completed. The program does not assess mathematical correctness.

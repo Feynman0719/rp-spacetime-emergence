@@ -1,0 +1,113 @@
+\subsection{What response order certifies that the list is sufficient?}\label{sub:orders}
+
+One can use Hamiltonian kicks beyond the first two orders without assuming \eqref{eq:total}. We distinguish learning the operators on the cyclic completion from certifying how many word layers exhaust that completion. All measurements in this subsection are expectations at the vacuum. A response of order $n-1$ on $n$ slots means
+\begin{equation}\label{eq:allcomm}
+    \ii^{n-1}\vac\big(\operatorname{ad}_{A_1}\cdots
+             \operatorname{ad}_{A_{n-1}} A_n\big),
+       \qquad \operatorname{ad}_X Y=XY-YX .
+\end{equation}
+Each slot is a named bounded self-adjoint letter at a real time. Order zero means the measured mean. We first allow the time arguments to be assigned independently of the bracket order.
+
+\begin{theorem}[Conversion at every length]\label{th:allorders}
+On a positive simple-vacuum experiment the responses through order $n-1$ and the complex ordered moments through length $n$ determine one another. No cyclicity is needed. If the absolutely continuous multiplicity vanishes on a set of positive Lebesgue measure in $(0,\infty)$, strictly chronological Hamiltonian responses suffice at the same orders on that fixed laboratory. This chronological conclusion also holds on the class of norm-entire letters without a spectral restriction beyond the ground-state hypotheses.
+\end{theorem}
+\begin{proof}
+Expansion gives one direction. For the other, call any iterated bracket of the slots a block, including the possibility of one slot. Its expectation is known. In fact
+\[
+ \operatorname{ad}_{[X,Y]}=
+      \operatorname{ad}_X\operatorname{ad}_Y-\operatorname{ad}_Y\operatorname{ad}_X
+\]
+reduces any bracket tree to right-nested ones, by first writing the bracket as the adjoint action of its left child on the right child and expanding both by induction. The factor $\ii^{n-1}$ in \eqref{eq:allcomm} is known. For self-adjoint inputs it makes the final operator self-adjoint.
+
+Induct on the number of blocks in a product, keeping the total number of slots at most $n$. Write a product as $XB$ where $X$ is the first block and $B=B_1\cdots B_d$ is the remaining product, $d\ge1$. We already know
+\[
+ g(t)=\vac([\alpha_t X,B])
+     =\sum_{j=1}^d\vac\big(B_1\cdots B_{j-1}
+                   [\alpha_t X,B_j]B_{j+1}\cdots B_d\big).
+\]
+Each summand has one less block. The two terms of the commutator on the left have finite spectral measures on opposite half-lines. Indeed
+\[
+ \vac((\alpha_t X)B)=\ip{X^*\Om}{T(-t)B\Om},\qquad
+ \vac(B(\alpha_t X))=\ip{B^*\Om}{T(t)X\Om}.
+\]
+Both zero atoms equal $\vac(X)\vac(B)$ by simplicity of the vacuum. This product is known by induction. Hence $\vac(XB)$ is this product plus the mass of the Fourier measure of $g$ on $(-\infty,0)$. This proves the first assertion, including degeneracies away from zero. In particular it gives a second proof of the exact identification in Theorem~\ref{th:tomo} by using the three-slot law. The energy-block argument there also gives the estimate \eqref{eq:diagerror}.
+
+\emph{Removing the time ordering.}
+Compare two systems on the stipulated laboratory, and write a difference of expectations as $\delta\vac$, with the corresponding operators in each term. An outer variable, with all other arguments fixed, enters as $\delta\vac([\alpha_t X,Y])$. The same half-line decomposition and Lemma~\ref{lem:hole} imply that vanishing for $t<c$ implies vanishing for every $t$. The signed Fourier measure still has zero absolutely continuous density on the same missing set. Here $X,Y$ can each be any fixed bounded block or product.
+
+We need a version with several early times. For fixed bounded pairs $X_1,\ldots,X_j,Y$ suppose
+\[
+  \delta\vac\big(\operatorname{ad}_{\alpha_{t_1}X_1}\cdots
+                  \operatorname{ad}_{\alpha_{t_j}X_j}Y\big)=0
+\]
+for every order of the first $j$ slots whenever all $t_i<c$. Then the same holds for arbitrary times. For $j=1$ this was just proved. Swapping adjacent slots changes the expression by the one with their two actions replaced by one commutator action. Fix their relative time $d$ and regard the new slot as $\alpha_t[X_a,\alpha_d X_b]$. Every ordering of this shorter list vanishes when its times are all below $c-|d|$, by expanding the bracket. Induction on $j$ proves vanishing of the difference for arbitrary times. Thus all permutations give the same value at all times. With the other times still early, place any one variable first and free it by the outer-variable result. Repeat for the remaining variables, keeping the times already freed fixed. This proves the claim.
+
+Starting with chronological equality, suppose the first $j$ slots are free and the remaining slots have increasing times. Fix the tail starting at $j+2$ in increasing order. All permutations of the first $j+1$ slots give zero difference if all these slots occur before that tail. The claim frees them all. Starting at $j=0$ and stopping when only the readout is left proves the chronological assertion. Equal times follow by continuity. For entire letters one can instead vary the time variables successively on a product of open intervals inside the chronological region and apply analytic uniqueness in each variable. The general two-order obstruction at full absolutely continuous support remains Theorem~\ref{th:causal}.
+\end{proof}
+
+\begin{theorem}[Testing when the word spaces stop growing]\label{th:plateau}
+Let $\HH_\infty=\cl{\bigcup_{j\ge0}\HH_j}$ be the cyclic completion. Let $k\ge1$.
+\begin{enumerate}
+\item Given the promise $\HH_k=\HH_\infty$, response order $2k$ suffices to identify the named operators on $\HH_\infty$.
+\item Without this promise one can decide the equality and, when it holds, identify the operators there, using order $2k+1$. For self-adjoint unitaries, order $2k$ already suffices to do both.
+\item Both certification bounds are sharp on every $\mathfrak C_m$, even on all-time cyclic lists of entire letters. For $k\ge2$ a single letter suffices for each lower bound. They hold also for strictly chronological measurements in the entire class.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+Theorem~\ref{th:allorders} and the first paragraph of Theorem~\ref{th:depth} prove (i). Equality of $\HH_k$ and $\HH_{k+1}$ is equivalent to invariance of $\HH_k$ under every time-labelled letter, hence to equality with $\HH_\infty$. Test the squared distances of the extra words to the shorter span by the Gram law through length $2k+2$. Alternatively the compression $C_A$ of every such letter $A$ to $\HH_k$ is known through length $2k+1$. If $A$ is unitary, for $v\in\HH_k$ the leakage squared is
+\[
+       \|(1-P_k)Av\|^2=\|v\|^2-\|C_Av\|^2,\qquad P_k=[\HH_k].
+\]
+This proves (ii). Known binary outcomes reduce to the reflection case by affine rescaling.
+
+For the binary lower bound take the layers of Theorem~\ref{th:depth} through $k+1$, closing the chain by the identity on the last opposite pairs. Compare with the chain stopped at $k$ by the identity on $K_k$. Use identical earlier spaces, exchanges, times and first rotation. When $k\ge2$ both laboratories have infinite excited multiplicity at every energy above $m$ up to null sets, so both can be transported to the same bare experiment. All words applied to $\Om$ through length $k$ agree in the common layers. Thus moments through $2k$ agree, although the longer system reaches an extra layer.
+
+For general contractions compress the chain of depth $k+1$ to the first $k$ layers including the vacuum. This time the terminal block on $K_k$ is zero. The word spaces up to $k$ are unchanged, and every matrix element of each translated letter between such words also agrees. This gives agreement through length $2k+1$. If desired take both operators as compressions of a chain of length $k+2$, at layers $k$ and $k+1$ respectively. Both then have the same three spectral values $-1,0,1$. Compression commutes with the time action because the retained layers reduce time, preserving norm entireness and the transfer estimates. The layer argument in \eqref{eq:layers} proves cyclicity in each retained system.
+
+For $k=1$ make the same comparisons with $K_1^0$ before rotating the first layer, stopping there by the identity or by compression. Restore infinite multiplicity in \emph{both} systems by adding countably many common copies of $E_1$, orthogonal to all existing layers. Extend the distinguished letter by identity on the copies. For each copy include one new reflection exchanging its copy of $f$ with $\Om$ and acting identically on the orthogonal complement of that pair. These letters have entire orbits by the energy tail of $f$, and their time translates reach every copy at depth one. Their actions preserve the shorter space in both comparisons. Thus neither the agreements at the claimed lengths nor the extra layer is lost. This proves (iii).
+\end{proof}
+
+\sthead{The last completeness issue.}
+All orders identify precisely the restriction to $\HH_\infty$ by Gram completion and insertion of a letter between any two word vectors. Even an exact halt of the word spaces says nothing on its own about $\HH_\infty^\perp$. For the reconstruction below, if the tests pass on the completion they pass on the given laboratory exactly when $\HH_\infty=\HH$. Indeed every static algebra is generated by translated letters, hence preserves this space. It cannot be cyclic on a strictly larger space. Counterexample~\ref{ce:amplification} will exhibit this obstruction on one and the same time type.
+
+\subsection{Stability of a finite stopping decision}
+
+There is useful information in a small failure of the equality test. For this purpose let all named letters be self-adjoint contractions. Keep $\HH_k$ and replace each letter by its compression. This is a genuine smaller experiment with the restricted time group. The vacuum remains simple and the reduced word spaces through $k$ agree with the old ones. It need not have the same future algebras. In the following bound the measured norms are uniform operator bounds, not individual entries of a Gram matrix.
+ 
+\begin{proposition}[A sharp error bound for compressed words]\label{prop:leakage}
+Set $\delta=\sup_i\|(\one-P_k)X_i P_k\|$ and $s=\max(0,n-2k)$. For every ordered vacuum moment of length $n$, at arbitrary times, the error on replacing the letters by their compressions is at most
+\begin{equation}\label{eq:leak}
+                    \min\{2,\tbinom{s}{2}\delta^2\}.
+\end{equation}
+For each $s\ge2$ the quadratic coefficient is sharp as $\delta\downarrow0$, even for binary letters. There is no modulus tending to zero uniformly in the length.
+
+For self-adjoint unitaries, with $C_i$ the compressed letters on $\HH_k$,
+$\delta^2=\sup_i\|\one-C_i^2\|$. If $\delta<1$, the reduced letters may themselves be chosen binary by taking $\sgn C_i$. This adds at most $n(1-\sqrt{1-\delta^2})$ to the error bound before truncating it at two.
+\end{proposition}
+\begin{proof}
+Time translates have the same bound because $P_k$ commutes with time. Put $P=P_k$, $Q=1-P$ locally. For $n\le2k$ split the word at a point leaving at most $k$ letters on either side. Both vacuum vectors agree with their compressed versions. Otherwise remove the first and last $k$ letters in the same way. It remains to estimate $P A_s\cdots A_1P$ against the product of compressions.
+
+Start at a unit vector of $P\HH$. After $j$ steps write $q_j$ for the norm of the $Q$ component in the full evolution and $e_j$ for the difference norm between the $P$ component and the reduced evolution. Both start at zero. The diagonal blocks are contractions, the full norm is at most one and both off-diagonal blocks have norm at most $\delta$ by self-adjointness. Hence
+\[
+        q_{j+1}\le q_j+\delta,\qquad e_{j+1}\le e_j+\delta q_j .
+\]
+Summing gives $e_s\le s(s-1)\delta^2/2$. This works on the two endpoint vectors by homogeneity. Two is the trivial bound.
+
+Use levels $0,\ldots,k+1$ with energy equal to the level, vacuum at zero and letters that exchange $j-1,j$ while fixing other levels for $1\le j\le k$. Add two letters acting only on the last pair, with identity elsewhere, given there by
+\[
+       A_\pm=\begin{pmatrix}\cos\theta&\pm\sin\theta\\
+                     \pm\sin\theta&-\cos\theta\end{pmatrix},
+                   \qquad 0<\theta<\pi/2 .
+\]
+Then $\HH_k$ comprises the first $k+1$ levels and $\delta=\sin\theta$. Move to level $k$, apply alternating $A_+,A_-$ for $s$ steps and return. At equal times the two predictions are $\cos(s\theta)$ and $\cos^s\theta$ by the reflection product. Expansion at zero gives the claimed coefficient. At $\theta=\pi/s$ the absolute error tends to two because $\cos^s(\pi/s)\to1$. These words can also be timed in strictly increasing order by full periods.
+
+Finally $1-C_i^2$ is the squared modulus of the off-diagonal block from $\HH_k$. The spectrum of $|C_i|$ thus lies in $[\sqrt{1-\delta^2},1]$. Spectral calculus gives the norm cost for the sign and telescoping proves the stated extra error.
+\end{proof}
+
+\sthead{A finite accuracy qualification.}
+For example, suppose the binary compressions are estimated in a fixed Hilbert space up to a common unitary, with error at most $\eta$ for each self-adjoint estimate $\widetilde C_i$. The defect estimate $\sup_i\|1-\widetilde C_i^2\|$ has error at most $(2+\eta)\eta$ by factoring the difference as a sum of two ordered products. This gives a finite-word budget from upper estimates even when exact equality is undecidable at that accuracy. In a finite list it is enough to bound the unshifted compressions with a known clock. Unstable inversion of the preceding spectral or Gram step cannot be ignored.
+
+\sthead{Three reproducible checks.}
+In \texttt{response\_words.csv} take $H=\diag(0,1,1,1)$ and two Hermitian contractions. The spans through the first and second levels have dimensions three and four including the vacuum. For the $j$th slot starting at $j=0$, measure real kicks at $2\pi(j+l/3)$ for $l=0,1,2$. This is strictly chronological. Periodicity gives every residue ordering. For the inverse, the only time frequencies of the shifted first block are $-1,0,1$. The negative mass of $g$ is $\sum_{l=0}^2\exp(2\pi\ii l/3)g(2\pi l/3)/3$. Apply the bracket induction using just the real tables. At length six the full table has $6^6$ entries. For one prescribed sequence of channel names the $729$ complex results agree with direct products within $10^{-12}$. Periodicity makes this a check on the induction, not on half-line uniqueness.
+
+In \texttt{plateau.csv} remove the last eight levels in the finite constructions of \texttt{word\_depth.csv}. The squared leakage has rank four. Closing the short chain with a reflection changes a middle insertion at length $2k+1$. Keeping the compression instead changes the squared norm of a word vector at length $2k+2$. Finally \texttt{compression\_error.csv} compares the two reflection products with a 65-digit evaluation. At $s=4096$, $\theta=\pi/s$, the error exceeds $1.9987$ although the coupling to the omitted level has norm below $0.00077$.

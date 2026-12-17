@@ -1,0 +1,77 @@
+\Needspace{8\baselineskip}
+\section{Which models pass?}\label{sec:models}
+
+\subsection{Positive realizations}
+
+\begin{inputthm}[Free fields used in the laboratory comparison]\label{in:free}
+The ordinary four-dimensional models used here are a real scalar of mass $m\ge0$, a Dirac field of mass $m\ge0$ restricted to the parity-even vacuum space and the physical helicities $\pm1$ of the Maxwell field strength. Finite independent copies are allowed. They have the wedge and vacuum properties of \mrk{W} and cyclic double cones. For the full Dirac field the input instead has parity, twisted duality, the geometric modular group and cyclic local field algebras. We use \cite[9.1--9.4 and the Maxwell discussion in \S9]{A}, including the Cauchy-space derivation and the restriction of the Tomita graph to the even space, with \cite[Prop.~9.1]{LMR} and \cite[\S\S3--5]{LMPR}. Only these localization and modular conclusions are used.
+\end{inputthm}
+
+For the scalar the shell argument in Theorem~\ref{th:spectrum} also proves the hypotheses directly with the free functor. In the even Dirac model, parity averaging a local approximant to an even vector preserves the local algebra and projects its vacuum vector onto the even sector. Restriction is faithful on each wedge since the original vector separates it. In the Maxwell model one uses transverse field strengths and their cyclic vacuum orbit, with no potential in an indefinite metric. In each case a smaller open set already has a cyclic local algebra inside the intersection. No assertion of pointwise boundedness of a distribution-valued field is needed.
+
+\begin{inputthm}[Interacting comparison in two dimensions]\label{in:twist}
+In one space dimension take a mass-one complex free scalar with right wedge $M_c$ and integer charge $Q_c$, normalized so that a particle and antiparticle have charges $1,-1$. On two copies with product vacuum and translations put
+\begin{equation}\label{eq:twist}
+ D_c=\exp(2\pi\ii Q_c\otimes Q_c/3),\qquad
+ M=(M_c\otimes\one)\vee\ad D_c(\one\otimes M_c).
+\end{equation}
+Use $M'$ for the other side and all translates. The twisted triple is strictly local at every positive separation and has nonidentity factorizing scattering. The modular operator is the product of the original ones. These are the specializations of \cite[Thms.~3.2, 3.4, Prop.~4.2, Thms.~4.6, 4.8 and 5.1]{Tan}, using the free massive modular nuclearity of \cite[Prop.~4.2]{BL} as in \cite[5.9]{A}. The mixed scattering phases for the two orders are inverse cube roots for equal charges, and their conjugates for opposite charges.
+\end{inputthm}
+
+The circle acts by inner symmetry of the original triple, fixing the vacuum, commuting with translations and preserving the wedge. The order-three subgroup suffices for the finite-group nuclearity argument. Both null generators are simple at zero since each individual mass-one shell has $p^0\pm p^1>0$ and all nonvacuum momenta are sums of these. Every diamond has two minimal containing wedges of opposite orientations in null coordinates, so strict locality gives precisely the cyclicity used here.
+
+Here is also a direct check of the extra momentum hypothesis in Lemma~\ref{lem:witness}. Average the self-adjoint part of a first-copy Weyl operator over the three charge rotations, use the identity in the second copy, and subtract its mean. Take real nonzero even Cauchy data of one component compactly inside the base of a smaller centered diamond. The average is local in the twist. It belongs to the translated right wedge by construction. It commutes with the first component of the opposite exterior right wedge by free localization and with its twisted component by invariance under the three rotations, hence belongs to the required translated left wedge. The two-particle component is nonzero, since the sum of three real tensor squares of the rotated mode has positive trace on the real mode plane. Evenness gives zero spatial momentum expectation. The vector is smooth. On the mass hyperbola the one-particle mode and all its rapidity derivatives decay faster than any inverse power of momentum, and products with translation generators remain square integrable. A derivative of fixed order $k$ in the exponential vector series is bounded in sector $n$ on compact group sets by $C_k^{n+1}(1+n)^k/\sqrt{n!}$, summable in norm. This is the zero-velocity construction of \cite[\S8]{A}.
+
+\begin{corollary}[Passing models]\label{cor:positive}
+Each of the ordinary models of Inputs~\ref{in:free} and \ref{in:twist} has countable calibrated samples passing the full selection and recovery tests, including C4 for its physical time. This holds also for the four-dimensional helicity tower of Input~\ref{in:axis}. The higher-dimensional scalar comparator passes the chart at its own rank $3+2a$. In particular the six-dimensional example gives rank five. In all these examples the chronological data suffice for the samples of Corollary~\ref{cor:earlysamples}.
+\end{corollary}
+\begin{proof}
+Apply Theorem~\ref{th:sample}. For the tower the finite helicity components have cyclic bounded algebras, and tensors with finitely many nonvacuum excitations are total in the vacuum tensor product. The component actions on those tensors are continuous and extend by unitarity. Modular objects are the corresponding sums at one particle followed by second quantization. The higher-dimensional scalar has the required properties by Theorem~\ref{th:spectrum}. No four-dimensional lift is applied to its higher-rank chart.
+\end{proof}
+
+For comparison the parity-even massive Dirac experiment has energy infimum $2m$ on its nonvacuum space. The full field has infimum $m$. Both thresholds are zero when massless. In the even case sums of two shell energies have the asserted infimum, approached on disjoint small momentum sets compatible with antisymmetry. Thus even the bare thresholds to be compared must be those of the specified sector. We make no general claim that existence of a mass gap implies the sampling hypothesis.
+
+\subsection{What changes on the full Dirac space}
+
+\begin{proposition}[A graded implementation with marked parity]\label{prop:graded}
+If the full Dirac field is an intended output, allow a specified vacuum-fixing grading $\Gamma$ commuting with lab time, paired even and odd channel addresses and access to both types of columns. Compute the chart on the even entries on $\HH_+=\ker(\Gamma-1)$. On the full space include the paired odd entries at the same inferred supports. Require C1 with
+\[
+       M(W)'=Z_\Gamma M(W')Z_\Gamma^*,\qquad
+                  Z_\Gamma=(1+\ii\Gamma)/(1+\ii).
+\]
+Require invariance under parity, keep C2--C4, and replace the tested distant pulse in \eqref{eq:reach} by $Z_\Gamma X_i(t) Z_\Gamma^*$ for each entry. Then the clock, cost and generation conclusions above hold with twisted duality. The free full Dirac field admits such samples. If the covering center is to implement the specified grading, one must also check that equality for the recovered representation.
+\end{proposition}
+\begin{proof}
+With ordinary matrix elements of the marked field channels and \eqref{eq:total}, tomography uses no space locality and applies without change. A protocol restricted by superselection to even operations need not supply these data. Restricting the chart to the even entries uses the correct positive simple vacuum there.
+
+For a standard wedge preserved by $\Gamma$, its modular unitaries commute with $\Gamma$ and hence with $Z_\Gamma$. Twisted duality therefore still gives $D_{-u}(r)=D_u(-r)$. All time and modular transports used in \sref{sec:clock} commute with the twist. The half-sided inclusion for $M_u'$ follows by twisting that for $M_{-u}$, so Borchers' identities for the commutant give the same clock proof. The group-of-pairs argument and extension transport the twist as well. The commutant of the tested list of twisted exterior pulses is the desired inner rest wedge by the displayed equality. This proves the reach proof's starting equality $C_R$. For Theorem~\ref{th:rest} use homogeneous self-adjoint parts, possible by parity invariance. In Lemma~\ref{lem:propagate} replace $Y$ by $Z_\Gamma YZ_\Gamma^*$, which lies in $M(W)'$ as required for the strip. For even $Y$ nothing changes. For odd $Y$ this is $\ii\Gamma Y$, so after removing the invertible factor $\ii\Gamma$ on the left the final vacuum identity is the graded commutator identity for two operators in a common wedge. Separation applies to that identity. Rotation averaging preserves parity and the final duality argument tests the twisted exterior generators as well. This gives the same growth and generation conclusions.
+
+For existence take the even samples of Theorem~\ref{th:sample} in their even representation. Lift them using the even parts of the local field algebras. The lift at each smaller diamond is unique by \cite[9.4]{A}. On any increasing union inside a fixed wedge this is the inverse of the faithful normal restriction of the even wedge algebra. On bounded sets this inverse preserves strong-star convergence, since the squared error and its adjoint square evaluated against any normal positive functional test that topology. Thus the lifted samples generate the even part of each wedge and approximate the even local targets. Assign paired odd self-adjoint contractions at the same indices using the countable density tasks of Theorem~\ref{th:sample} for the odd parts, with fresh indices for each odd task. Odd means vanish. The two lists together approximate both parts of every bounded local target since the parity projections preserve each algebra. Lemma~\ref{lem:exhaust} uses only modular invariance and cyclicity for exhaustion, and so applies also to the field. The combined columns give \eqref{eq:total}, C5 and strong C6 by the same tasks. In this free realization the spinor rotation by $2\pi$ is $-1$ on the one-particle space, so its action on the antisymmetric powers is parity. This verifies the additional equality for the example.
+\end{proof}
+
+For two odd self-adjoint field operators in opposite wedges the ordinary commutator need not vanish. For instance nonzero normalized real CAR modes with orthogonal supports anticommute and have nonzero scalar squares. Their product is invertible and their commutator is twice the product. One cannot replace the twisted check by the ordinary antipodal check of V.5 and retain these field letters. The observable argument in Corollary~\ref{cor:positive} has no such change.
+
+\subsection{Exclusions before and after the growth test}
+
+\begin{theorem}[Exclusion at the level of the rest family]\label{th:early}
+In four spacetime dimensions the static assignment \eqref{eq:static} cannot equal the rest assignment of the massive deformation of Input~\ref{in:massive}, of the canonical irreducible continuous-spin Bose field, or of their respective products with a visible scalar in the stated product representation. This holds even before imposing C5. The comparison fixes the rest family up to a common unitary and chart convention.
+\end{theorem}
+\begin{proof}
+Every retained $X_i$ belongs by definition to all rest wedges containing its predicted compact support in their interior. In the massive deformation choose two of these with nonparallel axes. Their intersection is scalar by \cite[4.8]{A}. In the infinite-spin case choose three independent spatial directions and both signs of each, with vertices $a_i\mp R u$ at $R>r_i$. The intersection of these six algebras is scalar by \cite[4.13]{A} for the canonical Bose net. This finite claim is stronger than \cite[Cor.~9.2]{LMR} and is used only in this early exclusion. In either case the centered $X_i$ would vanish, contrary to the gap test. In a product, normal slices as in Theorem~\ref{th:many} force $X_i\in\B(\HH_{\rm vis})\otimes\one$. Apply the argument also to each shifted generator using its shifted predicted support. Thus every static algebra acts solely on the visible factor, contradicting cyclicity of the claimed wedges on the full product space.
+\end{proof}
+
+\sthead{An independent late check.}
+In the full reconstruction (RG) alone excludes every nonjoint realization by Theorem~\ref{th:rest}. One can also use C5 as a sufficient test by Theorem~\ref{th:alphabet}. In the pure continuous-spin model this exclusion follows from the scalar intersections of \cite[Cor.~9.2]{LMR}, independently of the six-wedge result in Part \Prev. In the massive case it uses the direct deformation argument of \cite[2.5]{A}. Products are excluded even though a visible scalar supplies nonscalarity everywhere. None of these tests detects an unmarked hidden theory after the laboratory has deliberately encoded a different net on the same bare space.
+
+\begin{counterexample}[An extension cannot be identified by the first response]\label{ce:badchart}
+One can keep the exact inferred chart of a passing sample while destroying opposite operator commutation. Conversely, all the single-setting prediction and smooth transfer tests of \sref{sec:filters} are available in the excluded wedge systems.
+\end{counterexample}
+\begin{proof}
+Use a passing sample with some slack in one contraction, obtained by a positive change of gain. Take a second nonzero channel strictly across an opposite wedge, possible by density. Add $\epsilon Q$ to the first. The chart and all columns are unchanged. The commutator on the vacuum now contains the nonzero term $\epsilon X_j\Om$ as in Counterexample~\ref{ce:linear}. For the converse use V.5b and the convergent part of Theorem~\ref{th:weight}. A strong-star dense set inside a wedge generates it and has the same future at every cut by inward motion and continuity. This works in both excluded pure examples and their products.
+\end{proof}
+
+\sthead{An exact test can still be unstable.}
+Input~\ref{in:massive} provides a further limitation at fixed finite word precision. A finite list of free probes can be approximated in its named moments by probes of a deformed model when each is assigned to an individual containing wedge. This does not preserve simultaneous membership of a single probe in several nonparallel wedges. The latter is precisely information used by the common assignments in Theorem~\ref{th:early}. It would be incorrect to invoke moment density to contradict their exact exclusion.
+
+\sthead{The one-axis alternative.}
+A complete axis, including all its bounded operators and its physical time action, fails by Input~\ref{in:axis}. For the promised models a second calibrated parallel axis is enough by Theorem~\ref{th:axis}. A fully sampled six-dimensional scalar also fails a demand for $s=3$ by rank. Neither result excludes the scalar by an absolute physical preference for four dimensions. A successful rank-five reading is evidence for that rank under the chart hypotheses.

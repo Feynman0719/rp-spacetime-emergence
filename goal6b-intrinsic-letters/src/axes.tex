@@ -1,0 +1,137 @@
+\clearpage
+\section{A sharp two-axis test for the example in Part VI A}\label{sec:axes}
+
+\subsection{What information is added}
+
+This experiment uses a richer detector on each line than a single bounded coupling. Each line supplies all interval algebras on that timelike line, positioned in one representation. We compare the following two promised vacuum models. The integer $a$ is at least one and $n=a+1$.
+\begin{enumerate}
+ \item In dimension $4+2a$, take $2(2a+1)$ independent real massless scalars.
+ \item In dimension four, take $\binom{h+a-1}{2a-1}$ independent pairs of helicities $+h,-h$ for every integer $h\ge a$, with Bose statistics.
+\end{enumerate}
+Each time interval $I$ specifies the intersection algebra for a diamond with both tips on the line. Write $H$ for physical time. We first specify precisely the one-line information used from the earlier paper.
+
+\begin{inputthm}[One-line equivalence and branching]\label{in:axis}
+In these systems a single unitary identifies the two vacua, physical time translations and all the algebras on one such axis \cite[11.10--11.12]{A}. In the one-particle space a real current of weight $j+1$ uses the real closure of $\widehat f$, $f\in C_c^\infty(I,\R)$, in $L^2(\R_+,p^{2j+1}\rd p)$. In the higher-dimensional scalar each angular degree $\ell$ has $j=a+\ell$. For one signed helicity $h$ the restriction to the time M\"obius group and rotations is
+\[
+              \bigoplus_{j\ge |h|} U^{(j+1)}\otimes D_j ,
+\]
+where $D_j$ is spin $j$, and $U^{(k)}$ has lowest weight $k$. The real current statement uses the pair of helicities. This is the application of \cite[Prop.~3.5, \S\S3.3--3.5, Cor.~4.3 and \S6]{LMPR} in \cite{A}. The interval modular groups are second quantizations of the geometric interval flows.
+\end{inputthm}
+
+As a check on multiplicities, in the second model at $j\ge a$ the sum of numbers of pairs through $h=j$ is $\binom{j+a}{2a}$ by Pascal's identity. Thus $2(2j+1)\binom{j+a}{2a}$ real current copies occur. In the first model the dimension of the harmonics of degree $j-a$ on $S^{2a+2}$ is
+$(2j+1)\binom{j+a}{2a}/(2a+1)$, giving the same count. The equivalence of real localized spaces in the input is essential. Equality of numbers of states alone would not prove it.
+
+For each axis $x$ let $L_x$ be the generator of rotations of its time M\"obius group, with angle $\theta$ acting on time by the matrix
+\[
+       k_\theta=\begin{pmatrix}
+          \cos(\theta/2)&\sin(\theta/2)\\
+          -\sin(\theta/2)&\cos(\theta/2)
+       \end{pmatrix}.
+\]
+The common units of time and choice of time origin are held fixed on both axes. Let $P_x$ be the spectral projection of $L_x$ at its first \emph{positive} weight. Put the second axis at a spatial displacement of length $b>0$ from the first. The quantity compared is the list of nonzero singular values of
+\begin{equation}\label{eq:twoline}
+                         K_b(t)=P_0\ee^{\ii tH}P_b .
+\end{equation}
+Spatial translations are used in the proof only. Constructing \eqref{eq:twoline} requires a pair of projections in one Hilbert space and one physical waiting time. The separation $b$ need not be known to decide whether the list is flat.
+
+\begin{theorem}[Two parallel axes and one nonzero wait]\label{th:axis}
+One complete axis never distinguishes the two promised models. With two parallel axes \emph{any} $b>0$ and $t\ne0$ suffice. Write $z=2-\ii t$ and
+\[
+     A=\left(\frac4{z^2+b^2}\right)^n,\qquad q=\frac{z-\ii b}{z+\ii b}.
+\]
+In the scalar system all $2(2a+1)$ singular values are $|A|$. In the helicity system they are
+\[
+                 |A|\,|q|^m,\quad -a\le m\le a,\qquad
+                  \text{each with multiplicity two}.
+\]
+At zero wait these singular-value lists agree. For $a=1$ and $b=t=2$, the first list consists of six copies of $1/5$, while the second consists of two copies each of $1/(5\sqrt5),1/5,1/\sqrt5$.
+\end{theorem}
+
+The theorem is a sharp axis count for this pair under a common time calibration. It does not bound the number of probes needed to learn each interval algebra, or say that every measurement on two axes at zero wait fails.
+
+\subsection{Finding the projection without a spatial frame}
+
+\begin{lemma}[Lowest time mode]\label{lem:current}
+In a real current of integer weight $k\ge1$ the lowest time rotation mode has normalized physical energy law
+\[
+       \rd\mu_k(p)=\frac{2^{2k}}{(2k-1)!}p^{2k-1}\ee^{-2p}\rd p.
+\]
+The projection onto the first positive weight in either example in Input~\ref{in:axis} is intrinsic to its interval system. It lies in the one-particle sector and has dimension $2(2a+1)$.
+\end{lemma}
+\begin{proof}
+We give the normalization argument to specify both the energy scale and the sign of rotation. In $L^2(\R_+,p^{2k-1}\rd p)$ let $v_w(p)=\exp(\ii wp)$ for $\im w>0$. These vectors are total by Fourier uniqueness at any fixed positive height. Their kernel is
+\[
+       \ip{v_w}{v_{w'}}=(2k-1)!\,[-\ii(w'-\bar w)]^{-2k}.
+\]
+Consequently $V(g)v_w=(cw+d)^{-2k}v_{gw}$ for a real determinant-one matrix $g$ with bottom row $(c,d)$ defines unitaries. The kernel is invariant, the fractional-linear factors multiply, and strong continuity follows on the total set. Time translations are multiplication by $\ee^{\ii tp}$. For finite intervals on which $g$ has no pole, this representation transports the real test spaces. To verify the assertion, apply it to $\int f(t)v_{t+\ii\epsilon}\rd t$ and let $\epsilon$ tend to zero. The original vectors converge in norm by Fourier decay. Testing their images against any $v_w$ gives the boundary substitution $t\mapsto gt$ by dominated convergence on the compact support, where the multiplier is real in the limit. The transformed real test function is smooth and compactly supported after the change of variable. Use the inverse to get equality. This argument also maps the positive half-axis to a bounded interval when the pole is outside the open half-axis and the endpoints map to the desired endpoints.
+
+For clarity, the positive half-line has modular group $V(g_{-2\pi s})$, where $g_r$ dilates the line by $\ee^r$. Indeed $V(g_r)\phi(p)=\ee^{kr}\phi(\ee^r p)$. For a real smooth test supported compactly at positive times, replacing $r$ by $r+\ii y$, $0\le y\le\pi$, extends the orbit holomorphically inside, with the upper boundary at $r=0$ equal to $(-1)^k\overline{\hat f(p)}$. Integration by parts in the positive-time test gives rapid decay in $p$ uniformly for $r$ in compact sets, since the exponential has modulus at most one. Spectral cutoffs of the dilation generator $B$ identify the upper boundary with $\exp(-\pi B)\hat f$. For a bounded cutoff this follows from analytic uniqueness on the lower boundary, and removal of the cutoff uses closedness. The antilinear involution $S=(-1)^k\,\mathrm{conj}\,\exp(-\pi B)$ therefore fixes these real test vectors. Here complex conjugation commutes with the real dilation group and reverses $B$.
+
+Their complex span is dense. Orthogonality to small translates of any test extends to all translates by positive-frequency uniqueness. A nonzero test has an entire Fourier transform with only isolated zeros, which suffices by Fourier uniqueness. This invariant complex span is a core for $\exp(-\pi B)$. Indeed averaging the dilation orbit against a real Gaussian gives a bounded multiplier even after composition with $\exp(-\pi B)$. On the invariant span the averages are graph limits of Riemann sums, since the orbit is graph continuous there. Approximate arbitrary inputs in Hilbert norm for fixed Gaussian and then shrink the Gaussian to an approximate identity on the graph domain. Symmetrizing the approximants by $(1+S)/2$ now identifies the real closure with $\Fix S$. This proves the modular assertion. Transport gives the interval modular flows.
+
+These flows determine the representation. Their infinitesimal vector fields are nonzero multiples of $(t-u)(v-t)\partial_t$ for finite intervals $(u,v)$, by conjugation of the dilation. Those for $(-1,1),(0,1),(-1,0)$ are linearly independent. Products of the three one-parameter groups therefore cover an identity neighborhood by the inverse function theorem, and generate the connected group. Use their actual modular unitaries to form the rotation group on the axis. In particular a state-preserving interval identification intertwines $L_x$.
+
+Since $k_\theta\ii=\ii$, $v_{\ii}$ has weight $k$. For $|w|<1$ the vector function
+\[
+      (1-w)^{-2k}v_{\ii(1+w)/(1-w)}
+\]
+has kernel proportional to $(1-\bar w w')^{-2k}$. Its Taylor coefficients are orthogonal, nonzero and total by the kernel and the totality just proved. The rotation acts by $\ee^{\ii k\theta}$ times the substitution $w\mapsto\ee^{\ii\theta}w$. Thus the weights are $k,k+1,\ldots$, with a simple bottom. Normalizing $v_{\ii}$ gives $\mu_k$. This also proves irreducibility. Any reducing projection is scalar on the simple bottom and its translates, which are total by Fourier uniqueness.
+
+In the direct sums the smallest weight is $n$. The scalar bottom comes from the constant spherical harmonic in each copy. In the helicity system only the single pair with $h=a$ and $j=a$ contributes. Second quantization adds weights and the two-particle threshold is $2n$. This proves the dimension and energy assertions.
+\end{proof}
+
+\subsection{The angular comparison}
+
+\begin{lemma}[Polar weights at the bottom]\label{lem:polar}
+Put $v=\cos\theta$ relative to the displacement axis. The angular probability distribution of a bottom state of spin $a$, magnetic index $m$ and helicity $+a$ is, up to the convention interchanging the two helicities,
+\[
+ \beta_{a,m}(v)\rd v=
+ \frac{2a+1}{2}\binom{2a}{a+m}
+   \left(\frac{1+v}{2}\right)^{a+m}
+   \left(\frac{1-v}{2}\right)^{a-m}\rd v .
+\]
+For helicity $-a$ replace $m$ by $-m$. The scalar bottom in $4+2a$ has density $\beta_{a,0}$. The angular laws factor from the common radial law $\mu_n$.
+\end{lemma}
+\begin{proof}
+In the induced realization of an integer helicity $h$, fix the energy and represent an angular section by functions of a spatial rotation $g$ taking the north pole to the momentum direction. Right rotations about the pole act by the character of index $h$, up to the common sign convention. The spatial translation multiplier depends on $g$ only through that direction. This description follows directly by choosing standard momentum transport as a longitudinal boost followed by $g$. A change of the latter fixing the pole is a little rotation acting by its helicity character.
+
+For completeness the spin-$a$ angular copy in this space, when $h=\pm a$, is unique. The image of a finite-dimensional rotation intertwiner into the functions on the rotation group has continuous representatives. Indeed convolution by a continuous approximate identity is continuous-valued and acts invertibly on that finite-dimensional invariant image for a sufficiently concentrated kernel. Evaluation at the identity then determines the intertwiner by left translations. The right character selects a single weight functional, of dimension one in spin $a$. The angular functions are thus a column of the rotation matrix of spin $a$, with right index $\pm a$. The same argument applies for almost every radius to the bottom multiplet. One may first impose the intertwining equations for countably many dense rotations on a basis and then use continuity on the angular Hilbert space. Only a common scalar radial factor is left in that multiplet. Its normalized radial probability is fixed by Lemma~\ref{lem:current}.
+
+In the symmetric power of degree $2a$ of the two-dimensional spin representation, the highest weight vector is the tensor power of the first basis vector. A rotation through polar angle $\theta$ takes it to the power of a vector with component moduli $\cos(\theta/2),\sin(\theta/2)$. Expansion in normalized symmetric tensors gives the indicated binomial factor and powers. The lowest weight reverses the two components. The azimuthal phases distinguish different left indices, so matrix elements of an axial multiplier vanish between unequal indices. Integrating over the polar coordinate with the uniform spherical measure $\rd v/2$ gives norm squared $1/(2a+1)$ before normalization by the elementary beta integral. In the scalar case the sphere is $S^{2a+2}$ and its coordinate density is proportional to $(1-v^2)^a$. This is exactly the normalized middle weight.
+\end{proof}
+
+\begin{proof}[Proof of \tref{th:axis}]
+Identify the second bottom space with the first by a spatial translation for this computation. In the bases just found the map from the second bottom to the first is diagonal. The signed helicities are orthogonal invariant one-particle spaces. Its entries, for the first helicity and for the scalar at $m=0$, are
+\begin{equation}\label{eq:polarint}
+ \int_0^\infty\!\!\int_{-1}^1
+      \ee^{\ii tp-\ii bpv}\beta_{a,m}(v)\rd v\,\rd\mu_n(p)
+     =\int_{-1}^1\!\left(\frac2{z+\ii bv}\right)^{2n}
+                          \beta_{a,m}(v)\rd v=A q^m .
+\end{equation}
+For the last equality put $w=(1+v)/2$, $u=n+m$, $l=n-m$. For $\re C,\re D>0$,
+\[
+ \frac1{\mathrm B(u,l)}\int_0^1
+    \frac{w^{u-1}(1-w)^{l-1}}{(Cw+D(1-w))^{u+l}}\rd w=C^{-u}D^{-l}.
+\]
+Multiply the two gamma integrals and set their variables equal to $sw,s(1-w)$. Absolute convergence justifies the substitution. Use $C=z+\ii b$, $D=z-\ii b$ and $u+l=2n$. The other helicity interchanges $m$ with $-m$. The squared ratio is
+\[
+                  |q|^2=\frac{4+(t+b)^2}{4+(t-b)^2}.
+\]
+It differs from one exactly when $tb\ne0$. This proves the singular-value claim and the numbers in the example. Input~\ref{in:axis} supplies the impossibility with one axis.
+\end{proof}
+
+\begin{corollary}[An error margin and a second count]\label{cor:axismargin}
+At the indicated $a=1,b=t=2$ settings, operator norm error below $1/(5\sqrt5)$ permits a fixed threshold on the spread of the top six singular values. With variable real waits the complex dimension of the span of $K_b(t)$ is one for the scalars and $2a+1$ for the helicities, for each $b>0$. This span dimension also holds with positive imaginary times in place of real waits.
+\end{corollary}
+\begin{proof}
+Each ordered singular value of a compact operator is $1$-Lipschitz for the operator norm by the min--max formula, or by its distance to lower rank. Use the top six on the common finite bottom spaces, or their approximation numbers after extension by zero. The ideal spreads are zero and $4/(5\sqrt5)$. A threshold of $2/(5\sqrt5)$ works. For the dimension assertion \eqref{eq:polarint} also holds for $\im t\ge0$. In fixed bases the diagonal blocks for different powers of $q$ are linearly independent. The fractional-linear function $q$ takes distinct nonzero values at distinct finite waits in these ranges. A Vandermonde determinant after multiplication by $q^a$ proves the claim.
+\end{proof}
+
+\begin{figure}[htbp]
+\centering\axisfigure
+\caption{Two parallel time axes with $a=1$ and separation $b=2$. The six scalar values coincide with the middle pair of the tower at all waits. At the dotted line the other two pairs have separated by $4/(5\sqrt5)$. The curves use \texttt{axis\_waits.csv}.}
+\label{fig:axes}
+\end{figure}
+
+\sthead{Reading the result.}
+For a positive imaginary wait $t=\ii s$ all singular values at that one wait are equal. The changing relative phases across waits still distinguish the two models. At a nonzero real wait one needs no identification of bases between the two lowest spaces. The norm margin concerns the measured transfer operator. Estimating low modular spectral projections from noisy microscopic words is a separate inverse problem. A second copy of the abstract one-axis system with no cross calibration supplies none of these data.

@@ -1,0 +1,107 @@
+\subsection{How much can a single scalar pulse at each site see?}
+
+The comparison in Section~\ref{sec:axes} uses complete interval algebras. Copies of one compactly supported profile give a different experiment. We give a positive inference, its error budget and a local counterexample if a detector symmetry is dropped.
+
+\begin{theorem}[Dimension from identical radial scalar probes]\label{th:radial}
+Assume a free real scalar in $s+1$ dimensions with unknown integer $s\ge2$, a fixed unknown common mass $m\ge0$, and two copies of \eqref{eq:scalarpulse} made from spacetime translates of one nonzero real radial $C_c^\infty$ spatial profile with one-particle norm below one. Use the same gain convention as \eqref{eq:scalarpulse}. Neither the profile, locations, distance $d>0$ nor time offsets are supplied. The full first response determines $m,d,s$ and the relative time offset. No linear totality assumption is needed.
+\end{theorem}
+\begin{proof}
+Obtain $F_{ij}(t)=\vac(X_i\alpha_t X_j)$ by Lemma~\ref{lem:positive}. The Weyl calculation \eqref{eq:cosines} holds in every such dimension. Write $L=(1+\sqrt2)^2$ and $a_i=1-LF_{ii}(0)=\exp(-\|\xi_i\|^2)$. The principal logarithm returns the one-particle Gram kernel
+\begin{equation}\label{eq:logpulse}
+       C_{ij}(t)=\log\big(1+ L F_{ij}(t)/\sqrt{a_i a_j}\big)
+            =\int \ee^{\ii tE}\rd\mu_{ij}(E).
+\end{equation}
+The branch is single-valued since $|C_{ij}|<1$. The infimum of the support of $\mu_{ii}$ is $m$. Indeed the radial Fourier transform restricted to a line is entire by compact support and not identically zero by radiality and Fourier uniqueness. Its isolated zeros do not change the support. Write $p=(E^2-m^2)^{1/2}$. Polar integration gives, with $\Delta=\tau_j-\tau_i$,
+\begin{equation}\label{eq:ratio}
+       \frac{\rd\mu_{ij}}{\rd\mu_{ii}}(E)
+          =\ee^{\ii E\Delta}\Phi_s(pd),\qquad
+          \Phi_s(x)=\int_{-1}^1\ee^{-\ii x v}\rd\nu_s(v),
+\end{equation}
+where $\nu_s$ is the law of one coordinate on the uniform unit sphere in $\R^s$. The radial weight cancels. The ratio has a unique continuous version above threshold. Near threshold $\Phi_s$ is positive and real. Thus the phase on an open interval there determines $\Delta$ by taking phase differences at variable energies. Let $g(p)$ be one minus the modulus of \eqref{eq:ratio}. Then
+\begin{equation}\label{eq:angularjet}
+ \begin{aligned}
+        g(p)&=A p^2-Bp^4+O(p^6),&
+            A&=\frac{d^2}{2s},\quad B=\frac{d^4}{8s(s+2)},\\
+        r&=\frac{B}{A^2}=\frac{s}{2(s+2)},&
+            s&=\frac{4r}{1-2r},\qquad d=\sqrt{2sA}.
+ \end{aligned}
+\end{equation}
+In fact $\nu_s$ has density proportional to $(1-v^2)^{(s-3)/2}$ by polar angle substitution. Integration by parts with $(1-v^2)^{(s-1)/2}$ gives the ratio $(2j-1)/(s+2j-2)$ of consecutive even moments, starting with moment zero equal to one. Insert the second and fourth moments in the cosine series.
+\end{proof}
+
+\begin{proposition}[An error budget for two sampled energies]\label{prop:energyerror}
+Suppose $d\le D$, $2hD\le1$, $h>0$, and estimates $\tilde g(h),\tilde g(2h)$ have absolute errors at most $\eta$. Put
+\[
+       \widetilde A=\frac{16\tilde g(h)-\tilde g(2h)}{12h^2},
+       \qquad \widetilde B=\frac{4\tilde g(h)-\tilde g(2h)}{12h^4}.
+\]
+With $C=D^6/2304$ one has
+\[
+ \begin{aligned}
+ |\widetilde A-A|&\le(80Ch^4+17\eta/h^2)/12,\\
+ |\widetilde B-B|&\le(68Ch^2+5\eta/h^4)/12 .
+ \end{aligned}
+\]
+When the resulting positive intervals $[A_-,A_+]$, $[B_-,B_+]$ give an interval $[B_-/A_+^2,B_+/A_-^2]$ containing exactly one allowed $s/(2(s+2))$, that integer is certified within the model.
+\end{proposition}
+\begin{proof}
+All cosines in the average are positive in this range. Taylor's remainder through degree five is at most $(pD)^6/[48s(s+2)(s+4)]$ by the sixth moment, hence at most $Cp^6$. Insert both remainders and both observation errors in the linear formulas. The interval test follows by monotonicity.
+\end{proof}
+
+\sthead{From finite-time observations to the budget.}
+One sufficient method uses noisy \emph{complex} correlations. Finite-time access to the imaginary part alone is not assumed to give the real part stably. For instance use the selective first derivative in Proposition~\ref{prop:forward} as well. The exact argument of the logarithm in \eqref{eq:logpulse} has real part at least $c=\exp(-1)\cos 1>0$. A bound $\epsilon<c/2$ on the complex argument error, including gains and normalization, gives logarithm error at most $2\epsilon/c$ by integration along the straight segment.
+
+For the desired $E_*$ use a nonnegative nonzero smooth window $K$ supported in $|E-E_*|\le b$ above threshold. Let $\check K(t)=\int K(E)\exp(-\ii t E)\rd E/(2\pi)$. Integration of $C_{ij}(t)\check K(t)$ over $\R$ gives $\int K\rd\mu_{ij}$ by inversion and Fubini. Truncating to $[-T,T]$ and using two integrations by parts gives absolute error at most
+\[
+           e=\frac{2\epsilon}{c}\|\check K\|_1
+                        +\frac{\|K''\|_1}{\pi T}
+\]
+for either filtered entry, plus any separate quadrature error. If the true filtered diagonal mass is at least $a>e$, division costs at most $2e/(a-e)$ since the numerator modulus is at most the diagonal mass. The true filtered ratio averages \eqref{eq:ratio} against a probability, with deviation from its center value at most
+\[
+             |\Delta| b+D\sup_{E\in\supp K}
+                \left|\sqrt{E^2-m^2}-\sqrt{E_*^2-m^2}\right|
+\]
+by the exponential difference bound and $|v|\le1$. Taking modulus costs no more. Sum the errors for each energy, taking the larger budget. This prescription requires known threshold or separately controlled energy calibration, a bound on the offset and adequate measured diagonal mass. It makes explicit the price of a narrow window.
+
+\begin{counterexample}[Exact planar agreement of compact scalar detectors]\label{ce:plane}
+In a scalar of dimension six take a radial profile. In dimension four take a directional derivative of a radial profile with one common derivative direction. There are nonzero smooth compactly supported choices giving the same ordered word law of \eqref{eq:scalarpulse}, for any common mass, all time settings and \emph{every} set of spatial translations along a plane. They are legitimate bounded local couplings. The derivative detector lies outside the radial hypothesis.
+\end{counterexample}
+\begin{proof}
+Choose a smooth real radial bump $f(|x|)$ in $\R^3$ smooth in $|x|^2$, nonconstant and supported in a ball. In $\R^5$ let $g(r)=-f'(r)/r$, smooth also at zero. The two radial Fourier transforms in the unitary convention agree as functions of the radial momentum. Indeed
+\[
+ \int_{\R^2}g\big((|x|^2+|y|^2)^{1/2}\big)\rd^2y=2\pi f(|x|).
+\]
+Taking the five-dimensional transform with the last two momenta zero gives exactly the three-dimensional transform. Radiality extends the identity to all radii. In three spatial dimensions take the profile $\sqrt{2\pi}\,\partial_3 f$ and in five take $g$. Use a common small gain to ensure norms below one. Translate both profiles only in $x_1,x_2$ and in physical time.
+
+At fixed planar momentum all factors of an inner product, except the derivative weight, depend on the transverse momentum only through its magnitude $\rho$. The derivative weight in three dimensions gives transverse integration $2\pi\int_{\R}p_3^2(\cdot)\rd p_3=4\pi\int_0^\infty \rho^2(\cdot)\rd\rho$, precisely the extra three-dimensional transverse measure of the five-dimensional space. Thus all one-particle Gram entries agree. Each expectation of a product of Weyl operators depends only on these entries, by successive Weyl multiplication and the Gaussian vacuum formula. Linear expansion gives equality of all bounded pulse words, including their means and arbitrary time shifts. Both supports are compact and the time-zero approximation of Theorem~\ref{th:scalar} applies. A plane does not exhaust all angular modes. For instance the derivative profiles are odd under transverse reflection and the higher-dimensional profiles are invariant under transverse rotations, even after these transports. Their one-particle spans are proper, so \eqref{eq:total} on the full space fails.
+\end{proof}
+
+\begin{theorem}[Four sites for a restricted anisotropy test]\label{th:four}
+Consider precisely the two families of Counterexample~\ref{ce:plane} with copies of a common profile in each, unknown positions and offsets. Matching first responses force all three-dimensional displacement vectors to be perpendicular to the derivative direction, and all corresponding distances to agree. Hence four sites spanning affine dimension three suffice to break the ambiguity, and fewer sites cannot do so uniformly without an external frame.
+\end{theorem}
+\begin{proof}
+Write $\zeta$ for the squared cosine between the nonzero displacement and the derivative. The weighted angular law on the two-sphere for the derivative has density
+\[
+           \frac32\left(\zeta v^2+
+                    \frac{1-\zeta}{2}(1-v^2)\right),\qquad -1<v<1 .
+\]
+Indeed condition on the coordinate $v$ along the displacement. The transverse component has mean zero and variance $(1-v^2)/2$ in any one direction in that plane. Weight the uniform $\rd v/2$ by three times the squared derivative coordinate. The second and fourth moments of $v$ are $(1+2\zeta)/5$ and $3(1+4\zeta)/35$ by integration. Thus the normalized ratio in \eqref{eq:angularjet} is
+\[
+       r_{\rm der}=\frac5{14}\frac{1+4\zeta}{(1+2\zeta)^2},
+       \qquad r_{\rm rad}=\frac5{14}.
+\]
+The difference is strictly positive in the order $r_{\rm rad}-r_{\rm der}$ unless $\zeta=0$, since the excess in the denominator is $4\zeta^2$. The leading coefficient then gives the same distance. Coincident centers give zero leading coefficient on both sides. All displacement vectors would therefore lie in a common plane. Equal distances force equal affine dimension by the Gram construction. Every configuration of at most three points can be placed in a plane, and the preceding counterexample applies there. This proves the sharp uniform statement.
+
+If three independent unit displacement vectors in the derivative model have row matrix $A_0$, at least one has $\zeta\ge\sigma_{\min}(A_0)^2/3$ by applying the matrix to the unit derivative direction. This bounds the separation of the ratios from below since $\zeta/(1+2\zeta)$ increases. The same interval calculation as in Proposition~\ref{prop:energyerror} holds for this angular law with the looser constant $D^6/720$, using $|v|\le1$.
+\end{proof}
+
+The four-site count is for this particular pair of scalar detector promises. It does not supersede Theorem~\ref{th:axis}, which compares a helicity tower with a higher-dimensional scalar using whole interval algebras. The example illustrates the physical content of specifying identical probes. One must say which profiles are being transported and which rotations leave them invariant.
+
+\begin{counterexample}[A passing chart whose retained columns are incomplete]\label{ce:oddlist}
+Even on a list satisfying \eqref{eq:total} with C1--C4 and cyclic diamonds at every scale, the retained list can fail C5 and strong C6.
+\end{counterexample}
+\begin{proof}
+Use the massless scalar of Theorem~\ref{th:scalar} with only $\sin\phi(f)$ at the indicated offsets. Its pairing is $\exp(-a)\sinh C$ in the notation of \eqref{eq:cosines}. Its imaginary part is $\exp(-a)\cosh(\re C)\sin(\im C)$, giving exactly the same rational masks and the same chart. The strong limit of $\exp(\ii b\sin(\lambda\phi(f))/\lambda)$ at $\lambda\downarrow0$ is the Weyl operator, so the proof of wedge generation there applies. All retained columns, even under spacetime transport, have odd particle parity, so they miss the entire nonvacuum even sector.
+
+Before screening, add countably many self-adjoint contractions $|e_j\rangle\langle\Om|+|\Om\rangle\langle e_j|$ with unit compact-energy $e_j\in\Ho$ of total span. These make the full list satisfy \eqref{eq:total}. Each added channel has an entire time orbit, so none passes the gap screen. They change no comparison between survivors. Thus \eqref{eq:restletters} still generates the physical wedges, whereas the single-column test fails. This illustrates the difference between arbitrary algebra products and single applications of supplied couplings.
+\end{proof}

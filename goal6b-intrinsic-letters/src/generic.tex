@@ -1,0 +1,55 @@
+\subsection{A generic choice in the bare laboratory}
+
+There is a precise difference between choosing a letter inside a specified future and choosing it on the bare Hilbert space. Here generic means a dense countable intersection of open sets for the stated topology. No probability law is used. For an open interval $I$ write $N_I(x)=\{\alpha_t x:t\in I\}''$ in laboratory time.
+
+\begin{theorem}[Typical unconstrained records lose every cut]\label{th:generic}
+In the full self-adjoint unit ball of a positive simple-vacuum experiment, the set of letters satisfying
+\[
+                    N_I(x)=\B(\HH)\quad\text{for every nonempty open interval }I
+\]
+is a dense $G_\delta$ in the strong topology and also in the norm topology. On each $\mathfrak C_m$ the same is true in the strong topology restricted to projections of any fixed vacuum probability $c\in(0,1)$. In particular the loss of every cut is generic even for one balanced binary letter. Any record having a proper standard future can be approximated on any finite list of bounded word observations by ones losing every cut, also within this last binary class for one balanced binary letter.
+\end{theorem}
+\begin{proof}
+Use a countable base of intervals and the clipped polynomial tests of Theorem~\ref{th:ternary}. Their domain is a complete metrizable space for the strong topology, since a strongly Cauchy bounded sequence converges on a total countable list and hence everywhere. Self-adjointness, the projection identity and the specified vector state are closed conditions there when imposed. Strongly open sets are norm open.
+
+\emph{Unrestricted letters.}
+Every self-adjoint contraction is norm approximable by one with a complete eigenbasis, simple eigenvalues and all eigenvectors having nonzero vacuum overlap. Approximate by finite spectral sums, split each spectral subspace in a basis with tiny distinct perturbations of the eigenvalues in $[-1,1]$, then conjugate by a unitary arbitrarily close to the identity. For the last step choose a unit vector close to $\Om$ with no vanishing coordinates, and send it to $\Om$ by a unitary on their span tending to the identity. One can first align their relative phase and then use the real plane rotation. For such a letter, spectral calculus gives each translated rank-one eigenprojection at each $t\in I$. The graph of these lines connected by nonzero overlaps is connected. For a fixed eigenvector use continuity on an interval. For two eigenvectors use the atom at frequency zero of their cross measure, nonzero by the simple ground assumption. Lemma~\ref{lem:positive} precludes vanishing on all differences in $I-I$. Products along paths give every rank-one map between these vectors up to a nonzero scalar. Already one fixed time gives a basis. This proves both density assertions for unrestricted letters.
+
+\emph{A finite-rank calculation.}
+For the projection claim fix $I$ and a time in its interior, translated to zero for convenience. Thus zero is in the interval during the following argument. For a rank-$d$ projection $p$ of weight $c$ consider
+\begin{equation}\label{eq:compressed}
+                   p\,\alpha_t(p)\,p\big|_{p\HH},\qquad t\in I .
+\end{equation}
+We first show that among rank-$d$ projections of weight $c$ it is norm dense for these matrices to span the entire complex matrix space.
+
+For a witness, first work in dimension $d+1$ at energies $0,L,3L,\ldots,3^{d-1}L$, with $L>m$ positive. The nonzero ordered differences are distinct. Indeed a positive difference between two positive energies divided by $L$ has the form $3^j(3^l-1)$, $l>0$, with exact power of three $3^j$ and remaining factor at least two. Differences from zero are pure powers. Take the projection onto the perpendicular of the unit vector
+\[
+                   w=(\sqrt{1-c},\sqrt{c/d},\ldots,\sqrt{c/d}) .
+\]
+Write $v_j=p e_j$. The coefficient at the difference of energies $i,j$ with $i\ne j$ in \eqref{eq:compressed} is
+\[
+                 \ip{v_i}{v_j}\,|v_i\rangle\langle v_j|.
+\]
+All these overlaps are nonzero. For each $i$ the $d$ vectors other than $v_i$ form a basis, since the only relation is given by $w$. The coefficients therefore span the matrix space. Distinct exponentials are independent on $I$ by differentiation and Vandermonde inversion, so the same holds for the matrices. Pick $d^2$ times witnessing a nonzero determinant of their entries. In the actual space $\mathfrak C_m$ replace the positive-energy basis vectors by unit packets in disjoint small intervals around those energies. Keep the vacuum unchanged. On this finite list of times the matrix entries converge to the ones just used as the widths shrink. This gives a genuine witness at the same weight.
+
+Given any rank-$d$ projection of weight $c$, a unitary fixing $\Om$ carries its range to the witness range. For each range the first basis vector may be chosen as $p\Om/\sqrt c=\sqrt c\,\Om+\sqrt{1-c}\,y$ with $y$ a unit vector orthogonal to $\Om$. Complete by $d-1$ vectors perpendicular to both. Match the resulting two frames in $\Ho$ by a finite-dimensional unitary on their joint span, extended by the identity. Its bounded logarithm gives a real analytic path of unitaries fixing the vacuum. Move the projection and its frame along this path. The indicated matrix determinant is real analytic in the path parameter and nonzero at the witness end. Hence there are nonzero values arbitrarily near the original end. This proves the asserted fixed-rank density.
+
+When the compressed matrices span, $N_I(p)$ contains the full matrix corner on $p\HH$. On possibly shrinking to a smaller interval about zero the moving corners at times $s$ also belong to $N_I(p)$, by the same finitely many translated readings at $s+t$. Nearby ranges have nonzero overlap. Products of their matrix units therefore give all rank-one maps on the algebraic sum of these ranges. Its closure is
+\[
+                   \KK_p=\cl{\Span\{T(s)p\HH:s\in\R\}}
+\]
+by positive-frequency uniqueness. Thus the algebra contains the full algebra on $\KK_p$ extended by zero. Returning the interval to its original position leaves this assertion unchanged since $\KK_p$ reduces time.
+
+\emph{Approximating specified vectors.}
+A prescribed projection $p_*$ of weight $c$ is a strong limit of finite-rank subprojections containing $p_*\Om$. For a neighborhood of $p_*$ and a finite list of test vectors, choose such an approximation. Approximate its frame in $\Ho$ above by bounded-energy vectors followed by Gram--Schmidt, keeping $c$ fixed. Also approximate all test vectors by bounded-energy vectors. Work in a common finite-dimensional space containing these approximants, the frame and $\Om$, supported below some energy $D$. In its orthogonal remainder after removing $\Om$ and the frame in $\Ho$, take an orthonormal basis $z_i$. Enlarge the projection range by the orthonormal vectors
+\[
+                 \eta z_i+\sqrt{1-\eta^2}\,w_i,\qquad 0<\eta<1,
+\]
+where the $w_i$ are orthonormal above $D$. These additions preserve the weight. Their effect on the specified bounded-energy test vectors below $D$ is bounded by $\eta$ times the vector norm. Include the neighborhood tests among these vectors. The reducing space of the new projection contains the entire chosen finite-dimensional space by projecting onto zero and onto energies below or equal to $D$.
+
+Finally approximate this finite-rank projection by one satisfying the determinant test. For a fixed finite number of vectors the preceding spanning property persists to arbitrary accuracy, since the same bounded spectral projections can be applied to the perturbed frame, with $\eta$ held fixed. The full corner on $\KK_p$ therefore approximates any prescribed finite list of finite-rank self-adjoint contractions strongly. For example approximate their range bases, or compress by the projection onto $\KK_p$. Each required open approximation test is dense since finite-rank self-adjoint contractions are strongly dense. The Baire theorem gives the strong $G_\delta$ conclusion, simultaneously on the countable base of intervals.
+
+For a single binary letter use $2p-1$ at $c=1/2$. Strong convergence on bounded sets preserves each fixed translated word on the vacuum. For a multi-letter unrestricted record it suffices to change one entry by an arbitrarily small norm amount. The first part applies to that entry alone.
+\end{proof}
+
+This category argument does not imply that a randomly built physical detector is delocalized under a specified probability law. It shows the sensitivity of a genericity argument to the space in which choices are allowed. In particular the abundant generating projections of Theorem~\ref{th:binaryfuture} lie in an algebra chosen in advance. In the bare experiment a generic laboratory letter saturates even short observation intervals.

@@ -1,0 +1,380 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{vi-style}
+\renewcommand{\runname}{Research summary}
+\hypersetup{pdftitle={What a wedge state can tell us about bounded regions}}
+\begin{document}
+\mast{RESEARCH SUMMARY}{What a wedge state can tell us\\about bounded regions}{Local cyclicity and dimension after Parts I--V}
+\noindent
+Two wedge systems can have the same vacuum vector, the same Poincar\'e representation and identical modular operators and conjugations for every wedge. In one of our massive examples, every double cone generates a dense vacuum orbit. In the other, every bounded intersection consists of scalars. The difference is visible in the joint law of wedge operators.
+
+\noteBox{Main criterion}{Prepare a single faithful mixture of record vectors. In the limit of a growing excluded diamond, the largest difference between its probability and the vacuum probability on exterior effects must vanish. This is equivalent to joint cyclicity. A separate test at shrinking radii detects nontriviality at every scale.}
+
+\head{Starting assumptions}
+Take the wedge output class of V.5b with a separable Hilbert space $\HH$ of dimension greater than one. The connected Poincar\'e cover acts strongly continuously, with translation spectrum in the future cone and unique invariant vacuum $\Om$ for translations. The wedge algebras are isotone, covariant, cyclic and separating at $\Om$, with
+\[
+ \A(W')=\A(W)',\qquad \Delta_W^{\ii t}=U(\Lambda_W(-2\pi t)).
+\]
+For the full Dirac field one uses the twisted opposite. The parity-even vacuum net is treated separately. The four-dimensional spin conclusions use this geometric modular structure. The dimension counts below allow any Minkowski realization with $d\ge3$.
+
+\head{What needs to be distinguished}
+Write $D_r$ for the diamond with tips $\pm r e_0$, and $B(O)=\bigcap_{W\supseteq O}\A(W)$. Let $E_O$ project onto the closed orbit of $B(O)\Om$ and $E_{\Loc}=\sup_j E_{D_j}$. With $P_\Om$ the vacuum projection,
+\[
+\begin{array}{ll}
+ E_O>P_\Om &\text{nontriviality in } O,\\
+ E_{\Loc}=\one &\text{joint cyclicity over bounded regions},\\
+ E_O=\one &\text{cyclicity for } O.
+\end{array}
+\]
+The first equivalence uses separation inherited from a containing wedge. Joint cyclicity recovers the wedges as in III.2b. It gives no small-radius conclusion by itself in our argument.
+
+\head{Dimension}
+The growth exponent of binary inclusion patterns is $2d$ for the bounded family if arbitrarily small regions are nontrivial. A state metric identifies $d$ as soon as one bounded algebra is nontrivial. A modular wedge count works even when all bounded algebras collapse. Energy and conformal counts require additional control of particle species.
+
+\vfill
+\noindent\footnotesize\textsf{Option A\quad \textbar\quad December 2026\quad \textbar\quad Numbers quoted below refer to \emph{Technical-VI}.}\\
+\textsf{External hypotheses and proof coverage are recorded in \texttt{ASSUMPTIONS.md} and \texttt{PROOF\_INDEX.md}.}\normalsize
+
+\clearpage
+\section{How to measure missing local states}
+Use bounded words in the common record representation. Fix a total list of normalized word vectors $\xi_k$ and weights $w_k>0$ summing to one. The state $\sigma=\sum_k w_k\omega_{\xi_k}$ is faithful on $\mathcal B(\HH)$. One may first apply a fixed injective damping $\ee^{-\tau H}$ and normalize again. Here $H$ is the physical time generator. No reference to a local basis is needed.
+
+For $t\ge1$ form the exterior algebra and excess probability
+\[
+ \E(O)=\bigvee_{W\supseteq O}\A(W)',\qquad
+ L_O(t;\sigma)=\sup_{e\in\E(O),\,0\le e\le\one}
+        \{\sigma(e)-t\vac(e)\},\qquad \vac=\omega_\Om .
+\]
+Products of different exterior wedge letters matter. Testing one wedge at a time can lose joint information. In the ordinary case the letters come from the opposite wedges by duality.
+
+\head{At a fixed size}
+Theorem 3.2 and Corollary 3.3 give, with $q_*=1-\sigma(P_\Om)$,
+\[
+\begin{aligned}
+ q_O&=\inf_{t\ge1}L_O(t;\sigma)=\sigma(\one-E_O),\\
+ B(O)\ne\C\one&\ \Longleftrightarrow\ q_O<q_*,\\
+ \Om\text{ cyclic for } B(O)&\ \Longleftrightarrow\ q_O=0.
+\end{aligned}
+\]
+Use $O=D_{1/n}$ for all $n$ to test every nonempty diamond. To see the formula, $\one-E_O$ is itself an exterior effect killing the vacuum. A limiting maximizer as $t\to\infty$ must annihilate $\Om$ and thus the entire $B(O)$ orbit, by commutation. Ultraweak compactness and normality give the reverse inequality.
+
+\head{As the excluded region grows}
+Theorems 3.2 and 3.4 give two distinct limits,
+\[
+ \lim_{j\to\infty}L_{D_j}(j;\sigma)=\sigma(\one-E_{\Loc}),\qquad
+ E_{\Loc}=\one\ \Longleftrightarrow\ \lim_{j\to\infty}L_{D_j}(1;\sigma)=0 .
+\]
+The second uses the spectrum and vacuum assumptions. The limiting exterior algebra commutes with the entire bounded net. Positive-energy continuation forces its compression to $E_{\Loc}\HH$ to be scalar. If this is the whole Hilbert space, the two states agree there. A proper joint orbit leaves the detectable effect $\one-E_{\Loc}$.
+
+\head{What records suffice}
+For exterior polynomials $p$ use effects $\one-(\one+p^*p)^{-1}$. Geometric polynomial approximation gives lower tests. A simultaneous upper certificate is a positive trace-class $T$ satisfying
+\[
+ \big[\sigma(p_i^*p_j)-t\vac(p_i^*p_j)\big]_{ij}
+       \le \big[\Tr(Tp_i^*p_j)\big]_{ij}
+\]
+on every finite exterior word list. The infimum of $\Tr T$ equals the score. The quantifier over lists is essential. Propositions 3.5--3.6 give the details.
+
+\noteBox{Finite matrix tests}{Theorem 3.8 uses only overlaps of single-wedge words. At fixed operator norm budget its semidefinite optima increase to the exact squared preparation distance. To obtain a fixed-region orbit distance send the budget to infinity last. Reversing these limits in 3.10 gives zero in place of one.}
+
+\clearpage
+\section{A single cost for both tests}
+The nonlinear test below addresses nontriviality at every scale and joint generation in the same run. Fix the faithful preparation on the full wedge space as before. Use the unbounded list of bounded exterior polynomials, with no common norm cutoff on $p$. Define
+\[
+  J_C(O)=\sup_{p\in\E(O)}
+  \big\{\sigma(1-(1+p^*p)^{-1})-C^2\vac(p^*p)\big\},\qquad C\ge1.
+\]
+Here $C$ limits the cost of a preparation. The supremum can be obtained from the polynomials by bounded approximation for each fixed operator.
+
+\noteBox{Theorems 3.12 and 3.13}{At $C=1$ one has
+\[
+ B(O)\ne\C\one\ \Longleftrightarrow\ J_1(O)<1-\sigma(P_\Om),\qquad
+ \lim_{n\to\infty}J_1(D_n)=\sigma(\one-E_{\Loc}).
+\]
+Use the strict inequality at every $D_{1/n}$ and a zero limit along $D_n$. The second formula uses the spectrum and vacuum assumptions.}
+
+\head{What is minimized}
+The same number $J_C(O)$ is the minimum of
+\[
+       \sum_k\|\sqrt{w_k}\xi_k-x_k\Om\|^2,\quad
+       x_k\in B(O),\quad \sum_k x_k^*x_k\le C^2\one .
+\]
+Indeed a candidate column $y_k=x_k\Om$ is feasible exactly if $\sum_k\|b y_k\|^2\le C^2\|b\Om\|^2$ for every exterior $b$. The reverse map sends $b\Om$ to $(b y_k)_k$. Completing the square with a positive exterior multiplier and using weak compactness gives the dual formula. The same Gram matrix as in Theorem 3.8 suffices by stacking columns. Omitted targets cost at most their total weight.
+
+\head{Why unit cost suffices at large radii}
+The bounded algebras together act irreducibly on their joint vacuum space. Rank-one operators there can prepare all the projected targets as a single contractive column. Bounded density approximates each finite truncation by local columns at the same cost. At a fixed radius the nontriviality test instead uses the norm slack of the optimal column of scalar operators.
+
+\head{What changes at a fixed radius}
+Cyclicity of a fixed region requires $\inf_{C\ge1}J_C(O)=0$. Requiring $J_1(O)=0$ would force equality of the two exterior states. In general
+\[
+             J_1(O)\le L_O(1;\sigma)\le 2\sqrt{J_1(O)}-J_1(O).
+\]
+Both endpoints are attainable. In a noncommuting two-qubit calculation in the paper, $J_1=1/16$ whereas $L_O(1)=\sqrt{26}/16$.
+
+\clearpage
+\section{Why spectral and phase-space filters fail}
+\head{Continuous spin}
+Let $P_{\cs}$ be the projection onto positive-energy massless fibres with nonzero little-group translation radius $\kappa$. The faithful test $\sigma(P_{\cs})=0$ excludes exactly these fibres, including a continuous distribution of radii. Theorem 4.5 proves
+\[
+                      P_{\cs}E_{\Loc}=0 .
+\]
+For each radius, form the closed span of the transported vacuum orbits and a standard real wedge family on that span. Positive-energy and modular continuation make a slightly larger diamond cyclic for this family. The \Arx{1505.01759}{Longo--Morinelli--Rehren theorem} then applies on this subspace. Exhausting the radii gives the displayed obstruction. For the canonical Bose sums of Corollary 4.6 the spectral test is also sufficient.
+
+\head{The invisible sector in V.5c}
+The pure continuous-spin Bose field has only scalar bounded intersections. With a visible scalar factor $s$ and a hidden factor $h$ of this kind, normal slices give
+\[
+ B(O)=B_s(O)\Ot\C\one_h,\qquad
+ E_{\Loc}=\one_s\otimes P_{\Om_h}.
+\]
+All bounded vacuum moments agree with the scalar model. The bounded vacuum GNS representation alone cannot reveal the missing vectors.
+
+\head{An obstruction with a mass gap}
+In the massive scalar field construction of \Arx{1104.1948}{Lechner} take a positive longitudinal deformation, zero transverse block and a nonconstant admissible phase. Theorem 2.5 gives $B(O)=\C\one$ for all bounded $O$. Two directions of exterior fields have identical one-particle vacuum vectors. On a putative local vacuum vector their difference forces a recursion between the $n$ and $n-2$ particle components. Distinct phase products almost everywhere kill the centered even sector. An odd local line would implement a one-dimensional translation character, which positive mass-shell measure excludes.
+
+The free and deformed theories have identical wedge modular data and particle content. Fourth-order records distinguish them within this family. For exponential phases the two wedge constructions, by fields and by warped convolution, coincide by Theorem 6.9. As deformation tends to zero, any fixed finite set of the bounded records of Theorem 2.8 converges to the free set. This rules out a uniform positive separation by such a test.
+
+\head{Phase space}
+\begin{itemize}
+\item A scalar local algebra has energy nuclear norm one and admits a type I intermediate algebra. A hidden tensor factor preserves the visible upper bounds. Computing a modular index after reduction also misses it.
+\item Demanding standardness on the original space already assumes the relevant cyclicity. Full parallel wedges in $d\ge3$ fail compactness and split by transverse translations.
+\item Countably many identical massive scalar fields have cyclic bounded algebras while bounded energy compactness, modular compactness and split all fail.
+\end{itemize}
+These examples separate upper bounds on excitations from the ability to generate the given Hilbert space.
+
+\clearpage
+\section{A finite choice of wedge directions}
+
+There is a sharper test of the V.5c examples. Keep only a finite set $F$ of spatial axes in a single frame. On each axis take two opposite wedges translated outwards so they enclose the same diamond $D_R$. Their geometric intersection is the slab $|t|+|u\cdot\mathbf x|<R$. Form the joint algebra
+\[
+ N_R(F)=\bigcap_{u\in F,\,\epsilon=\pm1}
+   \A\big((0,-R\epsilon u)+W_{\epsilon u}\big),
+       \qquad E_R(F)=[N_R(F)\Om].
+\]
+Use the exterior test of Section 1 of this summary with the commutants of the displayed wedges only. Its large-penalty limit is $\sigma(\one-E_R(F))$.
+
+\noteBox{Theorem 4.13 and Corollary 4.14 of the technical paper}{For the pure continuous-spin Bose field, one or two independent axes always give a cyclic intersection. Three independent axes give only scalars. Thus three pairs are minimal among these paired tests. In the canonical Bose sums of Corollary 4.6, three pairs give $E_R(F)=E_{\Loc}$ at every positive radius.}
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}Ycc@{}}
+\toprule
+Vacuum orbit projection & One or two axes & Three axes\\
+\midrule
+Ordinary free massive scalar & $\one$ & $\one$\\
+Pure continuous spin & $\one$ & $P_\Om$\\
+Scalar with continuous-spin factor & $\one$ & $\one_s\otimes P_{\Om_h}$\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\noindent Here the axes in each column are independent. All three systems pass every experiment in the middle column.
+
+\head{Why a transverse direction matters}
+With fewer than three axes there is an unbounded common edge. Restricting momenta to its orthogonal hyperplane gives timelike momenta almost everywhere. Averaging tensor-weighted orbits of the lower-dimensional Lorentz group constructs a total family of real localized vectors. In fact any two individual wedges with open overlap have cyclic intersection in the canonical continuous-spin Bose example. Proposition 4.8 gives a different result for the massive deformation. Two nonparallel spatial wedge directions already force scalars there.
+
+\head{Why the third pair changes the answer}
+For a vector in the six real spaces, the two ends on each axis give opposite boost strips after energy damping. Smoothing by six successive boosts controls mixed Lorentz derivatives. The nonzero \Arx{1709.04858}{Pauli--Lubanski invariant} then forces its low-energy weight to vanish faster than every power. At the same time, the matrix coefficient $\Im\ip{\xi}{U(t,\mathbf x)\xi}$ has a time derivative at zero supported in a compact spatial box in the three axial coordinates. Its spatial Fourier transform is a nonnegative analytic density. Such a density cannot have that low-energy behavior unless it vanishes. Thus the real intersection is zero.
+
+\head{Limits}
+This test uses finitely many algebras. It still needs unlimited records within them. With the extra band commutations, 4.15 excludes continuous spin if the six-wedge intersection is cyclic. There is no claim that six wedges are minimal among arbitrary unpaired configurations.
+
+\clearpage
+\section{When one particle is enough}
+Here assume ordinary wedge duality and the ordered Haag--Ruelle hypotheses of \Arx{2111.04831}{Duell and Dybalski}. There is one isolated positive mass hyperboloid $H_m$, $m>0$, and the remaining nonvacuum spectrum lies at invariant mass at least $M>m$. Use the outgoing velocity order in a fixed wedge frame. Assume independently that the ordered wave map is onto. Write $\HH_1$ for the shell space.
+
+\head{Generation}
+Let $K_r$ be the closed complex span of $U(g)B(D_r)\Om$ over the connected Poincar\'e cover. A small enlargement gives $E_{D_r}\HH\subseteq K_r\subseteq E_{D_R}\HH$ for $R>r$. Theorem 6.4 yields
+\[
+ E_{\Loc}=\one\ \Longleftrightarrow\ \HH_1\subset H_{\Loc},
+ \qquad \HH_1\subset K_r\ \Longrightarrow\ E_{D_R}=\one\quad(R>r),
+ \qquad H_{\Loc}=E_{\Loc}\HH.
+\]
+A bounded creator in a wedge also lies in a translated opposite wedge. Its cut-off wave packets and ordered scattering limits preserve the translation-invariant generated space. Density on the shell supplies all ordered packets. Surjectivity then supplies all of $\HH$.
+
+\head{A sharp tolerance}
+For a finite shell decomposition $\HH_1=\bigoplus_\lambda V_\lambda\otimes\C^{m_\lambda}$ into inequivalent irreducible types, take orthonormal packets $f_{\lambda i}$ within each $V_\lambda$. Set
+\[
+ b=\sum_\lambda m_\lambda,\qquad
+ \xi=b^{-1/2}\sum_{\lambda,i} f_{\lambda i}\otimes e_{\lambda i}.
+\]
+For an invariant closed subspace, its shell projection acts only on multiplicity indices. Each absent direction costs exactly $1/b$ in squared distance of this probe. Corollary 6.5 converts the gap into a test using exterior records,
+\[
+\begin{aligned}
+ E_{\Loc}=\one
+    &\ \Longleftrightarrow\ \exists j\quad L_{D_j}(1;\omega_\xi)<1/b,\\
+ \inf\{r>0:E_{D_r}=\one\}
+    &=\inf\{r>0:\exists t\ge1,\ L_{D_r}(t;\omega_\xi)<1/b\}.
+\end{aligned}
+\]
+Use $+\infty$ for an empty infimum. For $b=1$ one may use $t=1$ in both lines. A nonzero overlap with the single particle suffices. No attainment at a positive critical radius is inferred.
+
+\noteBox{A decisive counterexample}{The four-dimensional massive exponential deformation is complete for ordered scattering, has $b=1$ and has a nonconstant scattering phase. Every shell vector has exterior score one. Ordered completeness by itself leaves open whether a bounded creator overlaps the particle at all.}
+
+\head{Interacting models}
+A local subnet whose translates at every small radius have a cyclic vacuum suffices by positive-energy continuation. A concrete massive factorizing model in $1+1$ dimensions with $S(\theta)=(\sinh\theta-\ii/2)/(\sinh\theta+\ii/2)$ gives cyclicity for sufficiently large diamonds by Example 5.8. In the \Arx{1301.6090}{charge twist of two complex scalar fields} at coupling $1/3$, every diameter works. Theorem 5.11 gives $\log\nu\asymp\beta^{-1}$, bounded modular nuclearity and split. Infinite repetition loses all three estimates and retains cyclicity. The positive interacting examples are two-dimensional. Strictly local interactions in $3+1$ dimensions require extra input.
+
+\clearpage
+\section{Two counts that recover the dimension}
+\head{Bounded input}
+Forget the region labels after forming the family $\scrB$ of all bounded diamond algebras. For $n$ reference algebras $N_i\in\scrB$, count the binary strings recording which $N_i$ lie in one varying $M\in\scrB$. Let
+\[
+ P_B(n)=\max_{N_1,\ldots,N_n\in\scrB}
+       \#\{(\one_{\{N_i\subseteq M\}})_{i=1}^n:M\in\scrB\},\quad
+ d_B=\tfrac12\lim_{n\to\infty}\frac{\log P_B(n)}{\log n}.
+\]
+If arbitrarily small diamonds are nontrivial, Theorem 7.1 gives
+\[
+ (\lfloor n/(2d)\rfloor+1)^{2d}\le P_B(n)\le (6n+2)^{2d},\qquad d_B=d .
+\]
+The modular inequality for a smooth self-adjoint local probe rules out spurious inclusions. A variable diamond then has two tips subject to polynomial inequalities. A sign bound controls the number of strings from above and independent null-direction thresholds at each tip give the lower bound. For the scalar-only family $P_B(n)=1$ and $d_B=0$, indicating loss of information.
+
+\head{Wedge input}
+From the unlabelled wedge family $\scrW$ and vacuum form the group $\Gr$ of finite products of modular unitaries. Select the actions
+\[
+ \tl=\{\ad g:g\in\Gr,\ [g,hgh^{-1}]=0\text{ for all }h\in\Gr\}.
+\]
+Here the bracket denotes the operator commutator. In the given realizations these are exactly translations on the family. Commutation with translation conjugates forces $(1-L)^2=0$ for the Lorentz part $L$. Preservation of the Lorentz product forces $L=1$. Central lifts act trivially on wedges. Now put
+\[
+ P_W(n)=\max_{M_i\in\scrW,\ S_i\in\tl}
+ \#\{(\one_{\{S(M_i)\subseteq S_i(M_i)\}})_{i=1}^n:S\in\tl\}.
+\]
+Theorem 8.3 gives
+\[
+ (\lfloor n/d\rfloor+1)^d\le P_W(n)\le(2n+2)^d,\qquad
+ d_W=\lim_{n\to\infty}\frac{\log P_W(n)}{\log n}=d .
+\]
+Each test is a pair of affine null inequalities. Its optimized normal-state distinguishability score is exactly zero or one. The count needs no input list of normalized boost matrices.
+
+\medskip\noindent
+\begin{tabularx}{\linewidth}{@{}Yccc@{}}
+\toprule
+Four-dimensional model & $d_B$ & $d_W$ & $E_{\Loc}=\one$\\ \midrule
+Free scalar, Dirac or Maxwell & 4 & 4 & Yes\\
+Pure continuous spin or massive deformation & 0 & 4 & No\\
+Scalar with either hidden factor & 4 & 4 & No\\
+Free mass tower or integer helicity tower & 4 & 4 & Yes\\ \bottomrule
+\end{tabularx}
+\medskip
+
+\noindent These are uniqueness statements for the dimension within a specified Minkowski class. The counts alone cannot tell whether the jointly generated subspace is proper.
+
+\clearpage
+\section{If only one bounded region is nontrivial}
+The inclusion proof on the previous page uses probes at arbitrarily small scales. There is a second way to extract the dimension from bounded data. It also works if nontriviality starts at some positive radius. The only extra input beyond the unlabelled bounded algebras is their common vacuum state.
+
+\head{A measurable distance}
+Use the vacuum Hilbert space generated by the bounded family itself. For every algebra $N$ compare vectors $\xi$ with its unit-ball orbit,
+\[
+ C_N=\{x\Om:x\in N,\ \|x\|\le1\},\qquad
+ f_\xi(N)=\dist(\xi,C_N).
+\]
+The set $C_N$ is weakly compact. Two bounded algebras lie in a common wedge with separating vacuum, so equality of the two sets forces equality of the algebras. For $\xi=p\Om$ the squared distance is the infimum of $\vac((p-x)^*(p-x))$ on the indicated ball.
+
+Take any norm-dense sequence of vectors $\xi_j$ and positive weights summing to one. Use the metric and exponent
+\[
+ \rho(M,N)=\sum_j w_j |f_{\xi_j}(M)-f_{\xi_j}(N)|,\qquad
+ h_\vac=\inf_{\xi,w}\dim_{\rm H}(\scrB,\rho).
+\]
+The infimum over all lists removes the dependence on a preferred family of probes. The Hausdorff dimension here measures how the cost of covering the family changes with the resolution.
+
+\noteBox{Theorem 7.5}{If a single bounded diamond algebra is nonscalar, then
+\[
+                 2d-1\le h_\vac\le2d,\qquad d_\vac=\lceil h_\vac/2\rceil=d .
+\]
+For a scalar-only family the exponent is zero. Neither joint generation nor a lower bound on the number of available excitations is needed.}
+
+\head{Upper estimate}
+The center and axis of a diamond give $2d-1$ parameters. Smooth probes with summably weighted derivatives resolve their changes at a Lipschitz rate on bounded parameter sets. At fixed center and axis, distances to the increasing unit-ball orbits are monotone in the radius. The sum of their weighted variations is at most one, even if there are jumps. A cover at resolution $\epsilon$ therefore costs at most order $\epsilon^{-2d}$ sets on each parameter box.
+
+\head{Lower estimate}
+Slightly enlarge a nontrivial diamond so that it supports smooth excitations with different mean velocities. They rule out any continuous translation stabilizing its algebra. A strip estimate using all boosted containing wedges rules out a continuous boost, even with a simultaneous translation. Varying the center and axis now embeds a small cube of dimension $2d-1$ for every list. Its opposite faces are positively separated, giving the lower bound by a Lipschitz map onto an ordinary cube.
+
+\head{Scope}
+The rounded dimension is exact. The unrounded exponent need not be calculated to apply it. The result still cannot detect a missing tensor factor in the bounded vacuum representation.
+
+\clearpage
+\section{An exact exponent from bounded modular data}
+A second state experiment identifies the exponent itself, with no rounding. It works if just one bounded algebra is nonscalar. The information needed is the family of bounded operators below in the common bounded vacuum representation. Its joint position matters.
+
+\head{One reading}
+For $N$ take the modular operator $\Delta_N$ on the closed span of $N\Om$ and extend its resolvent by zero on the orthogonal complement. For a probe $\eta$ measure
+\[
+ R_N=(1+\Delta_N)^{-1}\oplus0,\qquad
+ p_\eta(N)=\frac{\ip\eta{R_N\eta}}{1+\|\eta\|^2}.
+\]
+This definition also works if the region is noncyclic. For $\eta=b\Om$ the numerator is the supremum over $x\in N$ of
+\[
+          2\Re\vac(b^*x)-\vac(x^*x+xx^*).
+\]
+In the real doubled Hilbert space this is the squared projected norm of $(\eta,0)$ onto the closed graph generated by $(x\Om,x^*\Om)$. In particular inclusion makes every response nondecreasing.
+
+\head{How many readings can vary independently?}
+Choose any norm-dense sequence of probes. Form $m$ rational convex averages $F_i$ of finitely many readings and inspect the set of vectors $(F_1(N),\ldots,F_m(N))$ as $N$ varies over the unlabelled family. Count the largest $m$ admitting positive $m$-dimensional outer volume, taking the supremum if necessary and zero for a constant family. Then take the infimum over the dense sequences.
+\noteBox{Theorem 7.8 and Corollary 7.11}{The result is exactly $2d$. In four dimensions every dense sequence permits eight such averages with joint range of positive eight-dimensional volume. For a suitable smooth sequence every nine have zero nine-dimensional volume. If all bounded algebras are scalar the answer is zero.}
+
+\head{Why the radius contributes a full dimension}
+Along a pure change of center and axis the responses cannot all have derivatives of one weak sign. Such a sign would order the modular resolvents along a group orbit. This would force the same boost bounds that exclude a nonzero translation or boost stabilizer. Finite averages can therefore be chosen so each direction increases some response. Increasing the radius allows an extra displacement by geometric inclusion. A covering estimate for monotone functions controls probe replacement on a patch of positive volume, even if there are jumps at other radii.
+
+\head{Limits}
+Only the number of response coordinates is finite. One response may require infinite precision and the experiment uses the range over the full family. Proposition 7.12 computes the bounded resolvent from a third Gram block. Its strong limit over increasing diamonds is $E_{\Loc}-P_\Om/2$ on the full space.
+
+\clearpage
+\section{Why a heat exponent can count more}
+\head{Physical energy}
+For $\Theta_{\beta,O}(x)=\ee^{-\beta H}x\Om$ on the unit ball of $B(O)$, let $\nu$ denote the Banach nuclear norm. A fixed open bounded diamond gives
+\[
+ d_{\rm en}=1+\lim_{\Lambda\to\infty}
+      \frac{\log\log\nu(\Theta_{1/\Lambda,O})}{\log\Lambda}
+\]
+when defined. Theorem 10.1 gives four for the free scalar, Dirac and Maxwell examples. The lower bound uses mutually orthogonal excitations in order $\beta^{-3}$ disjoint cells and all subsets of these cells. For independent scalars of masses $m_j=m_*j^{1/\gamma}$, $m_*>0$, $\gamma>0$, one obtains $4+\gamma$. For the integer helicity tower a time-axis mode construction gives $d_{\rm en}=5$ by Theorem 11.9. For scalar-only local algebras $\nu=1$, so the logarithm fails.
+
+\head{Conformal modular data}
+For nested symmetric time-axis intervals giving standard inclusions $N\subset M$, put $T=\cl{\Delta_M^{1/4}\Delta_N^{-1/4}}$. Under the M\"obius hypotheses of Input 11.1,
+\[
+ \|T\|_1=Z(u)=\Tr\ee^{-u L_0},\quad
+ u=\log(|I|/|I_0|),\quad g=-\log(s_2(T)/s_1(T))=a u ,
+\]
+where $a$ is the first positive rotation energy and the vacuum is simple. Use $\|T\|_1$ and $1/g$ in place of $\nu$ and $\Lambda$ above to define $d_2$. For the paired integer helicities together with one scalar, the number of species also grows with energy.
+
+\begin{center}
+\growthplot
+\end{center}
+\noindent\small
+\begin{tabularx}{\linewidth}{@{}Ylrr@{}}
+\toprule
+Theory & Leading $\log Z(u)$ & $d_2$ & Estimate at $u=1/128$\\ \midrule
+Real scalar & $2\zeta(4)u^{-3}$ & 4 & 4.00000007\\
+Maxwell & $4\zeta(4)u^{-3}$ & 4 & 4.00019427\\
+All integer helicities & $8\zeta(5)u^{-4}$ & 5 & 5.00001276\\
+\bottomrule
+\end{tabularx}
+\normalsize\medskip
+
+\noindent The estimates use $1+\log_2[\log Z(u)/\log Z(2u)]$. For the two free classes of Proposition 11.5, subtracting the power of the independently measured species count recovers four. Example 11.7 gives a split free model with lower and upper energy dimensions four and five. A correction for general interactions would need additional input.
+
+\clearpage
+\section{A whole time axis can miss the dimension}
+Let $D(I)$ be the diamond whose tips are the endpoints of the time interval $I$. Suppose the data include all these algebras, their products, the vacuum and the exact physical time translations. They include much more than the heat exponents on the preceding page. They still admit the following ambiguity.
+
+\noteBox{Theorem 11.12 of the technical paper}{Six independent real massless scalars in six dimensions and $h$ independent copies of each helicity pair $\pm h$, $h=1,2,\ldots$, in four dimensions have unitarily identical time-axis diamond data (for all diamonds with both tips on that single time axis). Every diamond is cyclic in both examples. Both satisfy bounded split.}
+
+\head{The general equality}
+Take any integer $a\ge1$. In $D=4+2a$ dimensions take $2(2a+1)$ scalar fields. In four dimensions take $\binom{h+a-1}{2a-1}$ copies of each pair with $h\ge a$. A single unitary $V$ then gives
+\[
+ V\Om_D=\Om_4,\qquad V\ee^{\ii t H_D}V^*=\ee^{\ii tH_4},\qquad
+ VB_D(D(I))V^*=B_4(D(I))
+\]
+for all real $t$ and all bounded open intervals $I$. The interval Tomita operators and their relative singular values agree. So do the energy nuclear norms at every scale. In both models $d_{\rm en}=d_2=D$.
+
+\head{Why the real spaces match}
+The real time-axis component of lowest weight $j+1$ is obtained by closing Fourier transforms of real tests supported in $I$ in $L^2(\R_+,p^{2j+1}\rd p)$. On the higher-dimensional shell an angular harmonic of degree $\ell$ kills all time moments of order below $\ell$ after radial projection. The $\ell$-fold primitive therefore stays supported in $I$. This identifies the real component with $j=\ell+a$. Spatial derivatives of localized mollifiers give the converse.
+
+For paired helicities the real-system input is due to Longo, Morinelli, Preta and Rehren. Each pair $\pm h$ contributes $2(2j+1)$ components for $j\ge h$. The multiplicity on both sides is
+\[
+ 2(2j+1)\sum_{h=a}^{j}\binom{h+a-1}{2a-1}
+     =2(2j+1)\binom{j+a}{2a}.
+\]
+The component unitaries work for all intervals at once. Their second quantization gives $V$. At $a=1$ the common one-particle multiplicity at rotation energy $n$ is $(n^4-n^2)/2$.
+
+\head{What resolves the ambiguity}
+Moving the tips off the time axis changes the question. The full inclusion patterns, state distances and wedge counts give $D$ in the scalar realization and four in the helicity realization. These systems need no invisible sector to disagree on dimension.
+
+\head{Verification}
+Two independent trace series, exact pattern witnesses and finite matrix tests accompany the proofs. Lean checks selected lemmas, including the exterior criterion with a penalty, under the indicated algebraic hypotheses. External theorems and continuum field arguments remain analytic inputs or paper proofs. The numerical checks do not certify them.
+\end{document}

@@ -1,0 +1,81 @@
+\subsection{One binary control at the exact bandwidth threshold}
+
+The preceding readout uses the real spectrum of a contraction. Even that is unnecessary. We give the strengthened result separately to make clear exactly where information is stored. In this subsection bandwidth at most $w$ means zero transfer blocks in \eqref{eq:transfer} for $\lambda>w$, in both directions.
+
+\begin{theorem}[One binary observable and a sharp transfer infimum]\label{th:binary}
+On $\mathfrak C_m$ choose any $w>m$. There is a fixed gauge-covariant decoding prescription, depending only on the spectral partition specified below and a countable enumeration, with the following property. For \emph{every} countable target list of centered self-adjoint contractions satisfying \eqref{eq:total}, a single observable $B$ on the original space can be supplied with
+\begin{equation}\label{eq:binary}
+              B=B^*,\qquad B^2=1,\qquad
+              \vac(B)=0,\qquad \text{bandwidth}\le w .
+\end{equation}
+Its ordered vacuum moments of arbitrary order, even with all times restricted to any one nonempty open interval, recover the entire target list up to one common gauge. In particular the binary outcomes have equal probabilities. For $w\le m$ even all-time cyclicity from one such observable is impossible. The same impossibility holds for any family of that bandwidth. The protocol requires coherent access to ordered products. Unrecorded projections need not supply them.
+\end{theorem}
+
+\begin{proof}
+\emph{Energy intervals and links.}
+Choose $\delta=\tfrac14\min(w,w-m)$. Divide $[m+n\delta,m+(n+1)\delta)$, $n\ge0$, into four equal half-open pieces. Call the corresponding nonvacuum spectral spaces, in order,
+\[
+                 A_{2n},\quad A_{2n+1},\quad D_n^+,\quad D_n^- .
+\]
+They are separable infinite dimensional. Put $A_{-1}=\C\Om$, $\mathcal L=\bigoplus_{k\ge-1} A_k$, $\mathcal D=\bigoplus_{n,\pm} D_n^\pm$. Write $P_k$ for the projection onto $A_k$ in this proof. Choose isometries $L_k:A_k\to A_{k+1}$, unitary for $k\ge0$. These auxiliary choices need not be supplied to the decoder.
+
+Choose a unitary $J:\mathcal D\to\mathcal L$ as follows. For $n\ge1$ map $D_n^\pm$ unitarily onto the two orthogonal spaces
+\[
+        \{(x,\pm L_{2n-1}x)/\sqrt2:x\in A_{2n-1}\}
+                          \subset A_{2n-1}\oplus A_{2n}.
+\]
+For $n=0$ use the same graphs for $L_{-1}$ and add to each a different half of the unused complement of $L_{-1}A_{-1}$ in $A_0$, split as an orthogonal sum of two infinite-dimensional spaces. The ranges partition $\mathcal L$. Thus $J$ is unitary. With $P^+_{D_n}$ the projection onto $D_n^+$, the elementary graph projection formula gives
+\begin{equation}\label{eq:graphlink}
+         L_{2n-1}=2P_{2n}J P^+_{D_n}J^* P_{2n-1}.
+\end{equation}
+Indeed the adjoint of the normalized plus graph applied to $(x,0)$ is $x/\sqrt2$. The extra complement in the first pair is orthogonal to that input. We will recover $J$ itself from $B$.
+
+\emph{Encoding the targets.}
+Identify $\HH=\mathcal L\oplus\mathcal D$ with $\mathcal L\oplus\mathcal L$ via $1\oplus J$. List all four matrix entries of all $X_i$ in these coordinates as contractions $Y_\ell$ on $\mathcal L$. Enumerate triples $(\ell,a,b)$ with $a,b\ge-1$. Assign each in order to the least still larger site $n\ge0$ with $2n\ge a,b$. Let $S_{j,k}=L_{j-1}\cdots L_k$ if $j>k$, and use the identity at equality. At site $n$ store
+\[
+         F_n=S_{2n,a}(P_a Y_\ell P_b)S_{2n,b}^*
+                   \quad\text{on } A_{2n}
+\]
+or zero at unused sites. It has norm at most one, and need not be self-adjoint. On $A_{2n}\oplus A_{2n+1}$ put
+\begin{equation}\label{eq:store}
+        C_n=\frac13
+               \begin{pmatrix}
+                  \re F_n & L_{2n}^*\\
+                  L_{2n} & L_{2n}(\im F_n)L_{2n}^*
+               \end{pmatrix}.
+\end{equation}
+Here $\re F=(F+F^*)/2$ and $\im F=(F-F^*)/(2\ii)$. The diagonal part before division is a contraction, as is the off-diagonal part. Thus $C=0_{A_{-1}}\oplus\bigoplus_n C_n$ has norm at most $2/3$. Set $D=(1-C^2)^{1/2}$ on $\mathcal L$ and, in the \emph{original} decomposition $\mathcal L\oplus\mathcal D$, take
+\begin{equation}\label{eq:reflection}
+                 B=\begin{pmatrix} C&DJ\\ J^*D&-J^*CJ\end{pmatrix}.
+\end{equation}
+There is no circular dependence. The links and $J$ are chosen first, then the transported targets, then $C,D,B$. Since $CD=DC$ and $C^2+D^2=1$, multiplication gives \eqref{eq:binary} except for bandwidth. The mean is zero by the vacuum block. The two projections $(1\pm B)/2$ therefore have mean $1/2$.
+
+\emph{Propagation.}
+The square root $D$ acts within the same pairs as $C$ and fixes $\Om$. Away from the vacuum, $J$ sends interval $n$ into intervals $n-1,n$ and $J^*$ sends interval $n$ into $n,n+1$. The block $J^*CJ$ can therefore connect only equal or adjacent intervals. All other excited blocks have this property too. The vacuum is linked only to interval zero. Thus all possible transfers are at most $\max(2\delta,m+\delta)\le w$. This argument uses a blockwise square root. Applying a general nonlinear function to a band-limited observable would not justify the bandwidth claim.
+
+\emph{Reading.}
+Compress $B$ to $\mathcal L$ to find $C$. Since $D\ge(\sqrt5/3)\one$, recover $J=D^{-1}B_{\mathcal L,\mathcal D}$. Equation~\eqref{eq:graphlink} gives the odd links including $L_{-1}$. The lower left blocks in \eqref{eq:store} give the even links after multiplication by three. Those blocks also give the identifications for reading both diagonal entries. Hence $F_n$ is known, and
+\[
+             P_aY_\ell P_b=S_{2n,a}^*F_n S_{2n,b}.
+\]
+Strong square sums give every $Y_\ell$. Undo $1\oplus J$ to obtain the original list. These operations use only spectral projections, compression, operator arithmetic, functional calculus, fixed addresses and limits. They commute with conjugacy of inputs. For a proposed binary source one must verify its block structure and isometry identities and bounded consistency of the decoded corners, as in Theorem~\ref{th:single}. The construction has not selected a privileged encoding.
+
+The closed all-time word space reduces $T,B$, hence each operation of this prescription, so is all of $\HH$ by \eqref{eq:total}. The moment completion in Theorem~\ref{th:single} therefore applies. At a fixed word length each time separately has entire matrix elements by the band argument of Proposition~\ref{prop:analytic}, with the other times fixed real. Successive one-variable uniqueness extends the moments from an open box, even a box inside the strictly ordered times. If the physically available protocol uses selective controls and unitary kicks, use Proposition~\ref{prop:forward} at every early slot to recover one ordered moment at each length. This requires unbounded order.
+
+Finally when $w\le m$, $X\Om$ for any such letter has spectrum in $[0,w]$ by testing the vacuum input and decreasing the forbidden gap to $w$. There is no excited subspace there, even at $m$. Thus every letter and its adjoint preserve the ground line and all words stay on it. This proves sharpness.
+\end{proof}
+
+\begin{proposition}[Conditioning and late addresses]\label{prop:binarycost}
+For two valid binary encodings at fixed $H$ with distance at most $\epsilon$ in norm, the recovered $J$ differ by at most $\eta=(3/\sqrt5)(1+2/\sqrt5)\epsilon$. Each encoded $P_aY_\ell P_b$ at site $n$ changes by at most
+\[
+        12\epsilon+(4n-a-b)\max(3\epsilon,4\eta).
+\]
+No finite word length, even with exact continuous times, suffices to decode all such binary sources.
+\end{proposition}
+\begin{proof}
+Compression costs $\epsilon$. The squared roots $D^2$ differ by at most $4\epsilon/3$. The Sylvester estimate in Theorem~\ref{th:finite} gives $\|D-\widetilde D\|\le2\epsilon/\sqrt5$. Subtract the two identities $DJ=B_{\mathcal L,\mathcal D}$, use unitarity and invert $D$ to get $\eta$. The graph links differ by at most $4\eta$, and the other links by at most $3\epsilon$. Before transport the two recovered diagonal parts of $F_n$ differ by at most $3\epsilon$ and $3\epsilon+2(3\epsilon)$ respectively, counting both changes of the even link in the second. Summation and the two telescoping transports give the bound. This controls the block in the recovered coordinates and does not estimate spectral projections of a perturbed $H$.
+
+For any word cutoff $k$, keep all links and $J$ fixed. Alter one target only by a small fixed rank-one projection times a scalar on $A_{2q}$ with $q>k+1$, preserving its vacuum column and contractivity as in Proposition~\ref{prop:read}. This changes just one transported entry block, assigned at $n\ge q$. All changes in $B$ are confined to intervals $n,n+1$ by \eqref{eq:reflection}. From the vacuum the first step reaches interval zero and each later step moves at most one interval. No moment through order $k$ sees the difference. The two target lists are inequivalent by linear totality.
+\end{proof}
+
+This example also refines the regularity warning. Even the sharp binary constraint and arbitrarily narrow excess bandwidth over threshold can encode an arbitrary physical answer. The raw binary future is $\B(\HH)$, so interpreting the single raw letter itself as the physical setting would give the wrong record. The ordered products, spectral resolution and chosen decoder are essential resources.

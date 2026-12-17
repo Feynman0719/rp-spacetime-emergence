@@ -1,0 +1,7 @@
+Part VI B | Restricted metadata comparison
+First pass 2026-12-16T12:31:19.368625+00:00 2026-12-16T12:31:19.369473+00:00
+Last pass  2026-12-16T17:31:32.406253+00:00 2026-12-16T17:31:32.407528+00:00
+Selected directories and named reference files 48
+Names with observed differences or lookup errors 0
+Scope  Named paths only, no recursive walk, content hash, ACL inspection or attribution.
+Ordinary reference reads can affect access times. Agreement does not certify all files.

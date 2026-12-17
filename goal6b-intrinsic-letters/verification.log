@@ -1,0 +1,77 @@
+Part VI B | Finite, symbolic and numerical checks
+Python 3.13.2 NumPy 2.2.4 SymPy 1.13.3 mpmath 1.3.0
+Random streams  SeedSequence([ 61023061 , group ])   decimal digits 65
+01  vacuum_phase.csv              17 rows  Order-three corner and commutator witness, finite standard pair
+02  linear_blind.csv              13 rows  Symbolic qubit with identical two-point data and distinct cubic terms
+03  word_path.csv                  8 rows  Exact cyclic Jacobi chains with a delayed last edge
+04  prediction.csv                 5 rows  Finite proper-future obstruction by two late translated columns
+05  dephasing.csv                  8 rows  Two finite reversible algebras and the dissipative norm identity
+06  duhamel.csv                    8 rows  Ground-vector bound and finite-word stability at gap one
+07  kicks.csv                      8 rows  Mixed kick derivative with finite step and noise penalty
+08  selective.csv                  7 rows  Weak selective control and complex ordered triple recovery
+09  diagonal.csv                   7 rows  Diagonal recovery from the averaged commutator with a degenerate energy
+10  tomography.csv                10 rows  Seven-level chronological inversion including degenerate diagonal blocks
+11  chronological.csv              6 rows  Fourier-sector inverse and leakage at finite periodic cutoffs
+12  single_mark.csv               16 rows  One band-limited self-adjoint coupling with two decoded target letters
+13  box_transfer.csv              20 rows  Operator block bound by a Sylvester equation and independent quadrature
+14  smoothing.csv                 57 rows  Dyadic support cost for allowed and forbidden transfer weights
+15  branching.csv                119 rows  Real current multiplicities from independent harmonic and tower counts
+16  angular.csv                   60 rows  Two-dimensional free-field quadrature and 65-digit polar integration
+    Two-dimensional maximum absolute error < 1e-11. Polar error < 1e-53.
+17  axis_waits.csv               121 rows  One real wait distinguishes the two parallel-axis transfer spectra
+18  axis_span.csv                  3 rows  Exact Gaussian rational matrices for imaginary waits
+19  scalar_pulses.csv             60 rows  Compact scalar pulses, shell integral versus sphere and massive tail
+20  weyl_probe.csv                12 rows  One-mode Fock truncation of the centered two-quadrature detector
+21  mask_windows.csv              83 rows  Inference from Boolean masks on a rational time grid
+22  mask_gram.csv                  3 rows  Finite Gram rank test with off-axis reference channels
+23  boost_geometry.csv             7 rows  Exact rank-six tangent frame and transverse Lorentz geometry
+24  clocks.csv                     5 rows  Clock correction with a commuting internal contribution
+25  warp.csv                       8 rows  Warped scalar Fock sectors, common column and independent pair phase
+26  bounded_warp.csv               6 rows  Bounded sine difference quotients and particle cutoff defect
+27  charge_twist.csv               9 rows  Order-three interacting example, charge phases only
+28  continuous_spin.csv            6 rows  Sampled circle character and conditional spectator projection, no localization inference
+29  exterior_score.csv             3 rows  Noncommuting fixed-budget exterior example from Part VI A, Section 3
+30  graded.csv                    16 rows  CAR sign, even vacuum span and the required opposite twist
+31  maxwell.csv                   19 rows  Transverse Maxwell polarization reproduces the spin-one beta weights
+32  comparison_graph.csv           4 rows  A disconnected calibration tree leaves a relative phase free
+33  zero_mask.csv                  7 rows  Loss of a sampled zero after a small vacuum-preserving clock perturbation
+34  binary_band.csv                5 rows  Binary reflection, full finite reachability and sharp transfer threshold from above
+35  binary_read.csv                6 rows  Recover one target on both summands, including the vacuum and off-diagonal graph map
+36  axial_generator.csv            8 rows  Binary generators from three rotations, inverse Fourier modes and finite commutants
+37  word_depth.csv                20 rows  Layer growth, optimal length of a distinguishing word and a gauge-invariant norm gap
+38  radial_interval.csv           35 rows  Two spectral samples with adversarial errors, successful and inconclusive intervals
+39  plane_profile.csv             14 rows  Compact smooth bump and its higher-dimensional radial derivative transform
+40  plane_words.csv               12 rows  Four local pulses with planar and off-plane placements, common momentum cutoff 30
+41  ternary.csv                    9 rows  Three-outcome letter and a marker factor in finite tracial coordinates
+42  generic.csv                   36 rows  Compressed projection orbits at separated and overlapping frequency differences
+43  short_window.csv              15 rows  Two averaging widths, a projection at fixed weight and noncommuting second-moment recovery
+44  window_cost.csv               12 rows  Binary short-window word bound and two-time inversion in a three-level control
+45  preparations.csv               7 rows  Two fourfold energies, finite pure marks, one mixed state and the surviving commutant
+46  density_tail.csv              12 rows  Sign readout of a simple density, disappearing weighted trace error and a fixed block change
+47  gauge_tail.csv                 9 rows  Gaussian spectral phase, finite commutator and the separately rescaled positive-spectrum integral
+48  transfer_offset.csv            9 rows  Offset of a strongly commuting auxiliary generator in the vacuum transfer estimate
+49  blind_words.csv               12 rows  Vacuum words in a proper isometric image, finite rectangular spaces of dimensions five and seven
+50  rest_frame.csv                 6 rows  Exact rational ten-direction affine frame in a shrinking cap and numerical conditioning
+51  rest_moment.csv              140 rows  Direct affine conjugation and the overhead that disappears on subdividing a boost
+52  rest_tips.csv                 40 rows  Exact timelike tip tests in both directions with a nearly null laboratory frame
+53  odd_columns.csv                7 rows  Parity obstruction for sine columns, with a two-quadrature algebra check in a truncated oscillator
+54  odd_warp.csv                   8 rows  Odd warped probes, parity, four-letter words and the chronological third response
+55  response_words.csv             6 rows  Lie-block inverse using real chronological responses on a degenerate periodic system
+56  plateau.csv                    5 rows  Certification by a compression, with and without a known binary law
+57  compression_error.csv         17 rows  Quadratic leakage coefficient, off-diagonal norm identity and loss at long words
+58  fixed_reference.csv            5 rows  Single fixed reflection, one unknown slot and the sharp fourth-order inverse
+59  reference_waits.csv           10 rows  Two fixed waits, off-diagonal controls and both extremal norm budgets
+60  reference_condition.csv       10 rows  Vanishing reference coupling, full rank and a quadratic signal obstruction
+61  long_pattern.csv              47 rows  One preassigned reflection, exact Fourier shifts and the two calibrated fourth-order rows
+62  long_rank.csv                  2 rows  Rank and inversion on a five-level corner using the independent binary reference
+63  long_drift.csv                20 rows  A positive spectral shift at increasing waits reverses the fourth-order signal
+64  long_scale.csv                32 rows  Greedy disjoint Fourier shifts, matrix dimension and finite conditioning
+65  continuous_spectrum.csv       10 rows  Continuous singular spectral law, nondecaying subsequence and mean-square decay
+66  spectral_blocks.csv            9 rows  Three pair compressions after exchanges and three finite kicks through order six
+67  charge_clock.csv              12 rows  First clock alias, incommensurable comparison and short-time energy cost
+68  embedded_line.csv             21 rows  Rank-one perturbations of a continuous band, with and without vacuum mixing
+69  rounded_time.csv               9 rows  Dyadic perturbation of the clock, fixed-word bound and long-time separation
+CSV SHA-256 over sorted name, NUL and bytes 695e9c0b9a2ba0ec0a66585faeae84d665fba876326fabe1a440e2c302c75f8a
+PASS  69 groups, 1378 data rows
+Scope  These checks do not establish analytic continuation, von Neumann closure,
+       localization, continuum transport or the applicability of external results.

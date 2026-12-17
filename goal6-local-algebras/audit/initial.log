@@ -1,0 +1,39 @@
+Read-only protection audit. Paths relative to parent of QM. Links not followed.
+Fields: mode, uid, gid, flags, dev, ino, nlink, size, birthtime_ns, ctime_ns, mtime_ns, atime_ns, content (content = SHA256 of regular data or link destination)
+Baseline 2026-12-16T08:39:32.957038+00:00 to 2026-12-16T08:39:33.837877+00:00, 25 trees, 5358 entries, SHA256 c8ea75206c7800c1b29cd1b0383cd2a0ef2b9f258421a4613b9a19a49d4ac7b6
+Recheck  2026-12-16T08:39:33.917761+00:00 to 2026-12-16T08:39:34.364004+00:00, 25 trees, 5358 entries, SHA256 147c970cc2087089992eef649277f126f6823e49db37e9b58d38a2c429e81d9b
+Protected roots:
+  QM/outputs/6C-N5
+  QM/outputs/claude-review-I-V
+  QM/outputs/final-I-V
+  QM/outputs/goal1-aqft
+  QM/outputs/goal1-aqft-rev1
+  QM/outputs/goal1-aqft-rev2
+  QM/outputs/goal2-aqft
+  QM/outputs/goal2-aqft-full
+  QM/outputs/goal2-aqft-full-rev1
+  QM/outputs/goal2-aqft-full-rev2
+  QM/outputs/goal2-aqft-rev1
+  QM/outputs/goal2-aqft-rev2
+  QM/outputs/goal2-automorphism-closure
+  QM/outputs/goal2-spin-statistics
+  QM/outputs/goal2-spin-statistics-followup
+  QM/outputs/goal3-modular-emergence
+  QM/outputs/goal3-modular-emergence-rev1
+  QM/outputs/goal3-spin-vector
+  QM/outputs/goal3-spin-vector-rev1
+  QM/outputs/goal3-spin-vector-rev2
+  QM/outputs/goal4-pre-modular
+  QM/outputs/goal5-informational-emergence
+  QM/outputs/pre-claude-audit
+  QM/work/n5
+  QM_github
+Change QM_github/.git {'atime_ns': [1797324294982083584, 1797410374089882035]}
+Change QM_github/.git/index {'atime_ns': [1797410131142178061, 1797410374091091997]}
+Change QM_github/.git/logs/HEAD {'atime_ns': [1797324293620093060, 1797410374091365082]}
+Change QM_github/.git/logs/refs/heads/main {'atime_ns': [1797324293666833483, 1797410374091499290]}
+Change QM_github/.git/logs/refs/remotes/origin/main {'atime_ns': [1797324298619234780, 1797410374091645624]}
+Change QM_github/.git/objects {'atime_ns': [1797324294799824981, 1797410374091703083]}
+Change QM_github/.git/refs/remotes/origin/main {'atime_ns': [1797410134733290571, 1797410374228380447]}
+Differences: 7
+Endpoint comparison only. No reconstruction of external activity or transient changes.

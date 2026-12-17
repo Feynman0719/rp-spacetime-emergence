@@ -1,0 +1,62 @@
+\subsection{What is minimal about the comparison?}
+
+\begin{counterexample}[The linear law loses operator blocks]\label{ce:linear}
+Fix a centered self-adjoint contraction with norm strictly below one and keep its vacuum column fixed. Any sufficiently small self-adjoint change $QZQ$ preserves every two-point function, for \emph{every} time group that fixes the same vacuum when used on both sides. Whenever the other columns remain total together with this one, a nonzero such change is incompatible with any named gauge identification.
+\end{counterexample}
+\begin{proof}
+The scalar and both vacuum columns do not change. Therefore the overlaps of time translates are unchanged. Any intertwiner must fix $\Om$ and each column and commute with time, hence is identity by \eqref{eq:total}. In dimension two, take $H=\diag(0,1)$ and
+\[
+                X_d=\begin{pmatrix}0&c\\c&d\end{pmatrix},
+                \qquad c=1/3,\quad |d|\le 1/3 .
+\]
+The first centered energy vector is $c e_1$ for every $d$. The third moment $\vac(X_d^3)=c^2d$ varies. At time difference $\pi$ conjugation reverses the off-diagonal entries. Direct multiplication gives $S(X_d,\alpha_\pi X_d,X_d)=-4c^2 d$. Thus even a single unknown channel can require the second response.
+\end{proof}
+
+The failure extends to exact locality. Suppose two centered pulses $X,Y$ of norm less than one commute and $Y\Om\ne0$. Replacing $X$ by $X+\epsilon Q$ gives commutator $\epsilon Y\Om$ on the vacuum. This is visible even though every first response is unchanged. If all pulses are changed to $-F_\pi X F_\pi^*$ instead, every centered column is again unchanged. All spacelike commutation identities and algebra covariance conditions are transported together. The concrete diffuse wedges move by distance one by Proposition~\ref{prop:gap}. The resulting nets are equivalent by conjugation. The \emph{named} systems are inequivalent if at least one pulse has a nonzero $QXQ$ block, by totality. These distinctions prevent a claim that the third moment is required for every coarser target.
+
+\begin{counterexample}[No fixed order without linear totality]\label{ce:path}
+All-word cyclicity alone gives no universal finite response order for named bounded systems, even with a simple vacuum in finite dimension.
+\end{counterexample}
+\begin{proof}
+On the basis $e_0,\ldots,e_m$ let $H e_j=j e_j$, $\Om=e_0$, and use a real symmetric tridiagonal letter of zero diagonal, with entries $1/4$ between neighbors except for the last edge of weight $c\in(0,1/4]$. It is a contraction by the row and column sum bound. Powers through $m$ are triangular on $\Om$, with nonzero new component at each step. Every ordered moment of translates of length below $2m$ is independent of $c$. A closed walk from $0$ must traverse the last edge twice and first reach it. At length $2m$ the unique shortest such walk contributes $c^2 4^{-2(m-1)}$ at equal times. The same blindness holds for all commutator expansions of shorter length. For $m>1$ the single column and its translates reach only level one. These are laboratory examples, with no assertion of proper futures for a bounded clock.
+\end{proof}
+
+\begin{corollary}[Information order for a specified target]\label{cor:mininfo}
+On the class of Theorem~\ref{th:tomo}, order a datum by its equality partition on named systems, with a coarser datum identifying more systems. The response pair, with means if needed, induces the coarsest partition permitting recovery of the named systems up to vacuum and time preserving unitary. This is an exact information statement. It does not single out a unique instrument or a minimal number of real-valued readings.
+\end{corollary}
+\begin{proof}
+Any datum admitting such recovery has to separate different orbits. Theorem~\ref{th:tomo} says the response pair separates just those orbits. A proper coarsening of the partition merges two of them. If label permutations are allowed, apply the same argument to the orbit of the entire response table under a common permutation.
+\end{proof}
+
+\subsection{Two ways to supply the data}
+
+\begin{proposition}[Forward laboratory access]\label{prop:forward}
+For centered contractions, chronological first and mixed second derivatives of unnormalised readouts suffice under \eqref{eq:total} if both of the following weak controls are available at each early time. The first is the unitary kick by the named channel. The second is a selective contraction with known success weight, for example $(1+\lambda X)/2$ for $|\lambda|\le1$. The final readout is an ordinary channel mean. No negative-time intervention is required.
+\end{proposition}
+\begin{proof}
+In the interaction picture let $\rho$ be the state before a control. The two derivative maps, including a known factor four for the selective branch, are $\ii(X\rho-\rho X)$ and $X\rho+\rho X$. Complex linear combinations of the recorded values give either left multiplication by $X$ or right multiplication. Applied successively at two strictly ordered times, the mixed derivatives give the corresponding compositions by the product rule. Use left multiplication both times, then take the final mean. With consecutive gaps $s,t>0$ the recovered values include
+\[
+         \vac(X_{\rm last}T(-t) X_{\rm middle}T(-s)X_{\rm first})
+\]
+and the corresponding two-point data. The earliest time can be set to zero by stationarity. With the other variable real and fixed, each variable extends to a bounded holomorphic function in the lower half-plane by positivity. Successive applications of the second assertion of Lemma~\ref{lem:positive}, with its sign reversed, determine all real gaps. These data give the Gram kernel and the matrix elements of each letter on the dense span directly. The readouts must include the success probability because normalisation would add derivative terms. Numerical analytic continuation from a noisy time window is not justified by this uniqueness argument.
+\end{proof}
+
+A Hamiltonian kick is an infinitesimal interaction. For instance the time-ordered exponential with interaction-picture generator $\lambda f_\epsilon(t)\alpha_t X$ in a short interval about $t_0$, $\int f_\epsilon=1$, $f_\epsilon\ge0$, gives the desired first derivative as the interval shrinks by strong continuity. Two separated intervals give the mixed derivative by the same argument and boundedness. For bounded early pulses with $|u|,|v|\le1$, central finite differences for the mixed derivative of the unitary protocol have error at most
+\[
+        4\left(\frac{\sinh(2|u|)}{2|u|}
+                 \frac{\sinh(2|v|)}{2|v|}-1\right)
+        +\frac{\delta}{|uv|},
+\]
+if each mean has error at most $\delta$. Indeed left and right commutator maps have norm bounded by two for contractions. The odd Taylor terms in each parameter give the two hyperbolic factors. The four signs cancel the even terms and give the stated noise cost. This controls a finite measurement, independently of later inversion.
+
+\begin{proposition}[A minimal graph of comparisons under separate totality]\label{prop:tree}
+Suppose each of finitely or countably many settings has a separately reconstructed pointed Hilbert space and a list of total word vectors. Under joint realizability on one space with each list still total, cross inner products for every pair of words at the ends of a connected comparison graph determine the entire joint law. A spanning tree suffices. For general such inputs no disconnected graph suffices, even if each edge component has the same perfectly known time group.
+\end{proposition}
+\begin{proof}
+Every edge kernel determines the unique unitary placing one completed word space into the other. Indeed inner products against a total list specify each image, and the given realization proves existence and surjectivity. Compose along a path from a root, then transport all operators by these unitaries. If realizability is being tested, require isometry, dense range, agreement of the vacuum and trivial product around each cycle. These conditions are sufficient by the same construction. They apply also to Gram lists of columns after local operator recovery.
+
+In different components conjugate every letter and group of one component by $F_\theta$, leaving the others unchanged. This fixes the time group and its within-component data. Totality after centering gives a nonzero cross pairing to some other component, which picks up a phase. A single common identification cannot change a joint inner product. The argument applies to separately standard marginal records as well. It is a lower bound before imposing additional cross laws such as complementarity. Those laws themselves supply comparison information.
+\end{proof}
+
+\sthead{Conditioning.}
+If edge identifications in a finite subexperiment are unitaries differing from their true values by at most $\epsilon_e$ in norm, the path error is at most $\sum_e\epsilon_e$ by telescoping. The estimate assumes errors on recovered maps. Entrywise noise alone does not suffice. For finite column synthesis $F$ with least singular value $\sigma>0$, the coordinate cost of a unit vector in its range can be bounded by $1/\sigma$ using the polar decomposition. No such uniform constant follows from totality.

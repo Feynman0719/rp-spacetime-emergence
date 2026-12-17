@@ -1,0 +1,171 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{letters}[2026/12/16 Part VI]
+\RequirePackage[T1]{fontenc}
+\RequirePackage[utf8]{inputenc}
+\RequirePackage[a4paper,top=25.5mm,bottom=25.5mm,left=27.5mm,right=27.5mm,headheight=15pt,headsep=7mm,footskip=12mm]{geometry}
+\RequirePackage{amsmath,amsthm,mathtools}
+\RequirePackage{newtxtext}
+\RequirePackage[scaled=.93]{sourcesanspro}
+\RequirePackage[scaled=.91]{inconsolata}
+\RequirePackage{newtxmath}
+\RequirePackage{microtype}
+\RequirePackage{graphicx,array,booktabs,tabularx,multirow,ragged2e}
+\RequirePackage{enumitem,xcolor,titlesec,fancyhdr,needspace}
+\RequirePackage{etoolbox}
+\definecolor{ink}{HTML}{122B3D}
+\definecolor{sea}{HTML}{175B75}
+\definecolor{muted}{HTML}{475970}
+\definecolor{pale}{HTML}{EAF4F7}
+\definecolor{warning}{HTML}{974327}
+\RequirePackage[unicode,breaklinks=true,colorlinks=true,linkcolor=sea,citecolor=sea,urlcolor=sea,pdfborder={0 0 0}]{hyperref}
+\RequirePackage{bookmark}
+\RequirePackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\input{src/plots.tex}
+\hypersetup{pdfauthor={Vector states and modular reconstruction},pdfsubject={Part VI B. Choosing physical observables}}
+\setlength{\parindent}{1.05em}
+\setlength{\parskip}{1.3pt}
+\setlength{\emergencystretch}{1.9em}
+\setlength{\abovedisplayskip}{6.5pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{6.5pt plus 2pt minus 2pt}
+\renewcommand{\arraystretch}{1.15}
+\setlist{leftmargin=1.5em,itemsep=2pt,topsep=4pt,parsep=0pt}
+\setlist[enumerate,1]{label=\textup{(\roman*)},leftmargin=2.05em}
+\renewcommand{\labelitemi}{\textcolor{sea}{\scriptsize$\blacktriangleright$}}
+\raggedbottom
+\clubpenalty=7500
+\widowpenalty=7500
+\pagestyle{fancy}
+\fancyhf{}
+\newcommand{\runname}{Technical paper}
+\fancyhead[L]{\sffamily\small\bfseries\color{sea}PART VI B\enspace\textcolor{ink}{\runname}}
+\fancyhead[R]{\sffamily\small\color{muted}\nouppercase{\leftmark}}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}Physical observables from temporal probes}
+\fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\renewcommand{\sectionmark}[1]{\markboth{#1}{}}
+\titleformat{\section}{\Large\sffamily\bfseries\color{ink}}{\textcolor{sea}{\thesection}}{0.62em}{}
+\titleformat{\subsection}{\large\sffamily\bfseries\color{ink}}{\textcolor{sea}{\thesubsection}}{0.6em}{}
+\titleformat{\subsubsection}{\normalsize\sffamily\bfseries\color{ink}}{\thesubsubsection}{0.6em}{}
+\titleformat{\paragraph}[runin]{\sffamily\bfseries\color{ink}}{}{0pt}{}[.\enspace]
+\titlespacing*{\section}{0pt}{3ex plus 1ex minus .3ex}{1.4ex}
+\titlespacing*{\subsection}{0pt}{2.1ex plus .6ex}{.8ex}
+\titlespacing*{\paragraph}{0pt}{1.1ex}{0pt}
+\newcommand{\mast}[3]{\thispagestyle{plain}\noindent
+ {\sffamily\bfseries\color{sea}\small\textls[90]{PART VI B}\quad / \quad #1\par}
+ \vspace{3.4mm}\noindent{\sffamily\bfseries\fontsize{25.5}{28.8}\selectfont\color{ink}#2\par}
+ \vspace{2.2mm}\noindent{\sffamily\large\color{muted}#3\par}
+ \vspace{2.3mm}\noindent\textcolor{sea}{\rule{\linewidth}{1.1pt}}\par\vspace{1.9mm}}
+\newcommand{\noteBox}[2]{\par\medskip\noindent\begingroup\setlength{\fboxsep}{9pt}%
+ \colorbox{pale}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}
+ \textcolor{sea}{\sffamily\bfseries #1}\quad #2\end{minipage}}\endgroup\par\medskip}
+\newtheoremstyle{vi}{7pt plus 2pt minus 1pt}{4pt plus 2pt}{\normalfont}{}{\bfseries\sffamily\color{sea}}{.}{.45em}{}
+\theoremstyle{vi}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{counterexample}[theorem]{Counterexample}
+\newtheorem{inputthm}[theorem]{External input}
+\newcommand{\bproof}{\begin{proof}}
+\newcommand{\head}[1]{\par\smallskip\noindent{\sffamily\bfseries\color{ink}#1}\quad}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+\newcolumntype{P}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\KK}{\mathcal K}
+\newcommand{\A}{\mathcal A}
+\newcommand{\F}{\mathcal F}
+\newcommand{\E}{\mathcal E}
+\newcommand{\N}{\mathbb N}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\Om}{\Omega}
+\newcommand{\vac}{\omega}
+\newcommand{\Id}{\mathrm{id}}
+\newcommand{\Loc}{\mathrm{loc}}
+\newcommand{\cs}{\mathrm{cs}}
+\newcommand{\defect}{\mathcal D}
+\newcommand{\tl}{\mathcal T}
+\newcommand{\Gr}{\mathcal G}
+\newcommand{\scrW}{\mathscr W}
+\newcommand{\scrB}{\mathscr B}
+\newcommand{\Dom}{\operatorname{Dom}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\ad}{\operatorname{Ad}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\ee}{\mathrm{e}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\cl}[1]{\overline{#1}}
+\newcommand{\rd}{\,\mathrm d}
+\newcommand{\isub}{\Subset}
+\newcommand{\ellp}{\ell^p}
+\newcommand{\Ot}{\bar\otimes}
+\newcommand{\dd}{\mathsf D}
+\newcommand{\ppm}{\phantom{+}}
+\newcommand{\pow}{\operatorname{pow}}
+\newcommand{\Arx}[2]{\href{https://arxiv.org/abs/#1}{#2}}
+\newcommand{\sref}[1]{Section~\ref{#1}}
+\newcommand{\tref}[1]{Theorem~\ref{#1}}
+\newcommand{\pref}[1]{Proposition~\ref{#1}}
+\newcommand{\lref}[1]{Lemma~\ref{#1}}
+\newcommand{\crefvi}[1]{Corollary~\ref{#1}}
+\newcommand{\vmark}[1]{\textsf{\small\color{muted}#1}}
+
+\newcommand{\B}{\mathcal B}
+\newcommand{\M}{\mathcal M}
+\newcommand{\UU}{\mathcal U}
+\newcommand{\V}{\mathcal V}
+\newcommand{\G}{\mathcal G}
+\newcommand{\W}{\mathcal W}
+\newcommand{\Prev}{\textsc{VI\,A}}
+\newcommand{\sinc}{\operatorname{sinc}}
+\newcommand{\sa}{\mathrm{sa}}
+\newcommand{\im}{\operatorname{Im}}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\bbQ}{\mathbb Q}
+\newcommand{\KKdist}{\operatorname{d}_{\rm KK}}
+\newcommand{\uclock}{T_{\rm geom}}
+\newcommand{\cL}{\mathcal L}
+\newcommand{\sthead}[1]{\par\medskip\noindent\textsf{\bfseries\color{ink}#1}\enspace}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\mrk}[1]{\textup{\textsf{\small\bfseries #1}}}
+\newcommand{\eH}{H_\mathrm{geom}}
+\newcommand{\Ho}{\HH_\perp}
+\newcommand{\mask}{\mathsf m}
+\newcommand{\Lor}{\mathrm{SO}^{+}(1,s)}
+\newcommand{\stc}{\mathrm{st}}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\Int}{\operatorname{int}}
+\newcommand{\Fix}{\operatorname{Fix}}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\cI}{\mathcal I}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\bH}{\mathscr H}
+\newcommand{\bF}{\mathscr F}
+\newcommand{\td}{\widetilde}
+\newcommand{\LocOp}{\mathscr L}
+\newcommand{\Sph}{\mathbb S}
+\newcommand{\dis}{\operatorname{dis}}
+\newcommand{\ex}{\mathrm{ex}}
+\newcommand{\crad}{\operatorname{rad}}
+\newcommand{\form}{\mathrm{form}}
+\numberwithin{equation}{section}
+\newcommand{\Ind}{\mathbf 1}
+\newcommand{\hsm}{\mathrm{III}_1}
+\newcommand{\reach}{\operatorname{reach}}
+\newcommand{\cyc}{\mathrm{cyc}}
+\newcommand{\secref}[1]{\S\ref{#1}}
+\newcommand{\guardheading}[1]{\BeforeBeginEnvironment{#1}{\par\Needspace{4\baselineskip}}}
+\forcsvlist{\guardheading}{theorem,proposition,lemma,definition,corollary,example,counterexample,inputthm}
+\pretocmd{\subsection}{\ifnum\value{section}>0\relax\par\Needspace{8\baselineskip}\fi}{}{\PackageError{letters}{Heading patch failed}{}}

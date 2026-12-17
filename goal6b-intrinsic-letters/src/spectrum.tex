@@ -1,0 +1,95 @@
+\clearpage
+\subsection{Which time spectra allow stable finite-order measurements?}\label{sub:spectraltest}
+
+We can dispense with the constant infinite multiplicity in the last stability question. This also decides the status of the interacting model in spatial rank one. Keep the simple ground state. Write $\HH=\HH_{\rm p}\oplus\HH_{\rm c}$ for the pure point and continuous subspaces of $H$, including $\Om$ in $\HH_{\rm p}$. Spectral measures on $\HH_{\rm c}$ may be singular. In this subsection a \emph{uniform inverse} means uniform continuity into the operator norm of arbitrary self-adjoint contractions, with a known fixed finite family of references. Compare the means and chronological response functions through a fixed order by the supremum of their absolute discrepancies over all available labels and times. The unknown can occur repeatedly in the lower bounds. In the upper bounds it is only a final readout.
+
+\begin{theorem}[Spectral test for uniform readout]\label{th:timeclass}
+Let $\HH$ be infinite dimensional. A uniform inverse at some finite order exists for some finite bounded reference family if and only if $\HH_{\rm c}\ne0$. More precisely,
+\begin{enumerate}
+ \item If $\HH_{\rm c}\ne0$ and $\dim\HH_{\rm p}<\infty$, the minimum order is four. When the only eigenline is the vacuum, a single binary reference suffices.
+ \item If both summands are infinite dimensional, order six suffices. It is minimal when $T(t)$ tends weakly to zero on $\HH_{\rm c}$ as $|t|\to\infty$, in particular for absolutely continuous spectrum there.
+\end{enumerate}
+The upper bounds give Lipschitz inverses. With finite-outcome reference kicks of arbitrary strength and final readout, the same assertions hold with orders four and six replaced by two and three kicks. No optimal intermediate order is asserted for mixed spectra whose continuous part lacks the stated decay.
+\end{theorem}
+
+\begin{proof}
+\emph{How an invisible direction is tested.}
+For a finite list of self-adjoint contractions let $\mathcal V_j$ consist of the individual reference words of length at most $j$ applied to $\Om$, including all time shifts. Normalize any finite bounded list by fixed constants if needed. Suppose there are unit excited vectors $\psi_k$ with
+\begin{equation}\label{eq:thin}
+                         \sup_{\xi\in\mathcal V_j}|\ip{\psi_k}\xi|\longrightarrow0.
+\end{equation}
+Compare zero with the projection onto $\psi_k$. Every word through length $2j+2$ involving the unknown has an exterior reference string of length at most $j$, before the first or after the last occurrence. Move the shift of that projection onto the reference string by stationarity. Thus each such moment has difference bounded by the left side of \eqref{eq:thin}, by contraction of all the other factors. This rules out a uniform inverse through order $2j+1$. For at most $j$ finite-outcome kicks apply \eqref{eq:thin} to their finitely many spectral projections and expand the prepared vectors. The numbers of terms are uniformly bounded and the scalar coefficients have modulus one.
+
+If $\HH_{\rm c}=0$, every time orbit of a vector has compact closure. Approximation by finite sums of eigenvectors is uniform in time. Acting by any bounded letter and then by time again preserves relative compactness of a set of vectors, by first using a finite net and unitarity. Thus each $\mathcal V_j$ has compact closure, giving \eqref{eq:thin} along any excited orthonormal sequence. This argument also works with compact sets of operators, for example bounded gains on finitely many bounded references.
+
+On every infinite laboratory \eqref{eq:thin} holds for $j=1$. Take unit vectors in an infinite sequence of orthogonal nonzero time-reducing subspaces in $\Ho$. Either there are infinitely many disjoint spectral sets of nonzero projection, or one eigenvalue has infinite multiplicity. The finitely many columns have projection norms tending to zero on this sequence, uniformly under time shifts. This proves the common lower bound four.
+
+\emph{Continuous sector.}
+On $\C\Om\oplus\HH_{\rm c}$ use the generic proof of Theorem~\ref{th:longwait}. It needs only a sequence of integer scales making a given finite collection of matrix entries at nonzero integer multiples of that scale small. To verify existence even for singular continuous measures, let $\mu$ be any of the finite complex spectral measures on that sector with the vacuum removed. For a fixed nonzero integer $b$,
+\[
+ \frac1N\sum_{\ell=1}^N\left|\int\ee^{\ii b\ell E}\rd\mu(E)\right|^2\longrightarrow0 .
+\]
+Indeed the averaged product kernel tends to zero except where $b(E-E')\in2\pi\mathbb Z$. This set has zero product variation measure by absence of atoms and countability on each section. Use dominated convergence, then sum finitely many such averages. This proves the needed recurrence of small values at arbitrarily large scales. All Gram--Schmidt and Baire arguments therefore apply.
+
+For a reflection $D$,
+\[
+ \ad\exp(\ii tD)X=X+\tfrac12\sin(2t)\,\ii[D,X]
+                       -\tfrac12\sin^2(t)[D,[D,X]] .
+\]
+This follows by expanding both exponentials and using $D^2=1$. Each finite kick of a reflection thus uses responses through order two with bounded coefficients, consuming at most a factor two in the uniform error by the triangle inequality. Repeated equal-time slots are limits of strictly chronological slots by continuity. Theorem~\ref{th:kickonly} now gives the one-eigenline assertion.
+
+\emph{Finitely many eigenvectors.}
+Let $\HH_{\rm p}$ have orthonormal eigenbasis $v_j$ of energies $E_j$, starting with $\Om$. Fix a unit $f\in\HH_{\rm c}$ and use a first reflection exchanging $\Om,f$. Choose one reflection $S$ on $\HH_{\rm c}$ such that for each $j$ and unit $g\in\HH_{\rm c}$ there are increasing integer scales along which
+\[
+             T(-5\ell) S T(-7\ell)f -
+                         \ee^{-5\ii\ell E_j} g\ \longrightarrow\ 0 .
+\]
+For existence use the same Baire proof just given with only the pair $T(-7\ell)f,\ee^{-5\ii\ell E_j}T(5\ell)g$ to exchange. The additional scalar phases do not affect smallness of the Gram errors. As before use a countable dense sphere first and approximate any target.
+
+The second reflection acts as $S$ on the continuous part and exchanges $\Om,v_j$ on the point part, with identity there for $v_j=\Om$. Use the same two negative times as before. The first kick of gain $t$ creates the superposition with coefficients $\cos t,-\ii\sin t$ on $\Om,T(-12\ell)f$. The second at gain $\pi/2$ consequently produces, up to a scalar phase and a norm error tending to zero,
+\[
+                          \cos t\,v_j-\ii\sin t\,g .
+\]
+The gain $t=\pi/2$ gives the continuous quadratic form. The two signs of $\pi/4$ and the arbitrary phase of $g$ give each mixed column by subtraction. The finite point block uses finitely many additional reflections preparing its basis and their normalized pairwise sums with relative phases $1,\ii$. A unit $v$ up to phase can always be reached from $\Om$ by a reflection. Choose $\ip\Om v$ real and reflect perpendicular to $\Om-v$, or use identity at coincidence. Compensate a fixed time shift of this control by the inverse shift in its definition. If the mean discrepancies are at most $\epsilon$, the continuous block has norm at most $\epsilon$, each mixed column has norm at most $\epsilon$ by varying the phase, and each real coordinate of the point block costs at most $2\epsilon$ by polarization. There are finitely many such columns and coordinates. This gives the Lipschitz assertion and order four.
+
+\emph{An arbitrary point part.}
+For an infinite point part and nonzero continuous part, decompose $\HH_{\rm c}=K_1\oplus K_2$ into infinite-dimensional spaces. Set $K_0=\HH_{\rm p}\ominus\C\Om$. Extend the continuous-sector instrument by identity on $K_0$. Measure the compression on $\C\Om\oplus K_1\oplus K_2$ as above. Optionally insert one more $\pi/2$ kick at time $-1$ after the first two, implementing either of two fixed reflections exchanging $K_0$ with $K_j$ and fixing the rest. The exchange uses a Hilbert-space unitary between the two summands and its inverse. Again compensate this time shift in the reference. No spectral equivalence of these summands is necessary. The three compressions obtained contain every pair of blocks in $\C\Om\oplus K_0\oplus K_1\oplus K_2$. If their errors are at most $a$, the full norm error is at most $4a$ by the triangle inequality on the four components and Cauchy--Schwarz. When using these kicks the mean for the compressed experiment is unchanged since the exchange fixes $\Om$ up to phase. This proves sufficiency at order six.
+
+\emph{Sharpness under weak decay.}
+Let $e_k$ be an excited orthonormal sequence of eigenvectors. Modulo an overall time translation, the two-letter states have the form
+$D_iT(t)D_j\Om$ for the finite list. The contributions from the pure point part of $D_j\Om$ are relatively compact, as above. For the continuous contributions $x_{ij}(t)$ we have weak decay at infinity and norm continuity. Fix $N\ge1$ and take $\eta=N^{-2}$. Starting at $L_0=0$, choose $N$ fresh increasing indices $k_r$ and cutoffs $L_r>L_{r-1}$ inductively. Require all of
+\[
+                   |\ip{e_{k_r}}{x_{ij}(t)}|<\eta
+          \quad\text{for }|t|\le L_{r-1}\ \text{or}\ |t|>L_r .
+\]
+Choose the index first by compactness on the inner interval, also making all the point contributions and one-letter coordinates smaller than $\eta$ uniformly. Then use weak decay at this fixed index for the outer tail. For any time at most one selected coordinate is uncontrolled. An overall time translation changes only phases in these coordinates. Thus $\psi_N=N^{-1/2}\sum_{r=1}^N e_{k_r}$ satisfies \eqref{eq:thin} at depth two, with bound $(1+2N\eta)/\sqrt N$. The projection comparison rules out order five and two finite kicks. This proves the theorem.
+\end{proof}
+
+\sthead{Application in spatial rank one.}
+The time group in Input~\ref{in:twist} has only its vacuum eigenline. Each nonempty particle sector carries the sum of the positive mass-one energies $\cosh\theta_i$ in rapidity variables, with product Lebesgue type before symmetrization. A Lebesgue null set of energy has null preimage by fixing all but one rapidity and using the two monotone branches with nonzero derivative away from zero. Restriction and countable summation preserve absolute continuity. The charge twist does not change time, so one binary reference suffices here too. Even the exact lower bound of Theorem~\ref{th:reference} applies to any finite reference family at orders below four. In the sector with one specified particle in each copy, restrict the first energy to countably many disjoint subintervals of $(1,3/2)$. Each gives full Lebesgue type for the sum above $5/2$ by the two positive energy densities. The orthogonal reducing pieces give infinite multiplicity there.
+
+This is a test of the \emph{availability} of a stable measurement design, not a selection of local dynamics. It is passed both by the positive models and by the specified invisible theories. In finite dimension one may use a finite list of reflections preparing the polarizing rays of a basis exactly as in the finite point block. There is no conflict with the pure point obstruction on an infinite space.
+
+\sthead{A check with a continuous singular law.}
+Let the energy distribution be that of
+$1+2\pi\sum_{j\ge1}2B_j3^{-j}$ for independent fair bits $B_j$. Each cylinder of $J$ fixed bits has mass $2^{-J}$, so the law has no atoms. Its support has measure zero by the $2^J$ covering intervals of length $2\pi\,3^{-J}$. Independence gives
+\[
+      |\widehat\mu(n)|^2=\prod_{j\ge1}\cos^2(2\pi n/3^j).
+\]
+At $n=3^k$ this is the same strictly positive value as at one. None of the factors vanishes and the sum of their deficits is finite. The omitted tail after $J$ factors changes the product by at most $(2\pi n)^2/(8\cdot9^J)$ by summing the squared arguments. For $n\le 3^k$ use $J=k+18$. This bounds truncation error by $3.3\cdot10^{-17}$, separately from rounding. The table samples \texttt{continuous\_spectrum.csv}.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+$N$ & 3 & 27 & 243 & 2187 & 19683\\
+\midrule
+$|\widehat\mu(N)|^2$ &0.137966&0.137966&0.137966&0.137966&0.137966\\
+Mean of squares through $N$ &0.093930&0.034665&0.010336&0.002796&0.000724\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The mean allows simultaneous small entries in the construction. The mixed lower bound for infinite point multiplicity uses the stronger decay at every sufficiently large time. This example separates those steps.
+
+In \texttt{spectral\_blocks.csv} nine finite examples have three pieces of equal dimension one through nine, plus the vacuum. After the two possible exchanges the three compressions recover the full matrix. For three successive binary kicks, spectral exponentiation and the polynomial using derivatives through order six give operators within $1.2\cdot10^{-14}$ in norm. This tests the finite identities in the mixed case. It does not model a continuous spectral component with a matrix.

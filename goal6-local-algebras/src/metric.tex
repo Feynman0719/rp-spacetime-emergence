@@ -1,0 +1,102 @@
+\subsection{A state metric when just one bounded algebra is nontrivial}
+
+The use of arbitrarily small probes in Lemma~\ref{lem:order} can be avoided for dimension identification. We change the observable used to compare bounded algebras. Keep only the unlabelled bounded family, its common products and the vacuum state. Take the joint vacuum representation of this family, which is precisely the representation on $H_{\Loc}$. For $N\in\scrB$ use
+\begin{equation}\label{eq:body}
+ C_N=\{x\Om:x\in N,\ \|x\|\le1\},\qquad
+ f_\xi(N)=\dist(\xi,C_N).
+\end{equation}
+These are norm-closed sets because the operator unit ball is ultraweakly compact and evaluation on $\Om$ is weakly continuous into Hilbert space. For two diamonds a common wedge exists since their union is bounded. Its separating vector implies that $x\Om=y\Om$ for operators from the two algebras forces $x=y$. In particular the restrictions are faithful, their unit balls are represented isometrically, and the sets $C_N$ distinguish the algebras even on $H_{\Loc}$. For $\xi=p\Om$ the square of the distance is the infimum of $\vac((p-x)^*(p-x))$ over the indicated unit ball. This connects the measurement with fixed-budget tests in III.2.
+
+Choose a norm-dense sequence $\xi_j$ in $H_{\Loc}$ and strictly positive weights $w_j$ summing to one. For the infimum below all such choices are allowed. Define
+\begin{equation}\label{eq:bodydim}
+ \begin{aligned}
+ \rho_{\xi,w}(M,N)&=\sum_j w_j|f_{\xi_j}(M)-f_{\xi_j}(N)|,\\
+ h_\vac&=\inf_{\xi,w}\dim_{\rm H}(\scrB,\rho_{\xi,w}),\qquad
+ d_\vac=\lceil h_\vac/2\rceil .
+ \end{aligned}
+\end{equation}
+Each difference is at most one because the sets contain zero and lie in the unit ball. This is a metric since distances are continuous in the test vector and distinguish closed sets. The infimum avoids an arbitrary choice of how rapidly the probes resolve group motion. No translations or Lorentz coordinates occur in this prescription.
+
+Here $\dim_{\rm H}$ is the Hausdorff dimension, the infimum of the positive powers $p$ for which the cost $\sum_i(\operatorname{diam}F_i)^p$ of countable covers can be made arbitrarily small at arbitrarily small maximum diameter. Thus the dimension is given by a covering experiment. It is preserved under an isomorphism of the joint system preserving the state and permuting the bounded family, by GNS transport of all lists and their distances.
+
+\begin{theorem}[One nontrivial bounded algebra suffices]\label{th:metric}
+In the realizations of \sref{sec:setting}, $d\ge3$, if even one bounded diamond algebra is nonscalar, then
+\begin{equation}\label{eq:metricbounds}
+             2d-1\le h_\vac\le2d,\qquad d_\vac=d .
+\end{equation}
+If all bounded algebras are scalar then $h_\vac=d_\vac=0$. Neither joint cyclicity nor nontriviality at arbitrarily small radii is required. The theorem applies to the bounded vacuum representation even in the presence of an invisible factor.
+\end{theorem}
+
+\head{Upper estimate}
+Parameterize a diamond by its center $a\in\R^d$, its future timelike unit axis $(\sqrt{1+|v|^2},v)$, $v\in\R^{d-1}$, and its invariant radius $r>0$. A smooth section $g(a,v)$ consists of the pure boost sending $e_0$ to this axis followed by translation by $a$. For example the spatial block of the boost is $1+vv^T/(1+\sqrt{1+|v|^2})$ and both off-diagonal blocks are given by $v$. This choice lifts smoothly on the parameter space. Put $z=(a,v)$. For $N(z,r)=B(g(z)D_r)$, covariance gives
+\[
+ f_\xi(N(z,r))=\dist\big(U(g(z))^{-1}\xi,C_{B(D_r)}\big).
+\]
+Choose a dense sequence of smooth vectors in $H_{\Loc}$ by smoothing with compact group kernels near the identity on this invariant space. On the box $[-k,k]^{2d-1}$ each right side has a Lipschitz constant $L_{jk}$ for $\xi=\xi_j$, independent of $r$, by the bounded derivatives of the smooth vector orbit there. Choose weights proportional to $2^{-j}/(1+\max_{1\le k\le j} L_{jk})$. On each box the weighted sum of the constants is finite.
+
+At fixed $z$ every $f_{\xi_j}$ decreases weakly with $r$. Hence the metric between two radii equals the absolute difference of the single numbers
+\[
+ \sum_j w_j(\|\xi_j\|-f_{\xi_j}(N(z,r)))\in[0,1].
+\]
+The entire radius family at this $z$ can be covered at diameter $\epsilon$ by at most $1+\lceil1/\epsilon\rceil$ sets, even when there are jumps. A grid of mesh proportional to $\epsilon$ in the box covers the other parameters uniformly in $r$. More precisely assign each point to a nearest grid point, and sort its radius according to the last display \emph{at the grid point}. The triangle inequality gives diameter at most $3\epsilon$ for each resulting set, using a mesh small enough for the Lipschitz bound. Their number is at most $C_k\epsilon^{-2d}$ for $0<\epsilon<1$. Each box therefore has zero cost at every power above $2d$. Cover the boxes with respective cost budgets $2^{-k}$ times an arbitrary positive total budget. This proves the upper bound without assuming continuity in radius.
+
+\subsection{Why varying the center and axis gives a full set of parameters}
+
+We first rule out a bounded algebra that remains stationary under a continuous boost and a simultaneous edge translation. Write $V_u(t)=U(\Lambda_u(t))=\exp(\ii t K_u)$ for boosts along a spatial unit vector $u$.
+
+\begin{lemma}[A strip bound for moving wedges]\label{lem:strip}
+Suppose $x=x^*$ belongs to a unital algebra $N\subset B(D_R)$, and $N$ is invariant under conjugation by $U(tw)V_u(t)$ for every real $t$, where $w$ is spatial with $\mathbf w\cdot u=0$. Then $V_u(t)x\Om=x\Om$ for every $t$.
+\end{lemma}
+\begin{proof}
+Set $\psi=x\Om$ and $b_0=(0,-Ru)$. As $D_R\subset b_0+W_u$, invariance and the edge property imply
+\[
+              x\in\A(b+W_u)\quad\text{for every } b=\Lambda_u(t)b_0 .
+\]
+For such $b$ put $K_b=U(b)K_u U(-b)$. Tomita's relation gives $\|\exp(-\pi K_b)\psi\|=\|\psi\|$. Consequently $\exp(\ii zK_b)\psi$ is holomorphic for $0<\Im z<\pi$, continuous to both edges and bounded by $\|\psi\|$ by the spectral theorem and log convexity.
+
+Let $\eta$ have compact momentum support $F$, with spectral projection $E(F)$. For complex $y$ put $U_F(y)=\int_F\exp(\ii p\cdot y)\rd E(p)$, an entire bounded-operator-valued function on compact sets of $y$. The scalar functions
+\[
+  F_b(z)=\ip{\eta}{U_F(\Lambda_u(z)b-b)\exp(\ii zK_b)\psi}
+\]
+are holomorphic on that strip, continuous to the boundary, and equal $\ip{\eta}{V_u(t)\psi}$ on the real line. Indeed the two translation factors cancel there. Boundary uniqueness by reflection of the difference makes all these functions identical. On both edges $\Lambda_u(z)b-b$ is real, so the common function has modulus at most $\|\eta\|\|\psi\|$ there.
+
+For $z=s+\ii y$ choose $b=\Lambda_u(-s)b_0$ in this same function. Then $\Im(\Lambda_u(z)b-b)=\Im(\Lambda_u(\ii y)b_0)$ is uniformly bounded. This gives a finite uniform bound throughout the strip, depending on $F$ and $R$. The maximum principle now gives the edge bound throughout. For instance multiply by $\exp(-\delta z^2)$ on expanding rectangles and then let $\delta\downarrow0$.
+
+Compact momentum vectors are dense. The bound applied to differences therefore extends these analytic coefficients, continuously on both edges, to all test vectors $\eta$ with the same norm estimate. In particular take $\eta$ in a bounded spectral interval of $K_u$. Its coefficient extends independently by bounded boost spectral integration and uniqueness. At $z=\ii\pi$, duality on each such interval gives
+\[
+   \|\exp(-\pi K_u)\one_{[-n,n]}(K_u)\psi\|\le\|\psi\|.
+\]
+Let $n\to\infty$. Reversing the flow uses $-u,-w$ and gives the estimate for $\exp(\pi K_u)$ as well. Since $\cosh(2\pi s)>1$ for $s\ne0$, the two squared bounds force the boost spectral measure of $\psi$ to be supported at zero.
+\end{proof}
+
+\begin{lemma}[A cube from one orbit]\label{lem:cube}
+If some bounded intersection is nonscalar, there is a radius $R$ for which $z\mapsto N(z,R)$ embeds a compact cube of dimension $2d-1$ into $(\scrB,\rho_{\xi,w})$ for every admissible probing list.
+\end{lemma}
+\begin{proof}
+Take $R$ strictly larger than a radius of nontriviality. As in \lref{lem:order}, smooth a centered nonscalar self-adjoint probe with localization strictly inside $D_R$. The resulting nonzero centered smooth vacuum vector has $h>0$. We can ensure that two such vectors have distinct mean velocities $\mathbf p/h$ by taking a sufficiently small boost of the probe, still inside $D_R$. For instance boost perpendicular to the first mean spatial momentum, possible for $d\ge3$. Write $N=B(D_R)$.
+
+No nonzero one-parameter translation group preserves $N$. Otherwise \lref{lem:boost} applied to all translates of both probes in $D_R$ gives $\mathbf a h=a^0\mathbf p$ for both, by boundedness of every translated boost expectation. Their velocities differ, forcing $a=0$.
+
+Nor can a one-parameter group with a nonzero pure boost component and an arbitrary infinitesimal translation preserve $N$. Rescale its parameter so that the boost is $\Lambda_u(t)$. In the plane of this boost its infinitesimal matrix is invertible. Thus moving the origin by a fixed displacement removes the translation component in that plane, leaving only $tw$ in the edge. Explicitly a flow with translation derivative $a$ has translation part $\int_0^t\Lambda_u(s)a\rd s$. For $a_\parallel=-\Lambda'_u(0)c$ this part in the plane is $c-\Lambda_u(t)c$. Conjugation by translation by $-c$ removes it. The translated algebra is in a larger centered diamond. Apply \lref{lem:strip} to the translated probe. A smooth boost-invariant vector has $h=0$, since $h=\cosh(t)h+\sinh(t)\mathbf p\cdot u$ for both signs of $t$. This contradicts its positive mean energy.
+
+The stabilizer of $N$ is closed. Indeed a convergent sequence of implementing unitaries and their inverses preserves membership in $N$ in the strong limit. Alternatively use the action on $C_N$. If the map were noninjective in every neighborhood of zero, take distinct $z_i,z_i'\to0$ with the same algebra, and put $\epsilon_i=|z_i-z_i'|$. Along a subsequence the normalized differences tend to a unit vector. In affine matrix coordinates,
+\[
+       g(z_i')^{-1}g(z_i)=1+\epsilon_i X+o(\epsilon_i)
+\]
+where $X$ is the derivative of $g$ at zero on that vector, by integrating along the segment. The section above gives a nonzero infinitesimal translation and boost combination with no rotation, allowing either part to vanish. The relative elements stabilize $N$. Their powers with exponents $\lfloor t/\epsilon_i\rfloor$ tend to $\exp(tX)$ for every real $t$ by the local matrix logarithm. The same holds on the cover using the logarithm near the identity. Closedness contradicts the two exclusions just proved. We have local injectivity. Continuity follows from the distance formula and summable weights, without differentiability of the test vectors. A continuous injection of a small compact cube into a metric space is an embedding.
+\end{proof}
+
+\begin{proof}[Lower bound in \tref{th:metric}]
+For clarity, in any metric space a compact embedded copy $F$ of the unit $k$-cube has Hausdorff dimension at least $k$. If $F_i^0,F_i^1$ denote the two opposite faces in coordinate $i$, the $k$ functions
+\[
+  x\longmapsto
+  \frac{\dist(x,F_i^0)}{\dist(x,F_i^0)+\dist(x,F_i^1)}
+\]
+are Lipschitz on $F$ by the positive distance between the faces. Together they map onto the unit cube. Indeed in cube coordinates this is a continuous map $D$ taking values $0,1$ on the corresponding faces. For an interior target $y$, a fixed point of $x\mapsto\operatorname{clip}_{[0,1]^k}(x+y-D(x))$ must be interior and solve $D(x)=y$. Boundary targets follow by compactness.
+
+Here is a short proof of the fixed-point step. Extend a continuous cube self-map to a containing simplex by clipping the input. On a simplex in barycentric coordinates, subdivide repeatedly by barycenters. If no vertex is fixed, label each vertex by an index where its coordinate strictly exceeds the corresponding image coordinate. The label is allowed on its face. There is an odd number of fully labelled small simplices. In dimension zero this count for a face-respecting labelling is one. Inductively count incidences of small top simplices with facets carrying all labels except the last. Interior facets count twice. Boundary ones occur only on the face opposite the last vertex and count oddly by induction. A top simplex contributes once if fully labelled, twice if exactly the last label is missing and all others occur, and zero otherwise. This proves the parity claim. The mesh tends to zero because the barycenters of nested faces of a $k$-simplex differ by at most $k/(k+1)$ times its diameter, by averaging the additional vertices. A convergent subsequence of fully labelled simplices gives a point where all coordinates weakly exceed their images. Their sums agree, so the point is fixed and lies in the cube.
+
+A cover of $F$ gives a cover of the ordinary unit cube by sets of diameter at most a common constant times the respective original diameters. Euclidean volume then bounds the sum of the original $k$th powers from below by a positive constant. Intersecting any ambient cover with $F$ gives the same conclusion. Use \lref{lem:cube} with $k=2d-1$ for every list and then take the infimum. A one-point family has dimension zero, completing the proof.
+\end{proof}
+
+The count $d_B$ uses only order and has explicit finite-$n$ bounds under the small-region hypothesis. The metric result uses the common bounded state and needs only one nontrivial algebra. It identifies $d$ even if a localization threshold were present. It does not determine whether $h_\vac$ attains either endpoint or whether any region is cyclic. We next show how a change of measurement gives an exact exponent without rounding.

@@ -1,0 +1,80 @@
+
+\subsection{An exact test for a specified set of preparations}
+
+There is a more concrete answer for a common class of extra inputs. Suppose the mark consists of \emph{individually named} bounded operators $D_j$ on the given space. They may include density operators of normal preparations, when the states are specified on $\B(\HH)$. A vector with specified phase relative to $\Om$ may be represented by its column $|\xi\rangle\langle\Om|$. With a preparation ray only, use its rank-one projection. Put
+\[
+       \mathcal R=\{T(t),D_j,D_j^*:t\in\R,\ j\in I\}'',\qquad
+       S=[\mathcal R\Om],
+\]
+where the brackets denote the projection onto the closed span.
+
+\begin{theorem}[How much of the space the mark must reach]\label{th:marks}
+A nontrivial standard algebra can be selected equivariantly on the isomorphism class of this marked input exactly when $S=1$, provided at least one admissible such algebra exists and admissibility is transported. This is equivalent both to $\mathcal R=\B(\HH)$ and to a trivial stabilizer after fixing the vacuum phase. On $\mathfrak C_m$ no finite set of finite-rank preparations suffices, even with all its time translates. Countably many pure preparations can suffice. One stationary normal preparation adds no information there.
+\end{theorem}
+\begin{proof}
+The projection $S$ lies in $\mathcal R'$ and $S\Om=\Om$. Every relative phase $1-S+\ee^{\ii\theta}S$ preserves the marks and time. Adjust its scalar phase to fix $\Om$. If a standard $M$ is selected, the three-character identity \eqref{eq:corner} with $S$ in place of $P$ gives $(1-S)xS\in M$ for every $x\in M$. Its adjoint kills $\Om$, so $(1-S)xS=0$. Thus $Sx\Om=x\Om$. Cyclicity gives $S=1$. Conversely $P\in\mathcal R$ by simplicity and spectral calculus. For $S=1$ the products $xPy^*$, $x,y\in\mathcal R$, recover all rank-one maps by norm limits. This gives $\mathcal R=\B(\HH)$, so its unitary commutant consists of scalars. If $S\ne1$ the phases just used give a nontrivial residual group. Sufficiency now follows from Proposition~\ref{prop:stabilizer}.
+
+For finite-rank marks the space $S\HH$ is contained in the closed span of $\Om$ and the time translates of their ranges and adjoint ranges. Indeed this space reduces all generators. Finitely many such ranges give finite fibre dimension in \eqref{eq:spectraltype}. More explicitly, use a finite list of spanning vectors and apply pointwise Gram--Schmidt in the multiplicity space. The fibre projections are measurable and have uniformly bounded rank. All time translates stay in their proper direct integral. In the other direction use the rank-one preparations of $(\Om+e_j)/\sqrt2$ for a basis of $\Ho$. Their actions on $\Om$ already span densely with $\Om$. Finally a positive trace-class operator commuting with time has finite-dimensional invariant eigenspaces at nonzero eigenvalues. Each splits into energy eigenlines. The only one available is the vacuum, so the stationary density is $P$.
+\end{proof}
+
+There is a different count if infinite-rank preparations are allowed. The following result uses the binary code proved independently in \sref{sec:tomo}. It gives a sharp example of why finite mean energy and a short list of preparations are inadequate measures of information.
+
+\begin{theorem}[One normal preparation with a prescribed spectrum]\label{th:statecode}
+On $\mathfrak C_m$ fix $w>m$ and any finite nondecreasing Borel weight $h_0\ge1$ on $[0,\infty)$. There is a single decoding rule for all the countable target lists in \eqref{eq:total}. For each such list one can specify a faithful density $\rho$ on the original space with simple eigenvalues $2^{-j}$, $j\ge1$, such that
+\[
+             \Tr(\rho h_0(H))\le h_0(2w)+1 .
+\]
+Here the trace means the positive quadratic-form expectation. The marked input $(\HH,\Om,T,\rho)$ recovers the list by this rule. Yet the rule is discontinuous even on valid codes, even for the gauge-invariant norm of one named output, in the distance
+\[
+            \|h_0(H)^{1/2}(\rho-\widetilde\rho)h_0(H)^{1/2}\|_1 .
+\]
+\end{theorem}
+\begin{proof}
+Choose the binary letter $B$ of Theorem~\ref{th:binary} with its stated block construction. Read it from $\rho$ by giving eigenvalue $2^{-j}$ the sign $(-1)^{j+1}$ and summing the signed spectral projections strongly. We construct the required eigenbasis.
+
+Write $P_\pm=(1\pm B)/2$. These projections send compact-energy vectors to compact-energy vectors by the transfer band. In the first active excited cell $A_0$ of that construction the compression of $B$ has norm at most $2/3$ by \eqref{eq:store}. Thus $\|P_\pm x\|^2\ge\|x\|^2/6$ there. Each sign space contains the infinite-dimensional closed subspace $P_\pm A_0$ supported in energies at most $2w$, since $A_0$ lies below $w$. Keep an orthonormal basis of this subspace in reserve. Its orthogonal complement within the sign space has an orthonormal basis of compact-energy vectors as well. Project a countable dense list of compact-energy vectors first by $P_\pm$, then off the reserve, and use Gram--Schmidt, omitting zero remainders. The second projection subtracts only a vector of energy at most $2w$.
+
+Assign the non-reserve vectors to distinct sufficiently late slots of the required parity, leaving infinitely many unused slots of each parity. The $l$th such vector over both signs can be put at $j$ with $2^{-j}\ip{\xi_l}{h_0(H)\xi_l}\le 2^{-l-1}$. Fill the remaining slots by the reserves. The diagonal density in this basis has trace one, full support and weighted trace at most $h_0(2w)+1/2$. Its sign operator is exactly $B$, so the decoder of Theorem~\ref{th:binary} applies. All reading operations commute with unitary transport. In particular the stabilizer is trivial, since $T$ and the recovered operators already have a total vacuum orbit.
+
+For discontinuity include a zero channel in an otherwise total list. In the next list replace only this channel by a rank-one projection on a unit vector in a late $A_{2q}$, multiplied by $1/2$. Its mean and column are still zero. Use the same auxiliary identifications in both encodings. By the late-address argument of Proposition~\ref{prop:binarycost}, the new binary letter agrees with $B$ below any fixed energy for all sufficiently large $q$. Thus one can preserve the first $l$ eigenvectors and eigenvalues of the original $\rho$ exactly, since they have compact energy support. Each sign still has infinitely many reserve vectors below $2w$ orthogonal to this prefix. Take the reserve intersected with the orthogonal complement of the prefix and complete inside the remaining sign space as before. Subtracting the prefix preserves compact energy support. Make the total remaining non-reserve contribution at most $2^{-l}$. The resulting density has the required bound for $l\ge1$. The trace norm of the weighted difference is bounded by the original weighted tail, tending to zero, plus $(1+h_0(2w))2^{-l}$. This follows by cancellation of the common prefix and positivity of each weighted tail, defined by its trace-norm convergent series of rank-one terms. The norm of the changed channel jumps from zero to $1/2$ under any choice of gauge.
+\end{proof}
+
+This use of a preparation assumes access to the complete density operator relative to the laboratory. Its spectrum alone is identical for every list. A finite set of measurement probabilities does not grant that access. The discontinuity concerns the displayed coding convention. The next instability concerns \emph{every} covariant choice of a named concrete wedge in the indicated topology.
+
+\subsection{Small changes to smooth couplings can move a wedge by distance one}
+
+\begin{theorem}[Instability of concrete selection on a single orbit]\label{th:escape}
+Let $M$ be a wedge of an ordinary system \mrk{W} in spatial rank $s\ge2$, with physical rest time $T$. The same result holds for a standard future with the positive simple inward group as $T$. For $L>0$ put
+\[
+        g_L=\exp\!\left(\ii\pi\big(1-\exp(-H^2/L^2)\big)\right).
+\]
+Then $g_L\in\G$, $g_L\to1$ strongly, and for every finite $L$
+\begin{equation}\label{eq:escape}
+                   \KKdist(M,g_L M g_L^*)=1 .
+\end{equation}
+Yet the conjugations converge to the identity in trace norm on every density operator, in strong-star topology on bounded operators, and in operator norm on every $X$ with norm-continuous time orbit. If $\|\alpha_t X-X\|\le C|t|$, then
+\[
+                  \|g_L X g_L^*-X\|\le 2\sqrt\pi C/L .
+\]
+Consequently no equivariant selection of such a named algebra from these marks is continuous for the product of the indicated topologies and the unit-ball distance on outputs. This holds even if all transported input records agree exactly.
+\end{theorem}
+\begin{proof}
+Strong convergence and vacuum preservation follow from spectral calculus. The adjoints converge strongly too. For a trace-class operator use finite-rank approximation and trace-norm invariance. For the norm assertion use the elementary Gaussian Fourier integral
+\[
+      \exp(-H^2/L^2)=\int_{\R}T(t/L)\frac{\exp(-t^2/4)}{2\sqrt\pi}\rd t .
+\]
+A commutator with $X$ is bounded in norm by the corresponding average of $\|\alpha_{t/L}X-X\|$. Exponentiating the self-adjoint operator costs at most the additional factor $\pi$ by differentiating the conjugation. Dominated convergence or integration of $|t|$ gives the assertions.
+
+Fix $L$. Conjugate $g_L$ by $D_M(r)$ as $r\to+\infty$. For an inward clock the conjugated energy is $\exp(r)H$ by \eqref{eq:borchers}. For a wedge the affine part of its boost cancels in conjugation of translations. On a future momentum $p$ the conjugated energy is the pairing of $p$ with $\Lambda_W(r)h$, using the linear boost. Decompose $h$ in the boost plane's expanding and contracting future null vectors and the transverse space. The two null coefficients are strictly positive, as is seen in a frame where the boost is axial and $h$ is future timelike. Thus that pairing tends to infinity except on the zero set of the expanding null energy. Theorem~\ref{th:spectrum} gives just the vacuum there, including after rescaling the ray. In both cases bounded spectral convergence gives
+\[
+                 D_M(r)g_LD_M(-r)\longrightarrow P-Q
+                             \qquad\text{strongly-star}.
+\]
+The wedge and commutant are diffuse by the simple-ray argument in \sref{sec:selection} and modular conjugation. For the same property of a prescribed future use its given simple inward group.
+
+Each modular automorphism implemented by $D_M(r)$ preserves $M$ setwise. For each contraction $x\in M$, its conjugates by the last displayed unitaries therefore have distance at most $\KKdist(M,g_L M g_L^*)$ from the unit ball of $M$. The norm distance to that ball is lower semicontinuous under strong convergence. Indeed take weak-operator cluster points of bounded approximants along a subnet approaching the lower limit, and use weak-operator closedness of norm balls. The same applies to the adjoint unitaries. Hence the distance for the limit $P-Q$ is no larger. It is one by Proposition~\ref{prop:gap}, and the zero approximant bounds every distance by one. This proves \eqref{eq:escape}.
+
+Act simultaneously on all marks by $g_L$. Any named equivariant output moves to $g_LMg_L^*$. The marks converge in the stated topologies. All time-labelled vacuum words of the correspondingly conjugated bounded interactions are unchanged because $g_L$ commutes with $T$ and fixes $\Om$. Continuity is impossible.
+\end{proof}
+
+In particular, at any positive input tolerance a single observation compatible with the original mark and such a conjugate forces worst-case error at least $1/2$ in this output metric, by the triangle inequality. The estimate applies to finitely many norm-continuous couplings and even to lists with uniform time modulus in the uniform norm. It has no such implication for a distance minimized over the common gauge, since the two systems in \eqref{eq:escape} are exactly equivalent. Theorem~\ref{th:statecode} gave a separate obstruction for a particular decoder after taking that quotient. In a marked experiment one should state both the output and its topology before asserting stability.

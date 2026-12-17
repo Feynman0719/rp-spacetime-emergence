@@ -1,0 +1,121 @@
+
+\subsection{A single binary letter in arbitrarily short windows}
+
+We keep the hypotheses of Theorem~\ref{th:ternary}. Write $\beta_t=\ad V(t)$ and
+\[
+       \Phi_b(x)=b^{-1}\int_0^b\beta_t(x)\rd t,\qquad
+       \mathcal P_c=\{p\in M:p^2=p=p^*,\ \vac(p)=c\},\qquad 0<c<1 .
+\]
+The integrals are strong averages in $M$ for $b>0$. We prove an approximation result with the probability fixed. The topology on $\mathcal P_c$ is the strong operator topology. By the projection splitting argument in Proposition~\ref{prop:gap} this space is nonempty.
+
+\begin{lemma}[Reading a contraction by averaging projections]\label{lem:fast}
+Let $b_n>0$ decrease to zero. If $y\in M$ satisfies $\mu\one\le y\le(1-\mu)\one$ for some $\mu>0$ and $\vac(y)=c$, there are $p_n\in\mathcal P_c$ with
+\[
+                \Phi_{b_n}(p_n)\longrightarrow y\quad\text{strongly},
+            \qquad p_n\longrightarrow y\quad\text{weakly}.
+\]
+\end{lemma}
+\begin{proof}
+\emph{A corner whose average tends to zero.}
+By the simple positive inward action, $M$ is a type $\hsm$ factor as in Theorem~\ref{th:ternary}. Choose nontrivial projections $e_n^0$ with weights $w_n=\vac(e_n^0)\to0$, and partial isometries $v_n^0$ from $1-e_n^0$ onto $e_n^0$ by Lemma~\ref{lem:twogen}. Apply the same modular automorphism $\ad D_M(-r_n)$ to both, giving $e_n,v_n$. Write $f_n=1-e_n$. By the Borchers relations \eqref{eq:borchers},
+\[
+    \Phi_{b_n}(v_n)\Om
+      =D_M(-r_n)\frac1{L_n}\int_0^{L_n}V(t)v_n^0\Om\rd t,
+                      \qquad L_n=b_n\exp(r_n).
+\]
+For fixed $n$ the average on the right tends with $L_n\to\infty$ to $\vac(v_n^0)\Om$. This follows by bounded spectral convergence to the projection onto the simple fixed space. Choose $r_n$ so its error is at most $1/n$. Since $v_n^0=e_n^0v_n^0$, $|\vac(v_n^0)|\le\sqrt{w_n}$. Thus
+\begin{equation}\label{eq:fast}
+        e_n\to0,\qquad v_n^*\to0,\qquad
+                           \Phi_{b_n}(v_n)\to0\qquad\text{strongly}.
+\end{equation}
+Each assertion follows on the vacuum from the weights or the average estimate, then on $M'\Om$ by commutation and on $\HH$ by boundedness.
+
+We record two consequences used below. If $a_n\to a$ strongly with uniformly bounded norms, then $\beta_t(a_n)\to a$ strongly uniformly for $0\le t\le b_n$. For a fixed vector, move the right $V(-t)$ onto it and use strong continuity to replace it by the original vector, then use strong convergence and left continuity. Consequently
+\begin{equation}\label{eq:fastprod}
+          \Phi_{b_n}(a_n)\to a,\qquad
+          \Phi_{b_n}(v_n a_n)\to0
+                       \quad\text{strongly}.
+\end{equation}
+For the second limit replace $\beta_t(a_n)$ by $a$ on each fixed vector and use \eqref{eq:fast}. No product of weak limits is taken.
+
+\emph{A projection with the required mean.}
+For small real $s$ put $A=f_n(y+s\one)f_n$ and $B=\sqrt{A-A^2}$. In the decomposition $f_n,e_n$ set
+\begin{equation}\label{eq:projaverage}
+      p_n(s)=A+v_nB+Bv_n^*+v_n(f_n-A)v_n^* .
+\end{equation}
+Identifying the corners by $v_n$ gives the blocks $A,B,B,f_n-A$. They form a projection since $AB=BA$ and $B^2=A-A^2$. Its compression to $f_n$ agrees with that of $y+s\one$. Their difference $D$ has norm at most one, as both operators lie in the positive unit interval. Since $D=e_nD+f_nDe_n$,
+\[
+             |\vac(p_n(s))-c-s|\le 2\sqrt{w_n}.
+\]
+At $s=\pm3\sqrt{w_n}$ the means bracket $c$ for all sufficiently large $n$. Norm continuity gives $s_n$ between these endpoints with exact mean $c$. Ignore finitely many initial terms or choose them arbitrarily in $\mathcal P_c$.
+
+Take $p_n=p_n(s_n)$. Now $A\to y$ and $B\to\sqrt{y-y^2}$ strongly by continuous functional calculus on bounded self-adjoint sets. Average \eqref{eq:projaverage}. The first two terms have limits $y,0$ by \eqref{eq:fastprod}. The remaining two tend to zero strongly even before averaging because $v_n^*\to0$ strongly. Finally the difference of the averages and the unaveraged projections tends weakly to zero by moving both time groups to the two fixed test vectors. This proves the lemma.
+\end{proof}
+
+\begin{theorem}[Binary generation at fixed probability]\label{th:binaryfuture}
+For every $0<c<1$, a dense $G_\delta$ of $p\in\mathcal P_c$ satisfies
+\begin{equation}\label{eq:shortwindow}
+       \{\beta_t(p):a<t<a+b\}''=\beta_a(M)
+                      \qquad(a\in\R,\ b>0).
+\end{equation}
+The complement is also strongly dense. At $c=1/2$ the single balanced binary letter $2p-1$ therefore generates the prescribed future at every cut using any nonempty initial time window. One outcome cannot do so.
+\end{theorem}
+\begin{proof}
+It suffices to prove generation for $a=0$ and all $b=1/j$, $j\ge1$, by isotony, inward invariance and translation. Fix such a $b$. Denote the algebra on the left with $a=0$ by $N_b(p)$. As in Theorem~\ref{th:ternary}, for membership of a prescribed target up to a given strong tolerance on finitely many vectors, existence of a clipped polynomial approximant in $N_b(p)$ is open in $p$. Use positive contractions as targets and clip to $[0,1]$. We prove density of every such test. The issue is to approximate a target unrelated to the projection near which the test is performed.
+
+Fix $p_*\in\mathcal P_c$, a neighborhood there and an arbitrary positive contraction $x\in M$. On projections weak and strong operator topologies coincide, since the squared norms on any vector are the diagonal matrix elements. Take a weakly open neighborhood $\mathcal U$ of $p_*$ in the ambient unit ball whose intersection with $\mathcal P_c$ lies in the given neighborhood. Choose
+\[
+    y=(1-\eta)p_*+\eta c\one\in\mathcal U,\qquad
+    0<\eta<1,\qquad \mu=\eta\min(c,1-c),\qquad d=\mu/4 .
+\]
+The operator $y$ is between $\mu\one$ and $(1-\mu)\one$. Take $\tau_n\downarrow0$ with $0<\tau_n<b/2$ and obtain $v_n,e_n,f_n$ from the first part of Lemma~\ref{lem:fast} at these widths.
+
+\emph{Place the target in a second moment.}
+With $a_0=\sqrt{x}$ define
+\[
+    A_n=f_n y f_n,\qquad B_n=f_n a_0 f_n,\qquad
+    Y_n=A_n+d(v_n B_n+B_n v_n^*)+\tfrac12 e_n .
+\]
+Its diagonal bounds and off-diagonal norm at most $2d$ put $Y_n$ between $\mu\one/2$ and $(1-\mu/2)\one$. Also $Y_n\to y$ weakly since $v_n=e_nv_n$. Hence adding the scalar $c-\vac(Y_n)$ gives a contraction $Y_n'$ of mean $c$ with a positive margin at both ends for all large $n$. The following two limits hold strongly,
+\begin{equation}\label{eq:secondfast}
+     \Phi_{\tau_n}(Y_n')\to y,\qquad
+     \Phi_{\tau_n}((Y_n')^2)\to y^2+d^2 x .
+\end{equation}
+The scalar adjustment tends to zero in norm. For the first limit use \eqref{eq:fastprod}. In the square before adjustment the $f_n$ corner is $A_n^2+d^2B_n^2$, tending strongly to $y^2+d^2x$. The lower left block is $d v_n(B_n A_n+B_n/2)$, whose average tends strongly to zero by \eqref{eq:fastprod}. The right column vanishes strongly on fixed vectors because it is uniformly bounded and has right support $e_n$. This proves both limits without any commutation assumption on $x,y$.
+
+\emph{Read this moment from only one projection.}
+For large fixed $n$, $Y_n'$ belongs to $\mathcal U$. Apply Lemma~\ref{lem:fast} again, now with widths $\epsilon_l\downarrow0$, $\epsilon_l<b/2$. It gives projections $p_{n,l}\in\mathcal P_c$ eventually in $\mathcal U$ with
+$Z_{n,l}=\Phi_{\epsilon_l}(p_{n,l})\to Y_n'$ strongly as $l\to\infty$. Form
+\begin{equation}\label{eq:twowindows}
+     d^{-2}\left(\Phi_{\tau_n}(Z_{n,l}^2)
+                        -\Phi_{\tau_n}(Z_{n,l})^2\right)
+                          \ \in\ N_b(p_{n,l}).
+\end{equation}
+All times used are sums from the two windows, hence in $(0,b)$ up to irrelevant endpoints. Strong convergence on bounded sets preserves the square and the fixed-width average, the latter by dominated convergence on vectors. First send $l$ to infinity at fixed $n$, then send $n$ to infinity. By \eqref{eq:secondfast} the limit is $x$. The operators have a common norm bound $2/d^2$ at fixed neighborhood choice. Continuous clipping therefore preserves the limiting approximation. Choose $n$ first and $l$ second to meet the desired tolerance. Bounded polynomial approximation inside $N_b(p_{n,l})$ gives the required open test.
+
+Take countably many dense positive targets, tolerances and widths. The projection space is closed in the completely metrizable strong self-adjoint unit ball. Baire's theorem gives the dense intersection. Its elements generate $M$ because the positive unit ball generates it. For the complement, every $\beta_\delta(p)$ with $\delta>0$ belongs with all its later shifts to the proper future $\beta_\delta(M)$ and converges strongly to $p$ as $\delta\downarrow0$. A one-outcome observable is scalar.
+\end{proof}
+
+Thus even requiring a single two-outcome measurement and an arbitrarily short window leaves every prescribed simple standard future available. The construction has no prescribed energy budget or joint angular relabelling. It uses two successive limits and the division by $d^2$ can be arbitrarily costly. The three-projection lower bound in Theorem~\ref{th:three} concerned generation at the initial instant alone.
+
+\begin{proposition}[Unavoidable cost of a short window]\label{prop:windowcost}
+Write $B=2p-1$ for $p\in\mathcal P_c$ and
+\[
+ \delta_B(b)=\sup_{0<t<b}\|(\beta_t(B)-B)\Om\|
+             =\sup_{0<t<b}\sqrt{2-2\re\vac(B\beta_t(B))}.
+\]
+There is a self-adjoint unitary $X\in M$, depending only on $p$, such that every finite polynomial $A=\sum_w a_w w$ in the $\beta_t(B)$ for $0<t<b$, with $\|(A-X)\Om\|\le\epsilon<1$, satisfies
+\begin{equation}\label{eq:wordcost}
+         \delta_B(b)\sum_w |a_w|\,\ell(w)\ge1-\epsilon ,
+\end{equation}
+where $\ell(w)$ is word length. The left factor tends to zero as $b\downarrow0$. If $B\Om\in\Dom G^\alpha$ for the ray generator $G$, $0<\alpha\le1$, it is at most $2^{1-\alpha}b^\alpha\|G^\alpha B\Om\|$.
+\end{proposition}
+\begin{proof}
+Split $p$ and $1-p$ separately into projections of equal vacuum mass and give the two children in each split opposite signs. Their signed sum $X$ is a reflection, with $X\Om$ orthogonal to both $\Om$ and $B\Om$. This uses diffuseness as in Proposition~\ref{prop:gap}. Write $B_t=\beta_t(B)$. Since $B_t^2=B^2=1$,
+\[
+    \|(B_t-B)B\Om\|=\|B_t(B-B_t)\Om\|=\|(B-B_t)\Om\|.
+\]
+Telescope from the right, keeping $B$ in the replaced suffix. That suffix applied to the vacuum is always $\Om$ or $B\Om$. All prefixes are unitary. Hence $\|w\Om-B^{\ell(w)}\Om\|\le\ell(w)\delta_B(b)$. Pair with the unit vector $X\Om$, use the triangle inequality and the required approximation. This gives \eqref{eq:wordcost} including constant terms. Strong continuity gives the limit. For the rate integrate $|\exp(\ii tp)-1|\le\min(2,|tp|)\le 2^{1-\alpha}|tp|^\alpha$ in the spectral norm.
+\end{proof}
+
+The modulus is a two-point observable. It can also be obtained by Lemma~\ref{lem:positive} on the centered channel, given its mean. Thus a bound on order times the sum of absolute coefficient values prevents uniform short-window decoding, even in a model where the von Neumann algebras in \eqref{eq:shortwindow} agree exactly. The time shift of a whole letter list preserves its stationary word law. In particular the dense failure for a \emph{specified} $M$ in Theorem~\ref{th:binaryfuture} must not be read as an inequivalence of the shifted record modulo gauge.

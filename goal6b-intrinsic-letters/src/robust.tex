@@ -1,0 +1,180 @@
+\clearpage
+\subsection{How much clock calibration is necessary?}\label{sub:chemical}
+
+There is a sharper version of the time test in Theorem~\ref{th:master}. It requires no additional detector directions. In the following arguments one must keep the norm of an operator distinct from its value on a few prepared states.
+
+\begin{theorem}[Internal charge, mass and two clock readings]\label{th:charge}
+In an ordinary system \mrk{W} with $s\ge1$ take a strongly continuous internal group $Z(t)=\exp(\ii tK)$ fixing the vacuum, preserving every wedge and commuting with the spacetime representation. Suppose $T(t)=U(th)Z(t)$ has nonnegative generator $H$. Write $\Sigma$ for the joint spectral support of $(P_{\rm sp},K)$, where $P_{\rm sp}$ is the spacetime momentum. For $\lambda(p)=\sqrt{(p^0)^2-|\mathbf p|^2}$ one has
+\begin{equation}\label{eq:addcharge}
+         |z|\le\lambda(p)\quad((p,z)\in\Sigma),\qquad
+         \Sigma+\Sigma\subseteq\Sigma .
+\end{equation}
+The laboratory time has only the vacuum eigenline and is absolutely continuous off it. For $s\ge2$ its type is $\mathfrak C_{\mu}$ with
+\[
+      \mu=\inf\{\lambda(p)+z:(p,z)\in\Sigma,\ p\ne0\}.
+\]
+For any centered wedge let $J$ be its modular conjugation. Define
+\[
+    d(t)=\|JT(t)J-T(-t)\| .
+\]
+Either C4 holds or, for every pair $t_1,t_2>0$ with irrational ratio,
+\begin{equation}\label{eq:twocharges}
+  \max(d(t_1),d(t_2))=2,\qquad
+  \lim_{t\to0,\ t\ne0}d(t)=2 .
+\end{equation}
+In particular a bounded $K$ is necessarily zero. These results apply after C1--C3 even when the experiment has not been calibrated by C4.
+\end{theorem}
+
+\begin{proof}
+\emph{The two signs and the spectrum of time.}
+The spectral measure of $(P_{\rm sp},K)$ is Lorentz covariant with the last coordinate unchanged. Since $Z$ preserves the standard pair, $JZ(t)J=Z(t)$. The two ray identities \eqref{eq:borchers} give $JU(th)J=U(-th)$, including if a ray has additional fixed vectors. Thus $H_{\rm geom}+K$ and $H_{\rm geom}-K$ are both nonnegative, by antiunitarity. It follows that $p^0\ge|z|$ everywhere on the support. Vary the Lorentz frame and take the infimum, including the limit along a massless ray. This gives the first bound in \eqref{eq:addcharge}. There is no charge at zero momentum.
+
+On the orthogonal complement of the vacuum repeat the averaging of the maximal spectral type in Theorem~\ref{th:spectrum}, now on $(p,z)$, pushing each shell to $p^0+z$. For $s\ge2$ every open angular sector gives Lebesgue type on $(\lambda(p)+z,\infty)$ on that orbit. The same mixing and multiplicity argument gives $\mathfrak C_\mu$. In one spatial dimension a massive orbit has spatial coordinate $\lambda\sinh r$ and energy $\lambda\cosh r$, with rapidity $r$ of Lebesgue type. The two null orbits have energy proportional to $\exp(\pm r)$. All have absolutely continuous energy after addition of a constant, by the smooth monotone branches away from a possible isolated critical point. These arguments also show that spatial momentum along any fixed unit axis has no eigenvalue off the vacuum, by projection of smooth shell measure onto that spatial coordinate.
+
+\emph{Why momenta and charges add.}
+Fix $M=M(W_u)$, $x\in M$, $y\in M'$ and $y_L=\ad U(-Lu)y$, $L>0$. For $B=U(a)Z(t)$ write $\beta=\ad B$. At each fixed $(a,t)$, for all sufficiently large $L$,
+\[
+    \ip{xy_L\Om}{Bxy_L\Om}=
+        \vac\!\left(x^*\beta(x)\,\ad U(-Lu)\big(y^*\beta(y)\big)\right).
+\]
+Indeed $y_L^*$ commutes with $x^*$ and $\beta(x)$, since its opposite wedge is then inside the opposite of both wedges. Average over $0<L<R$ and let $R\to\infty$. The initial finite interval has no effect and the average of $U(-Lu)$ converges strongly to $P$ by the spectral theorem and the preceding spatial assertion. Thus the limiting function is
+\[
+                         \ip{x\Om}{Bx\Om}\ \ip{y\Om}{By\Om}.
+\]
+For each $L$ the spectral measure on the left is supported by $\Sigma$. Test against a smooth compactly supported function outside $\Sigma$. Its Fourier transform is integrable, and the vector norms are uniformly bounded in $L$. Fourier inversion and dominated convergence show that the convolution of the two measures on the right is supported by $\Sigma$. Vectors $x\Om$ and $y\Om$ can independently approximate arbitrary vectors, by standardness. Their measures converge in variation under norm approximation, by testing bounded spectral functions and changing the two vectors in turn. Therefore the convolution assertion holds for every pair. A proposed sum outside $\Sigma$ would give two neighborhoods with nonzero spectral projections and with sum disjoint from $\Sigma$. Unit vectors from those projections contradict the convolution assertion.
+
+\emph{From additions to a norm gap.}
+The spectrum of $K$ is the closure of the charge projection of $\Sigma$, contains zero and is symmetric by $J$. It is additive by \eqref{eq:addcharge}, hence contains every integer multiple of each of its points. In particular a bounded spectrum gives zero. Also
+\[
+         d(t)=\|Z(2t)-1\|=\sup_{z\in\operatorname{spec}K}|e^{2\ii tz}-1|.
+\]
+If $z\ne0$ is in this spectrum, at least one $t_jz/\pi$ is irrational. Its integer multiples modulo one are dense. Indeed partition the unit interval into $N$ equal pieces and use two among $N+1$ fractional parts in the same piece. Their difference up to sign gives a step in $(0,1/N)$ modulo one, whose successive multiples approximate every point to within $1/N$. This gives the maximum in \eqref{eq:twocharges}. For $t\ne0$ small, take the integer nearest $\pi/(2|tz|)$. The phase of that multiple at time $2t$ is within $|tz|$ of an odd multiple of $\pi$. This proves the limit. Conversely zero charge gives zero discrepancy at all times.
+\end{proof}
+
+\sthead{Resolution and energy.}
+The two-time test distinguishes zero from two with absolute error strictly below one on both norms. It does not require a derivative at zero. A single prescribed wait $t>0$ is insufficient. In Counterexample~\ref{ce:chemical} take chemical potential $\pi/t$ and mass larger than that. Then $d(t)=0$ although C4 fails. For a finite spectral budget the situation changes. With $E_L=\Ind_{[0,L]}(H_{\rm geom})$,
+\[
+       \|(JT(t)J-T(-t))E_L\|\le\min(2,2|t|L).
+\]
+Indeed $|K|\le H_{\rm geom}$. If $(p,z)\in\Sigma$ with $z\ne0$, the same norm is at least $|e^{2\ii ntz}-1|$ for $L>np^0$ and $n\in\N$, by \eqref{eq:addcharge} and approximation in the joint support. Thus the order $1/|t|$ of energy needed for a large short-time discrepancy is both necessary and sufficient, with an upper constant depending on the system. Neither a finite list of vectors nor bounded-energy accuracy supplies a uniform norm test.
+
+\sthead{Why this bears on selection.}
+The recovered boosts identify $H_{\rm geom}$ independently of C4. The alternative $K\ne0$ has a macroscopic norm consequence even for arbitrarily small chemical potential. The laboratory mass threshold alone measures $\mu$. A shift of that threshold does not identify the geometric rest mass, the internal charge, or the interaction list.
+
+\begin{proposition}[When the model fixes the clock]\label{prop:modelclock}
+In the canonical massless free Bose examples, including the scalar, Maxwell, the helicity tower and the continuous-spin model, C4 is automatic for every internal correction allowed by Theorem~\ref{th:charge}. The same is true for one real massive scalar and its exponential deformation of Input~\ref{in:massive}, considered as wedge systems. For $n$ real free scalar copies of common mass $m>0$ the possibilities are exactly the second quantizations of real orthogonal one-parameter groups on the copies whose Hermitian generator has norm at most $m$.
+\end{proposition}
+\begin{proof}
+The massless one-particle space is killed by $K$ by \eqref{eq:addcharge}, even if it has unbounded degeneracy. In the equal-mass massive models the positive mass-$m$ shell is exactly the one-particle sector, since every sum of $l\ge2$ future mass-$m$ momenta has mass at least $lm$. It reduces $Z$. There $Z(t)$ commutes with multiplication by all spectral indicators on the shell. In the $n$-copy case this gives multiplication by a measurable unitary matrix, using the multiplicity theorem or the scalar multiplication commutant on each matrix entry. Lorentz commutation makes the matrix constant almost everywhere. Indeed for each Lorentz element the two values agree at almost every momentum, and Fubini with the positive Haar average used in Theorem~\ref{th:spectrum} gives, for almost every initial momentum, equality to its value almost everywhere on the shell. The one-particle modular conjugation is the same scalar antiunitary on every component, also unchanged for the stated deformation. Commutation with it forces the constant unitary matrix to be real. Continuity in time gives an orthogonal one-parameter group and the charge bound on the generator follows from \eqref{eq:addcharge}. In dimension one of the multiplicity space the group is trivial.
+
+For the free copies each such orthogonal group preserves the real test spaces. Its Bose implementation preserves every wedge. The sum of the one-particle energies and charges is nonnegative even at equality in the norm bound. Its zero set in positive particle number has measure zero. Thus these possibilities occur. Divide out this implementation, so the remaining unitary fixes the one-particle space pointwise. This step just compares unitaries at each time and uses no commutation between the two implementations.
+
+Here are details showing why fixing the one-particle space suffices. For a real generator $\phi$ of one wedge $M$, its vacuum column is one-particle. Conjugation by the remaining unitary gives a self-adjoint operator affiliated with $M$ with the same vacuum column. The two operators agree on $M'\Om$, since every element of $M'$ commutes with their spectral projections. It suffices to check that $M'\Om$ is a core for $\phi$.
+
+In the Bose examples use the ordinary real generators from the two standard subspaces. In the deformation use the two field generators of opposite wedges, with the respective signs of the matrix, as in Input~\ref{in:massive}. The following properties suffice. Their creation parts in sector $l$ insert a one-particle mode and then symmetrize with coefficient $\sqrt{l+1}$. In the deformed case a fixed measurable phase of modulus one on the product momenta is included before symmetrizing. Annihilation is the adjoint. These are the field formulas of \cite[\S4]{Lech} and \cite[2.3--2.5]{A}. They preserve the algebraic sum of the particle sectors. The finite-particle domain is a core for the self-adjoint real generators. Indeed the norm on sectors through $l$ is bounded by $2\sqrt{l+1}$ times the mode norm by the two actions. Iteration gives convergence of the exponential series on every such vector for all real times, agreeing with the unitary orbit by spectral calculus and the real Taylor remainder. A vector orthogonal to the range of $\phi\pm\ii$ on this domain would pair with each orbit by a constant times $\exp(\pm t)$, using the power series. Boundedness for both signs of time forces zero. Density of either range gives the core property by the graph isometry of $\phi\pm\ii$.
+
+For opposite real generators $\psi_1,\ldots,\psi_l$, apply the product of bounded difference quotients $(\exp(\ii t_j\psi_j)-1)/(\ii t_j)$ to $\Om$ and $\phi\Om$. The quotients belong to $M'$. Send the innermost parameter to zero first and proceed outwards. All intermediate limiting vectors have finite particle number. Thus the graph closure on $M'\Om$ contains $\psi_1\cdots\psi_l\Om$ with its graph value. The top sectors of these products have dense complex span in sector $l$. The opposite modes are complex total, by standardness or the scalar positive-frequency test in Theorem~\ref{th:spectrum}. The top component is the symmetrization of a product of modes times a fixed unitary phase and $\sqrt{l!}$. Intermediate symmetrizations can be removed under final symmetrization, since each new insertion multiplies by a phase symmetric in the earlier variables. Products are total before phase multiplication, hence total after projection onto the symmetric space. Subtract lower sectors by induction, using the norm bound on every finite collection of sectors. This proves the core assertion.
+
+Equality of the two self-adjoint operators follows since one extends the restriction of the other to a core. Thus every generating exponential is fixed. Cyclicity for one wedge and vacuum invariance give the identity on the full Hilbert space.
+\end{proof}
+
+\sthead{Other sectors.}
+On the full massless Dirac space with the parity mark in Proposition~\ref{prop:graded}, the same mass bound follows from the two twisted ray relations and antiunitarity. The bounded CAR generators have massless one-particle columns and are fixed by separation. This argument alone does not treat a restriction losing those columns. On the massive Dirac field, and also on its parity-even vacuum space, a nonzero multiple of particle minus antiparticle number with coefficient of modulus less than the mass is possible. Its unitaries rotate the charged field by phases and preserve every region, parity and the vacuum. The two-particle subspace includes pairs of charge two with distinct modes. Hence the correction is nontrivial even in that even representation. This comparison concerns parity, not the fully neutral observable space. Likewise in Input~\ref{in:twist} the first-copy charge commutes with the twist and its rotations preserve both generators of the wedge as algebras. Any coefficient of modulus below one preserves positivity and simplicity by the particle energies. Thus C4 can be genuinely independent in an interacting model. None of the automatic clock results selects the net from the bare experiment.
+
+
+\begin{corollary}[A single future that removes the internal correction]\label{cor:huygens}
+In Theorem~\ref{th:charge} suppose any standard algebra $F$ is preserved inward by geometric time and normalized by $Z$. Then C4 is automatic. In particular it holds for the massless parity-even Dirac example.
+\end{corollary}
+\begin{proof}
+Both $T(t)$ and $U(th)$ act inward on $F$, fix the vacuum and have positive generators. By \eqref{eq:borchers} its modular group scales both with the same factor. Their quotient $Z$ also commutes with that modular group by preservation of the standard pair. Thus $Z(t)=Z(\exp(r)t)$ for every $r$ and continuity gives the identity.
+
+For the parity-even massless Dirac field in three spatial dimensions let $F$ be generated by the rest diamonds with compact closure in $t>|\mathbf x|$. This algebra is normalized by $Z$ because every defining wedge intersection is preserved, and positive time sends it inside itself. It is cyclic since each such diamond is cyclic. The analogous past algebra commutes with it and is cyclic, giving separation. To verify the commutation, the field intersections for these ball diamonds are the Cauchy-data algebras, and the even intersections are their restricted even parts by \cite[9.3--9.4]{A}. The Cauchy evolution at time $s\ne0$ is a Fourier multiplier
+\[
+       \cos(s|\mathbf p|)\one
+       \ \pm\ \ii(\boldsymbol\alpha\cdot\mathbf p)\,
+                        \frac{\sin(s|\mathbf p|)}{|\mathbf p|}.
+\]
+The inverse transform of the last scalar ratio is supported on the sphere of radius $|s|$, since the Fourier transform of uniform probability there is $\sin(s|\mathbf p|)/(s|\mathbf p|)$ by integration in the polar cosine. Time and spatial derivatives preserve support on the spacetime cone away from zero time. For a future and a past ball the time difference between their bases is strictly greater than every spatial separation of their points. Thus the evolved supports have zero pairing. The CAR give anticommutation for the generating fields and adjoints, hence commutation on the even parts by moving factors through a product and taking weak closures. This proves the standardness needed above without granting access to odd field probes.
+\end{proof}
+
+\subsection{Perturbing the clock even if the letters can be redesigned}\label{sub:robust}
+
+\begin{theorem}[A fixed rank-one obstruction]\label{th:embedded}
+Let the laboratory have type $\mathfrak C_m$, or the time type of Input~\ref{in:twist}. There is one orthogonal rank-one projection $D$ supported on a bounded energy interval of arbitrarily small positive width such that both signs of $H\mapsto H+\epsilon D$, for all sufficiently small $\epsilon\ne0$, keep the same simple vacuum and preclude \emph{every} assignment passing the rank-three or rank-one chart and C1--C3. The exclusion persists for another fixed projection of finite transfer width that changes the vacuum, using the negative sign and subtracting the new ground energy. The finite-order stable readout of Theorem~\ref{th:timeclass} remains possible in all these examples with a suitable choice of references.
+\end{theorem}
+\begin{proof}
+Choose an interval $[a,a+w]$ strictly above the threshold, with $a>0$ and $w>0$. For Input~\ref{in:twist} take $a>5/2$. Use one reducing copy of $L^2([a,a+w],\rd E)$ on which $H$ multiplies by $E$. This is possible by the multiplicity description, with other copies left untouched. Put $f(E)=w^{-1/2}$ on this copy and $D=|f\rangle\langle f|$. It has transfer width at most $w$, norm one and $D\Om=0$. For $0<\epsilon<a$, let
+\[
+        d_\epsilon=\frac{w}{\exp(w/\epsilon)-1},\qquad
+        e_-=a-d_\epsilon,\qquad e_+=a+w+d_\epsilon .
+\]
+Then $0<d_\epsilon<\epsilon$. On this copy alone, the vector $g_e(E)=f(E)/(E-e)$ satisfies
+\[
+     (H-e)g_e=f,\qquad
+     \ip f{g_e}=\frac1w\log\left|\frac{a+w-e}{a-e}\right|
+       =\begin{cases}
+           1/\epsilon & e=e_-,\\
+          -1/\epsilon & e=e_+ .
+         \end{cases}
+\]
+Consequently $H\pm\epsilon D$ has eigenvalue $e_\pm$ with eigenvector $g_{e_\pm}$. The inverse was taken on the selected interval only. On the full space the new eigenvalue is embedded in continuous spectrum for all sufficiently small $\epsilon$, since the unmodified copies cover a neighborhood. The perturbed block is bounded below by $a-\epsilon>0$. On the complement nothing has changed. Theorem~\ref{th:charge} forbids the extra eigenvalue even with an internal correction. With this clock as an inward ray, \eqref{eq:borchers} alone would send a positive eigenvalue to uncountably many distinct ones, impossible by separability.
+
+To change the vacuum too, fix $0<b<1$ and replace $f$ in the projection by $v=\sqrt b\,\Om+\sqrt{1-b}\,f$. This projection has finite transfer width at most $a+w$. On the direct sum of the ground line and the selected interval use $H-\epsilon|v\rangle\langle v|$. For $e<0$ or $0<e<a$ the same calculation gives the eigenvalue condition
+\begin{equation}\label{eq:rankone}
+       -\frac b e+\frac{1-b}{w}\log\left(\frac{a+w-e}{a-e}\right)=1/\epsilon .
+\end{equation}
+The left side is strictly increasing on each interval. Its endpoint limits are $0,+\infty$ on the first and $-\infty,+\infty$ on the second. Thus there is one root $e_0<0$ and one $e_1\in(0,a)$. The first gives the unique negative spectral direction. Indeed a two-dimensional negative spectral subspace would contain a vector perpendicular to $v$, impossible by positivity of $H$. Also $-\epsilon\le e_0<0$. After subtracting $e_0$, the change of the Hamiltonian has norm at most $\epsilon$, the ground is simple and the positive eigenvalue $e_1-e_0$ remains. The normalized ground vector tends to $\Om$ up to phase. The norm of the interval part of $(H-e_0)^{-1}v$ in this block is at most $\sqrt{1-b}/a$ while the vacuum coefficient has modulus at least $\sqrt b/\epsilon$.
+
+In both constructions no eigenvalue can occur in the selected closed interval. The eigenvalue equation would require an interval component proportional to $f(E)/(E-e)$, which is not square integrable there unless its coefficient is zero. Then the unchanged multiplication operator supplies no eigenvector there. Outside the interval and possible old zero pole, the eigenvalue condition is strictly monotone on each gap, and each eigenline is simple in the block. In the mixed case zero itself is excluded by taking the vacuum component of the equation. Hence there are only finitely many eigenlines and an unchanged continuous part, up to the scalar shift. Apply Theorem~\ref{th:timeclass}.
+\end{proof}
+
+The same obstruction works for the stated free and invisible models in higher dimensions by Theorem~\ref{th:spectrum}. This is an autonomous, spectrally narrow perturbation of the laboratory. There is no assumption that $D$ belongs to a local algebra. In fact the first $D$ cannot belong to any algebra separated by the old vacuum. The result puts a sharp limit on an unrestricted perturbation requirement. It is consistent with the inner pulses of Proposition~\ref{prop:cocycle}.
+
+\begin{proposition}[Uniform readout requires a calibrated clock]\label{prop:roundclock}
+On an infinite-dimensional laboratory let a fixed finite reference family have a uniform inverse in Theorem~\ref{th:timeclass}, for either protocol. The forward readings cannot be uniformly continuous in bounded changes of the clock, uniformly over the unknown contractions and the recorded times. This remains true if only bounded nonnegative changes commuting with $H$ and fixing the vacuum are allowed.
+\end{proposition}
+\begin{proof}
+Put $H_\eta=\eta\lceil H/\eta\rceil$ by functional calculus for $\eta>0$. Its difference from $H$ is between zero and $\eta$, and it has the same ground projection. Its time group is periodic with period $2\pi/\eta$, so every future at that time is the full all-time algebra for the list. It also has pure point spectrum. Let $\psi_j$ be any orthonormal sequence perpendicular to $\Om$. The inverse hypothesis gives $\delta>0$ such that the data for $|\psi_j\rangle\langle\psi_j|$ and zero at $H$ differ by at least $\delta$ for every $j$. Restrict to records actually containing the unknown. At zero these records vanish at either clock. At the rounded clock the same projection readings tend uniformly to zero for fixed $\eta$ by the compactness proof of Theorem~\ref{th:timeclass}. Hence the supremum of changes in the readings is at least $\delta$ at every $\eta>0$. Even redesigning the finite references cannot restore a uniform inverse at the rounded clock by that theorem.
+\end{proof}
+
+\clearpage
+\subsection{Checking a clock change at two resolutions}
+
+A small time interval and a high energy resolution put different demands on the apparatus. Three computations illustrate what can be verified before the continuum argument is used.
+
+\sthead{Aliasing of internal charge.}
+For a free complex scalar of mass two take unit chemical potential. At each charge $q$ the discrepancy in Theorem~\ref{th:charge} is $2|\sin(tq)|$, independent of the geometric energy. In \texttt{charge\_clock.csv} take the maximum over integer charges through $|q|\le N$. For the comparison with the modular conjugation use conjugation and exchange of opposite charges on a diagonal sample with energies $2|q|+0.1q^2/(1+q^2)$. The energy infimum at fixed charge is $2|q|$. For $\pi$ the reading is zero at every cutoff. At $\pi\sqrt2$ successive records include the following values. The third test uses a short wait $s=\pi/(2N)$, for which the extremal sector is exactly at the antipodal phase.
+\begin{center}
+\small
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+$N$ & Best positive $q$ at $\pi\sqrt 2$ & Deficit from 2 & $s$ & $2Ns$\\
+\midrule
+1&1&$7.2195\cdot10^{-2}$&1.570796&$\pi$\\
+8&6&$2.1377\cdot10^{-3}$&0.196350&$\pi$\\
+64&35&$6.2940\cdot10^{-5}$&0.024544&$\pi$\\
+256&204&$1.8528\cdot10^{-6}$&0.006136&$\pi$\\
+2048&1189&$5.4541\cdot10^{-8}$&0.000767&$\pi$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\sthead{A line too near the edge to resolve.}
+In \texttt{embedded\_line.csv} take $a=2,w=1$. The table compares the distance from the lower endpoint for a projection orthogonal to the vacuum and for one with vacuum weight $b=1/4$. It refers to energies before shifting the new ground to zero. Apply bisection to the negative and positive roots in \eqref{eq:rankone}. Check each integral by a separate quadrature using $x=d\sinh u$ in $\int_0^1\rd x/(d+x)$ with $d=2-e$. At the upper edge in the unmixed case use $d=e-3$ and reverse the sign. The last column reports the norm change of the normalized ground vector with positive overlap, computed from the interval squared norm $(1-b)/(d(d+1))$ at the negative root.
+\begin{center}
+\small
+\begin{tabular}{@{}rrrr@{}}
+\toprule
+$\epsilon$ & $d_\epsilon$ & $2-e_1$ for $b=1/4$ & Ground change for $b=1/4$\\
+\midrule
+$1/4$ & $1.8657\cdot10^{-2}$ & $4.1021\cdot10^{-3}$ &0.0463824\\
+$1/16$& $1.1254\cdot10^{-7}$ & $4.5991\cdot10^{-10}$ &0.0111864\\
+$1/32$& $1.2664\cdot10^{-14}$ & $2.4987\cdot10^{-19}$ &0.0055588\\
+$1/64$& $1.6038\cdot10^{-28}$ & $7.3760\cdot10^{-38}$ &0.0027708\\
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent At the smallest coupling both positive roots round to $2$ in binary64. The 65-digit run records the distances separately. All 21 checks have dimensionless residual below $10^{-31}$. This is an integration check on the scalar equation. Replacing the original continuum by finite energy levels could create or lose the very pole being tested.
+
+\sthead{A fixed word and a moving observation time.}
+In \texttt{rounded\_time.csv} use a finite energy diagonal with entries $0$ and the square roots of $2,3,5,7,11,13,17$. At $\eta=2^{-10}$ the four-factor product at times $-0.4,0,0.2,0.9$ changes by $0.000111$ in norm, within the bound $0.002754$ rounded up. At the new period $2\pi/\eta$ the old unitary still has distance about $1.85949$ from the identity. Proposition~\ref{prop:roundclock} additionally requires infinitely many orthogonal directions.

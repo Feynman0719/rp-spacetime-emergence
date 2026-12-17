@@ -1,0 +1,87 @@
+\subsection{A matrix test using only two wedge blocks}\label{sub:records}
+
+The optimization over mixed exterior products in \eqref{eq:response} does not require recording every alternating product as independent input. Here is a finite matrix approximation at a fixed norm budget. It also gives the distances used in the dimension experiment of \sref{sec:incidence}.
+
+For a fixed $O$ choose countably many exterior algebras $F_\alpha=M_{W_\alpha}'$ generating $\E(O)$ as a join. This is possible by the separability argument following \pref{prop:words}. They are separately cyclic at $\Om$ by separation for the original wedges. In each take a countable unital collection of words in a generating alphabet and its adjoints, with the product labels within that collection known. Its linear span is strongly dense in that algebra. Form a list $v_i=p_i\Om$ of \emph{single-wedge} words from these collections, with $v_0=\Om$. One may add a reference wedge list for targets. Repeated or linearly dependent vectors are allowed. Use only
+\[
+ G_{ij}=\ip{v_i}{v_j}=\vac(p_i^*p_j),\qquad g_i=\ip{v_i}{\xi}
+\]
+for a target $\xi$ in the span, and the within-wedge product and adjoint labels. A block $p_i$ may itself be a long word.
+
+\begin{theorem}[Finite matrix tests at fixed cost]\label{th:twoblocks}
+For $C>0$ and the first $n$ vectors including $v_0$, minimize a real number $u$ over a complex $n\times n$ matrix $K$ subject to
+\begin{equation}\label{eq:sdp}
+ \begin{pmatrix} C G& K\\ K^*& C G \end{pmatrix}\ge0,\qquad
+ \begin{pmatrix} G&K_{\cdot 0}-g\\(K_{\cdot 0}-g)^*&u\end{pmatrix}\ge0 .
+\end{equation}
+Use the corresponding finite Gram data. For each exterior algebra impose the linear equations
+\begin{equation}\label{eq:sdpcomm}
+       K_{a^* i,j}=K_{i,a j}
+\end{equation}
+whenever $i,j$ are from that algebra, $a$ is one of its letters or adjoints and all displayed word labels occur at this stage. The index $a j$ denotes the word $a p_j$, and analogously for $a^*i$. Add equations in nested finite batches exhausting the list. Then the optima $u_n$ satisfy
+\begin{equation}\label{eq:sdplimit}
+ u_n\uparrow D_C(O,\xi)^2
+ :=\min\{\|\xi-x\Om\|^2:x\in B(O),\ \|x\|\le C\}.
+\end{equation}
+No mixed product label is required in \eqref{eq:sdpcomm}. All couplings between the different wedge blocks enter through the common Gram form and the shared matrix.
+\end{theorem}
+\begin{proof}
+A positive block matrix $\left(\begin{smallmatrix}A&K\\K^*&B\end{smallmatrix}\right)$ with positive diagonal blocks is equivalent to
+$|z^*K y|^2\le(z^*A z)(y^*B y)$ for all columns $z,y$. Test scalar multiples of these two vectors and use the two-by-two determinant condition, including zero diagonal entries. Hence $K_{ij}=\ip{v_i}{x v_j}$ from a genuine feasible $x$ passes the first block, and taking $u=\|\xi-x\Om\|^2$ passes the second. Commutation with $a$ gives \eqref{eq:sdpcomm}. The zero operator gives $u=\|\xi\|^2$, so we can cap $u$ there. Entries obey $|K_{ij}|\le C\|v_i\|\|v_j\|$. The finite problems therefore attain their minima by compactness. Restriction to fewer indices preserves feasibility, so these minima increase to a finite $u_\infty$.
+
+Select a diagonal subsequence of optimal matrices converging on every fixed pair. Every finite block constraint survives. The first inequality defines a sesquilinear form on the span of the $v_i$ with bound $C$ times the two vector norms. Dependent labels create no ambiguity, since zero underlying vectors give zero pairing. By density and Hilbert duality the form is $\ip v{xw}$ for a bounded $x$ with $\|x\|\le C$. The equations give $\ip{v_i}{(ax-xa)v_j}=0$ within each single exterior list. This is enough because each such list separately has dense span. Thus $x$ commutes with their join and belongs to $B(O)$. The second block gives $|\ip v{x\Om-\xi}|^2\le u_\infty\|v\|^2$ on the total span. Taking the norm proves the reverse bound and attainment.
+\end{proof}
+
+\begin{corollary}[How much cross-wedge data suffice]\label{cor:reference}
+For all the tests in Corollary~\ref{cor:threshold} one may use single-wedge words, their multiplication and adjoint labels, and their overlaps with the words from \emph{one} fixed cyclic reference wedge. The squared distances to the two vacuum orbits are given by
+\[
+ \|(\one-E_O)\xi\|^2=\inf_{C\in\N,\ C\ge1}\sup_n u_n(C,O,\xi),\qquad
+ \|(\one-E_{\Loc})\xi\|^2=\inf_{j,C\ge1}\sup_n u_n(C,D_j,\xi).
+\]
+For an individual $O$ nontriviality already has a unit-budget test. The algebra $B(O)$ is nonscalar if and only if $\sup_n u_n(1,O,\xi)<1$ for some target from a fixed dense list in the unit sphere of $\Om^\perp$.
+\end{corollary}
+\begin{proof}
+Gram--Schmidt on the reference words, skipping null residuals, gives a complete orthonormal list $e_k$. Parseval supplies every missing $G_{ij}$ from the reference overlaps. After $m$ terms the error is at most
+\[
+  \prod_{l=i,j}\left(\|v_l\|^2-\sum_{k\le m}|\ip{e_k}{v_l}|^2\right)^{1/2}
+\]
+by Cauchy--Schwarz, with both factors used also for $i=j$. The diagonal norms are single-wedge data. This is an exact reconstruction in the limit. With directly supplied two-block Gram entries each stage of \eqref{eq:sdp} uses only finitely many data. We give no uniform conditioning assertion for approximate singular Gram matrices.
+
+The identities follow by taking the increasing union of operator balls and then the increasing union of diamonds. Use a dense list of finite reference combinations and continuity in $\xi$. If $B(O)$ is nonscalar then $x\Om$ for some $x$ has nonzero component perpendicular to $\Om$ by separation. Some centered target has nonzero overlap. Choose a phase and multiply $x$ by a sufficiently small positive number to reach the unit ball and improve the squared distance strictly below one. A scalar algebra cannot improve it. Finally all the distances for $\xi$ projected into $H_{\Loc}$ can be obtained from these data, since
+$D_C(O,E_{\Loc}\xi)^2=D_C(O,\xi)^2-\|(\one-E_{\Loc})\xi\|^2$.
+This also recovers the unit-budget distance experiment on the bounded vacuum space.
+\end{proof}
+
+\begin{counterexample}[Removing the budget too early]\label{ce:budget}
+Even for two separately standard exterior algebras, $\sup_n\inf_C u_n$ can be zero while $\inf_C\sup_n u_n=1$. This is a counterexample at the Hilbert-space level of \tref{th:twoblocks}, with no spacetime hypothesis.
+\end{counterexample}
+\begin{proof}
+Take $L^2[0,1]$, $\Om=1$, $F_1$ the multiplication algebra and $F_2=U F_1 U^*$, where $P=P_\Om$, $T$ is composition with the half-period translation modulo one and $U=(2P-\one)T$. Both algebras are cyclic and separating at $\Om$. Their commutants are themselves. Indeed a map commuting with multipliers is multiplication on bounded functions by its value on $1$, necessarily essentially bounded by testing indicator functions. Also $T$ normalizes $F_1$. A common operator would be a multiplier $M_f=(2P-\one)M_g(2P-\one)$, hence $M_f-M_g$ has finite rank. A nonzero multiplier has infinite rank by disjoint subsets where its modulus is bounded below. So $f=g$ almost everywhere and $M_f$ commutes with $P$, forcing $f$ constant. The joint commutant is scalar.
+
+Use the power words of multiplication by $x$ and its conjugate by $U$. Their vectors are $x^j$ and $U x^j$. Each list has dense span. Polynomials in the two lists intersect only in constants. Indeed if $Up$ is a polynomial for a polynomial $p$, the two expressions $p(x+1/2)$ and $p(x-1/2)$ must agree as polynomials by equality on the respective half-intervals after subtraction of the same constant. A periodic polynomial is constant.
+
+Take $\xi=\sqrt{12}(x-1/2)$. Within either list define $K_{ij}=\ip{v_{i+j}}{\xi}$, identifying the common constant word. This uses self-adjoint powers and is consistent on the shared entry. Set unused cross entries between positive powers to zero. The equations \eqref{eq:sdpcomm} hold and $K_{\cdot0}=g$. At every finite stage the merged Gram matrix is strictly positive by the polynomial argument. Some finite $C$ makes the first block positive, for instance $\|G^{-1/2}KG^{-1/2}\|$ or any larger positive number. Hence $u=0$ is feasible at that stage. At fixed $C$, the limit is one by scalarity and centering. This proves the asserted strict interchange failure. Choosing the budget after seeing the finite list would lose the obstruction entirely.
+\end{proof}
+
+\begin{proposition}[How fast the cost must grow in the example]\label{prop:costgrowth}
+In Counterexample~\ref{ce:budget} let $U_n(C)$ denote the optimal squared distance with powers $0$ through $n$ in both lists, retaining every available shift equation. Put $k=\lfloor n/2\rfloor$, and for $M\ge1$ set $e=(\pi(M+1))^{k+1}/(k+1)!$. Whenever $e\le1$,
+\begin{equation}\label{eq:sdprate}
+ \sqrt{U_n(C)}\ \ge\
+ \left(\sqrt{1-6/(\pi^2M)}-3\sqrt{2M}(C+2)e\right)_+ .
+\end{equation}
+In particular $U_n(C_n)\to1$ even if the positive budgets grow with $\limsup_n\log C_n/(n\log n)<1/2$. At each large $n$ the cost of zero residual is at least a constant times $(k+1)!/(2\pi)^{k+1}$.
+\end{proposition}
+\begin{proof}
+On the finite span the first block represents the optimal matrix by a contraction times $C$, extended by zero to an operator $X$ on $L^2$. Put $y=X\Om$. The target belongs to the span for $n\ge1$, so the second block gives $\|y-\xi\|\le\sqrt{U_n(C)}\le1$, hence $\|y\|\le2$. Moving powers to the first slot by the shift equations gives, for polynomials $p,q$ of degree at most $k$,
+\[
+ \ip p{Xq}=\ip{\bar q p}y,\qquad
+ \ip{Up}{XUq}=\ip{U(\bar q p)}y .
+\]
+The degree bound ensures all intermediate shifts occur in the list.
+
+Let $e_a(x)=\exp(2\pi\ii ax)$ and $s_a=-(-1)^a$ for nonzero integers $a$, so $U e_a=s_a e_a$. For $1\le |m|\le M$ set $b=\operatorname{sgn}(m)$ and $a=m+b$. Approximate $e_a,e_b$ by their Taylor polynomials about $1/2$ through order $k$. Each uniform error is at most $e$ by the real-variable integral remainder. On replacing the polynomials in both identities by the exponentials the error per identity is at most $(2+e)(C+2)e$. Indeed the left pairing changes by at most $(2+e)Ce$ by unitarity and the right by at most $2(2+e)e$ by the uniform product error. Since $s_as_b=-s_m$, subtracting $s_as_b$ times the first identity from the second gives
+$|\ip{e_m}y|\le 3(C+2)e$.
+The target has mean zero and squared Fourier coefficients $3/(\pi^2m^2)$ off zero by integration by parts. Its squared norm beyond $M$ is at most $6/(\pi^2 M)$ by integral comparison. Parseval and the triangle inequality on the $2M$ selected modes prove \eqref{eq:sdprate}.
+
+For fixed $M$, the integral lower bound on $\log((k+1)!)$ from the increasing function $\log x$ gives $\log e\le-\tfrac12 n\log n+O_M(n)$. First take the lower limit in $n$, then let $M$ grow. The zero operator always gives the upper bound one. For the cost of zero residual take $M=1$ in \eqref{eq:sdprate}. This rate concerns this particular ordering of the two polynomial lists. It is not a uniform convergence rate for the spacetime problem.
+\end{proof}

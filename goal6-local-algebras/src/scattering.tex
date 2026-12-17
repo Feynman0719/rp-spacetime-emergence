@@ -1,0 +1,117 @@
+\section{A single mass shell in a complete scattering theory}\label{sec:scattering}
+
+The general exterior test uses a total preparation on the entire Hilbert space. There is a sharper alternative for a massive theory with a complete wedge scattering description. One can test only the isolated shell. In finite multiplicity a single specified shell vector and a strictly positive threshold will do. Completeness here is an independent condition on \emph{wedge} preparations. No local interpolating field is assumed.
+
+\subsection{An input that does not assume bounded localization}
+Work in the ordinary four-dimensional class with a representation descending to the proper orthochronous group. Write $\Sigma_m$ for the positive mass hyperboloid and $P_m$ for its joint spectral projection. Assume for some $M>m>0$
+\begin{equation}\label{eq:gapmass}
+ \Sigma_m\subset\sigma(P)\subset\{0\}\cup\Sigma_m\cup
+ \{p:p^0\ge\sqrt{M^2+|\mathbf p|^2}\}.
+\end{equation}
+Let $\HH_1=P_m\HH\ne0$. Fix $W=W_R$ in the reference frame. On $\Sigma_m$ write $\mathbf v=\mathbf p/p^0$. Strict outgoing order is decreasing first velocity component on successive supports, with a positive gap for compact supports. Denote by $\F^\succ(\HH_1)$ the closed span in the \emph{unsymmetrized} Fock space of ordered tensors, including the vacuum. Simple tensors with compact, strictly ordered momentum supports suffice by spectral truncation.
+
+\begin{inputthm}[Ordered wedge scattering]\label{in:dd}
+Use the wedge Haag--Ruelle result in Duell--Dybalski \cite[HK1--HK6, HK2$^\sharp$, HK6$^\sharp$, Thm.~6, eqs.~(30)--(44), Defs.~10, 27]{DD}. In addition to \eqref{eq:gapmass} it uses isotony, ordinary wedge locality and duality, strongly continuous translation covariance, positive spectrum, unique vacuum and wedge cyclicity. Use the frame adapted to $W_R$ and the outgoing order. A swappable vector has $a\Om=a^\perp\Om$ for $a\in\A(W)$ and $a^\perp\in\A(W'+x)$ for some $x$. A cut-off one-particle vector has the form
+\[
+ \eta=f(\mathbf P)P_m a\Om,\qquad f\in C^\infty_c(\R^3),
+\]
+with the spacetime smearing chosen to isolate the mass shell on this support and the regular positive-frequency Klein--Gordon packet chosen accordingly. For an ordered list of such preparations with strictly ordered packet supports the limits of the corresponding products on the vacuum define the isometry
+\[
+ \mathbb W_W^+:\F^\succ(\HH_1)\longrightarrow\HH .
+\]
+For each finite time each factor is a spacetime translation smearing of $a$ followed by a spatial translation smearing with a regular wave packet. The scattering limit is in norm. We assume separately that this isometry is \emph{onto} when we invoke ordered asymptotic completeness.
+\end{inputthm}
+
+In the reference frame these smearings use integrable kernels at each finite time. A Schwartz function with compact Fourier support avoiding the remaining spectrum exists for a compact shell patch by \eqref{eq:gapmass}. The spatial Fourier multiplier of the positive-energy packet cancels the physical time phase on that patch. We only need the support and product-limit statements of the input. In particular no identification of the wave operators for different wedge directions is used.
+
+\begin{lemma}[Enlarging a fixed radius]\label{lem:radius}
+Recall $K_r$ from the proof of \tref{th:noIS}. For $0<r<R$,
+\begin{equation}\label{eq:sandwich}
+ E_{D_r}\HH\ \subseteq\ K_r\ \subseteq\ E_{D_R}\HH .
+\end{equation}
+If $D_*$ is any translate of $D_R$, even the linear span of $B(gD_r)\Om$ for $g\bar D_r\subset D_*$ is dense in $K_r$.
+\end{lemma}
+\begin{proof}
+The allowed $g$ contain an open set. For a self-adjoint $a\in B(D_r)$ use the right-translation and right-boost strip argument of \tref{th:noIS} on $g\mapsto\ip\zeta{U(g)a\Om}$. Orthogonality on the open set gives orthogonality for every $g$, and real and imaginary parts give the assertion. The first inclusion is immediate and the second follows by setting $D_*=D_R$. No scattering assumption is needed in this lemma.
+\end{proof}
+
+\begin{lemma}[Keeping the scattering products inside a subspace]\label{lem:packet}
+Let $L$ be a closed translation-invariant subspace containing $\Om$. Suppose a collection of bounded operators $a$ in $\A(W)$ each also belongs to a translated opposite wedge, each preserves $L$, and the vectors $P_m a\Om$ have dense linear span in $\HH_1$. Then $\operatorname{Ran}\mathbb W_W^+\subset L$.
+\end{lemma}
+\begin{proof}
+Take a simple tensor with compact, strictly ordered supports. Choose smooth compactly supported functions $f_i$ equal to one on the respective supports and still strictly ordered in velocity. This is possible by compactness and the strict gap. Each tensor factor is a limit of finite sums of $f_i(\mathbf P)P_m a\Om$ by the density assumption. The approximants have the required order. Swapping can use the very same $a$ in an opposite translate. For a finite list one may enlarge those parallel opposite translates into one common translate.
+
+All translates of $a$ preserve $L$, since $L$ is invariant in both time directions and under spatial translations. The finite-time smearings preserve it as well, by integration of bounded operators against integrable kernels, tested against $L^\perp$. Products on the vacuum and their norm limits are in $L$. Input~\ref{in:dd}, multilinearity, continuity of tensor products on bounded sets and the isometric extension therefore put the image of the original tensor in $L$. Density proves the claim.
+\end{proof}
+
+\begin{theorem}[Shell generation and the cyclicity radius]\label{th:shell}
+Under Input~\ref{in:dd} and ordered asymptotic completeness,
+\begin{align}
+ H_{\Loc}=\HH &\quad\Longleftrightarrow\quad \HH_1\subset H_{\Loc},\label{eq:joinmass}\\
+ \HH_1\subset K_r &\quad\Longrightarrow\quad E_{D_R}=\one\quad(R>r).
+ \label{eq:massradius}
+\end{align}
+In particular, with $\inf\varnothing=\infty$,
+\begin{equation}\label{eq:critical}
+ \inf\{r>0:E_{D_r}=\one\}
+   =\inf\{r>0:\HH_1\subset K_r\}.
+\end{equation}
+\end{theorem}
+\begin{proof}
+For \eqref{eq:joinmass} assume shell containment. Use $L=H_{\Loc}$. Every bounded algebra preserves this space by directedness. The vectors from bounded diamonds compactly inside the fixed wedge span a dense subspace of $H_{\Loc}$ by \lref{lem:positive}, as in Proposition~\ref{prop:restricted}. Each such operator is also in an opposite translate. Projection onto $\HH_1$ now gives the density required by \lref{lem:packet}. Surjectivity proves the claim. The reverse direction is immediate.
+
+For \eqref{eq:massradius} choose $r<\rho<R$. Let $\mathcal R_\rho$ be the von Neumann algebra generated by all translates of $B(D_\rho)$, and set $L=\cl{\mathcal R_\rho\Om}$. Take a fixed translate $D_*$ of $D_\rho$ compactly inside $W$. Use the operators of $B(gD_r)$ for $g\bar D_r\subset D_*$. They belong to $\mathcal R_\rho$, preserve $L$ and admit the same swap. By \lref{lem:radius} their vacuum vectors span $K_r$ after closure, so their shell projections have dense span in $\HH_1$. Thus $L=\HH$ by \lref{lem:packet} and surjectivity. In the proof of Proposition~\ref{prop:weakadd} only one smaller diamond is required for a particular target. Use $D_\rho$ inside $D_R$ to obtain cyclicity for $B(D_R)$. Finally $E_{D_r}=\one$ implies $K_r=\HH$. Enlarging by arbitrarily little in the other direction proves \eqref{eq:critical}.
+\end{proof}
+
+\subsection{A strict test with one prepared particle}
+
+Assume additionally that $\HH_1$ is a finite sum $\bigoplus_\lambda V_\lambda\otimes\C^{m_\lambda}$ of inequivalent irreducible massive types with their multiplicities. Set $b=\sum_\lambda m_\lambda$. In each infinite-dimensional $V_\lambda$ choose orthonormal wave packets $f_{\lambda i}$, $1\le i\le m_\lambda$, and let
+\begin{equation}\label{eq:probe}
+ \xi=\frac1{\sqrt b}\sum_{\lambda,i}f_{\lambda i}\otimes e_{\lambda i},
+ \qquad \tau=\frac1b .
+\end{equation}
+Here $e_{\lambda i}$ is an orthonormal multiplicity basis. Equivalently one can use a uniform mixture of the $b$ displayed product vectors. The shell projection and packets are representation data. They do not require local interpolating operators.
+
+\begin{corollary}[A positive tolerance on the shell]\label{cor:oneparticle}
+With these assumptions,
+\begin{align}
+ H_{\Loc}=\HH
+   &\ \Longleftrightarrow\ \exists j\ge1\quad L_{D_j}(1;\omega_\xi)<\tau ,
+       \label{eq:onejoin}\\
+ \inf\{r>0:E_{D_r}=\one\}
+   &=\inf\{r>0:\exists t\ge1,\ L_{D_r}(t;\omega_\xi)<\tau\}.
+       \label{eq:onelocal}
+\end{align}
+In the irreducible case $b=1$ one can also set $t=1$ in \eqref{eq:onelocal}. Any nonzero overlap of the chosen packet with the given orbit suffices in this case.
+\end{corollary}
+\begin{proof}
+For $L=H_{\Loc}$ or $K_r$, its projection commutes with $U$ and with $P_m$. By Schur's lemma its restriction to $\HH_1$ is $\bigoplus_\lambda\one\otimes Q_\lambda$ for multiplicity projections $Q_\lambda$. The squared distance of \eqref{eq:probe} from $L$ is
+\[
+     b^{-1}\sum_\lambda\big(m_\lambda-\rank Q_\lambda\big).
+\]
+Thus a distance squared below $\tau$ forces the whole shell into $L$. For \eqref{eq:onejoin} the effect $\one-E_{\Loc}$ supplies that lower bound on the score. The converse follows from \tref{th:blind}. For \eqref{eq:onelocal}, $E_{D_r}\HH\subset K_r$ and \tref{th:missing} give shell containment in $K_r$ whenever the strict test passes. Now apply \eqref{eq:massradius}. Conversely a cyclic $D_r$ gives $q_{D_r}=0$ for this probe.
+
+When $b=1$, $L_D(1;\omega_\xi)=1$ exactly when $E_D\xi=0$. Indeed the maximum is attained by ultraweak compactness of the effect set. An attaining effect with excess one must annihilate $\Om$ and fix $\xi$. It commutes with $B(D)$, hence kills $E_D\HH$, giving orthogonality. Conversely use $\one-E_D$. This proves the last assertion.
+\end{proof}
+
+\head{What the threshold costs}It is a strict bound on an optimized test over all exterior effects. It does not reduce that optimization to finitely many word data. For one irreducible shell, any nonzero projection $P_m B(D_r)\Om$ forces $\HH_1\subset K_r$ by irreducibility. Consequently every strictly larger diamond is cyclic. No claim at a positive critical endpoint is needed. For several equivalent copies, a probe supported in a single multiplicity direction may miss the others.
+
+\subsection{An interacting obstruction in four dimensions}
+
+\begin{counterexample}[Complete ordered scattering can miss the entire shell]\label{ce:bls}
+Apply the operator-algebraic Buchholz--Lechner--Summers deformation to the ordinary massive neutral scalar in $d=4$, with a nonzero positive longitudinal parameter and zero transverse parameter. For this model there is ordered asymptotic completeness and a single isolated spin-zero shell, but $P_m E_{\Loc}=0$. Every normalized vector of the shell gives exterior score one at every radius and penalty.
+\end{counterexample}
+\begin{proof}
+The starting scalar has a maximal causal Borchers triple with positive energy, faithful vacuum and a point of spectrum in the timelike interior. Its ordinary wedge duality, transport and vacuum standardness provide the triple assumptions. The chosen matrix is admissible of the generic form (4.2) in \cite{BLS}. The deformed triple has the same representation, vacuum and modular data, and retains maximal causality, by \cite[Thms.~3.5, 4.2 and Prop.~4.4]{BLS}, with the wedge-net construction there. The mass gap \eqref{eq:gapmass} holds with $M=2m$. Duell--Dybalski \cite[\S5, Thm.~32 and Prop.~33]{DD} give ordered completeness for this BLS deformation of the free scalar and an ordered scattering phase. For nonzero longitudinal parameter the two-body phase is nonconstant, since the bilinear form on two on-shell momenta varies continuously and nontrivially with their rapidity difference.
+
+By \cite[Lem.~4.6]{BLS}, in spacetime dimension at least three, with the stated timelike spectral point and nonzero generic admissible matrix, the vacuum can be cyclic for at most one of
+\[
+       \bigcap_{g\in\mathcal U}\A(gW_R),\qquad
+       \bigcap_{g\in\mathcal U}\A_Q(gW_R)
+\]
+for any given identity neighborhood $\mathcal U$ of the proper orthochronous group. Choose a small neighborhood with compact closure so that all $gW_R$ contain translates of any prescribed bounded diamond for an open set of translations. Indeed the two null inequalities for $gW_R$ can be normalized continuously near the identity. Their linear parts have a common strictly positive lower bound on the unit vector in the positive first spatial direction, and their offsets are uniformly bounded. Translating any fixed compact set far enough along that direction works, with slack. For each net separately, \lref{lem:positive} shows that the closed vacuum orbit of its displayed intersection contains its own $H_{\Loc}$. The undeformed intersection is therefore cyclic and the deformed one is not. In particular $H_{\Loc}\ne\HH$ for the deformation.
+
+By \tref{th:shell} its shell cannot be contained in $H_{\Loc}$. Since the shell representation is irreducible and $E_{\Loc}$ reduces it, the shell is orthogonal to $H_{\Loc}$. Use the exterior effect $\one-E_{\Loc}$ for the last statement.
+\end{proof}
+
+This is a wedge-local interaction. We have not derived a strictly local four-dimensional interacting field theory. The preceding argument establishes a shell obstruction for the algebraic deformation. The scalar-intersection proof in \sref{sec:obstructions} concerns the field-generated deformation and uses its explicit sector maps. We make no inference between these constructions on the basis of coincident scattering phases.

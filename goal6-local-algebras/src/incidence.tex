@@ -1,0 +1,112 @@
+\section{Dimension from the bounded family}\label{sec:incidence}
+
+\subsection{The experiment}
+Let $\mathscr B$ be the family of distinct bounded double-cone algebras in their common representation. Discard all region labels, including locations, inclusion labels and sizes. Define
+\begin{equation}\label{eq:patterns}
+ P_{\mathscr B}(n)=
+ \max_{N_1,\ldots,N_n\in\mathscr B}
+ \#\left\{\big(\one_{\{N_i\subseteq M\}}\big)_{i=1}^n:M\in\mathscr B\right\},
+ \qquad
+ d_B=\frac12\lim_{n\to\infty}\frac{\log P_{\mathscr B}(n)}{\log n}
+\end{equation}
+when the limit exists. Repetitions are allowed. The maximum exists since the possible counts are integers between $1$ and $2^n$. This is the growth function of an inclusion relation, of the kind used in defining VC density. The maximum number of bits recorded by this family of yes/no tests is $\log_2 P_{\mathscr B}(n)$. The factor $1/2$ accounts for two independently variable tips, justified below. Conjugation or any isomorphism of the family preserving the algebra order in both directions preserves this statistic. Neither a lattice spacing nor a local entropy subtraction enters it.
+
+\begin{theorem}[Bounded inclusion count]\label{th:bounded}
+Suppose a family has a Minkowski wedge realization as in \sref{sec:setting}, with exact modular boosts in dimension $d\ge3$. If $B(D_\rho)\ne\C\one$ for arbitrarily small $\rho>0$, then for every $n\ge1$
+\begin{equation}\label{eq:bbound}
+  \big(\lfloor n/(2d)\rfloor+1\big)^{2d}
+   \ \le P_{\mathscr B}(n)\le (6n+2)^{2d}.
+\end{equation}
+In particular $d_B=d$. The hypothesis requires neither joint generation nor individual cyclicity. If all bounded algebras are scalar, $P_{\mathscr B}=1$ and $d_B=0$ is a collapse flag. No spacetime dimension can be identified from this single bounded algebra and its state alone.
+\end{theorem}
+
+We prove the operator and counting steps separately. Geometric order recovery under Reeh--Schlieder hypotheses also follows from Kuckert's localization result \cite[Cor.~3.1.2]{Kuck}. Here a direct proof uses small nontrivial excitations and wedge modular positivity, so it applies to a noncyclic tensor product as well.
+
+\subsection{Why algebra inclusion sees the full causal order}
+
+\begin{lemma}[An expectation bound for localized probes]\label{lem:boost}
+Let $\psi=x\Om$ for $x=x^*\in\A(W)$ and let $\psi$ be a smooth vector for $U$. If $K_W$ generates rapidity with $U(\Lambda_W(s))=\ee^{\ii sK_W}$, then $\ip\psi{K_W\psi}\ge0$. For a probe in $B(D_\rho)$ let $h=\ip\psi{H\psi}$, $\mathbf p=\ip\psi{\mathbf P\psi}$ and $k_u=\ip\psi{K_{W_u}\psi}$. Then
+\[
+ |k_u|\le\rho h,\qquad |\mathbf p|\le h .
+\]
+For a translate $U(z)\psi$ the boost expectation at the wedge $b+W_u$ equals
+\begin{equation}\label{eq:expboost}
+ k_u+(\mathbf z-\mathbf b)\cdot u\,h-(z^0-b^0)\,\mathbf p\cdot u.
+\end{equation}
+\end{lemma}
+\begin{proof}
+Tomita's relation and \eqref{eq:wedge} give
+$\|\ee^{-\pi K_W}\psi\|^2=\|x^*\Om\|^2=\|\psi\|^2$.
+Integrate $\ee^{-2\pi t}\ge1-2\pi t$ in the spectral measure of $\psi$. The first moment exists by smoothness. The spectrum condition gives $|\mathbf p|\le h$. Differentiating
+$U(-a)U(\Lambda_u(s))U(a)=U(\Lambda_u(s)a-a)U(\Lambda_u(s))$
+at zero gives \eqref{eq:expboost} with $a=z-b$. The two wedges with axes $u,-u$ and vertices $(0,-\rho u),(0,\rho u)$ contain $D_\rho$. Their expectations are $k_u+\rho h$ and $-k_u+\rho h$.
+\end{proof}
+
+\begin{lemma}[Order reflection]\label{lem:order}
+Under the small-region hypothesis of \tref{th:bounded}, for open double cones
+\[
+   B(O_1)\subseteq B(O_2)\quad\Longleftrightarrow\quad O_1\subseteq O_2 .
+\]
+\end{lemma}
+\begin{proof}
+Isotony gives one direction. For the converse transform $O_2$ to $D_R$. If $O_1$ is not contained in $D_R$, openness and $D_R=\operatorname{int}\cl{D_R}$ give $z\in O_1$ with $|\mathbf z|+|z^0|>R$. Choose $u$ opposite to $\mathbf z$, arbitrary for $\mathbf z=0$. Set $c=R+\mathbf z\cdot u=R-|\mathbf z|$. The wedge $W=(0,-Ru)+W_u$ contains $D_R$. Choose a finite rapidity $t\ge0$ and $\rho>0$ such that
+\[
+ c-|z^0|\tanh t+\rho<0,\qquad z+\cl{D_\rho}\subset O_1 .
+\]
+For $z^0=0$ take $t=0$. We construct a nonzero centered self-adjoint probe in $B(D_\rho)$ with smooth vacuum vector and
+$z^0\,\mathbf p\cdot u/h\ge |z^0|\tanh t$.
+
+Start with a nonscalar self-adjoint operator in a still smaller diamond with closure in $D_{\rho\exp(-t)}$. Center it. Its vacuum vector is nonzero by separation. Smooth it with a real nonnegative $C^\infty$ approximate identity on the Poincar\'e cover, with support close enough to the identity that every transformed localization lies inside $D_{\rho\exp(-t)}$. The weak operator integral belongs to this algebra by weak closure, remains centered and self-adjoint, and has nonzero vacuum vector for a sufficiently narrow kernel by strong continuity. The vacuum vector is smooth by differentiation of the translated compact kernel in $L^1$. Its energy expectation is strictly positive since $\ker H=\C\Om$.
+
+Choose $\epsilon=\operatorname{sgn}(z^0)$, setting it to one at zero. A spatial rotation can make $v=\epsilon\,\mathbf p_{\rm in}\cdot u/h_{\rm in}$ nonnegative. A boost of signed rapidity $\epsilon t$ along $u$ then gives
+\[
+ \epsilon\,\mathbf p\cdot u/h=(v+\tanh t)/(1+v\tanh t)\ \ge\ \tanh t .
+\]
+This uses covariance of the joint momentum and $0\le v\le1$. The boost maps $D_{\rho\exp(-t)}$ inside $D_\rho$ because $|x^0|+|\mathbf x|$ increases by at most a factor $\exp(t)$, by the boost formula and the triangle inequality. The transformed operator is the desired probe.
+
+After translating it by $z$, it belongs to $B(O_1)$. If it belonged to $B(D_R)$ it would belong to $\A(W)$. But \eqref{eq:expboost} and \lref{lem:boost} bound its expectation there from above by $h(\rho+c-|z^0|\tanh t)<0$. This contradicts wedge positivity.
+\end{proof}
+
+\subsection{Polynomial upper bound with an elementary proof}
+
+\begin{lemma}[Sign patterns]\label{lem:sign}
+Let $p_1,\ldots,p_l$ be real polynomials in $k\ge1$ variables. Any list of non-strict tests $p_i\ge0$ realizes at most $(2+\sum_i D_i)^k$ binary patterns when $\deg p_i\le D_i$ with $D_i\ge0$, including constant or zero polynomials.
+\end{lemma}
+\begin{proof}
+Take one witness per realized pattern. A sufficiently small positive constant added to every polynomial makes all witnesses strict with the same binary labels. Denote the perturbed polynomials by $f_i$. Choose a ball of radius $R$ about zero containing all witnesses in its interior and put
+\[
+  P(x)=(R^2-|x|^2)\prod_i f_i(x),\quad
+  K=2+\sum_i D_i,\quad
+  P_\delta(x)=P(x)+\delta\sum_{j=1}^k x_j^{K+1}.
+\]
+For each pattern take its closed sign conditions for the $f_i$ on the closed ball. A boundary point must have a vanishing factor of $P$. The absolute value at its witness is positive. Take one $\delta>0$ so small that the perturbation on the whole ball is less than one third of the smallest of these witness values in modulus. A maximum of $|P_\delta|$ on each compact sign set then occurs strictly inside with no zero factor. It is nonzero, hence is a critical point of $P_\delta$. Distinct patterns give distinct points.
+
+On this finite set of points every $x_j^K$ equals $-\partial_jP/((K+1)\delta)$ of total degree at most $K-1$. By induction on total degree all monomial evaluations lie in the span of the $K^k$ monomials with individual exponents below $K$. Yet polynomials realize every function on finitely many distinct points. For a given point take the product, over the other points, of affine coordinate functions taking value one at it and zero at the respective other point. These delta functions prove the bound. No nonsingularity or genericity of the original arrangement is needed.
+\end{proof}
+
+\begin{proof}[Proof of \tref{th:bounded}]
+Write $a\preceq b$ for $b-a\in\cl{V_+^\circ}$. Then
+\[
+ D(a_i,b_i)\subseteq D(a,b)
+ \quad\Longleftrightarrow\quad a\preceq a_i\ \text{ and }\ b_i\preceq b.
+\]
+Necessity follows by approaching the two tips, and sufficiency from addition of a closed and an open future vector. Each tip test uses a nonnegative time component and a nonnegative Lorentz square. Their total polynomial degree is at most six per diamond in $2d$ variables. Apply Lemmas~\ref{lem:order} and \ref{lem:sign}. Imposing $a\ll b$ can only reduce the count.
+
+For the lower bound choose $d$ independent future null vectors $u_i=(1,\mathbf u_i)$, for example the list with spatial parts $e_1,\ldots,e_s,-e_1$. Take $m=\lfloor n/(2d)\rfloor$ and the reference tips $a_0=-4e_0$, $b_0=4e_0$. For $1\le l\le m$ test the $2dm$ diamonds with respective pairs of tips
+\begin{equation}\label{eq:nullgrid}
+ (a_0+u_i+\delta l e_0,0),\qquad
+ (0,b_0-u_i-\delta l e_0).
+\end{equation}
+For every pair of vectors $r,s'\in\{0,\ldots,m\}^d$ solve
+\[
+ u_i\cdot A=r_i+\tfrac12,\qquad u_i\cdot B=s'_i+\tfrac12
+\]
+using Lorentz products. The unknown diamond has tips $a=a_0+\delta A$, $b=b_0-\delta B$. For the first tests the varying Lorentz square is
+\begin{equation}\label{eq:thresholds}
+ (u_i+\delta(l e_0-A))^2
+   =2\delta(l-r_i-\tfrac12)+\delta^2(l e_0-A)^2.
+\end{equation}
+For sufficiently small positive $\delta$ its sign encodes $l>r_i$, with positive time component. All other tip constraints in that family have strict slack. The second family independently encodes $l>s'_i$. A common $\delta$ exists since there are finitely many strict tests for fixed $n$. All tips are timelike ordered by continuity at zero. Distinct threshold lists give distinct patterns. Fill unused tests by repetitions, or arbitrary tests if $m=0$. This proves \eqref{eq:bbound}. If the family consists only of $\C\one$ the count is identically one, proving the last assertion.
+\end{proof}
+
+\head{Interpretation}Both the scalar and its product with the continuous-spin spectator give $d_B=4$ despite the difference in $E_{\Loc}$. The theorem also applies to a conformal vacuum realization satisfying \eqref{eq:wedge} and nontriviality at small radii. No conformal character is needed. A minimum localization length could invalidate the use of the order argument. The next theorem avoids the small-region hypothesis.

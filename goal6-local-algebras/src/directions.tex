@@ -1,0 +1,200 @@
+\subsection{How many wedge directions see the obstruction?}\label{sub:directions}
+
+The preceding distinctions can be tested on \emph{finitely many wedge algebras}. This does not bound word lengths inside them. In four dimensions set
+\[
+ Y(u,R)=(0,-Ru)+W_u,\qquad
+ N_R(F)=\bigcap_{u\in F}\big(\A(Y(u,R))\cap\A(Y(-u,R))\big),
+ \qquad R>0 ,
+\]
+where $F$ is a nonempty finite set of spatial unit vectors. Each pair contains $D_R$. The intersection of the two geometric wedges is $|t|+|u\cdot\mathbf x|<R$. We call this a paired test. Its exterior response uses the join of the commutants of just the indicated wedges in Definition~\ref{def:resp}. We will show that three independent axes are necessary and sufficient for this test to see the pure continuous-spin obstruction. This conclusion does not follow just by enclosing a bounded region in six wedges. Intersecting fewer algebras increases the intersection.
+
+\begin{proposition}[Two directions already suffice in the massive deformation]\label{prop:pairmass}
+Under the hypotheses of \tref{th:massive}, for any two nonparallel spatial unit vectors $u,v$ and any translations $b,c$,
+\[
+            \A(b+W_u)\cap\A(c+W_v)=\C\one .
+\]
+One wedge cannot give this conclusion. The same two-wedge intersection has cyclic vacuum in the free massive model.
+\end{proposition}
+\begin{proof}
+Both the wedges and their opposites have open overlap, by going far enough along $u+v$ or $-u-v$. Apply the two exterior tests of \tref{th:massive} to an element of this one intersection. In \lref{lem:phase} use a spatial momentum along the nonzero projection of one axis perpendicular to the other. The argument at rest and analytic continuation are unchanged. Hence each even element is scalar. The odd space is at most a line by the same multiplication identity. This time translations in $W_u\cap W_v$ send the intersection \emph{into} itself. A nonzero odd line would be preserved onto itself by every such translation, since conjugation is injective. Differences of this open cone fill all of spacetime. This follows by adding a sufficiently large multiple of one interior vector to an arbitrary displacement. Thus the line would be invariant under all translations, again impossible. One wedge has cyclic vacuum on a nontrivial space. In the free case a common small diamond already has cyclic vacuum.
+\end{proof}
+
+\head{A different answer for continuous spin}
+For the next results use the canonical bosonic infinite-spin one-particle representation in four dimensions and its real spaces $K(W)$. In the construction recalled in \cite[eqs.~(3)--(5), \S5]{LMR}, $J_W$ implements the edge reflection $j_W$ antiunitarily, and $K(W)$ is the fixed space of $J_W\Delta_W^{1/2}$. The complex representation descends to the proper orthochronous group. We use also standardness for spacelike cones and the CCR lattice identity of Input~\ref{in:free}. We give the argument for a common edge because the intersection of two opposite translates can contain no open spacelike cone.
+
+\begin{lemma}[An unbounded common edge]\label{lem:prism}
+Suppose a family of wedges contains a common nonempty open set and is invariant wedge by wedge under translation along the same nonzero spacelike vector. Then the real intersection of the indicated canonical one-particle spaces has dense complex span.
+\end{lemma}
+\begin{proof}
+Choose the common direction to be the third spatial axis by a Lorentz transformation. Each wedge is the inverse image of a wedge in the $012$ hyperplane. Indeed its two affine defining forms vanish on the direction in their linear parts, and the two independent null normals in the hyperplane define a wedge there. Let $P=(P^0,P^1,P^2)$ be the restricted translation generators and $V$ the representation of $G=SO^+(1,2)$. The restricted spectrum is future timelike almost everywhere, because $P\cdot P$ in the restricted Lorentz form equals $(p^3)^2$ and the equator $p^3=0$ has zero shell measure. We may exhaust the space by spectral projections on compact subsets of the open timelike cone.
+
+\emph{A family of test vectors.}
+Take $f$ real smooth of compact support in a small open set inside all the projected wedges. Write $\widehat f(p)=\int f(x)\exp(\ii p\cdot x)\rd x$. For any tensor power $D$ of the defining real matrix representation of $G$, including degree zero, take a column $v$ of Hilbert vectors whose restricted momenta have compact support in the open timelike cone. Define the vector column
+\begin{equation}\label{eq:prism}
+       \Psi(f,v)=\int_G \widehat f(P)\,D(g)V(g)v\rd g .
+\end{equation}
+Here $V(g)$ acts on each entry. For a linear wedge reflection $j$ in the hyperplane write $\mathcal J_j=D(j)J_j$, where $J_j$ is its antiunitary implementation, and extend $D$ by the same tensor formula. These are antilinear involutions on columns, with no assertion that the finite tensor factor is unitary. Fix a reference linear reflection $j_0$. For each $j$,
+\[
+ \mathcal J_j\mathcal J_{j_0}=D(jj_0)V(jj_0),\qquad jj_0\in G.
+\]
+The integral in \eqref{eq:prism} is unchanged on replacing $v$ by $D(h)V(h)v$ for $h\in G$, by right invariance of Haar measure. It follows that $\Psi(f,\mathcal J_j v)=\Psi(f,v)$ for every $j$ if $\mathcal J_{j_0}v=v$. Here $G$ is unimodular. For example its adjoint action on its three-dimensional Lie algebra is equivalent via the Lorentz volume form to its action on the vector representation, of determinant one.
+
+\emph{Convergence and the strip.}
+On a compact timelike set $K$ one has $(gp)^0\ge c_K g^0{}_0$ for $p\in K$ by the future-cone inequality and $\min_K(p^0-|\mathbf p|)>0$. The entries of $g$ are bounded by a constant times $g^0{}_0$, as is seen by writing $g$ as a pure boost and a rotation. The invariant measure has at most polynomial volume growth in $g^0{}_0$. Indeed project $g$ to $ge_0$ on the unit hyperboloid and integrate over the compact rotation fibre with normalized Haar measure. The base measure is $\rd^2\mathbf p/p^0$ by Lorentz invariance of the shell measure, and left translation only rotates the fibres. Thus rapid decrease in $gp$ of sufficiently high order gives absolute norm convergence for every fixed $D,K$.
+
+For a linear wedge with boost $h_t$ and reflection $j=h_{\ii\pi}$, covariance and a change of variables give
+\[
+ V(h_t)\Psi(f,v)=
+ D(h_{-t})\int_G \widehat f(h_{-t}P)\,D(g)V(g)v\rd g .
+\]
+For $f$ supported in that wedge, this extends to $0\le\Im t\le\pi$. In wedge coordinates for $t=s+\ii y$, put $p'=h_{-s}p$. Then
+$\Im(h_{-t}p\cdot x)=\sin y\,(p'^0x^1-p'^1x^0)\ge0$
+on the support. Integration by parts gives arbitrary uniform inverse powers of $1+|p|_E$ there for $s$ in compact sets. Indeed the complex matrix $h_{-t}$ has bounded inverse on these sets, so one component has modulus at least a fixed multiple of $|p|_E$, the Euclidean norm. The same reasoning applies in any fixed conjugate frame. This justifies the continuous boundary values and holomorphy by the preceding integrable bound. In particular the upper edge at $t=\ii\pi$ gives $\Delta_W^{1/2}\Psi(f,v)$, by testing bounded boost spectral cutoffs as in the proof of Lemma~\ref{lem:strip} below.
+
+Antiunitary covariance and real $f$ give $J_j\widehat f(P)J_j=\widehat f(jP)$. Substituting $g\mapsto jgj$ in the integral gives
+\[
+ J_j\Psi(f,v)=D(j)\int_G \widehat f(jP)\,D(g)V(g)\mathcal J_j v\rd g .
+\]
+The substitution preserves Haar measure since the automorphism is involutive. The right-invariance argument applies also with multiplier $\widehat f(jP)$. For $\mathcal J_{j_0}v=v$ the last expression is the upper edge already computed. Thus every component belongs to the linear wedge space. For translated wedges translate $f$ back first, using $U(a)\Psi(f,v)=\Psi(f(\cdot-a),v)$. This proves simultaneous membership.
+
+\emph{Totality.}
+The complex span permits arbitrary $v$, by splitting at the fixed antilinear involution. Both pieces retain compact timelike support, possibly enlarged by the reflected compact set. The closed span $L$ of the constructed components reduces restricted translations. Indeed each vector admits sufficiently small translates in the defining list, and \lref{lem:positive} extends any orthogonality to all translates. Thus $L^\perp$ is invariant under joint spectral multipliers. If nonzero it contains a nonzero vector $\eta$ of compact timelike spectral support. Choose a real unit-integral bump $f$ in the test set whose Fourier transform is bounded away from zero on that compact set, by shrinking the bump about an interior point. Test against the vector obtained by dividing $\eta$ there by $\overline{\widehat f}$, still in $L^\perp$. Varying a single entry of $v$ with compact timelike support gives
+\[
+       \int_G D(g)_{ab}\ip{\eta}{V(g)v_b}\rd g=0
+\]
+for every tensor power and entry. In particular put $v_b=\eta$. The continuous coefficient has compact support by the lower bound on $(gp)^0$ above. Entries of all the powers span the polynomials in the real matrix coordinates. They are uniformly dense on that compact set by polynomial approximation on compact sets (the real Stone--Weierstrass theorem). Approximate the complex conjugate of the coefficient there. Its squared integral is zero, impossible at the identity for $\eta\ne0$. This proves totality.
+\end{proof}
+
+\begin{corollary}[Every two-wedge intersection passes]\label{cor:twowedge}
+For the canonical continuous-spin Bose field the intersection of any two wedge algebras whose regions have open overlap has cyclic vacuum. The same holds for any collection as in Lemma~\ref{lem:prism}.
+\end{corollary}
+\begin{proof}
+For two wedges write their four inequalities with positive sides in the wedges. If the four linear parts are dependent, a nonzero common kernel vector belongs to the two spacelike edges. Use Lemma~\ref{lem:prism}. Otherwise solve for a vector on which all four linear parts equal one. It lies strictly in the two recession wedges, hence is spacelike. Take a small open diamond about it inside both recession wedges. Its positive dilates based at a common point of the original wedges give a spacelike cone in the intersection. Use standardness for spacelike cones from \cite{LMR}. In both cases second quantization gives the assertion.
+\end{proof}
+
+\head{The opposite-pair obstruction}
+We next show that the conclusion changes for three independent pairs. We use one further representation identity.
+
+\begin{inputthm}[Continuous-spin Casimir]\label{in:pl}
+On a four-dimensional massless irreducible bosonic representation with standard momentum $(1,0,0,1)$ and little-translation radius $\kappa>0$, the positive-sign Pauli--Lubanski Casimir acts on smooth vectors by $\kappa^2$, as recalled in \cite[\S1.2]{Reh}. In the signature used here put
+\[
+ w_\mu=\tfrac12\varepsilon_{\mu\nu\rho\sigma}P^\nu M^{\rho\sigma},
+ \qquad C_{\rm PL}=-w_\mu w^\mu .
+\]
+Here $M^{\rho\sigma}$ are the self-adjoint Lorentz generators in consistent coordinates. We use only the nonzero scalar action and the presence of one translation generator per Lorentz generator in $w_\mu$. Equivalently, at standard null momentum the time and longitudinal components of $w$ cancel in its square and the transverse components give the two little translations up to interchange and signs. Their squared radii give this eigenvalue.
+\end{inputthm}
+
+\begin{lemma}[Low-energy weight under paired boost regularity]\label{lem:lowspin}
+On the representation of Input~\ref{in:pl} suppose $\xi$ belongs to the six canonical real wedge spaces $K(Y(\pm u_i,R))$, where $u_1,u_2,u_3$ are independent spatial directions. Then for every positive integer $k$,
+\[
+                 \|\one_{[0,r]}(H)\xi\|=O_k(r^k)
+                    \qquad(r\downarrow0).
+\]
+The constants may depend on the vector, the directions, $R$ and $\kappa$.
+\end{lemma}
+\begin{proof}
+\emph{Removing the shifts.}
+Fix $\beta>0$ and put $\psi=\exp(-\beta H)\xi$. Write $B_i$ for the Lorentz Lie algebra boost along $u_i$ and $V_i(t)=U(\exp(tB_i))=\exp(\ii tK_i)$. For $a_\pm=(0,\mp Ru_i)$ the vectors $\xi_\pm=U(-a_\pm)\xi$ are in the right and left real spaces, respectively. Thus $\xi_\pm\in\Dom\exp(\mp\pi K_i)$. Let $h_z=\exp(zB_i)$. For real $z$,
+\begin{equation}\label{eq:stripboth}
+ V_i(z)\psi=
+   \exp\big(-\beta(h_{-z}P)^0+\ii P\cdot h_z a_\pm\big)\,V_i(z)\xi_\pm .
+\end{equation}
+For $z=s+\ii y$ use the plus sign above the real axis and the minus sign below it. The modulus of the multiplier at $p$ is bounded by
+\[
+           \exp\big(-(\beta\cos y-R|\sin y|)(h_{-s}p)^0\big).
+\]
+This follows by computing $\Im(h_z a_\pm)$ in the boost plane. The bound is at most one in a common strip about the real axis of sufficiently small width. In every smaller strip on compact real intervals polynomial factors in $p$ from derivatives are absorbed by exponential decay. Spectral calculus therefore gives the two holomorphic continuations with matching continuous boundary values. Gluing and differentiating at zero gives $\psi\in\Dom K_i^l$ for all $l$. For instance apply bounded spectral cutoffs to the real orbit and its derivatives and then increase the cutoffs. This step gives the pure powers for each boost separately.
+
+\emph{Obtaining mixed derivatives at a controlled cost.}
+We give a smoothing argument to avoid assuming that domains of pure powers automatically control mixed products. Let $i_j=1,2,3,1,2,3$ in that order, and define
+\[
+  g_\delta(y)=\prod_{j=1}^6\exp(\delta y_j B_{i_j}),
+       \qquad y=(a,b,c,d,e,f),\qquad 0<\delta\ll1 .
+\]
+In the basis $B_1,B_2,B_3,[B_1,B_2],[B_1,B_3],[B_2,B_3]$ the columns
+$(\partial_{y_j}g_\delta)g_\delta^{-1}$ have determinant
+\begin{equation}\label{eq:sixdet}
+             \delta^9\big(cd(e-b)+O(\delta)\big).
+\end{equation}
+Indeed the brackets are the spatial rotations associated to the three exterior products of the independent axes and form a basis of rotations. The $j$th column divided by $\delta$ equals $B_{i_j}+\delta\sum_{\ell<j}y_\ell[B_{i_\ell},B_{i_j}]+O(\delta^2)$ by conjugation. Subtract the first three columns from the last three, respectively. The leading rotation block after the additional division by $\delta$ is
+\[
+       \begin{pmatrix}-b&d&0\\-c&0&d\\0&-c&e\end{pmatrix}.
+\]
+This gives \eqref{eq:sixdet}, with a smooth remainder including all fixed orders of derivatives on compact sets. Work in a small fixed product box about $(1,1,1,1,2,1)$. The inverse column matrix and all its fixed-order $y$ derivatives are $O(\delta^{-9})$ there, by factoring out $\delta^9$ from the determinant. This deliberately loose bound suffices.
+
+For any chosen integer $m\ge1$ take a smooth real weight $\chi_j$ compactly supported in each coordinate interval with integral one and moments of orders $1$ through $m-1$ zero. To construct it, multiply a positive smooth bump in that interval by a polynomial of degree below $m$. The linear system for the coefficients has the positive definite moment matrix of the bump, since a nonzero polynomial cannot vanish on an interval. Define
+\[
+      \psi_\delta=\int \prod_j\chi_j(y_j)\,U(g_\delta(y))\psi\rd^6 y .
+\]
+It satisfies $\|\psi_\delta-\psi\|=O_m(\delta^m)$. In fact the integral factors in order into six bounded averages of the individual boost groups. Each average differs from identity on $\psi$ by $O_m(\delta^m)$ by the spectral Taylor remainder and the pure powers proved above. Telescope the product with identity factors on the right of each difference. The averages have uniformly bounded norms, with no positivity of the weights required.
+
+For fixed small $\delta$ the vector $\psi_\delta$ is smooth for the Poincar\'e group. Every product of $l$ Lorentz derivatives on it has norm at most $C_{l,m}\delta^{-9l}$. Here are details. The invertible differential gives local coordinates on the group on each of finitely many patches covering the compact support for fixed $\delta$. A smooth partition of unity and change of variables give integrals with smooth compact group densities. Group differentiation moves onto these densities by left invariance. For a uniform estimate, infinitesimal left multiplication by $\exp(tX)$ on $g_\delta(y)$ lifts in the $y$ variables to the inverse column matrix applied to $X$. Differentiating the integrated vector thus replaces a weight $w$ by $-\operatorname{div}(w\,v_X)$ for this lifted vector field $v_X$. This follows on each coordinate patch by differentiating the change of variables. After summing, derivatives of the partition cancel. The derivative bounds on $v_X$ give the claimed bound by iteration on the fixed box. Translations cause no domain problem because $\exp(-\beta H)$ supplies every joint momentum moment. These remain uniformly bounded on the compact set of transformed vectors by covariance and the cone bound. One can thus differentiate the joint orbit first in the group densities and then under the integral in translations, continuously to all orders.
+
+\emph{Using the Casimir.}
+Put $E_r=\one_{[0,r]}(H)$. In $C_{\rm PL}^k$ move all translation generators to the left using the Lie brackets of a Lorentz generator with a translation, which are linear combinations of translations. Each term has exactly $2k$ translation factors and at most $2k$ Lorentz factors. On the left of each term $E_r$ bounds every translation factor by $r$, by the spectrum condition. Input~\ref{in:pl} on the smooth approximant gives
+\[
+ \|E_r\psi\|\le C_m\delta^m+
+        C_{k,m}\kappa^{-2k} r^{2k}\delta^{-18k}.
+\]
+Take $\delta=r^{1/18}$ and $m=18k$. Both terms are $O_k(r^k)$. Since $\|E_r\xi\|\le\exp(\beta r)\|E_r\psi\|$, the result follows.
+\end{proof}
+
+\begin{theorem}[Three independent pairs detect continuous spin]\label{th:six}
+For the canonical irreducible continuous-spin Bose field the following dichotomy holds at every $R>0$.
+\begin{enumerate}
+ \item If $\dim\Span_\R F<3$, the vacuum is cyclic for $N_R(F)$.
+ \item If $\dim\Span_\R F=3$, then $N_R(F)=\C\one$.
+\end{enumerate}
+Thus three independent pairs are minimal among the paired tests. In particular the double-cone conclusion for this field follows already from six wedges, with no use of the general bounded-intersection no-go theorem in this deduction.
+\end{theorem}
+\begin{proof}
+In the first case a nonzero spatial direction orthogonal to all axes translates every wedge into itself with equality. Apply Lemma~\ref{lem:prism} and Input~\ref{in:free}.
+
+In the second case choose three independent axes from $F$ and let $\xi$ be in the intersection of their six real spaces. Consider
+\[
+     C(t,\mathbf x)=\Im\ip{\xi}{U(t,\mathbf x)\xi}.
+\]
+If $\mathbf x\cdot u_i>2R+|t|$, the translated wedge $(t,\mathbf x)+Y(u_i,R)$ is contained in $Y(-u_i,R)'$. The real spaces are symplectically orthogonal, by isotony and wedge duality. Thus $C=0$ there. Interchanging signs gives the analogous statement for $\mathbf x\cdot u_i<-2R-|t|$.
+
+The spatial distribution $T=\partial_t C(0,\cdot)$ is consequently supported in the compact set $|\mathbf x\cdot u_i|\le2R$ for $i=1,2,3$. Indeed a test supported compactly outside this set pairs to zero for all sufficiently small $|t|$. Let $\mu$ be the spatial momentum measure of $\xi$, let $\check\mu(A)=\mu(-A)$, and use masslessness. Differentiation on Schwartz tests gives
+\begin{equation}\label{eq:evencos}
+      T(\mathbf x)=\int\cos(\mathbf p\cdot\mathbf x)|\mathbf p|\rd\mu(\mathbf p),
+   \qquad \rd\nu_0(\mathbf p)=\tfrac12|\mathbf p|(\rd\mu+\rd\check\mu)(\mathbf p).
+\end{equation}
+The derivative is distributional because the Fourier test decays faster than the single momentum factor. Thus $\nu_0$ is the Fourier transform of a compactly supported distribution up to a positive normalization. It has a real analytic nonnegative density. To see analyticity directly, multiply $\exp(\ii\mathbf p\cdot\mathbf x)$ by a smooth compact cutoff equal to one near the support of $T$ and apply $T$. The exponential series converges with all test derivatives uniformly on compact complex momentum sets. Fourier inversion on Schwartz functions identifies the resulting entire function with the measure density up to normalization.
+
+But $\nu_0(\{|\mathbf p|\le r\})\le r\|E_r\xi\|^2$ is smaller than any prescribed positive power as $r\downarrow0$ by Lemma~\ref{lem:lowspin}. A first nonzero homogeneous term of degree $l$ in that density would be positive on some angular patch by nonnegativity. On a smaller patch it would give a lower bound of order $r^{l+3}$ after integration. All Taylor coefficients therefore vanish and the density is identically zero. Hence $\mu$ is supported at zero, a null spectral set in this representation. We have $\xi=0$. Input~\ref{in:free} carries this real-space intersection to the scalar algebra.
+\end{proof}
+
+\begin{corollary}[A finite choice of algebras for the V.5c test]\label{cor:six}
+In the free sums of Corollary~\ref{cor:fock}, write $E_R(F)=[N_R(F)\Om]$. Then
+\[
+ E_R(F)=
+ \begin{cases}
+ \one,&\dim\Span_\R F<3,\\
+ \Gamma_+(P_f)=E_{\Loc},&\dim\Span_\R F=3 .
+ \end{cases}
+\]
+For three independent axes the infimum of the exterior response over $t\ge1$ thus equals $\sigma(\one-E_{\Loc})$ at \emph{any one} $R>0$. This catches the hidden tensor factor as well as the pure example.
+\end{corollary}
+\begin{proof}
+The finite-spin part is cyclic for the contained $D_R$. Intersect real spaces coordinatewise, use Theorem~\ref{th:six} on each infinite-spin summand and take Fock products. Apply the fixed-algebra argument of \tref{th:missing} to $N_R(F)$.
+\end{proof}
+
+\head{Logical scope}
+For an arbitrary wedge system $B(D_R)\subseteq N_R(F)$, so any missing weight detected this way at fixed $R$ is a lower bound on the true missing weight there. For fixed $F$ a positive limiting weight as $R\to\infty$ excludes joint cyclicity. Sufficiency of the six-wedge test in Corollary~\ref{cor:six} uses the model class. The minimality statement counts opposite pairs in a common frame. It gives no lower bound of six for all possible unpaired designs. Even the six selected algebras require arbitrary word lengths or an independently certified upper bound in \sref{sec:exterior}.
+
+\begin{corollary}[A sufficient modular condition beyond the free functor]\label{cor:band}
+Take any ordinary four-dimensional wedge system in \sref{sec:setting} descending to the proper orthochronous group. For three independent paired directions assume that each of the six modular conjugations commutes with the Wigner projections $Q_n$ onto the nonzero massless part with $1/n\le\kappa\le n$ for all $n\ge1$. Then
+\[
+                        P_{\cs} E_R(F)=0 .
+\]
+In particular cyclicity of this six-wedge intersection excludes continuous spin. Commutation holds, for example, if each of these conjugations implements its spacetime reflection on the full Poincar\'e representation.
+\end{corollary}
+\begin{proof}
+Each $Q_n$ commutes with the modular unitaries by exact boosts. The extra assumption ensures that $Q_n x\Om$ for $x=x^*\in N_R(F)$ lies in all six Tomita fixed spaces. Those spaces have precisely the strip estimates used in \eqref{eq:stripboth}. For opposite wedges the fixed spaces are symplectic complements by ordinary wedge duality and Tomita theory. In detail, self-adjoint vacuum vectors are real dense in the fixed spaces by the graph-core argument of Proposition~\ref{prop:restricted}, so their opposite pairings are real by commutation. This is all the orthogonality needed in the support argument.
+
+The proof of Lemma~\ref{lem:lowspin} works on the range of $Q_n$ with $\kappa^{-2k}$ replaced by $n^{2k}$. Indeed the boost averages preserve this range and the Casimir there is bounded below by $n^{-2}$. The identity is fibrewise. To see that generators can be used this way, a one-parameter subgroup decomposes with its spectral measures by uniqueness of the unitary spectral calculus. On its generator domain the action is therefore the direct integral of the generator actions, and one can iterate this for finite words. Alternatively the smooth averages used in that proof are smooth in almost every fibre by the same compact-density and energy-damping arguments. The spectral-cutoff estimate then holds by integration. The proof using \eqref{eq:evencos} now gives $Q_n x\Om=0$. Take the increasing limit and use self-adjoint decomposition.
+
+For the last assertion the reflection transports momentum by the signed reflection and the Lie generators by the reflected Lie action with the antiunitary sign. It preserves the nonzero null sheet and the squared Pauli--Lubanski invariant. Equivalently it carries irreducible fibres to fibres with the same little-translation radius. Thus it preserves all the indicated bands. No such condition on ambient conjugations was required for the general joint-space result of Theorem~\ref{th:noIS}.
+\end{proof}

@@ -1,0 +1,75 @@
+% Vector figures. Growth ordinates come from the two independently checked sums.
+\newcommand{\growthplot}{%
+\begin{tikzpicture}
+\begin{axis}[width=.95\linewidth,height=5.85cm,axis lines=left,axis line style={muted!80},
+ xmin=0,xmax=6.25,ymin=0,ymax=22.1,xtick={0,...,5},ytick={0,5,10,15,20},
+ tick style={muted!60},ticklabel style={font=\footnotesize\sffamily,text=muted},
+ ymajorgrids,grid style={muted!18},xlabel={Number of halvings of $u$, starting at $1/4$},
+ xlabel style={font=\footnotesize\sffamily,text=ink},
+ ylabel={$\log_2[\log Z(u)/\log Z(1/4)]$},ylabel style={font=\footnotesize,text=ink},
+ every axis plot/.append style={line width=1.15pt,mark size=2.05pt}]
+\addplot+[sea,mark=*,mark options={fill=sea,draw=sea}]
+ table[x=step,y=scalar,col sep=comma]{data/growth.csv};
+\addplot+[warning,mark=square*,mark options={fill=warning,draw=warning}]
+ table[x=step,y=tower,col sep=comma]{data/growth.csv};
+\node[anchor=west,font=\sffamily\footnotesize\bfseries,text=warning] at (axis cs:5.05,20) {Tower};
+\node[anchor=west,font=\sffamily\footnotesize\bfseries,text=sea] at (axis cs:5.05,15) {Scalar};
+\end{axis}
+\end{tikzpicture}}
+\newcommand{\normplot}{%
+\begin{tikzpicture}
+\begin{axis}[width=.95\linewidth,height=5.55cm,axis lines=left,axis line style={muted!80},
+ xmin=0,xmax=1.28,ymin=.8,ymax=4.35,xtick={0,.3333333333,.6666666667,1},
+ xticklabels={$0$,$1/3$,$2/3$,$1$},ytick={1,2,3,4},
+ tick style={muted!60},ticklabel style={font=\footnotesize\sffamily,text=muted},
+ ymajorgrids,grid style={muted!18},xlabel={Heat parameter $q=\exp(-\beta)$},
+ xlabel style={font=\footnotesize\sffamily,text=ink},
+ ylabel={Value at $k=2$},ylabel style={font=\sffamily\footnotesize,text=ink},
+ every axis plot/.append style={line width=1.15pt,no marks}]
+\addplot[warning,domain=0:1,samples=2] {1+3*x};
+\addplot[sea,domain=0:0.3333333333,samples=60] {sqrt(1+9*x*x)};
+\addplot[sea,domain=0.3333333333:1,samples=2] {(1+3*x)/sqrt(2)};
+\addplot[densely dashed,muted!70,line width=.6pt] coordinates {(.33333333,.8) (.33333333,2)};
+\node[anchor=west,font=\sffamily\footnotesize\bfseries,text=warning] at (axis cs:1.005,4) {Heat trace};
+\node[anchor=west,font=\sffamily\footnotesize\bfseries,text=sea] at (axis cs:1.005,2.83) {Nuclear norm};
+\end{axis}
+\end{tikzpicture}}
+
+% Time-zero sections of paired wedges. The horizontal frame is common to both panels.
+\newcommand{\pairedplot}{%
+\begin{tikzpicture}[x=1cm,y=1cm,every node/.style={font=\sffamily\small,text=ink},
+    ed/.style={draw=sea!90!black, line width=.82pt,line join=round},
+    behind/.style={draw=sea!70, dashed, line width=.62pt},
+    ext/.style={draw=warning, line width=.96pt,->,>=stealth}]
+\foreach \x/\r/\name in {0/2/{Two independent pairs},7.25/3/{Three independent pairs}}{
+\begin{scope}[shift={(\x,0)}]
+  \fill[pale] (-3.48,-2.25) rectangle (3.48,2.45);
+  \node[font=\sffamily\bfseries] at (0,2.08) {\name};
+  % Oblique projection, looking along the positive y and negative z axes.
+  \coordinate (A) at (-1.69,-1.03);
+  \coordinate (B) at ( .65,-1.03);
+  \coordinate (C) at (1.69,-.37);
+  \coordinate (D) at (-.65,-.37);
+  \coordinate (E) at (-1.69, .37);
+  \coordinate (F) at ( .65, .37);
+  \coordinate (G) at (1.69,1.03);
+  \coordinate (H) at (-.65,1.03);
+  \fill[sea!10] (A)--(B)--(F)--(E)--cycle;
+  \fill[sea!23] (B)--(C)--(G)--(F)--cycle;
+  \draw[behind] (C)--(D)--(A) (D)--(H);
+  \draw[ed] (A)--(E) (B)--(F) (C)--(G);
+  \ifnum\r=2
+    \draw[behind] (A)--(B)--(C) (E)--(F)--(G)--(H)--cycle;
+    \foreach \X in {E,F,G,H}{\draw[ext] (\X)--++(0,.55);}
+    \foreach \X in {A,B,C,D}{\draw[ext] (\X)--++(0,-.55);}
+    \node[anchor=west,text=warning] at (1.82,1.27) {$x^3$};
+    \node at (0,-1.94) {Common edge along $x^3$};
+  \else
+    \filldraw[fill=sea!35,ed] (E)--(F)--(G)--(H)--cycle;
+    \draw[ed] (A)--(B)--(C);
+    \node at (0,-1.94) {Bounded in all three directions};
+    \draw[draw=muted,thin,<->,>=stealth] (-1.69,-1.26)--(.65,-1.26)
+          node[midway,fill=pale,inner sep=1.5pt] {$2R$};
+  \fi
+\end{scope}}
+\end{tikzpicture}}

@@ -1,0 +1,117 @@
+\section{What a bare experiment can identify}\label{sec:gauge}
+
+\subsection{A symmetry obstruction before taking a quotient}
+
+Write $\G=\{V\in\UU(\HH):VT(t)=T(t)V,\ V\Om=\Om\}$. This gives the same adjoint actions as the unitary stabilizer of $(H,\vac)$, since a unitary preserving a pure state preserves its vector up to phase. A natural rule must commute with transports between isomorphic inputs. In particular an output on a fixed bare experiment is fixed by $\G$, with setwise invariance for an unlabelled family.
+
+\begin{proposition}[The stabilizer test]\label{prop:stabilizer}
+For an input augmented by a mark $d$, let $\G_d$ be the subgroup preserving it. On its isomorphism class a natural choice from a transported set of admissible outputs exists exactly when the fibre has a $\G_d$-fixed point. Recovery of \emph{every} admissible realization up to gauge requires and suffices that the fibre have one orbit. For the bare experiment an individually fixed bounded operator is exactly a bounded spectral function of $H$.
+\end{proposition}
+\begin{proof}
+A fixed point can be transported by any input identification. Two identifications differ by an input automorphism, so transport is well-defined. The converse follows at the original input. All possible realizations give the same gauge answer exactly for a single orbit. Finally the unitaries of the spectral commutant of $H$ preserve the simple ground line and their adjoint actions are those of $\G$. Every element commuting with all these unitaries lies in the double commutant of the spectral projections, which consists of the bounded spectral functions by the spectral theorem. The converse is immediate.
+\end{proof}
+
+For a general normal state with density $\rho$, the pointwise fixed algebra is $\{E_H(S),\rho:S\text{ Borel}\}''$ by the same argument, with vacuum phase irrelevant. If $\rho$ is stationary this algebra is abelian. In the nonstationary case the pair may already encode a noncommuting preparation, and the ground-state arguments below would need new hypotheses.
+
+\begin{theorem}[The vacuum phase prevents a standard selection]\label{th:phase}
+Set $F_\theta=Q+\ee^{\ii\theta}P$. Its adjoint action belongs to the gauge group. The following assertions hold.
+\begin{enumerate}
+ \item A unital von Neumann algebra invariant under every $\ad F_\theta$ is scalar if $\Om$ is separating, and equals $\B(\HH)$ if $\Om$ is cyclic.
+ \item A directed family of algebras, each separated by $\Om$, cannot contain a nonscalar algebra if the family is setwise invariant under this circle. It is enough that any two members be contained in a common separating algebra.
+ \item Neither a labelled output in \mrk{W} nor its unlabelled family of all wedges can be naturally selected from the bare experiment for $s\ge2$. The conclusion for the unlabelled family uses the exact modular boost condition.
+\end{enumerate}
+In particular an invariant time-zero alphabet shifted by the bare clock cannot have a nontrivial standard future, even if the letters may be permuted.
+\end{theorem}
+\begin{proof}
+The character coefficient
+\begin{equation}\label{eq:corner}
+      QxP=\frac13\sum_{j=0}^2\ee^{2\pi\ii j/3}
+                          F_{2\pi j/3} x F_{2\pi j/3}^*
+\end{equation}
+belongs to an invariant algebra for every $x$ in it. Its adjoint kills $\Om$, hence vanishes under separation. Then $x\Om=\vac(x)\Om$ and separation gives the scalar claim. Under cyclicity $Qx\Om$ is dense in $\Ho$, so the algebra contains every column $|\xi\rangle\langle\Om|$ with $\xi\perp\Om$. Adjoint products give $P$ and all rank-one operators. In the second assertion choose a centered self-adjoint $x$. The vacuum vectors of $x$ and of $F_{\pi/2}xF_{\pi/2}^*$ are $x\Om$ and $-\ii x\Om$. In a common separating algebra their corresponding operators satisfy the same complex linear relation. Self-adjointness forces $x=0$.
+
+For the last assertion translations act faithfully. A nonzero momentum in the joint support exists by nontriviality and vacuum uniqueness. If $U(a)=1$, the pairing of $a$ with the entire connected Lorentz orbit of that momentum takes values in $2\pi\mathbb Z$, hence is constant. Rotating a point with nonzero spatial part forces the spatial component of $a$ to vanish. Varying the energy then gives $a=0$.
+
+The parametrized modular group of a wedge determines that geometric wedge in a fixed realization. Indeed its action by conjugation on faithful translations determines its linear boost. Two equal groups with the same linear boost have vertices differing by a vector fixed by the boost, by cancellation of the common Lorentz lift and translation faithfulness. The fixed subspace is the edge direction. The two future null eigenrays in the boost plane are distinguished by their expansion and contraction. In coordinates on those rays the wedge is the quadrant with positive coefficient on the expanding ray and negative coefficient on the contracting ray. These data determine the wedge including its side. Every $F_\theta$ commutes with each modular group because that group fixes $\Om$. A setwise transport of the wedge family by $F_\theta$ would therefore fix every member. The first assertion forbids it. The future of any invariant alphabet is invariant since $T$ commutes with $F_\theta$.
+\end{proof}
+
+Even specifying the complete representation $U$ leaves this circle untouched. A mark capable of selecting an actual standard algebra must break the obstruction. For instance, invariance of the mark under the order-three subgroup in \eqref{eq:corner} would already preclude a choice.
+
+\begin{proposition}[Size of the ambiguity]\label{prop:gap}
+Let $\Om$ be cyclic separating for a diffuse algebra $M$ with diffuse commutant. For von Neumann algebras let $\KKdist$ be the Hausdorff distance of their unit balls in operator norm. Then
+\[
+ |\sin(\theta/2)|\le\KKdist(M,F_\theta M F_\theta^*)
+          \le\min(1,2|\sin(\theta/2)|).
+\]
+In particular antipodal choices have distance one. A rule returning a single invariant algebra cannot lie within distance strictly less than $1/2$ of $M$.
+\end{proposition}
+\begin{proof}
+Diffuse algebras with a faithful normal vector state have a self-adjoint unitary $x$ with $\vac(x)=0$. Here is a construction. Every nonzero projection contains a nonzero subprojection of arbitrarily small state mass by repeatedly splitting into two nonzero projections and keeping the smaller mass. By maximality among subprojections of mass at most a prescribed number, using normality on chains, one obtains a projection of exactly that mass. Take twice a half-mass projection minus the identity. Repeating the equal splits in $M'$ gives self-adjoint unitaries $b_n$ taking alternating signs on the two children of each parent at level $n$. The vectors $b_n\Om$ are orthonormal by construction.
+
+Write $y=F_\theta x F_\theta^*$. Then $y\Om=\ee^{-\ii\theta}x\Om$, and $yb_n\Om-xb_n\Om\to0$ in norm because $\vac(b_n)=0$ and $\vac(xb_n)\to0$. Commutation of $x$ with $b_n$ gives $\|[y,b_n]\Om\|\to|1-\ee^{-\ii\theta}|$. For any $z\in M$ the left side is at most $2\|y-z\|$. In the other direction the zero approximant gives one, and $\|F_\theta x F_\theta^*-x\|=\|[F_\theta,x]\|\le|1-\ee^{\ii\theta}|$ for every contraction since $[P,x]$ has off-diagonal blocks of norm at most one. Apply the inverse transport for the other side. The triangle inequality gives the last assertion.
+\end{proof}
+
+\begin{corollary}[Even the polar data leave an involution]\label{cor:polarphase}
+Suppose each wedge and its commutant are diffuse. Even after adjoining all of $U,J_W,\Delta_W$ to the bare experiment, no equivariant choice of the corresponding concrete wedge family is possible in $s\ge2$. There are two completions of those data at distance one on each named wedge which are gauge equivalent.
+\end{corollary}
+\begin{proof}
+$F_\pi=1-2P$ is real on the vacuum line and identity off it, so also commutes with every antiunitary conjugation fixing $\Om$. Transport the given net by $F_\pi$. All specified data are unchanged while Proposition~\ref{prop:gap} gives distance one. Every possible diffuse choice encounters this same argument. Even a permutation preserving the modular groups fixes each wedge by the injectivity argument above. The phase on the full unitary can be adjusted to fix $\Om$ itself.
+\end{proof}
+
+\subsection{An exact spectral classification at the output of V.5b}
+
+Write $\mathfrak C_m$ for the unitary equivalence class of the bare experiment with a simple ground state and, off that line, multiplication by $E$ on
+\begin{equation}\label{eq:spectraltype}
+                       L^2((m,\infty),\rd E;\ell^2(\N)),\qquad m\ge0 .
+\end{equation}
+Here $m$ need not be a particle mass. The next statement concerns existence of a realization, with the temporal unit fixed.
+
+\begin{theorem}[What the full rest Hamiltonian remembers]\label{th:spectrum}
+In each dimension $s+1$ with $s\ge2$, the bare experiments admitting \mrk{W} with the specified rest dynamics are exactly $\mathfrak C_m$, $0\le m<\infty$. The value of $m$ is the infimum of the invariant masses in the nonzero joint spectral support. For a specified single \emph{null} translation of a realization in this class the only possible bare type is $\mathfrak C_0$, and that type occurs. The claim about a null translation concerns extensions to the stated spacetime class.
+\end{theorem}
+\begin{proof}
+Let $\mu$ be a finite positive measure of maximal spectral type of the nonvacuum joint translations, obtained by summing their scalar spectral measures on a total list with strictly positive summable weights on unit vectors. Null sets are precisely sets with zero spectral projection. By covariance the measure class is invariant under the connected Lorentz group. Average the pushed measures $g_*\mu$ against a probability equivalent to Haar measure on the group, using a strictly positive integrable weight. The result is equivalent to $\mu$, since for any set all the pushed masses are either zero or strictly positive.
+
+At a nonzero momentum of invariant mass $\lambda$, the orbit is the future sheet of that mass with the vertex omitted. The distribution of $gp$ under this averaging is equivalent to positive smooth shell measure. Indeed rotations and boosts act transitively, and the orbit map is a submersion. At each point the infinitesimal boosts have independent spatial derivatives $p^0 e_j$. By the inverse function theorem one can use the spatial shell coordinates and complementary parameters as local group coordinates. Haar measure has positive smooth density in such charts. Fubini and a countable cover give both directions of equivalence.
+
+Restrict the average to any nonempty open sector of spatial directions. On the mass-$\lambda$ sheet its energy distribution there is equivalent to Lebesgue measure on $(\lambda,\infty)$ by polar coordinates, with no atom at rest. Mixing these distributions gives exactly Lebesgue type on $(m,\infty)$. Indeed the mass range below $m+\epsilon$ has positive original measure for any $\epsilon>0$, by the definition of the support and continuity away from the vertex. Any positive-measure set above $m$ has a positive-measure portion bounded away from $m$ and meets the energy range of all sufficiently small masses in this sense. This argument also handles a support accumulating at zero. Conversely a Lebesgue null set is null in every sheet. There are countably many disjoint nonempty angular sectors for $s\ge2$. Their mutually orthogonal reducing subspaces all have the same full energy type. Hence the spectral multiplicity is countably infinite almost everywhere by the multiplicity form of the spectral theorem and separability.
+
+For a null clock write $y=p^0-p_1$ and $q=(p_2,\ldots,p_s)$. Except on a null generator of shell measure zero, the coordinates are $y>0$ and $q\in\R^{s-1}$ with
+\[
+      p^0=\tfrac12(y+(\lambda^2+|q|^2)/y),\qquad p_1=p^0-y .
+\]
+The same argument with disjoint open transverse boxes gives infinite multiplicity on $(0,\infty)$, regardless of $m$. Neither computation leaves an extra zero eigenspace.
+
+For sufficiency take a single real free scalar of mass $m$, including zero, in that dimension. Its standard, covariant Bose wedges have the stated modular normalization, duality and a unique vacuum. To recall the one-particle verification, use the shell measure $\rd^sp/(2p^0)$, the positive-frequency restrictions of real wedge tests and the scalar Lorentz pullback. For tests in $W_{e_1}$ the orbit at boost parameter $z$ has Fourier argument $\Lambda_{e_1}(-z)p$. In $0\le\im z\le\pi$ the imaginary part of its Minkowski pairing with a test point $x$ is $\sin(\im z)(p'^0 x_1-p'_1 x^0)\ge0$, with $p'$ the real back-boost. Integration by parts gives rapid decay uniformly on compact strips, using a largest component of the complex momentum and the bounded inverse boost there. The shell measure is locally finite also at zero for $s\ge2$. The upper boundary is conjugation with momentum reflected by the negative edge reflection. The real test closure is the fixed space of this antiunitary times $\exp(-\pi K)$, $K$ the boost generator. Indeed the graph-core argument of Lemma~\ref{lem:current} applies to the invariant complex span. Density follows by extending vanishing of small translated pairings along a timelike basis by positive-frequency uniqueness, then applying Fourier uniqueness and using test bumps nonvanishing in a neighborhood of any fixed momentum. Reflection gives the opposite space. The free Bose functor \cite[Prop.~9.1]{LMR} yields the wedge assertions. The same density proof for any open diamond and totality of exponential vectors give cyclic bounded algebras. The mass infimum off the vacuum is $m$ by the particle sum, so the necessity proof gives precisely the requested type. Transport the realization by a spectral unitary.
+\end{proof}
+
+\subsection{Nonuniqueness after taking the quotient}
+
+\begin{theorem}[Continuum ambiguity in every admissible fibre]\label{th:many}
+Fix a bare experiment admitting the four-dimensional output. Even among realizations with cyclic diamonds at every scale there are continuum many inequivalent spacetime systems, and likewise continuum many gauge classes of countably calibrated reverse encodings when clock actions are retained. The bare experiment does not determine the dimension, the nontriviality of one bounded intersection, joint cyclicity, or the particle list. For positive $m$ the first two localization failures can occur with fixed mass gap. At zero threshold they can occur with or without an invisible continuous-spin sector.
+\end{theorem}
+\begin{proof}
+For each $M>m$ add to the scalar of mass $m$ a second scalar of mass $M$. Theorem~\ref{th:spectrum} gives the same rest experiment. The nonvacuum mass operator has a spectral atom at $M$, and no additional atoms except the two one-particle masses. For the latter statement take at least two particles and fix all but the first. Their remaining four-momentum $q$ has $q^0>0$ almost everywhere. The squared total mass is a constant plus $2(q^0\sqrt{\lambda^2+|\mathbf p|^2}-\mathbf q\cdot\mathbf p)$, where $\lambda$ is the mass of the first. For $\mathbf q\ne0$ a specified value at a positive radius requires a single latitude of zero spherical measure. For $\mathbf q=0$ it requires a single radius. Fubini suffices also for massless constituents. Thus inequivalence persists under all transports intertwining the spacetime systems. Even for labelled wedge data with the modular normalization imposed, translated boosts and inverse boosts produce the translations in their two-planes and hence the mass test. In a reverse encoding the clock groups are fixed on a total domain by the shifts of words. A countable dense generating set of contractions for one standard wedge, the strongly continuous spacetime action and the rule of taking transported copies suffice for these examples. Keep all frame addresses when a direction has several lifts. There are at most continuum many such countably specified encodings on a separable Hilbert space, by the countable matrix coefficients at a dense countable set of group elements. Dimension ambiguity follows by applying Theorem~\ref{th:spectrum} at different $s$.
+
+For $m>0$ use the massive comparison below. For $m=0$ the irreducible positive-energy continuous-spin Bose field in \cite[Cor.~9.2]{LMR} has only scalar bounded intersections. In either case tensoring a visible scalar with the indicated invisible theory gives nontrivial bounded intersections with a proper jointly generated space. At threshold zero one can also tensor the massless scalar with a positive-mass invisible theory, leaving no continuous spin. To check the tensor assertion, every normal first-factor slice of a member of the intersection lies in all the second wedges, hence is scalar. Taking one normal state on the second factor and separating by slices gives an operator $x\otimes1$, and the opposite slices place $x$ in the visible intersection. The vacuum subspace is the visible space tensored with the hidden vacuum line. 
+
+Even a \emph{purely invisible} zero-threshold example can have no continuous spin. Take the incomplete tensor product relative to the vacua of the massive deformations at masses $1/j$ for $j\ge1$. Represent each wedge by the join of its individual factors. Finite excitation tensors are dense. The product representation is strongly continuous by restriction to finite initial tensors, and its spectrum lies in the future cone by the increasing family of reducing finite subspaces. On each such subspace the nonvacuum translation spectrum lies above the positive mass threshold for that prefix. Hence the only zero-momentum subspace is the vacuum and the nonzero massless sheet has zero projection. The threshold is nevertheless zero since each one-particle subspace occurs.
+
+For details of the infinite product, the finite tensor actions of the wedge and its opposite give cyclicity and by commutation also separation. Compress an operator commuting with all factors to the first $n$ factors with vacuum on the tail. It commutes with the finite prefix wedge, hence belongs there to the opposite by finite product duality. Extended with the identity on the tail the compressions converge strongly to the operator. On each finite tensor their values are its image projected onto the first $n$ factors for $n$ sufficiently large. Their norms are uniformly bounded. Thus the infinite wedge also has duality. To see the modular normalization, the finite prefix projections commute with the proposed product boost group. They preserve the closed wedge Tomita graph by the same vacuum compression of a wedge operator and its adjoint. Consequently the union of the prefix graphs is a core both for that Tomita operator and for the product of the tensor conjugation with the positive operator given by the boost at $\ii\pi$. On each prefix the identities hold by the finite tensor formula, obtained on elementary wedge vectors and closed using the joint functional calculus. This proves the required normalization. Finally any bounded intersection member acts trivially on every fixed factor by the slice argument. Hence it commutes with all bounded operators on each prefix. Its vacuum compressions are scalar, so it is scalar. All these examples have the specified temporal type. Spacetime transport preserves the intersection and its vacuum orbit, so the examples with distinct localization properties cannot be related as spacetime systems by the gauge of the bare input.
+\end{proof}
+
+\begin{inputthm}[Massive deformation with fixed modular data]\label{in:massive}
+Use the $3+1$ dimensional positive-mass scalar Bose Fock construction of \cite[Def.~3.4, \S\S4--5]{Lech}, with positive longitudinal parameter, zero transverse block and nonconstant admissible phase, for example $\chi_\lambda(t)=\exp(\ii\lambda t)$, $\lambda>0$. The wedges have the same $U,\Om,J_W,\Delta_W$ as the undeformed scalar. Part \Prev\ \cite[2.3--2.8, 4.8]{A} proves, using the field sector formulas, that every bounded intersection is scalar and already two nonparallel rest wedges have scalar intersection. It also proves convergence of every fixed finite list of mixed moments of the named field exponentials as $\lambda\downarrow0$, and finite-moment approximation of arbitrary finite free wedge contraction lists by suitably chosen deformed contractions.
+\end{inputthm}
+
+\sthead{Scope of this input.}
+The scalar-intersection result is an argument in \cite{A}. Lechner supplies the fields. In that argument two exterior fields give the same one-particle vector on the vacuum. Their difference must annihilate a boundedly localized vacuum vector. In a centered even component the first possible sector therefore has a vanishing annihilation contraction against all common test functions. The difference of the phase products is nonzero almost everywhere. Induction removes the even sectors. The odd part can then have dimension at most one by multiplication, while spatial translations have no nonvacuum spectral atom. These extra facts about the realization do not follow from a list of modular operators.
+
+\begin{corollary}[No passive resolution of the fibre]\label{cor:passive}
+Neither the spectrum with multiplicities nor the full bare experiment determines an admissible gauge orbit throughout the four-dimensional class. Adding all wedge polar factors and the representation still fails for localization. For any finite free reverse record list, acceptance of an open neighborhood of its moment vector cannot certify bounded nontriviality on the unrestricted class. With a single complete axis, even exact ordered moments at every order fail to determine the dimension.
+\end{corollary}
+\begin{proof}
+Use Theorem~\ref{th:many} and Input~\ref{in:massive}, keeping the same freely named contraction when it recurs in a word. For a specified finite list include all its required adjoints and displacements in the approximation. The last assertion is Input~\ref{in:axis}. None of these arguments assumes a uniform tolerance for an infinite family of separately calibrated identities.
+\end{proof}
+
+A convention choosing one orbit, such as the smallest-mass single scalar realization in a fixed dimension when it exists, is possible. There is no identification guarantee for a realization that was not specified by that convention. A minimal extra input must distinguish the target orbits over each temporal fibre. In particular, in the worst case no finite or countable discrete catalogue of answers suffices, by Theorem~\ref{th:many}. A single real number can encode infinitely much data. A count of external numbers without specifying the available operations and the target therefore has no invariant minimal meaning.

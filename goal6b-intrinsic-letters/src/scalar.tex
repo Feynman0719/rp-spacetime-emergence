@@ -1,0 +1,71 @@
+\subsection{An explicit bounded scalar detector}
+
+The preceding existence theorem used whole local operator balls in its proof. In four dimensions one can implement the protocol using just functions of individual real free scalar smearings. In particular the geometrical comparison can be seen directly in a response integral. We detail zero and positive mass because the two support laws differ.
+
+Use $\omega_p=(m^2+|p|^2)^{1/2}$, $m\ge0$, the unitary spatial Fourier transform and one-particle vector $\xi_f(p)=\widehat f(p)/\sqrt{2\omega_p}$ in $L^2(\R^3,\rd^3p)$. The time-zero field is $\phi(f)=a^*(\xi_f)+a(\xi_f)$ with $f$ real. For each open ball in a countable dense family of centers and radii use a countable list of real smooth profiles, supported on the closed ball, strictly positive on its interior, with $\|\xi_f\|<1$. Use lists dense in that class in the smooth topology, so in particular they approximate arbitrary nonnegative smooth profiles of smaller compact support with the same norm restriction. To see this, add a vanishing multiple of a positive interior bump flat at the sphere, using continuity of the shell norm. Choose offsets $\tau_i$ in a bounded interval with $\tau_i-\tau_j\notin\bbQ$ for $i\ne j$, for instance $\sqrt2/(i+1)$. The only supplied interactions are the centered contractions
+\begin{equation}\label{eq:scalarpulse}
+ X_i=\alpha_{\tau_i} X(f_i),\qquad
+ X(f)=\frac{\cos\phi(f)+\sin\phi(f)-\exp(-\|\xi_f\|^2/2)\one}{1+\sqrt2}.
+\end{equation}
+Centering uses the Gaussian Weyl expectation. The norm bound follows by functional calculus. The profiles and their positions describe the construction, and are not passed to the chart algorithm.
+
+\begin{theorem}[Scalar realization with two quadratures]\label{th:scalar}
+For $m=0$ every such full list gives the true chart and passes C1--C6 with strong C6, as well as \eqref{eq:total} and \eqref{eq:past}. For $m>0$ there exist such lists with the same conclusions, with the genericity condition specified below. If $d$ is the separation of two centers, $s$ a rational relative displacement and $t=s+\tau_k-\tau_i$, the off-diagonal mask in the massless case is exactly
+\begin{equation}\label{eq:masslessmask}
+                 m_{ik}(s)=1\quad\Longleftrightarrow\quad
+                 \big|d-|t|\big|<r_i+r_k .
+\end{equation}
+For the indicated positive-mass lists the right side is instead $d<|t|+r_i+r_k$. Omitting the cosine from all centered probes would leave all even nonvacuum sectors out of the linear span.
+\end{theorem}
+\begin{proof}
+\emph{Exact linear response.}
+For $C=\ip{\xi_f}{\exp(\ii t\omega_p)\xi_g}$ and $a=(\|\xi_f\|^2+\|\xi_g\|^2)/2$, the Weyl product formula gives
+\begin{equation}\label{eq:cosines}
+     (1+\sqrt2)^2\vac(X(f)\alpha_t X(g))=
+                    \ee^{-a}(\ee^C-1).
+\end{equation}
+Indeed the sine-sine and cosine-cosine terms give $\sinh C$ and $\cosh C$, respectively, times the same Gaussian. Mixed terms vanish by parity. Centering subtracts one inside the brackets. Hence the imaginary part is proportional to $\ee^{\re C}\sin(\im C)$ with a positive factor. Since $|C|<1$, the response is zero exactly when $\im C=0$. Moreover
+\[
+    2\im C=\int f(x)(K_m(t)*g)(x)\rd^3x,\qquad
+             K_m(t)=\frac{\sin(t\omega)}{\omega}
+              \quad\text{in Fourier multiplier notation}.
+\]
+For $m=0$, $K_0(t)*g$ is $t$ times the uniform spherical average of $g(x+t n)$ over $|n|=1$, by direct integration of a plane wave. For nonzero $t$, positivity of both profiles makes the integral nonzero exactly when the two open balls have points separated by $|t|$. This gives \eqref{eq:masslessmask}, since irrational differences avoid $t=0$ at rational queries.
+
+\emph{The massive tail.}
+For $t>0$, set $u=t^2-|x|^2$. As a spatial convolution kernel the massless term is $\delta(u)/(2\pi)$. The massive correction is
+\begin{equation}\label{eq:tail}
+   K_m(t,x)-K_0(t,x)=\Ind_{\{u>0\}}\sum_{j\ge0} a_j u^j,\qquad
+   a_0=-m^2/(8\pi),\qquad a_{j+1}=-\frac{m^2 a_j}{4(j+1)(j+2)} .
+\end{equation}
+Here is a verification. The series and all derivatives converge locally uniformly by the ratio test. Acting on a function of $u$ by $\partial_t^2-\nabla^2$ gives $4u\partial_u^2+8\partial_u$, valid distributionally for $t>0$ since $\rd u$ never vanishes there. Acting on the indicated step times the series gives $4a_0\delta(u)$ at the boundary using $u\delta'=-\delta$. This cancels $m^2K_0$. The interior coefficients cancel by the recurrence. At $t\downarrow0$ the correction is $O(t^3)$ against smooth spatial tests by the volume bound, with derivative $O(t^2)$ by scaling $x=t y$. Taking the spatial Fourier transform thus gives the scalar oscillator equation with initial value zero and initial derivative one. This proves the multiplier formula with the convolution normalization. Negative times follow by oddness.
+
+For $m>0$ and $d<|t|+r_i+r_k$, there is an open set of pairs of points in the balls at distance strictly less than $|t|$. On some open product of smaller sets the analytic tail has constant nonzero sign since it is not identically zero. Small positive bumps there give a nonzero bilinear pairing. If the inequality fails, even the boundary measure has zero contribution because the profiles vanish at the boundaries. At all countably many allowed rational queries require the actual pairing to be nonzero whenever the form is nonzero. This can be achieved by the tail construction \eqref{eq:random} applied to the \emph{profiles} before the nonlinear functions of \eqref{eq:scalarpulse}. More explicitly, schedule a dense primary list with arbitrarily fine tolerances in each ball. Mix the primary with a summable positive series of positive full-support profiles from a dense list, using independent uniform variables on $[0,1]$, total weight at most one and convergence in each smooth seminorm. As in Theorem~\ref{th:sample}, choose the mixing gain sufficiently small to keep the primary tolerance. A nonzero form has a nonzero mixed coefficient by approximating the two bumps, and the countable conditioning argument applies. Positivity, smoothness and the norm bound persist. This proves the stated positive-mass assertion.
+
+\emph{Testing containment.}
+Each pulse passes the gap test by comparison with a distant ball. There is an open spacelike gap and a nonzero rational sample. If the shifted first diamond lies in the second, the triangle and reverse triangle inequalities for spatial and time distances give mask inclusion for either formula. For the converse move the second center to $(0,0)$, denote the shifted first center by $(a,x)$, and let $d=|x|$. Suppose $d+|a|+r_i>r_j$. Choose a third radius $r>0$, a unit vector $u$ along $x$ (arbitrary at zero), and $\sigma=\sgn a$, with sign one at zero. Take a third center
+\[
+          (a-\sigma(L-r_i-r+\delta),\,x+Lu)
+\]
+for large $L$ and $0<\delta<\min(r_i+r,d+|a|+r_i-r_j)$. Its spatial distance from the first is $L$, the absolute time separation is $L-r_i-r+\delta$, and the first mask is one. Its spatial distance from the second is $d+L$, strictly greater than its absolute time separation from that center plus $r_j+r$. Thus the second mask vanishes. Both inequalities are strict, so some available third ball and rational adjustment of its time suffice. Theorem~\ref{th:chart} applies.
+
+\emph{Operators in the recovered wedges.}
+An equal-time spatial test compactly supported in the base of a diamond at that time is localized there, by approximating it with smooth time mollifiers. For a closed ball strictly fitting a wedge the same approximation works inside the wedge. Thus the static lists lie in the true wedge algebras. Conversely use a nonnegative smooth test $f$ strictly inside a ball whose closed footprint fits. The list and time shifts give $X(sf)$ in the static algebra for all small $s>0$ by continuity of the Weyl operators. Functional calculus and dominated spectral convergence give
+\[
+       \exp\big(\ii b(1+\sqrt2)X(sf)/s\big)
+                 \ \longrightarrow\ \exp(\ii b\phi(f))
+                        \quad\text{strongly},\qquad b\in\R .
+\]
+At each fixed spectral value the cosine and centering have no linear term. Arbitrary real tests in a slice are differences of positive ones by adding a large compact bump and partitioning into small balls. Real spacetime tests supported in a wedge are obtained on the one-particle space by time Riemann sums of these slices, using compact smooth support and dominated convergence with the shell weight. Weyl multiplication and strong continuity therefore recover the free wedge. This proves C1--C4 with the physical time. No independent assertion about density of the \emph{real} span of individual wedge columns is needed.
+
+\emph{Totality and the chronological protocol.}
+At any common slice the real closed span of the centered columns contains the real symmetric tensor powers of the $\xi_f$ for real tests on that slice. To see this first use an open ball and arbitrary finite positive test combinations strictly inside. The vector-valued expansion of $\exp(\pm\ii\phi(sf))\Om$ has sector $k$ equal to
+$\exp(-s^2\|\xi_f\|^2/2)(\pm\ii s)^k\xi_f^{\otimes k}/\sqrt{k!}$. Remove the common scalar factor in the centered combination. Every coefficient at $k\ge1$ is then a nonzero real multiple of $\xi_f^{\otimes k}$. The series is norm convergent on bounded parameter sets, and right finite differences at zero recover those coefficients in the closed real span. Polarization using sums of positive tests and multilinearity after differences give all real symmetric products. The sine alone misses the even powers. Taking larger balls gives all real tests on the slice.
+
+On the one-particle space these vectors at zero have real dense span in the fixed space of $Jf(p)=\overline{f(-p)}$ in momentum coordinates. Indeed the complex span is dense by Fourier uniqueness against spatial tests (the weight gives a tempered distribution by Cauchy--Schwarz), and real symmetrization with $J$ gives the real statement. The same holds for the induced conjugation $J_k$ on each symmetric power by tensor density. After time $t$ the real space there is the fixed space of $\ee^{2\ii t H_k}J_k$, since $J_k H_k J_k=H_k$ with $H_k=\sum_l\omega_{p_l}$. Its real orthogonal complement is $\ii$ times that fixed space by conjugation decomposition. At two different common physical slice times $t_1,t_2$ a vector orthogonal to both must therefore be fixed by $\exp(2\ii(t_1-t_2)H_k)$. Its support lies on countably many energy levels of measure zero, by fixing all momenta but one and varying its radius. Hence it vanishes. Choose both slice times below all offsets to prove \eqref{eq:past}, and thus \eqref{eq:total}.
+
+\emph{Small scales.}
+For $R>0$ fix one original ball of radius less than $R$. Its pulses are available at all translated times in \eqref{eq:spanaccepted} with $b_i\le r_i$ by localization in every slightly larger diamond. After the same polarization argument the complex span contains all translated symmetric products with tests in this one ball. If a vector in sector $k$ is orthogonal to them, it is orthogonal after damping the products by $\exp(-\beta H_k)$ for every $\beta>0$, by functional calculus of the translation-invariant span. Its damped spatial Fourier kernel with the $k$ shell factors is integrable and analytic for imaginary spatial parts of each variable smaller than $\beta$. This follows from Cauchy--Schwarz, local integrability of $1/\omega_p$ and the exponential decay at infinity. Testing independent smooth functions in the ball makes that symmetric kernel zero on the product of the balls. Real analytic uniqueness and Fourier uniqueness give zero everywhere and then the original vector is zero. This proves strong C6, and completes the proof.
+\end{proof}
+
+The free example gives a causal detector law with explicit support zeros and a genuine nonlinear observable. No generic random tail is needed in the massless case. The time-slice couplings here are not asserted to have norm-smooth trajectories. Theorem~\ref{th:sample} was a separate existence argument for rapid transfer.

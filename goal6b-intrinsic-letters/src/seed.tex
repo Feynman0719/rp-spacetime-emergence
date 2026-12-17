@@ -1,0 +1,37 @@
+\subsection{One letter when future shifts are allowed}
+
+The situation changes again when the time translates of a single letter are available. The calculation below uses the \emph{setting} clock itself, with no energy projections or control over rotations. It applies in one space dimension as well if the inward generator has a simple fixed line.
+
+\begin{theorem}[One letter on a prescribed standard future]\label{th:ternary}
+Let $M$ act on a separable space with cyclic separating $\Om$, $\dim\HH>1$, and let $V(t)$ be a strongly continuous positive-generator unitary group fixing just $\C\Om$ and sending $M$ into itself by conjugation for $t\ge0$. Write
+\[
+       N(x)=\{\ad V(t)x:t>0\}''\qquad (x=x^*\in M).
+\]
+Then the following statements hold.
+\begin{enumerate}
+\item There is a single letter $x$ with outcomes $-1,0,1$ of equal vacuum probabilities and $N(x)=M$. Alternatively two commuting balanced binary letters at the initial time suffice together with their shifts.
+\item Inside the self-adjoint unit ball of $M$, the letters with $N(x)=M$ are norm dense and a dense $G_\delta$ for the strong topology. Their complement is strongly dense too.
+\end{enumerate}
+The recovered future at any cut $a$ is $\ad V(a)M$. The result concerns a specified algebra. It does not select it among the possibilities of Theorem~\ref{th:many}.
+\end{theorem}
+\begin{proof}
+\emph{A projection and its future.}
+Fix any proper nonzero projection $p\in M$. Put $N=N(p)$. Strong continuity gives $p\in N$. The space $\KK=\cl{N\Om}$ is invariant under $V(t)$ for $t\ge0$. It reduces the whole group, by positive-frequency uniqueness applied to matrix elements against its orthogonal complement. The restriction of $N$ to $\KK$ is normal and faithful by separation. It is standard there, $\dim\KK>1$ by separation, and the restricted positive group still has just the vacuum fixed. Thus $N$ itself is a type $\hsm$ factor by the argument preceding and including Input~\ref{in:az}, using Borchers for the restricted pair. The same is true of $M$. We never need $\KK=\HH$ in this step.
+
+\emph{Making one projection in a second corner.}
+For any nonzero projection $e\in N$ and $0<\lambda<\vac(e)$ there exists a projection $q\le e$ in $M$ with $\vac(q)=\lambda$ such that $N$ and $q$ generate $M$. To see this, split $e=f+g$ into two nonzero projections in $N$. Take $v\in N$ with $v^*v=f$, $vv^*=g$ by Lemma~\ref{lem:twogen}. Use that lemma also to choose self-adjoint contractions $h,k$ generating $fMf$. In \eqref{eq:axialP} on the corners $f,g$ put
+\[
+                Y=\epsilon v(h+\ii k),\qquad 0<\epsilon<1/16 ,
+\]
+and put zero outside $e$. The resulting projection $q_0$ tends in norm to $f$ as $\epsilon$ decreases. Its block $v^*gq_0 f/\epsilon$ gives $h+\ii k$, hence both generators. An isometry in $N$ onto $f$ carries the recovered corner back to $M$. To obtain the required probability, choose in $eNe$ two nonzero proper projections with masses strictly bracketing $\lambda$. For small $\epsilon$ conjugate $q_0$ by a continuous path of unitaries of $eNe$, extended by $1-e$, as in the balancing proof of Theorem~\ref{th:three}. This preserves generation together with $N$.
+
+\emph{Reading the letters.}
+Choose $p$ of mass $1/3$, $e=1-p$ and $\lambda=1/3$. Put $x=p-q$. Spectral projections recover $p,q$, hence the future of $x$ contains $N$ and $q$. In the binary variant take $p$ of mass $1/2$, $e=1-p$, $\lambda=1/4$ and choose $r\le p$ of mass $1/4$ in $N$. The two letters $2p-1$ and $2(q+r)-1$ commute and are balanced. Their joint future gives $N$ and $q=e(q+r)e$. Translation of all times proves the cut assertion.
+
+\emph{Density.}
+Approximate an arbitrary self-adjoint contraction in norm by a finite real spectral sum with distinct values in $(-1,1)$ and at least two nonzero projections, splitting one spectral projection when needed. Let $p$ be one of them and $e$ another. The latter need not belong to $N(p)$. For this reason first pass to the join $N_0$ of the futures of all the spectral projections. The same restriction argument gives a type $\hsm$ factor $N_0$. Apply the second-corner construction with $N_0$ in place of $N$ and add a small positive multiple of $q$ to the spectral sum. Keep all original spectral values distinct from the new one and below one in modulus. The new letter gives back all old projections as well as $q$ by spectral calculus. Its future therefore generates $M$. This proves norm density.
+
+Choose a countable strongly dense sequence of self-adjoint contractions $a_j$ in $M$. For each $j,l\ge1$ require that a self-adjoint polynomial in the positive rational translates of $x$, with complex rational coefficients before symmetrizing, clipped to $[-1,1]$ by continuous functional calculus, approximate $a_j$ within $1/l$ in a metric for the strong unit ball. This is an open condition since each fixed polynomial has a uniform norm bound there and clipping on its spectral interval is uniformly approximable by polynomials. The conjunction is equivalent to $N(x)=M$ by strong continuity in time, the bicommutant theorem and Kaplansky density applied first to the generated $C^*$-algebra. Finally the letters $\ad V(\delta)x$, $\delta>0$, approach $x$ strongly but generate inside the proper inclusion $\ad V(\delta)M\subsetneq M$. This proves the last assertion.
+\end{proof}
+
+This construction supplies a factor through later images of one projection, even when that factor is cyclic only on a smaller space. A second projection uses its matrix units. To reduce the number of outcomes further and use only short windows, we turn to the modular scaling of the shift.

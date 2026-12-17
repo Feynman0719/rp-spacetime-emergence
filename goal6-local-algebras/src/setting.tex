@@ -1,0 +1,41 @@
+\clearpage
+\section{What is given and what is identified}\label{sec:setting}
+
+\subsection{The interface with the first five parts}
+Take as input the output class of V.5b in \cite{IV}, initially in $d=4$. Fix a separable complex Hilbert space $\HH$ of dimension greater than one, a strongly continuous unitary representation $U$ of the connected Poincar\'e cover, and a unit vector $\Om$ fixed by $U$. Its vector state is $\vac$. The joint spectrum of translations lies in the closed future cone, with invariant space exactly $\C\Om$. Write $H$ for the physical time generator. We use scalar products linear in the second entry,
+\[
+ U(a)=\exp\big(\ii(a^0 H-\mathbf a\cdot\mathbf P)\big),\qquad
+ x\cdot y=x^0y^0-\mathbf x\cdot\mathbf y .
+\]
+For $W_R=\{x:x^1>|x^0|\}$ the boost of rapidity $s$ has positive off-diagonal $\sinh s$ in the $01$ block. A wedge is a Poincar\'e image of $W_R$. The wedge algebras $\A(W)$ are unital von Neumann algebras, isotone and covariant. The vector $\Om$ is cyclic and separating for each of them. Ordinary wedge duality and exact modular implementation mean
+\begin{equation}\label{eq:wedge}
+ \A(W')=\A(W)',\qquad
+ \Delta_W^{\ii t}=U(\Lambda_W(-2\pi t)).
+\end{equation}
+Here $W'$ denotes the opposite open wedge, and the boost for a translated wedge includes its translation part. A prime on an algebra means the actual operator commutant. A prime on a real subspace below means symplectic complement. In the explicitly graded results we replace ordinary locality by normal graded locality, and use the commutant itself or the prescribed twisted opposite. In particular the full Dirac field is graded. Its even vacuum representation and the ambient field space are different experiments.
+
+These assumptions correspond to R05, G11, the G17 route and the G30--G36 tests in V.5b--c. They are conditional on the comparisons actually used. The numbered statements G11 through G36 include auxiliary and alternative steps. They are not one simultaneous list of independent axioms. A proper half-sided inclusion by itself gives a ray, with the sign of Araki--Zsid\'o \cite[Thm.~2.1]{AZ}. Neither a full joint law nor a preferred rest Hamiltonian comes from that ray alone. In particular the modular parameter of Part IV is distinct from physical time. U.6 still requires the extra tests for fields, contacts and Euclidean continuation.
+
+\subsection{Three different questions}
+Set $V_+^\circ=\{x:x^0>|\mathbf x|\}$. For $a\ll b$, meaning $b-a\in V_+^\circ$, put $D(a,b)=(a+V_+^\circ)\cap(b-V_+^\circ)$. Write $D_r=D(-r e_0,r e_0)$. In the ordinary case define
+\begin{equation}\label{eq:deflocal}
+ B(O)=\bigcap_{W\supseteq O}\A(W),\quad
+ E_O=[B(O)\Om],\quad
+ H_{\Loc}=\cl{\bigcup_{j\ge1} B(D_j)\Om},\quad
+ E_{\Loc}=[H_{\Loc}].
+\end{equation}
+Brackets denote the orthogonal projection onto a closed span. The increasing sequence may be replaced by any cofinal exhaustion. Separation for $B(O)$ follows from any containing wedge. Hence
+\[
+ B(O)\ne\C\one\ \Longleftrightarrow\ E_O>P_\Om,\qquad
+ \Om\text{ cyclic for }B(O)\ \Longleftrightarrow\ E_O=\one ,
+ \qquad P_\Om=[\C\Om].
+\]
+The joint question is $E_{\Loc}=\one$. It entails nontriviality for some bounded region, hence for all sufficiently large invariant radii. No inference to smaller radii is used. We also give an exact test for nontriviality or cyclicity at \emph{every} radius. In four dimensions III.2b identifies joint cyclicity with recovery of each wedge from the bounded intersections it contains.
+
+\head{Information supplied}All comparisons between concrete algebras take place in the same represented system. The necessary data include multiplication, adjoints and the joint state. Via the GNS representation, a dense family of bounded words with their ordered correlations suffices when the individual wedge generators and their transports are specified. A collection of abstract factor types or of marginal states loses this information. In particular, the reverse encoding in V.5b can use the entire unit ball of each wedge. It does not make mixed word tests automatic.
+
+\head{Scope of minimality}On this fixed class, we call a criterion exact when it is necessary and sufficient, with both implications proved. Such a criterion is weakest up to logical equivalence for the stated conclusion. We do not minimize the size of an experimental alphabet or postulate a universal weakest finite test. There are separate criteria for exclusion of a representation type, joint generation, and cyclicity at a specified radius.
+
+\head{Scope of dimension}For the dimension theorems we allow arbitrary $d\ge3$, spatial dimension $s=d-1$, and the connected group or its double cover. Corollary~\ref{cor:twoD} separately treats two massive examples with $d=2$. The reconstruction is a uniqueness statement for the dimension of a realization obeying the hypotheses. It does not select Minkowski space from all possible ambient geometries. The formula $1+\rank R$ of III-A, Corollary 4.2, counts a spanning common-frame presentation with normalized boost matrices. None of the localization tests takes those matrices, a list of axes, or the numerical dimension as input.
+
+\noteBox{How to read the tests}{For ordinary wedges in the class above, \sref{sec:exterior} uses only the exterior algebras and preparations. The bounded count in \sref{sec:incidence} forgets the spacetime labels after the intersections have been formed. The wedge count in \sref{sec:wedges} needs the distinguished wedge family and its state, even when the bounded family has lost all local information.}

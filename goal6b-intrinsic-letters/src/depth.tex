@@ -1,0 +1,97 @@
+\subsection{A sharp finite order when the transfer tail is small but nonzero}
+
+There is a precise tradeoff behind the unlimited order in Theorem~\ref{th:binary}. Let $\HH_j$ denote the closed complex span of the vacuum words of length at most $j$, with arbitrary time labels and adjoints, and $\HH_0=\C\Om$ in this subsection. Each $\HH_j$ reduces $T$ by simultaneous translation. A word of length zero is allowed. Suppose the controls can return complex ordered moments.
+
+\begin{theorem}[Word length, transfer and a single binary detector]\label{th:depth}
+For any bounded named family with $\HH_k=\HH$ the moments through length $2k+1$ are complete up to one common unitary preserving the state and time. On every $\mathfrak C_m$ this order is optimal for the class of \emph{single} centered self-adjoint unitaries with $\HH_k=\HH$, for each $k\ge2$. The following stronger assertions hold.
+\begin{enumerate}
+ \item A finite transfer band precludes $\HH_k=\HH$ at every finite $k$ on these laboratories.
+ \item Given any finite nondecreasing nonnegative weight $F$ as in Theorem~\ref{th:weight}, there is an encoding by one such binary $B$ of \emph{any} countable list of bounded self-adjoint contractions, with a fixed covariant decoder. It has $\HH_k=\HH$, satisfies \eqref{eq:transfer} for $K=H$, and its orbit is entire in operator norm. The excitation mean energy $\ip{B\Om}{H B\Om}$ can be arbitrarily close to $m$. In particular $k=2$ permits length five.
+ \item Encoding distinct inputs this way can give identical moments through length $2k$ at \emph{all} real times. No uniform modulus of recovery at length $2k+1$ follows even with the weight fixed and a common transfer constant.
+\end{enumerate}
+Optimality concerns the whole indicated class. It does not preclude another encoding convention from putting bits of a prescribed answer into a scalar mean or a spectral density.
+\end{theorem}
+\begin{proof}
+The Gram matrix of all words of length at most $k$ uses at most $2k$ letters. Its completion gives the whole Hilbert space by hypothesis, including the label-shift action. Placing one more letter between two such words gives the matrix elements of each operator on a dense domain. This proves sufficiency, with no positivity restriction on the generator for this step. For a bandwidth $w$ a word of length at most $k$ applied to the vacuum is supported in $[0,kw]$ by the spectral block condition and induction. Thus hard cutoffs fail.
+
+\emph{Construction with rapidly decreasing transfer.}
+Fix $\delta>0$ and a number $0<\tau<1/2$. Split the excited multiplicity space into $k$ nonzero summands, the first one-dimensional and the others countably infinite. Denote the corresponding reducing spaces by $E_1,\ldots,E_k$. Write
+\[
+         I_n=[m+n\delta,m+(n+1)\delta),\qquad n\ge0.
+\]
+All references to these cells are on the excited space. For $j\ge2$ identify the parts of $E_j$ on the two halves of each cell by translation of the energy coordinate by $\delta/2$. Denote by $R_{j,n}$ and $K_{j,n}$ the subspaces of equal and opposite entries in the two halves. Let $R_j,K_j$ be the direct sums over cells. Then
+\[
+             E_j=R_j\oplus K_j,\qquad
+             T(2\pi/\delta)R_j=K_j .
+\]
+Indeed the multiplier at the second half is the negative of that at the first. The two subspaces are both infinite-dimensional in every cell.
+
+In $E_1$ let $f_0$ be a normalized constant on $I_0$, zero elsewhere. Choose a unit vector $f_1$ supported on the other cells, constant and positive on each, with cell norms proportional to
+\[
+             \exp[-F(b_n)-b_n^2-n],\qquad
+              b_n=m+(n+1)\delta,\quad n\ge1.
+\]
+Rotate $f_0$ to $f=(1-\tau^2)^{1/2}f_0+\tau f_1$ by the real plane rotation $U_\tau$ on these two vectors, identity elsewhere. The vector $f$ is nonzero almost everywhere on the entire energy interval. Its time translates span $E_1$ by uniqueness of the Fourier transform of the product of two $L^2$ functions. Write $K_1^0=E_1\ominus\C f_0$, and $K_j^0=K_j$ for $j\ge2$.
+
+Choose a self-adjoint unitary $V$ by the following orthogonal exchanges.
+\begin{enumerate}
+ \item Exchange $\Om$ with $f_0$.
+ \item For $1\le j<k$ exchange $K_j^0$ with $R_{j+1}$ using arbitrary fixed unitaries \emph{within each cell} and their adjoints. Even after removing $f_0$ both cell spaces have countably infinite Hilbert dimension.
+ \item On $K_k$ take the identity except on $K_{k,1}$, where we leave a self-adjoint unitary $D$ free.
+\end{enumerate}
+Put $B=U_\tau VU_\tau^*$. Then $B=B^*=B^{-1}$ and $B\Om=f$. By induction,
+\begin{equation}\label{eq:layers}
+             \HH_j=\C\Om\oplus E_1\oplus\cdots\oplus E_j
+                       \quad(1\le j\le k).
+\end{equation}
+Indeed $\HH_{j+1}$ is the closed span of $\HH_j$ and all $T(t)B\HH_j$, by reducing time. The new component is exactly the translated span of $R_{j+1}$. In particular every word vector through length $k$ is independent of $D$ as an actual vector, since its last multiplication acts on $\HH_{k-1}$. Splitting a longer vacuum moment into two words proves blindness through length $2k$.
+
+\emph{A fixed reader.}
+The rule may recover $m$ from the spectrum and uses fixed $k,\delta$ and fixed enumerations. The first $k$ word spaces, $E_k=\HH_k\ominus\HH_{k-1}$ and the closure of the $E_k$ component of $B\HH_{k-1}$ are determined without using $D$. The latter space is $R_k$. Thus $K_{k,1}$ is known by orthogonal subtraction inside $E_k$ and the cell projection. Apply ordered Gram--Schmidt, skipping zero residuals, to the rational-time word vectors through order $k$ and separately to their projections onto $K_{k,1}$. Both lists are total in their respective spaces and independent of $D$. Identifying the second basis with countably many pairs of copies of the first by a fixed bijection gives a unitary
+\[
+                 K_{k,1}\simeq\bigoplus_i(\HH\oplus\HH).
+\]
+A finite target list may be padded by zero. Set $D$ in these coordinates to the sum over $i$ of
+\[
+      \begin{pmatrix} X_i&\sqrt{1-X_i^2}\\
+                         \sqrt{1-X_i^2}&-X_i\end{pmatrix}.
+\]
+This is a self-adjoint unitary. Compression of $B$ first to $K_{k,1}$ and then to the first component of each pair recovers $X_i$. All basis operations commute with transport, because the vectors in each ordered list have prescribed names and the normalization uses positive real norms. In particular the calibration has no dependence on a basis chosen by the reader. Changing $D$ gives inequivalent named sources. An intertwiner must fix all the common word vectors through length $k$, a total set.
+
+\emph{Energy and precision.}
+The cell-preserving part of $V$ has transfer at most $\delta$, and the ground exchange at most $m+\delta$. It has a norm-entire orbit, since subtracting the cell's lower energy from the generator on both sides of each invariant cell (including the vacuum with the first cell, using lower energy zero there) leaves one bounded generator for the action on $V$. The difference $B-V$ is a finite sum of rank-one terms with vectors among $f_i,Vf_i$ for $i=0,1$. Indeed expand with $U_\tau-1$ on either side, which is supported on the two-dimensional plane. Each such vector $\xi$ satisfies
+\[
+        \|\Ind_{[\lambda,\infty)}(H)\xi\|\le C\ee^{-F(\lambda)}
+            \quad\text{and}\quad \|\exp(aH)\xi\|<\infty\quad(a>0)
+\]
+by the cell bounds, with constants independent of $D,\tau$ at fixed $F,\delta$. For the high output of a rank-one term use this tail bound and the full norm of its input vector. Its orbit extends by $|T(z)\xi\rangle\langle T(\bar z)\eta|$, holomorphic in norm. This proves both regularity claims. The excitation energy is
+$(1-\tau^2)(m+\delta/2)+\tau^2\ip{f_1}{Hf_1}$, giving the desired infimum by first choosing $\delta$ then $\tau$.
+
+Finally $\|B-V\|\le2\|U_\tau-1\|\le4\tau$. At $\tau=0$ all vacuum words stay in the ground line and the first energy cell, so all vacuum moments of $V$ are independent of $D$. Hence at any fixed length $l$, uniformly over all times, the moments for two different choices of $D$ differ by at most $8l\tau$. Encode for example a zero target and a target with a fixed nonzero norm. The target distance even after gauge stays bounded below, proving the absence of uniform stability. For a stronger conclusion about the binary sources themselves we use the next proposition.
+\end{proof}
+
+The same upper bounds on word order can be implemented by the forward selective controls of Proposition~\ref{prop:forward}. Apply the left multiplication identity at each earlier time and use successive positive-frequency boundary uniqueness in the time gaps. The extra outcomes and their success probabilities are part of that protocol. An experiment reporting only the linear response of $B$ ignores the freely chosen block. Both examples in this subsection use ideal spectral operations and word completions. Gram--Schmidt is particularly sensitive to nearly dependent vectors, as the limit $\tau\downarrow0$ illustrates.
+
+\begin{proposition}[Instability even after optimizing the source gauge]\label{prop:depthgap}
+For the two choices $D=\pm\one$ on $K_{k,1}$, the corresponding $B_+,B_-$ in the class of Theorem~\ref{th:depth} satisfy
+\[
+       \inf_{g\in\G}\|B_+-gB_-g^*\|
+                \ \ge\ 2\sin\frac{\pi}{4k-2}-8\tau .
+\]
+Their moments at each fixed order still converge uniformly to one another as $\tau\downarrow0$. This statement uses unrestricted terminal unitaries in the construction. The target decoder has a separate restriction to paired blocks.
+\end{proposition}
+\begin{proof}
+Work first at $\tau=0$ and use the spectral subspace $L$ of the lower half of $I_1$. It is preserved by every $g\in\G$. The unrotated $V_+$ has a unit fixed vector in $L$. Start with a unit vector of $E_1$ there. Its exchange partner is an equal pair in $R_{2,1}$. Add both that pair and the opposite pair with identical first half, so their sum is again supported in the lower half. Repeat from that opposite pair to the next layer until the final opposite pair which is fixed by $V_+$. All exchanged entries match. The sum has squared norm $2k-1$, so normalize it.
+
+For a unit $\xi\in L$ the components in $R_{j,1}$ and $K_{j,1}$ have equal norm $t_j$ for $j\ge2$, since the original vector on that layer vanishes in the upper half. Let $t_1$ be the norm of the $E_1$ component. On each exchange the reverse triangle inequality applies to both residual components, and $V_-$ acts by minus one on the last opposite pair. Thus
+\[
+ \|(V_- -1)\xi\|^2\ge2\sum_{j=1}^{k-1}(t_j-t_{j+1})^2+4t_k^2,
+ \qquad t_1^2+2\sum_{j=2}^k t_j^2=1.
+\]
+Set $\theta=\pi/(2k-1)$, $d_j=\cos((j-1)\theta)>0$ for $1\le j\le k$, and $\lambda=2-2\cos\theta$. Subtract $\lambda$ times the second expression from the first quadratic form. The result is
+\[
+                 2\sum_{j=1}^{k-1}d_j d_{j+1}
+                      (t_j/d_j-t_{j+1}/d_{j+1})^2 .
+\]
+Indeed cross coefficients match, and the squared coefficients agree by $d_2=d_1\cos\theta$, $d_{j-1}+d_{j+1}=2d_j\cos\theta$ and $d_{k+1}=-d_k$. The resulting residual bound $\sqrt\lambda$ on $L$ is attained by weighting each layer of the fixed vector constructed above by $d_j$ and normalizing. Test the difference on the original fixed vector of $V_+$ using $g^*L=L$. Both rotations cost at most $4\tau$ in norm. This proves the claim without asserting sharpness of the infimum over gauges.
+\end{proof}

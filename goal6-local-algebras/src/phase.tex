@@ -1,0 +1,92 @@
+\section{Which phase-space conditions can help?}\label{sec:phase}
+
+A bounded map $T:X\to\HH$ is nuclear if $Tx=\sum_i\ell_i(x)v_i$ with $\sum_i\|\ell_i\|\|v_i\|<\infty$. The infimum of these sums is $\nu(T)$. For $0<p<1$, $p$-nuclearity asks for summable $p$th powers of the products. We distinguish
+\[
+ \Theta_{\beta,O}(x)=\ee^{-\beta H}x\Om,\quad x\in B(O),\qquad
+ \Xi_{M,N}(x)=\Delta_M^{1/4}x\Om,\quad x\in N\subset M .
+\]
+The first uses physical time. The second requires the standard outer pair, or an explicitly stated reduction. The Buchholz--Wichmann quantitative condition here asks for nuclearity for every $\beta>0$ and $\log\nu(\Theta_{\beta,O})=O_O(\beta^{-n_O})$ at zero for each bounded $O$, with some finite $n_O$. A split inclusion admits an intermediate type I factor with non-strict inclusions. A \emph{standard} split inclusion additionally asks for cyclicity and separation for the two algebras and their relative commutant. These additional hypotheses already include local cyclicity when the algebras are bounded-region algebras.
+
+\begin{inputthm}[Split implications used here]\label{in:split}
+For a time-translation covariant isotone net on bounded open regions, a nonnegative generator with one-dimensional vacuum kernel and the preceding quantitative energy nuclearity condition give split inclusions for $O_1\isub O_2$ \cite[Thm.~2.1, eqs.~(9)--(11)]{Few}. For the modular route, take a common cyclic separating vector for $N\subset M$ and at least one of the algebras a factor. Nuclearity of the displayed modular map implies split \cite[Prop.~5.2]{BDL}. We use these sufficient hypotheses only. In the first route one may extend a double-cone net by taking joins over contained double cones. Every bounded join is contained in a larger double-cone algebra, which supplies its upper bound by restriction.
+\end{inputthm}
+
+\begin{counterexample}[Local upper bounds can miss an entire factor]\label{ce:phase}
+For the pure continuous-spin net, and for \tref{th:massive}, $\nu(\Theta_{\beta,O})=1$ at every scale. Bounded inclusions are split with the scalar type I factor. In the product \eqref{eq:spectator}, all energy nuclear norms, energy-cutoff approximation numbers, reduced bounded modular indices, and bounded split inclusions pass as in the visible scalar theory. The same holds for Corollary~\ref{cor:massivetensor}.
+\end{counterexample}
+\begin{proof}
+On scalars the map has rank one, norm one and a norm-one single-term decomposition. For a product let $V\xi=\xi\otimes\Om_2$. Via the isometric identification of the domains the energy map is $V\Theta^{(1)}$ by the joint functional calculus. The contractions $V,V^*$ give both nuclear norm inequalities and the same argument works for approximation numbers. A visible type I interpolant tensors with $\C\one$. On the bounded cyclic space the local algebras and state are unitarily the visible ones. On the ambient space a modular operator of a noncyclic outer bounded pair is not defined as a standard-pair modular operator. Calling that failure a nuclearity obstruction would put the missing conclusion into the definition. If the outer algebra is a standard wedge instead, its modular operator tensorizes and the second vacuum is fixed, so that map too has the visible index. The positive scalar estimates used here are proved or specified below.
+\end{proof}
+
+\subsection{Why translating an entire wedge is too strong}
+
+\begin{lemma}[Transverse weak mixing]\label{lem:mix}
+Under the hypotheses of \sref{sec:setting} with $d\ge3$, translations along any nonzero spacelike vector converge weakly to $P_\Om$ as the parameter tends to infinity.
+\end{lemma}
+\begin{proof}
+Transform the direction to a spatial coordinate axis. Let $P$ be the joint momentum measure. The positive rest half-line, excluding zero, has zero spectral projection. Otherwise uncountably many distinct boosts give mutually orthogonal nonzero spectral subspaces in a separable Hilbert space. For a Lebesgue null subset $Z\subset\R$ take the set of momenta with nonzero spatial part and first component in $Z$. Average its rotated spectral projections against a faithful normal state. At fixed nonzero spatial momentum the first component after a uniform rotation has an absolutely continuous law on the interval of possible components. For $s\ge2$ this follows from spherical coordinates, with density proportional to $(1-u^2)^{(s-3)/2}$ in the unit coordinate. The average is zero by Tonelli. Some rotation gives zero projection by faithfulness, so the original projection is zero by covariance. Off the vacuum all scalar measures for the translation generator are absolutely continuous, by polarization as well. The Riemann--Lebesgue lemma gives the claim.
+\end{proof}
+
+\begin{theorem}[Parallel wedge obstruction]\label{th:wedgefail}
+For parallel wedges $Y\subset W$ in $d\ge3$, neither the map $\Xi_{\A(W),\A(Y)}$ nor the energy-damped map on the smaller wedge is compact in a nontrivial vacuum system as above. The inclusion is not split.
+\end{theorem}
+\begin{proof}
+Choose a nonzero spacelike translation direction along their common edge. Its unitaries preserve the two algebras and the vacuum and commute with $\Delta_W$ and $H$. A centered $a\in\A(Y)$ with $a\Om\ne0$ exists by cyclicity. Either map on its translates gives translates of one nonzero centered vector by injectivity. This sequence has constant positive norm and converges weakly to zero by \lref{lem:mix}. Compactness would give a norm convergent subsequence.
+
+If a type I factor interpolated, a spatial tensor decomposition would place $\A(Y)$ on the first and $\A(W)'$ on the second factor. For fixed $a,b$ in those algebras their simultaneous transverse translates $a_t,b_t$ converge weakly to $\vac(a)\one,\vac(b)\one$. Indeed for $c,d\in\A(Y)'$,
+$\ip{c\Om}{a_t d\Om}=\ip{d^*c\Om}{a_t\Om}$.
+The vectors from the commutant are total by separation. Apply \lref{lem:mix} and boundedness, and argue likewise for $b_t$. On the two factors the weak limits follow by testing product vectors. Products $a_t b_t$ therefore converge weakly to the product of the limits by product-vector density and uniform boundedness. Vacuum invariance would force $\vac(ab)=\vac(a)\vac(b)$ for every such pair. This contradicts cyclicity of $\A(W)'$ for any centered $a$ with $a^*\Om\ne0$.
+\end{proof}
+
+\begin{counterexample}[Upper bounds are unnecessary]\label{ce:copies}
+Take the vacuum infinite tensor product of countably many identical real massive free scalar nets, equivalently their Fock direct sum on the one-particle level. Every double cone is cyclic. Bounded energy compactness, the bounded modular compactness test and bounded split all fail for nested double cones.
+\end{counterexample}
+\begin{proof}
+Each bounded intersection contains the finite products of the corresponding single-copy local operators. Their vacuum orbits are total by incomplete tensor product density. The vacuum product is standard on wedge products since both the algebras and their product commutants have dense vacuum orbits. The modular groups are the product groups by free second quantization. A centered nonzero local operator placed in successive copies gives mutually orthogonal energy-damped vectors of the same nonzero norm. For a nested bounded pair the same construction works for the outer modular map. Indeed the outer algebra is the product algebra of the corresponding single-copy intersections by the real-subspace lattice identity. For split choose a correlated pair in a local inner algebra and the outer commutant in one copy. Such a pair exists by standardness as in \tref{th:wedgefail}. Their copies tend weakly to scalars by finite-product-vector density and the correlation is unchanged. The same type I argument contradicts split.
+\end{proof}
+
+\subsection{A bridge from sufficiently strong energy estimates}
+
+\begin{proposition}[A direct collar estimate]\label{prop:collar}
+Suppose $N\subset M$ with $\Om$ standard for $M$, $H\ge0$, $H\Om=0$ and $\alpha_s(N)\subset M$ for $|s|<r$, using time translations. If $x\mapsto\ee^{-rH/4}x\Om$ on $N$ is $p$-nuclear for every $p>0$ sufficiently small, the modular map $\Xi_{M,N}$ is nuclear. Its approximation numbers in fact decrease faster than every inverse power.
+\end{proposition}
+\begin{proof}
+Truncating a $p$-nuclear expansion after ordering the products of the norms decreasingly gives rank at most $n$ and error $\epsilon_n=O(n^{1-1/p})$ for $0<p<1$. The $j$th product is bounded by the $\ell^p$ bound times $j^{-1/p}$. Intersect the kernel of the truncation with the star of that kernel to get a complex subspace $Y_n$ of codimension at most $2n$. For $x\in Y_n$ of norm at most one both damped vectors for $x,x^*$ have norm at most $\epsilon_n$.
+
+For $y\in M'$ of norm at most one the functions
+\[
+ \ip{y^*\Om}{\ee^{\ii zH}x\Om}\quad(\Im z\ge0),\qquad
+ \ip{x^*\Om}{\ee^{-\ii zH}y\Om}\quad(\Im z\le0)
+\]
+glue across $(-r,r)$ by commutation. Their moduli are bounded by one. On the circle $|z|=r/2$, the arcs $|\Im z|\ge r/4$ have fraction $2/3$ of the length. On those arcs the relevant damping gives the stronger bound $\epsilon_n$, moving the damping to $x^*\Om$ on the lower arc. The logarithmic submean inequality yields $|\vac(yx)|\le\epsilon_n^{2/3}$ when $\epsilon_n\le1$. Take $y=J_M x J_M$. Since $\Delta_M^{1/2}x\Om=J_M x^*\Om$,
+\[
+ \|\Delta_M^{1/4}x\Om\|^2
+  =\ip{x\Om}{J_M x^*\Om}=\overline{\vac(yx)} .
+\]
+Hence the restriction to $Y_n$ has norm at most $\epsilon_n^{1/3}$.
+
+In the quotient $N/Y_n$ of dimension $k\le2n$ choose a basis of unit vectors maximizing absolute determinant in fixed coordinates. Its coordinate forms have norm one by replacing a column. Lift each basis vector to norm at most two. Composing quotient and lift gives a rank-$k$ map $P$ with $\|P\|\le2k$ and $(1-P)N\subset Y_n$. Thus $\Xi P$ has error at most $(1+4n)\epsilon_n^{1/3}$. Taking arbitrarily small $p$ proves the decay. Dyadic differences give nuclearity because a rank-$l$ map into Hilbert space has nuclear norm at most $l$ times its norm, by expansion in an orthonormal basis of its range.
+\end{proof}
+
+\head{Use in the free cases}For compact containment the collar exists by openness and compactness. The Dirac bounds in \sref{sec:thermal} give the hypothesis directly, for the full graded field as well. For a real Klein--Gordon vacuum the modular $\ell^p$ result of Lechner--Sanders \cite[Def.~2.4, Thm.~5.1]{LS} applies directly to nested compact inclusions in Minkowski space. This uses a quasi-free Hadamard state and the outer local GNS space, which is the physical space here. Their summable powers of approximation numbers imply nuclearity by the same dyadic argument. For the conformal free fields \sref{sec:conformal} supplies the modular bound. A larger standard outer algebra, including a wedge containing the closure of the smaller region, can be used by inserting an intermediate double cone. Indeed for standard $M_0\subset M$ one has $\|\Delta_M^{1/4}\zeta\|\le\|\Delta_{M_0}^{1/4}\zeta\|$ on the smaller form domain. Inclusion of Tomita graphs gives the form order for the positive squares, then square-root operator monotonicity gives the displayed estimate \cite[\S5.1]{BDL}. Thus the modular map factors through the smaller one by a contraction. A slightly enlarged copy of the inner double cone still fits in the outer open region.
+
+\subsection{Interactions and the direction of implication}
+
+\begin{proposition}[A conditional positive route]\label{prop:weakadd}
+Suppose a local or graded local subnet $A_0(D)\subset B(D)$ is supplied, covariant under translations, and that for each nonempty smaller double cone $D$ the algebra generated by all translates of $A_0(D)$ has cyclic vacuum on the stated space. Then every $B(O)$ has cyclic vacuum. The conclusion is independent of a mass gap or a choice of scattering interpretation.
+\end{proposition}
+\begin{proof}
+Take $\cl D\subset O$. If $\zeta\perp B(O)\Om$ and $a_i\in A_0(D)$, then
+$\ip{\zeta}{\alpha_{t_1}(a_1)\cdots\alpha_{t_n}(a_n)\Om}$ vanishes when each translation is in a neighborhood of zero. Pass to independent variables $u_1=t_1$, $u_i=t_i-t_{i-1}$. The vector is $U(u_1)a_1U(u_2)a_2\cdots U(u_n)a_n\Om$. The open zero set contains a product of open neighborhoods. Apply \lref{lem:positive} successively in the $u_i$. The coefficient vanishes everywhere. Products and their linear combinations are cyclic by hypothesis and strong closure. Thus $\zeta=0$.
+\end{proof}
+
+This route works for a massive interacting vacuum model once weak additivity and global cyclicity of its local realization are verified. The hypothesis must hold on the full chosen space. It fails when the purported subnet acts only on a visible tensor factor. If the starting input is an ordinary Haag--Kastler model already satisfying local Reeh--Schlieder, the positive conclusion for its wedge intersections is immediate by inclusion. A spectral list alone cannot supply this missing premise. In particular a finite mass scale does not bound the number of species or imply split.
+
+\begin{example}[A nonconstant massive scattering function in two dimensions]\label{ex:interact}
+Take one neutral particle of mass $m>0$ and
+\[
+ S(\theta)=\frac{\sinh\theta-\ii/2}{\sinh\theta+\ii/2}.
+\]
+This has unit modulus on the real axis, $S(-\theta)=1/S(\theta)$, crossing $S(\ii\pi-\theta)=S(\theta)$ and $S(0)=-1$. In the enlarged strip $-\delta<\Im\theta<\pi+\delta$, $0<\delta<\pi/6$, there is no pole. Indeed the real part of $\sinh(x+\ii y)$ vanishes only at $x=0$ or $\cos y=0$. Neither permits imaginary part $-1/2$ there. Uniform convergence to one at large $|x|$ gives boundedness. With one species the diagonal symmetry and Yang--Baxter requirements are automatic.
+\end{example}
+By \cite[Prop.~5.4, Thms.~5.3 and 3.4]{AL} the regular diagonal model has the intertwining property, modular nuclearity for parallel wedge distances above a finite threshold, split for these inclusions, and cyclic nontrivial algebras in double cones of sufficiently large invariant diameter. This gives joint generation. We do not infer small-diameter cyclicity from this estimate. The caution matters because \cite[\S4]{AL} identifies an incorrect earlier estimate. No transverse translations are available in $1+1$ dimensions. This is an interacting comparison in its own dimension. A four-dimensional construction, energy nuclearity bound or split property would require additional input.

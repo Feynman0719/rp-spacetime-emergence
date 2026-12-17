@@ -1,0 +1,150 @@
+Part VI | Lean kernel compilation and declaration audit
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib checkout HEAD and manifest fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Checking the distributed local sources. Dependency object files are trusted.
+COMPILED LocalVI/Exterior.lean f81a4ee2f6183653643662aad6b2f1a58c73bf3964f1b7d1827d4f03a7b76373
+COMPILED LocalVI/Penalty.lean af69f68e4eecc019da271c9bf61c27b570068f06e5be518c52fb8c9457220d33
+COMPILED LocalVI/Preparation.lean 9911bf689791a90997bc7a795bf931527c248114970cfd9557654fa2aec0008b
+COMPILED LocalVI/Joint.lean 9044a818d04152ae50e100665d7613ae2daf2201294441b29051737fdf8c4049
+COMPILED LocalVI/Parity.lean bfd754bf052b5b04b0ab11a946547a68648b03c53847f3923ed8001afc37a902
+COMPILED LocalVI/Slices.lean e7278e6c37b75aefae4c7190bb27b26cd606eb27a5480d4fef871e2318190437
+COMPILED LocalVI/Shell.lean 07935fa38df328b44219e5678cc9566ba24935fe176a5ad07ed7d9559e9a5d29
+COMPILED LocalVI/Displacements.lean 99bfbe1a38d57427efb3f1b18256311c60bb38aeee4b7f615ad67dcd7c70395f
+COMPILED LocalVI/Counting.lean 19e6b6c57c4791f38640793699dc68e2f425f8bc8e106992d618d460498584e6
+COMPILED LocalVI/Thresholds.lean 17eb6125406ed9949be4a305a3b6c12c0e5aa7d15735ef0da8961bcc43ad2fdb
+COMPILED LocalVI/Heat.lean dd061fdd11ade750ce4c8ace7dd027b25b0368f8211a620e6e8d90d759a06bc8
+COMPILED LocalVI/Nuclear.lean 8dc64c6a8ef4e667778aa2fc664cc4911c4c0cb9fae025340860a7918cfc6cd1
+COMPILED LocalVI/StateMetric.lean 6d69785594adb5f5c013069c4f075094dcee060a4a9f43912b0aa3ab0ea598e0
+COMPILED LocalVI/Modes.lean db12a5db8955b18cd474d050592a7de4bcf476a734b497e3c45fcc1a78dac820
+COMPILED LocalVI/Concentration.lean 6b66b9a0a865139b0258732f40c4042cd12b852db680ab50f478d1ecdb31caaf
+COMPILED LocalVI/Blocks.lean 426119453d929c6b9c2da686f496f5ecf460bcf9af4ee54fdb19c7a2337bfcec
+COMPILED LocalVI/Directions.lean 703b8a5b17ecce5b969644ab1d658a2533b2ff75ce0da19260356c6e6dc9dd2c
+COMPILED LocalVI/Axis.lean e1f7b7a02b3cf12d915826dd6a91935b788c10e3892e541ea489c29fb5cf0d74
+COMPILED LocalVI/Readings.lean b65def41f6e8d9b22725ed9e57905d502b74db8d198deb03f9552380b1ddd21f
+COMPILED LocalVI/Costs.lean a255217a74b7aa30110e0ca3a0a6212a12ea851e618e3f662802a6dc6eba7391
+COMPILED LocalVI.lean 7496da4451b7517910d24a622e14053ff7e7307c3702435b33b192c1f87fc90b
+Lean options  autoImplicit=false  warningAsError=true
+Audit of every named theorem and lemma in LocalVI
+'LocalVI.Exterior.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Exterior.stable_perp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Exterior.missed_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Exterior.missed_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Exterior.missed_contractive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Exterior.response_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Exterior.response_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Exterior.orbit_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Exterior.response_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Exterior.response_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Exterior.joint_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Penalty.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Penalty.small_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Penalty.excess_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Penalty.excess_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Penalty.penalized_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Preparation.weights_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Preparation.weights_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Preparation.summable_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Preparation.score_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Preparation.uniform_penalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Preparation.mixture_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Preparation.faithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Preparation.cyclicity_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Joint.vector_eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Joint.diagonal_eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Joint.diagonal_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Joint.joint_cyclicity_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Parity.sector_elimination' depends on axioms: [propext, Quot.sound]
+'LocalVI.Parity.odd_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Parity.collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Slices.tensor_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Slices.vacuum_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Shell.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Shell.packet_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Shell.finite_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Displacements.fixed_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Displacements.lorentz_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Displacements.minkowski' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Displacements.modular_word_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Counting.mon_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Counting.mon_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Counting.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Counting.full_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Counting.solution_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Thresholds.stable_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Thresholds.wedge_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Thresholds.tips_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Thresholds.wedge_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Thresholds.tips_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Thresholds.exponent_le' depends on axioms: [propext, Quot.sound]
+'LocalVI.Thresholds.exponent_unique' depends on axioms: [propext, Quot.sound]
+'LocalVI.Heat.spin_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Heat.helicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Heat.maxwell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Heat.squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Heat.tower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Heat.tower_positive_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Heat.energy_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Heat.boost_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Heat.negative_boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Nuclear.bessel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Nuclear.rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Nuclear.finite_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Nuclear.price_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Nuclear.preparation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.StateMetric.gain_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.StateMetric.gain_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.StateMetric.gain_separates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.StateMetric.step_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.StateMetric.step_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.StateMetric.rho_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.StateMetric.rho_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.StateMetric.rho_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.StateMetric.rho_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.StateMetric.height_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.StateMetric.height_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.StateMetric.radius_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.StateMetric.box_diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.StateMetric.integer_readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Modes.skew_isotropic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Modes.moment_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Modes.after_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Modes.angular_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Modes.compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Concentration.cutoff_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Concentration.singular_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Concentration.spectral_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Concentration.concentration_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Concentration.coherent_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Concentration.coherent_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Blocks.residual_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Blocks.budget_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Blocks.dense_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Blocks.commutes_from_one_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Directions.four_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Directions.common_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Directions.rotation_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Directions.damping' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Directions.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Directions.weighted_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Directions.no_first_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Axis.harmonic' depends on axioms: [propext]
+'LocalVI.Axis.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Axis.equal_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Axis.rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Axis.six_dimensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Readings.increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Readings.q_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Readings.order_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Readings.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Readings.reading_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Readings.scale_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Readings.simplex_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Costs.excess_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Costs.completed_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Costs.minimum_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Costs.two_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Costs.graph_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalVI.Costs.graph_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS  120 theorems in 20 modules
+Observed dependencies  Classical.choice, Quot.sound, propext
+Scope  Lean statements and their explicit hypotheses only.

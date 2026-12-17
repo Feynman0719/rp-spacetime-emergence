@@ -1,0 +1,46 @@
+Part VI B | Local reproduction with the recorded toolchain
+
+1. Finite calculations and numerical tables
+PASS  69 groups, 1378 data rows
+Identical archived log verification.log 257a8b4e61584b39cdf239aecd51bd5343df25f24ce6cd8494801ddf4bd0a14d
+
+2. Fresh compilation of each local Lean module and axiom audit
+PASS  324 theorems in 38 modules
+Identical archived log lean/AxiomAudit.log 5f0d43693c20c88b1ad5e86a8c4c830ed29404cec34d13dfb310579de858078d
+
+3. TeX build with fixed dates and three passes
+Output written on .scratch/tex/Technical-VI-B.pdf (112 pages, 1057393 bytes).
+Output written on .scratch/tex/K-VI-B.pdf (16 pages, 404962 bytes).
+Identical archived PDF Technical-VI-B.pdf 537f5c54c4c03a73ce362b531dd0c4721edb2a73139a3f0109aa9489498a256c
+Identical archived PDF K-VI-B.pdf abeb2b804d288b45e31eba8fdb3249a8f3932303cb00a7f995a28d78319b58ef
+
+4. Lean proof map and audited declarations
+PASS  Every declaration in the Lean map has a matching source location and audited name.
+
+5. Proof index, pages and source positions
+PASS  Source labels, PDF targets, numerical links and module names match the proof index.
+
+6. PDF destinations, fonts, text and page margins
+PASS  PDF checks completed. The program does not assess mathematical correctness.
+Identical archived log qa/pdf_check.log daed7e0dd758746624c8f53e87f67a586139b7b103b1c18304c8ddbe012957fb
+
+7. Markdown targets, paper cross-references and numerical inventory
+Markdown 5 files, 25 tables, 1095 local links, 9 versioned sources
+LaTeX 37 inputs, 244 labels, 573 references, 11 citation keys, 6 plot tables
+Inventory 69 CSV files, 1378 data rows
+UTF-8 text files in the core inventory 174
+PASS  Release documentation and internal targets agree. Web access is not part of this check.
+
+8. Comparison of saved filesystem observations only
+Part VI B | Restricted metadata comparison
+First pass 2026-12-16T12:31:19.368625+00:00 2026-12-16T12:31:19.369473+00:00
+Last pass  2026-12-16T17:31:32.406253+00:00 2026-12-16T17:31:32.407528+00:00
+Selected directories and named reference files 48
+Names with observed differences or lookup errors 0
+Scope  Named paths only, no recursive walk, content hash, ACL inspection or attribution.
+Ordinary reference reads can affect access times. Agreement does not certify all files.
+Identical archived log audit/comparison.log 9e3c119def25b60b698a06348521e5bd3284f3962ef30fca78b74bdb63b5a779
+
+PASS  Calculation logs, local Lean compilation, PDF rebuilds and release checks agree.
+Step 8 verifies the report on the named observations only.
+Full analytical arguments and imported inputs require separate mathematical review.

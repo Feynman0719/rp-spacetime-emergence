@@ -1,0 +1,146 @@
+% Vector figures. Numeric panels read the archived calculations directly.
+\definecolor{teal}{HTML}{087D76}
+\definecolor{rust}{HTML}{AF4B26}
+\definecolor{gridink}{HTML}{C8D8E0}
+\definecolor{darkviolet}{HTML}{665787}
+\pgfplotsset{labplot/.style={
+     axis lines=left,axis line style={color=muted,thin},
+     axis background/.style={fill=white},
+     tick label style={font=\sffamily\scriptsize,color=muted},
+     tick style={muted,thin},tick align=outside,minor tick num=0,
+     label style={font=\sffamily\small,color=ink},
+     major grid style={thin,gridink},ymajorgrids=true,
+     legend style={draw=none,fill=none,font=\sffamily\footnotesize,legend cell align=left},
+     line width=.95pt
+}}
+\newcommand{\axisfigure}{%
+\begin{tikzpicture}
+\begin{axis}[labplot,width=.93\linewidth,height=59mm,xmin=0,xmax=6,ymin=0,ymax=.53,
+     xlabel={Common waiting time $t$},ylabel={Singular value},xtick={0,1,2,3,4,5,6},
+     ytick={0,.1,.2,.3,.4,.5},legend pos=north east,legend style={at={(.988,.985)},anchor=north east}]
+\addplot[ink,very thick] table[col sep=comma,x=wait,y=scalar] {data/axis_waits.csv};
+\addlegendentry{Scalar, all six \enspace$\cdot$\enspace tower, middle pair}
+\addplot[teal,very thick] table[col sep=comma,x=wait,y=plus] {data/axis_waits.csv};
+\addlegendentry{Tower, upper pair}
+\addplot[rust,very thick,dashed] table[col sep=comma,x=wait,y=minus] {data/axis_waits.csv};
+\addlegendentry{Tower, lower pair}
+\draw[muted,thin,densely dotted] (axis cs:2,0)--(axis cs:2,.49);
+\fill[teal] (axis cs:2,.4472135955) circle (2pt);
+\fill[ink] (axis cs:2,.2) circle (2pt);
+\fill[rust] (axis cs:2,.0894427191) circle (2pt);
+\end{axis}
+\end{tikzpicture}}
+\newcommand{\warppanel}{%
+\begin{tikzpicture}
+\begin{axis}[labplot,width=.92\linewidth,height=54mm,
+    xmin=0,xmax=.85,ymin=0,ymax=1.5,xtick={0,.2,.4,.6,.8},
+    ytick={0,.3,.6,.9,1.2,1.5},
+    xlabel={Warp parameter $\kappa$},ylabel={Magnitude},
+    legend style={at={(.03,.965)},anchor=north west}]
+\addplot[rust,thick,mark=*,mark size=1.65pt] table[col sep=comma,x=kappa,
+    y expr={abs(\thisrow{second_response})}] {data/warp.csv};
+\addlegendentry{Second response}
+\addplot[teal,thick,mark=square*,mark size=1.6pt] table[col sep=comma,x=kappa,
+    y=commutator_column] {data/warp.csv};
+\addlegendentry{Commutator on the vacuum}
+\addplot[ink,dashed,very thick] table[col sep=comma,x=kappa,
+    y expr={abs(\thisrow{paired_first_response})}] {data/warp.csv};
+\addlegendentry{First response}
+\end{axis}
+\end{tikzpicture}}
+\newcommand{\chronopanel}{%
+\begin{tikzpicture}
+\begin{axis}[labplot,width=.93\linewidth,height=54mm,xmode=log,log basis x=2,ymode=log,
+    xmin=7,xmax=295,ymin=1e-8,ymax=1e3,xtick={8,16,32,64,128,256},
+    xticklabels={$8$,$16$,$32$,$64$,$128$,$256$},ytick={1e-7,1e-5,1e-3,1e-1,1e1,1e3},
+    xlabel={Positive Fourier modes retained},ylabel={Magnitude before rescaling},
+    legend style={at={(.03,.05)},anchor=south west}]
+\addplot[ink,thick,mark=*,mark size=1.8pt] table[col sep=comma,x=cutoff,y=nonchronological] {data/chronological.csv};
+\addlegendentry{Reordered response}
+\addplot[rust,thick,dashed,mark=square*,mark size=1.8pt] table[col sep=comma,x=cutoff,y=early_leakage] {data/chronological.csv};
+\addlegendentry{Maximum on five ordered trials}
+\end{axis}
+\end{tikzpicture}}
+\newcommand{\supportpanel}{%
+\begin{tikzpicture}[x=1cm,y=1cm,every node/.style={font=\sffamily\small}]
+ \draw[muted,thin,->] (.12,0)--(6.1,0) node[right] {$x$};
+ \draw[muted,thin,->] (2.5,-2.05)--(2.5,2.18) node[above] {$t$};
+ \draw[sea,thick,fill=pale,fill opacity=.62] (.65,0)--(2.5,1.85)--(4.35,0)--(2.5,-1.85)--cycle;
+ \draw[teal,very thick,fill=teal!10] (2.7,.25)--(3.22,.77)--(3.74,.25)--(3.22,-.27)--cycle;
+ \draw[teal,densely dashed] (3.22,-.72)--(3.22,1.16);
+ \fill[teal] (3.22,.25) circle (1.9pt);
+ \node[teal] at (3.5,1.44) {$i$};
+ \node[sea] at (1.53,.27) {$j$};
+ \draw[muted,thin,densely dotted] (2.5,-.65)--(3.22,-.65);
+ \draw[ink,thin,<->] (2.5,-.63)--(3.22,-.63) node[midway,below] {$d_{ij}$};
+ \draw[ink,thin,<->] (4.75,-1.85)--(4.75,1.85);
+ \node[ink,right] at (4.79,.32) {$2r_j$};
+ \draw[gridink] (6.65,-1.9)--(6.65,1.9);
+ \node[ink,anchor=west] at (7.08,1.25) {\textbf{Accepted shifts of channel $i$}};
+ \draw[muted,thin,->] (7.12,0)--(13.07,0) node[right] {$t$};
+ \draw[sea,line width=2pt] (7.91,0)--(11.64,0);
+ \draw[sea,fill=white] (7.91,0) circle (2.55pt);
+ \draw[sea,fill=white] (11.64,0) circle (2.55pt);
+ \fill[ink] (9.775,0) circle (1.9pt);
+ \draw[ink,thin,<->] (9.775,.47)--(11.64,.47) node[midway,above] {$w_{ij}$};
+ \node[ink] at (9.775,-.45) {$c_{ij}=\tau_j-\tau_i$};
+ \node[sea] at (10.1,-1.3) {$w_{ij}=r_j-r_i-d_{ij}>0$};
+\end{tikzpicture}}
+
+\newcommand{\costpanel}{%
+\begin{tikzpicture}
+\begin{axis}[labplot,width=.9\linewidth,height=59mm,xmin=0,xmax=11.3,ymode=log,ymin=.4,ymax=35000,
+  xlabel={Window shortening $j$ for $b=2^{-j}$},ylabel={Coefficient cost},
+  xtick={0,1,2,3,4,5,6,7,8,9,10,11},ytick={1,10,100,1000,10000},
+  legend style={at={(.035,.95)},anchor=north west}]
+\addplot[ink,thick,mark=*,mark size=1.8pt] table[col sep=comma,x expr=\coordindex,y=coefficient_cost] {data/window_cost.csv};
+\addlegendentry{Two measured times}
+\addplot[teal,thick,dashed,mark=square*,mark size=1.8pt] table[col sep=comma,x expr=\coordindex,y=lower_bound] {data/window_cost.csv};
+\addlegendentry{Word lower bound}
+\end{axis}
+\end{tikzpicture}}
+
+\newcommand{\densitypanel}{%
+\begin{tikzpicture}
+\begin{axis}[labplot,width=.93\linewidth,height=57mm,xmin=1.5,xmax=24.8,ymode=log,ymin=1e-9,ymax=2,
+  xlabel={Number of shared leading eigenvectors},ylabel={Norm difference},
+  xtick={2,4,6,8,10,12,14,16,18,20,22,24},ytick={1,1e-2,1e-4,1e-6,1e-8},
+  legend style={at={(.035,.065)},anchor=south west,fill=white}]
+\addplot[rust,thick,mark=triangle*,mark size=1.9pt] table[col sep=comma,x=common_prefix,y=output_gap] {data/density_tail.csv};
+\addlegendentry{Decoded block}
+\addplot[ink,thick,mark=*,mark size=1.8pt] table[col sep=comma,x=common_prefix,y=weighted_error] {data/density_tail.csv};
+\addlegendentry{Weighted trace}
+\addplot[teal,thick,dashed,mark=square*,mark size=1.8pt] table[col sep=comma,x=common_prefix,y=trace_error] {data/density_tail.csv};
+\addlegendentry{Trace}
+\end{axis}
+\end{tikzpicture}}
+
+\newcommand{\waitpanel}{%
+\begin{tikzpicture}
+\begin{axis}[labplot,width=.93\linewidth,height=60mm,xmin=0,xmax=33,ymin=0,ymax=2800,
+ xlabel={Number of excited basis vectors $n$},ylabel={Integer scale},
+ xtick={0,4,8,12,16,20,24,28,32},ytick={0,500,1000,1500,2000,2500},
+ scaled ticks=false,legend style={at={(.04,.96)},anchor=north west}]
+\addplot[ink,thick,mark=*,mark size=1.3pt] table[col sep=comma,x=excited_dim,y=max_scale] {data/long_scale.csv};
+\addlegendentry{Largest selected scale}
+\addplot[teal,thick,dashed,mark=square*,mark size=1.1pt] table[col sep=comma,x=excited_dim,y=samples] {data/long_scale.csv};
+\addlegendentry{Distinct scales required}
+\end{axis}
+\end{tikzpicture}}
+\newcommand{\patternpanel}{%
+\begin{tikzpicture}[x=.77cm,y=1cm,every node/.style={font=\sffamily\small}]
+\draw[muted,thin,->](-.9,0)--(16.4,0) node[right]{$t/\ell$};
+\foreach \x/\n/\lab in {0/-12/A,7/-5/B,13/1/F,15/3/G}{
+  \draw[sea,very thick] (\x,-.08)--(\x,.56);
+  \fill[sea] (\x,.56) circle (2pt);
+  \node[anchor=south,sea] at (\x,.62) {$\lab$};
+  \node[anchor=north,muted] at (\x,-.09) {$\n$};
+}
+\draw[rust,very thick] (12,-.08)--(12,.56);
+\fill[rust] (12,.56) circle (2pt);
+\node[anchor=south,rust] at (12,.62) {$X$};
+\node[anchor=north,muted] at (12,-.09) {$0$};
+\draw[sea,thin,<->](.20,.34)--(6.80,.34) node[midway,above]{$7\ell$};
+\draw[sea,thin,<->](7.20,.34)--(11.80,.34) node[midway,above]{$5\ell$};
+\draw[sea,thin,<->](13.14,.34)--(14.86,.34) node[midway,above]{$2\ell$};
+\end{tikzpicture}}

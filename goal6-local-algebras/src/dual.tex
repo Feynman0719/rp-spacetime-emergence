@@ -1,0 +1,69 @@
+\subsection{One fixed cost for both nontriviality and joint generation}\label{sub:unit}
+
+An alternative score gives the exact missing \emph{joint} probability without increasing the cost at all. It also tests nontriviality at each radius with the same preparation and cost. The third problem, cyclicity at a single radius, still uses a limit or a support test.
+
+For the fixed preparation $\sigma=\sum_k w_k\omega_{\xi_k}$ write $\Xi=(\sqrt{w_k}\xi_k)_k\in\HH^{\oplus\N}$. Use $b^{(\infty)}$ for the entrywise action. For $C\ge1$ define
+\begin{equation}\label{eq:dual}
+  J_C(O;\sigma)=\sup_{p\in\E(O)}
+   \left\{\sigma\big(\one-(\one+p^*p)^{-1}\big)-C^2\vac(p^*p)\right\}.
+\end{equation}
+This $J_C$ is scalar, unrelated to a modular conjugation $J_W$. The supremum can be taken over the record polynomials of Proposition~\ref{prop:words} by the same bounded strong-star approximation, now applied to each fixed $p$. The penalty involves a second moment with no inverse. The inverse in the first term has the geometric expansion already given. The supremum is in $[0,1]$.
+
+\begin{theorem}[Exact duality at a fixed cost]\label{th:dual}
+For any normal preparation as above,
+\begin{equation}\label{eq:column}
+ J_C(O;\sigma)=\min\left\{\sum_k\|\sqrt{w_k}\xi_k-x_k\Om\|^2:
+             x_k\in B(O),\quad \sum_k x_k^*x_k\le C^2\one\right\}.
+\end{equation}
+The sum constraint means all finite partial sums obey the bound. In particular a single vector state gives exactly $D_C(O,\xi)^2$. Writing $D=\sqrt{J_C(O;\sigma)}$ gives the quantitative comparison
+\begin{equation}\label{eq:twosided}
+             D^2\le L_O(C^2;\sigma)\le 2D-D^2 .
+\end{equation}
+\end{theorem}
+\begin{proof}
+A column $y=(y_k)$ is feasible, meaning $y_k=x_k\Om$ as on the right, exactly when
+\[
+       \|b^{(\infty)}y\|^2\le C^2\|b\Om\|^2\qquad (b\in\E(O)).
+\]
+One direction follows by commutation. Conversely $b\Om\mapsto b^{(\infty)}y$ defines a map of norm at most $C$ on the closed exterior orbit. Extend by zero on its reducing orthogonal complement. It intertwines the exterior action with its amplification, so each component is in $B(O)$, and its squared norm bound gives the sum constraint. In particular the feasible set is weakly closed in the weakly compact ball $\|y\|\le C$. The minimum exists.
+
+For $a\ge0$ in $\E(O)$ put
+\[
+    F(y,a)=\|\Xi-y\|^2+\ip y{a^{(\infty)}y}-C^2\vac(a).
+\]
+On the ball its supremum in $a$ is the squared error for feasible $y$ and infinity otherwise, by scaling. For fixed $a$ its minimum is attained at $((1+a)^{-1})^{(\infty)}\Xi$ in the ball, with value $\sigma(1-(1+a)^{-1})-C^2\vac(a)$. This follows by completing the square. Every such $a$ equals $p^*p$.
+
+Here is the interchange argument. For a real $r$ strictly below the minimum feasible squared error, the relatively weakly open sets $F(y,a)>r$ cover the ball by weak lower semicontinuity. Take a finite subcover with entries $a_i$. The set of real tuples $s$ for which a common $y$ in the ball has $F(y,a_i)\le s_i$ is upward closed, convex by convexity in $y$, and closed by weak compactness and lower semicontinuity. It omits the tuple $(r,\ldots,r)$. Separate by the vector from this tuple to a nearest point of the set. Its components are nonnegative by upward closure and not all zero. Normalizing them to sum one gives weights $\lambda_i$ with $\inf_y F(y,\sum_i\lambda_i a_i)>r$ by affinity in $a$. Let $r$ increase to the minimum. The other minimax inequality holds by evaluation at any fixed pair, proving \eqref{eq:column}.
+
+For the lower comparison use the effect $a(1+a)^{-1}\le a$ in the linear-penalty test. For the upper use a minimizing column $y$ and an exterior contraction $b$. Write $s=\|b^{(\infty)}\Xi\|\le1$. Then $C\|b\Om\|\ge(s-D)_+$ by the feasibility inequality and contraction. The excess is at most $s^2-(s-D)_+^2$, nondecreasing for $0\le s\le1$. Evaluate at one and use $0\le D\le1$.
+\end{proof}
+
+Both endpoints are attainable in finite algebra examples. For the upper bound at $C=1$ use the diagonal algebra on two atoms, $\Xi=(1,0)$ and $\Om=(\lambda,\sqrt{1-\lambda^2})$ with $0<\lambda<1$. Projection onto the feasible column gives $D=1-\lambda$, and the first atom gives $L=1-\lambda^2$. For the lower bound take the full exterior algebra with a vacuum line and a density diagonal in a basis starting with $\Om$. Its excess is the total complementary weight, also obtained in \eqref{eq:dual} by sending $a$ to infinity on the complement only. These are algebraic tests without spacetime hypotheses.
+
+\head{A noncommuting check}
+For $0\le t\le1/2$ on the first factor of two qubits take the vacuum marginal $\rho$ and preparation marginal $\tau$ given by
+\[
+  \rho=\begin{pmatrix}1/4&1/8\\1/8&3/4\end{pmatrix},\quad
+  a=\diag(t,0),\quad T=\rho-\diag(0,((1+t)^2-1)/4),\quad
+  \tau=(1+a)T(1+a).
+\]
+Here $T>0$ by its determinant, $\Tr\tau=1$ and $\rho,\tau$ do not commute for $t>0$. For any purification column $\Xi$ of $\tau$, $y=(1+a)^{-1}\Xi$ has marginal $T\le\rho$, hence is feasible at $C=1$ in the amplified test. Its squared error $\Tr(a^2 T)=t^2/4$ equals the dual value at $a$, since $a(\rho-T)=0$. At $t=1/2$ one has $J_1=1/16$ and $L_O(1)=\sqrt{26}/16$ from the positive eigenvalue of $\tau-\rho$. Group 19 checks both values and the stacked Gram blocks in \texttt{costs.csv}.
+
+\begin{theorem}[A single score for the two requested conditions]\label{th:unit}
+Under the hypotheses of \tref{th:blind}, for the same faithful $\sigma$ set $j(O)=J_1(O;\sigma)$. Then
+\begin{align}
+ B(O)\ne\C\one &\ \Longleftrightarrow\ j(O)<1-\sigma(P_\Om),\label{eq:unitstrict}\\
+ \lim_{n\to\infty}j(D_n)&=\sigma(\one-E_{\Loc}).\label{eq:unitjoint}
+\end{align}
+Thus nontriviality everywhere together with joint cyclicity is equivalent to \eqref{eq:unitstrict} on $D_{1/n}$ for every $n$ and a zero limit in \eqref{eq:unitjoint}. The scalar threshold at a fixed radius needs no spectral assumption. At every fixed $O$ one has $\inf_{C\ge1}J_C(O;\sigma)=\sigma(\one-E_O)$.
+\end{theorem}
+\begin{proof}
+The column of scalar operators $\alpha_k\one$ with $\alpha_k=\sqrt{w_k}\ip\Om{\xi_k}$ has squared norm $\sigma(P_\Om)<1$ by faithfulness and $\dim\HH>1$. Its cost is $1-\sigma(P_\Om)$ and it is optimal among scalar columns. For a nonscalar algebra take a centered $x\in B(O)$ with $x\Om\ne0$. Some $\xi_k$ has nonzero overlap with it. Change that one entry by a small multiple of $x$ with phase chosen to improve the squared distance. The norm slack makes this feasible. The fixed-region infimum follows by approximating finitely many projected vectors with a common finite column budget and then using the summable tail. Its lower bound is the componentwise projection distance.
+
+For the joint limit write $E=E_{\Loc}$ and $\mathcal R=\bigvee_j B(D_j)$ as in Theorem~\ref{th:blind}. The union acts irreducibly on $E\HH$. Indeed any operator commuting there with its restricted action extends by zero to an element of $\mathcal R'$ since $E$ reduces the union. Its compression is scalar by \eqref{eq:compression}. The restriction is isometric even on finite matrices over the union. Each finite matrix belongs to a matrix algebra over some $B(D_j)$, where the restriction is a faithful star homomorphism by separation at $\Om$.
+
+Fix $m$ and on $E\HH$ take the column $|\sqrt{w_k}E\xi_k\rangle\langle\Om|$ for $k\le m$. Its norm is at most one by the weight sum. The bicommutant theorem and Kaplansky density approximate it strongly by unit columns from the restricted union. To see the norm control, insert the column into a single column of a square matrix with zeros elsewhere. Apply unit-ball density to the norm closure of the matrix union, approximate further in norm by elements of the union and rescale by the maximum of one and their norms. Extract the column. The isometry just proved gives actual unit columns in a common bounded algebra. Their values on $\Om$ approximate the first $m$ projected entries. Pad with zeros and increase $m$. Thus the limiting squared error is at most $\sum_k w_k\|(\one-E)\xi_k\|^2$. The reverse inequality holds for every column at every radius. This proves \eqref{eq:unitjoint} and also proves that formula for nonfaithful preparations.
+\end{proof}
+
+\head{Computing the column cost}
+For $k\le m$ replace $K$ in the first block of \eqref{eq:sdp} by the vertical stack of $m$ matrices $K_k$ and replace the upper left $CG$ by $C\one_m\otimes G$. Use the second block separately for each $K_k$, target $\sqrt{w_k}\xi_k$ and variable $u_k$. Impose \eqref{eq:sdpcomm} for each component. Minimize $\sum_{k\le m}u_k$. The first block bounds the form on the direct sum of $m$ copies of the test space against the single input space. Thus the proof of \tref{th:twoblocks} gives exactly the truncated column cost as the increasing limit in record length. Omitting the other targets changes the cost by at most $\sum_{k>m}w_k$, by dropping components one way and padding with zeros the other way. The two increasing limits can therefore be taken along a common diagonal at fixed radius. The limit in radius comes afterwards. In contrast, $J_1=0$ at a fixed radius requires exact domination of the preparation by the vacuum there. For states of equal mass this means equality on the exterior algebra by \eqref{eq:twosided}. Individual cyclicity need not have this property.

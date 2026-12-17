@@ -1,0 +1,50 @@
+
+\subsection{How many marked couplings?}
+
+There is a different minimum if one counts independently addressable initial interactions and leaves the word length unrestricted. We give an operator construction to separate these resources. It uses a fixed convention for energy intervals and matrix blocks. No auxiliary copy of the laboratory is adjoined.
+
+\begin{theorem}[A sharp distinction between one column and all words]\label{th:single}
+On any $\mathfrak C_m$ the least number of self-adjoint channels possible under \eqref{eq:total} is countably infinite. With arbitrary ordered vacuum words, access to their time shifts and a fixed decoding rule using the recovered spectral projections, one centered self-adjoint contraction $C$ suffices to represent any prescribed countable list of centered self-adjoint contractions $(X_i)$ satisfying \eqref{eq:total}. This one channel can have transfer bounded by $\max(3,m+1)$ in the chosen units. Its all-time words are cyclic. No unmarked rule can identify all such targets. This count places no bound on information capacity.
+\end{theorem}
+\begin{proof}
+In the model \eqref{eq:spectraltype} the translates of $k$ columns span fibrewise at most $k$ dimensions almost everywhere. For example, use pointwise Gram--Schmidt with zero vectors omitted and project the standard basis onto the complement. Some projection is nonzero on a positive-measure subset of a bounded interval and supplies a nonzero orthogonal section. This rules out finite $k$. A countable dense list of small vacuum-to-vector letters as in Theorem~\ref{th:causal} suffices. The sampling examples will also provide the countable upper bound on actual local systems.
+
+For the second assertion partition the nonvacuum space into $H_n=E_n\HH$, $E_n=\Ind_{[m+n,m+n+1)}(H)Q$, $n\ge0$. These spaces are all infinite dimensional and separable. Write $H_* =P\HH$, $E_*=P$. Choose unitaries $S_n:H_n\to H_{n+1}$ and an isometry $S_*:H_*\to H_0$. Write $S_{n,a}:H_a\to H_n$ for the forward composition when $n\ge a$, with $*<0$, including the identity when $n=a$. These are choices made by the encoder, and the reader need not be given them.
+
+Fix once and for all an enumeration of all triples $(i,a,b)$ with $a,b\in\{*,0,1,\ldots\}$ except $(*,*)$ in the last two entries. Recursively assign distinct nonnegative integers $n$ in increasing order with $n\ge a,b$, for example the smallest allowed integer at each step. Define two weighted shifts, first with unit weights,
+\[
+ \begin{aligned}
+       L\big|_{H_a}&=S_a\qquad(a=*,0,1,\ldots),\\
+       D\big|_{H_n}&=S_{n+2,a}\,(E_aX_i E_b)\,S_{n,b}^*
+              \quad(n\text{ assigned to }(i,a,b)).
+ \end{aligned}
+\]
+Use zero for $D$ on unassigned spaces and on the ground line. The formula for $L$ uses one step from $*$ to $0$. Distinct domains have orthogonal output spaces within each shift. Hence both have norm at most one. Set
+\begin{equation}\label{eq:pack}
+                         C=(L+L^*+D+D^*)/4 .
+\end{equation}
+There is no diagonal block. All transfer differences have absolute value at most three on the nonvacuum blocks and at most $m+1$ on the ground block. This proves the band bound and the contraction property.
+
+The forward neighbor blocks of $4C$ recover $S_*,S_n$. They do not overlap the forward two-step blocks. For the assigned triple,
+\begin{equation}\label{eq:unpack}
+                E_a X_i E_b=S_{n+2,a}^*(4E_{n+2}CE_n) S_{n,b}.
+\end{equation}
+The remaining ground-to-ground block is zero by centering. Increasing square partial sums converge strongly to $X_i$, by strong convergence of the summed projections and uniform boundedness of the original operator. For a proposed mark without a known encoder one tests the isometries, the block form, self-adjoint compatibility and contractivity of all finite target corners. Consistent contractive corners give a bounded sesquilinear form on finite vectors, hence a unique contraction and strong corner convergence. Every decoding operation is covariant under the bare gauge.
+
+Finally the closed span of the vacuum words in $C(t)$ contains $\Om$ and reduces $C$ and every $T(t)$, by left multiplication and simultaneous translation of times. Its projection commutes with all decoded operators by spectral calculus and the formulas. By \eqref{eq:total} the span is the whole space. Conversely the complete scalar word law reconstructs this pointed representation by completing the word Gram matrices and translating the time labels. Thus one can perform the decoding in that reconstruction. The lower bound of one follows from Theorems~\ref{th:phase} and \ref{th:many}.
+\end{proof}
+
+\begin{proposition}[Error in reading a finite block]\label{prop:read}
+For two valid encodings at fixed $H$ with $\|C-\widetilde C\|\le\epsilon$, the block at $(i,a,b)$ assigned to $n$ has error at most
+\[
+        4\epsilon\big(1+\ell(n+2,a)+\ell(n,b)\big),
+        \qquad \ell(j,k)=j-k\quad(*=-1).
+\]
+There is no uniform recovery of even one arbitrary target from a finite truncation of the word order.
+\end{proposition}
+\begin{proof}
+Each read step has error at most $4\epsilon$ by compression, and its true and reconstructed norms are at most one. Telescope \eqref{eq:unpack} including the individual steps of the compositions. For the second assertion vary one $X_i$ by adding a small real multiple of a rank-one projection in $H_a$ for arbitrarily large $a$, starting with a total list of small vacuum-to-vector letters. Columns and totality are unchanged. The only differing block of $D$ is assigned to some $n\ge a$. In $k$ steps from the vacuum, time shifts preserve the energy intervals and $C$ crosses at most two adjacent interval spacings per step. If $a>2k$ no word of length at most $k$ changes. The target norm change is fixed and the two lists are inequivalent as named systems by \eqref{eq:total}. Even their third moments can differ if a second channel has a nonzero column in that block. For a fixed third-moment gap over the class, include a second letter coupling the vacuum to the chosen unit vector with a fixed small amplitude.
+\end{proof}
+
+\sthead{What the one-channel result buys.}
+It gives a sharp existential upper bound in a specified model of control. Its band-limited raw future is the whole algebra by Proposition~\ref{prop:analytic}. It cannot itself be a nontrivial standard future letter. The nontrivial step is the comparison and decoding of interventions, which uses the entire energy resolution and unbounded word order. The construction demonstrates why a minimum on the number of primitive operators is uninformative without a rule for their use. It provides no statistical preference for a particular encoded list.

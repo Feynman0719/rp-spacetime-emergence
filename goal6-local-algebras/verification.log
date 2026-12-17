@@ -1,0 +1,74 @@
+Part VI | finite, symbolic and high-precision verification
+Python 3.13.2 NumPy 2.2.4 SymPy 1.13.3 mpmath 1.3.0 working digits 65
+[1] Exterior effects, visible spaces and failure of single-factor tests
+  exterior.csv   3 rows matched
+  Orbit SVD, partial traces, coherent tail, two-factor trap and error bound passed.
+[2] Massless little group, feature tests and two-particle obstruction
+  E(2) composition, radius, J0 average and massless-pair identity passed.
+  No inference of infinite-spin localization from finite angular samples.
+[3] Two deformed exterior fields on a finite shell grid
+  deformation.csv   4 rows matched
+  Repeated momenta give exact grid null vectors. The continuum proof uses null sets.
+[4] Exact integer inclusion strings in realizations of dimensions 2 through 5
+  patterns.csv   6 rows matched
+  Exact witness families and independent generator ranks passed. Counts are lower bounds.
+[5] Free spinors, scalar cell bounds and finite exterior-product identities
+  Majorana matrices, real and imaginary boosts, rational cell bounds and even counts passed.
+[6] Conformal one-particle characters and two Fock trace expansions
+  scalar         u=1/128 scaled_log_Z=2.164646452919 limit=2.164646467422 slope_plus_one=4.000000068
+  Maxwell        u=1/128 scaled_log_Z=4.329095298529 limit=4.329292934845 slope_plus_one=4.000194269
+  integer_tower  u=1/128 scaled_log_Z=8.295397586172 limit=8.295422041147 slope_plus_one=5.000012758
+  heat.csv   18 rows matched
+  growth.csv   6 rows matched
+  Tail estimates control truncation. Floating-point rounding is not interval-certified.
+[7] Independent checks of energy bounds, species growth and an interacting S function
+  species.csv   12 rows matched
+  Towers with gamma=1/2 and 1 and the 1+1 scattering function passed.
+[8] Shell test, warped energy blocks and a nonuniform zero-phase limit
+  warping.csv   14 rows matched
+  Finite rank gaps, two warping signs, Taylor errors and fourth-order contrast passed.
+[9] Actual Banach nuclear norm in the entangled matrix model
+  nuclear.csv   24 rows matched
+  Piecewise nuclear indices agree with decompositions and dual trace witnesses.
+[10] Distances to bounded vacuum orbits and boost-strip identities
+  metric.csv   5 rows matched
+  Disk projections, independent support bounds, chain variation and strip shift passed.
+[11] A polynomial species bound without a single limiting exponent
+  oscillation.csv   7 rows matched
+  Exact integer masses and two sequences of species exponents passed.
+[12] Real singular coordinates and moment-cancelled time-axis modes
+  currents.csv   16 rows matched
+  Coherent polarizations, rational moment ranks, compact tails and angular counts passed.
+[13] Two-dimensional order-three twist and weighted Bose implementation
+  twist.csv   9 rows matched
+  Exterior actions, phases, coherent norm r=0.570902026306,
+  Fock commutator and weighted adjoint identities passed.
+[14] Scalar localized determinants and counts near unit singular value
+  Cutoff identity, two-factor trace estimate, concentration and heat comparison passed.
+[15] Two-list semidefinite hierarchy and the order of the cost limit
+  gram.csv   8 rows matched
+  gram_bounds.csv   5 rows matched
+  Rational Gram matrices, feasible cost witnesses, finite commutants and
+  Taylor lower certificates passed. No floating-point SDP solver was used.
+[16] Wedge directions, analytic damping and the six-boost differential
+  directions.csv   14 rows matched
+  Exact boost products in two frames, reflection, strip signs, power balance
+  and symmetrized spectral derivative passed. The continuum proof is separate.
+[17] Matching real time-axis systems in different dimensions
+  axis.csv   240 rows matched
+  Matched angular and rotation multiplicities through j=50 for a=1..5.
+  275 vanishing moments and 55 nonzero controls passed.
+  These tests concern the decomposition, not equality of the full nets.
+[18] Modular resolvents, noncommuting intermediate projections and volume
+  M_2 nontracial graph rank 8 over the reals, commutator rank 2. Zero extensions passed.
+  M_3 nontracial graph rank 18 over the reals, commutator rank 2. Zero extensions passed.
+  readings.csv   16 rows matched
+  Real indicator projections give nonsingular moment matrices for d=3..6.
+  The geometric calibration is a separate model, without a spectrum condition.
+[19] A single cost, noncommuting densities and adjoint response blocks
+  costs.csv   9 rows matched
+  Primal and dual values coincide exactly on a noncommuting two-state family.
+  Stacked norm blocks, third residual, two endpoints and graph minima passed.
+PASS  All finite checks and table comparisons passed.
+Scope  External theorems, infinite-dimensional model hypotheses and file protection
+       are outside this suite. See ASSUMPTIONS.md, PROOF_INDEX.md and audit/.

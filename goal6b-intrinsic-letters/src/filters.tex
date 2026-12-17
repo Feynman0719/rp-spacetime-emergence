@@ -1,0 +1,107 @@
+\section{Prediction, energy transfer and changes of dynamics}\label{sec:filters}
+
+\subsection{The future test and its failure modes}
+
+The following form of the previous record theorem is our interface with H05 and R05. A positive clock for a single setting is denoted by $V(t)=\exp(\ii tG)$. It need not be the lab clock. In the record space put $v_A=(A-\vac(A))\Om$ and let
+\begin{equation}\label{eq:pred}
+  \gamma_n(A)=\sup_{\substack{B=B^*,\ \text{polynomial at times }>n\\v_B\ne0}}
+      \frac{|\re\ip{v_A}{v_B}|}{\|v_B\|}.
+\end{equation}
+The empty supremum is zero. This is the norm of the projection onto the closed real predictor span. The best squared error in that span is $\|v_A\|^2-\gamma_n(A)^2$ by orthogonality. Thus the remote-future condition is the loss of predictive power for each fixed centered Hermitian target.
+
+\begin{inputthm}[Ground records and half-sided translations]\label{in:pred}
+For a bounded stationary word law with adjoints, joint positivity of every order, normalization, the operator bounds on all polynomial vectors, simultaneous shift invariance, joint time continuity and nonzero centered variance, work in its cyclic word representation. Require the response
+\[
+ \int_0^T (1-t/T)\,\im\vac(A^*\alpha^G_t A)\rd t\ge0
+\]
+at one fixed $T>0$ for every complex polynomial, and $\gamma_n(A)\to0$ for every self-adjoint polynomial. These tests are equivalent to positivity of $G$, a simple fixed line and the standard proper type $\hsm$ future conclusion of \cite[R01--R05, H01--H05, F06]{IV}. For a positive clock with simple fixed line and all-time totality, decay alone is equivalent to separation. For each nonzero centered self-adjoint vacuum excitation of one such future, the normalized scalar spectral law of $G$ is $w(p)\rd p$ with
+\begin{equation}\label{eq:log}
+      \int_0^\infty\frac{\log w(p)}{1+p^2}\rd p>-\infty .
+\end{equation}
+This last assertion is \cite[H06, P08]{IV}, applied on the single vector's cyclic spectral space.
+\end{inputthm}
+
+In particular this is a test after specifying the couplings. In V.5b the entire wedge unit ball at any setting passes. A mass gap in the rest energy is compatible with that fact. A gap in $G$ above the vacuum would contradict \eqref{eq:log}. The next elementary obstruction does not need the spectral logarithm.
+
+\begin{proposition}[A band limit has the wrong implication]\label{prop:analytic}
+If the time orbit of each letter has real analytic matrix coefficients on the real line, the future algebra at each cut equals the all-time algebra. This includes bounded clocks and arbitrary bounded letters with compact transfer spectrum at the clock, even with different cutoffs for different letters. Under a simple stationary ground vector and all-time totality the latter algebra is $\B(\HH)$.
+\end{proposition}
+\begin{proof}
+If $b$ commutes with all late letters and adjoints, every matrix coefficient of the commutator vanishes on a half-line and is real analytic. It vanishes everywhere. Take commutants again. For bounded $G$ the exponential series gives entire orbits. For compact transfer one can either assume the scalar Fourier distributions have compact support or use the spectral block version in \eqref{eq:transfer} below with an exact cutoff for large gaps. In the former case, pair the distribution with a smooth cutoff equal to one near its support times $\ee^{\ii z p}$. Its convergent exponential series with all derivatives on the compact support gives the entire extension. In the latter case, first take vectors with bounded spectral support. Approximate both exponentials by step multipliers on energy intervals of small mesh. Nonzero matrix elements can involve only differences within the cutoff plus twice the mesh. Integrate against Schwartz functions with frequency support compactly outside the cutoff interval, then pass to the limit by boundedness. Approximation of arbitrary vectors now gives the same distributional support.
+
+For the last assertion let $\mathcal R$ be the all-time algebra and $b\in\mathcal R'$. For $x\in\mathcal R$ the function $\ip{x^*\Om}{V(t)b\Om}$ equals $\ip{b^*\Om}{V(-t)x\Om}$ by commutation with the translated $b$. Its frequencies are both nonnegative and nonpositive, so it is constant by uniqueness of finite measures. Cyclicity gives $b\Om$ fixed, hence proportional to $\Om$. Commuting through $\mathcal R$ gives scalar $b$ and the bicommutant theorem finishes the proof.
+\end{proof}
+
+\begin{counterexample}[Almost identical records, opposite prediction]\label{ce:copy}
+Start from any nontrivial standard future with bounded letters generating it at all cuts and simple ground state. Duplicate one letter, scaling both copies to have norm at most $1/2$. Replace the second by its value plus $\epsilon Q$, $0<\epsilon\le1/2$. Every future of the new family is $\B(\HH)$. Both linear responses and all vacuum two-point functions are unchanged. Every fixed word of length $k$ in contractions changes by at most $k\epsilon$ in operator norm.
+\end{counterexample}
+\begin{proof}
+The two copies recover $Q$ at every cut by subtraction, so the future contains $P$ and the original cyclic future $M$. The operators $xPy^*$, $x,y\in M$, span a weakly dense space by cyclicity. Since $Q\Om=0$ the two-point assertion follows, and telescoping gives the word estimate. Any vector $\xi\perp\Om$ is the vacuum vector of the centered self-adjoint $|\xi\rangle\langle\Om|+|\Om\rangle\langle\xi|$ in the new future. Self-adjoint polynomial approximation on the vacuum follows by the bicommutant theorem and bounded strong-star approximation. Thus $\gamma_n(A)=\|v_A\|$ there for every $n$. The added term has zero energy transfer. Any failure of a uniform estimate here persists with all polynomial energy regularity of the original letters.
+\end{proof}
+
+There is a second instability even among systems whose standard future tests all pass. Input~\ref{in:massive} gives arbitrarily close finite records of reverse systems on which joint bounded generation takes opposite values. The failure in Counterexample~\ref{ce:copy} already occurs before asking about bounded regions.
+
+\begin{proposition}[A stable class of changes]\label{prop:filter}
+Let real predictor spaces $K_b,\widetilde K_b$ for two records in the same vacuum representation satisfy $K_{b+\delta}\subseteq\widetilde K_b\subseteq K_{b-\delta}$ for all $b$, for a fixed $\delta<\infty$. For centered vectors $v,\tilde v$ with distance at most $\epsilon$,
+\[
+ \|P_{K_{b+\delta}}v\|-\epsilon
+ \le\|P_{\widetilde K_b}\tilde v\|
+ \le\|P_{K_{b-\delta}}v\|+\epsilon .
+\]
+Such inclusions follow for full predictor spaces from the corresponding letter substitutions by bounded strong-star limits of words using times displaced by at most $\delta$ in either direction of substitution. They preserve a zero remote intersection. In particular a common finite time memory with an inverse of finite memory has this stability.
+\end{proposition}
+\begin{proof}
+The norm of a real orthogonal projection is nondecreasing with its range on each vector and is $1$-Lipschitz in that vector. In the substitution case the corresponding algebra inclusions follow on taking strong closures and moving endpoints by continuity. Passing to their self-adjoint vacuum closures gives the real inclusions. Intersect over all cuts. For example add to one channel the convolution of an unchanged second channel against a real $L^1$ kernel in $[-\delta,\delta]$. Subtraction is the inverse. The strong integrals are bounded limits of sums by continuity and integrability. Causal filters with support in $[0,\delta]$ in both substitutions even give identical futures.
+\end{proof}
+
+\subsection{A sharp regularity threshold}
+
+The next criterion controls transfer between arbitrary low and high energy sectors. It is stronger than controlling the energy of $X\Om$ alone. Let $F:[0,\infty)\to[0,\infty)$ be finite nondecreasing and Borel. For a specified nonnegative generator $K$ write $P_I^K$ for its spectral projections. We ask for a finite constant $C_X$ independent of $E,\lambda\ge0$ such that
+\begin{equation}\label{eq:transfer}
+       \sup_{E\ge0}\|P^K_{[E+\lambda,\infty)}X P^K_{[0,E]}\|
+             \le C_X\exp[-F(\lambda)] .
+\end{equation}
+For self-adjoint operators the reverse transfer follows by adjunction.
+
+\begin{theorem}[Exact boundary for rapidly decreasing transfer]\label{th:weight}
+Let $M$ be a standard future of Input~\ref{in:pred}.
+\begin{enumerate}
+ \item Take $K=G$. If $\int_1^\infty F(p)p^{-2}\rd p=\infty$, every self-adjoint member of $M$ satisfying \eqref{eq:transfer} is scalar. The same holds for $K$ strongly commuting with $G$ when $0\le G\le cK$ in their joint calculus for some finite $c>0$. This includes rest energy for a null setting of \mrk{W}.
+ \item If the integral is finite, then \eqref{eq:transfer} with $K=G$ is compatible with a strong-star dense set of self-adjoint contractions in the unit ball of $M_{\sa}$. They can be chosen norm smooth under time. For $K=H_{\rm geom}$ in \mrk{W}, the conclusion holds for each rest wedge as well. For a bounded diamond and rest time, the approximants to a given operator can be taken in any prescribed slightly larger diamond. All localization claims concern the indicated realization.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+\emph{Necessity.}
+Strong commutation preserves the simple zero eigenspace of $G$, so $K\Om=k_0\Om$ for some $k_0\ge0$. Take $c=1$ for $K=G$. If $v=QX\Om\ne0$, use $E=k_0$ in \eqref{eq:transfer}. For $p>2ck_0$ the joint bound gives
+\[
+    \|P^G_{[p,\infty)}v\|^2\le\|P^K_{[k_0+p/(2c),\infty)}X\Om\|^2
+        \le C_X^2\ee^{-2F_*(p)},\qquad F_*(p)=F(p/(2c)).
+\]
+Thus $\int\ee^{F_*}w\rd p<\infty$ for the probability density in \eqref{eq:log}. Indeed for large $u$ the set $F_*>u$ is an upper ray of probability at most $C_X^2\ee^{-2u}/\|v\|^2$ by exhaustion by closed rays. Integrate this tail bound. Now $\log w\le\ee^{F_*}w-F_*$ contradicts \eqref{eq:log} since rescaling preserves divergence. Hence $v=0$, giving scalarity by separation.
+
+\emph{The operator estimate for a box.}
+Let $f_d$ be the uniform probability density on $[-d,d]$, $d>0$. For any $X$ write $X_f=\int f(t)\ad(\ee^{\ii tK})X\rd t$ in the strong sense. A block $Y=P^K_{[E+\lambda,\infty)}X P^K_{[0,E]}$ is averaged to a block of norm at most
+\begin{equation}\label{eq:box}
+           \min(1,1/(d\lambda))\,\|Y\| \qquad (\lambda>0).
+\end{equation}
+For a proof truncate the upper spectral space at a finite ceiling first. Write $A=K_{\rm high}-E$, $B=K_{\rm low}-E$ on the two cut spaces. The average $Y_d$ satisfies
+\[
+        A Y_d-Y_d B=
+        Z=\frac{\ee^{\ii d A}Y\ee^{-\ii d B}-
+                 \ee^{-\ii d A}Y\ee^{\ii d B}}{2\ii d}.
+\]
+Integration of the derivative of $\ee^{-sA}Y_d\ee^{sB}$ on $s\ge0$ gives
+$Y_d=\int_0^\infty\ee^{-sA} Z\ee^{sB}\rd s$ because $A\ge\lambda$, $B\le0$. Thus $\|Y_d\|\le\|Z\|/\lambda$. The trivial contraction bound and strong increase of the ceiling give \eqref{eq:box}. This avoids treating pointwise scalar Fourier decay as an operator multiplier bound.
+
+\emph{Arbitrarily short smoothing.}
+For integers $j\ge j_0$ convolve uniform boxes of half-width $d_j=2^{1-j}$, each repeated
+\[
+         m_j=j^2+\lceil F(2^{j+1})/\log 2\rceil
+\]
+times. The sum $\sum_j m_j d_j$ is finite by integrating the nondecreasing function on successive dyadic intervals, and tends to zero as $j_0\to\infty$. Finite convolutions converge weakly to a probability of that support radius. For instance on continuous functions of a common compact interval, adding the remaining tail changes the average by at most the modulus of continuity at the tail radius. The Fourier transform decreases faster than every power. On $2^j\le|\lambda|\le2^{j+1}$ the $j$th boxes alone give a bound $2^{-m_j}$ by $|\sinc(d_j\lambda)|\le1/2$. Fourier inversion with arbitrary powers of frequency gives a real nonnegative $C_c^\infty$ density $f$. By \eqref{eq:box}, composition and the same block argument give \eqref{eq:transfer} for $X_f$, enlarging $C_X$ on the initial finite interval. One may separate just the $j$th boxes from all the other probability factors by convolution. Translating the kernel in $L^1$ and differentiating shows norm smoothness of $X_f$.
+
+\emph{Localization.}
+For $K=G$ translate the narrow kernel so it lies entirely in positive times, without changing the estimate. Inward invariance keeps it in $M$. For a rest wedge move $X$ inward by a small spatial translation along its axis, then smooth in physical time by less than that distance. Every translate stays inside the original wedge by isotony. In a diamond, choose the support so its time translates are contained in the larger diamond. In each case the operators tend strongly-star to $X$ as the shifts and widths shrink, by strong continuity on vectors. They preserve self-adjointness, the mean and any original bound.
+\end{proof}
+
+For $F(\lambda)=\lambda^\alpha$, $\alpha>0$, the exact threshold is $\alpha<1$. For $F(\lambda)=\lambda/\log^\nu(2+\lambda)$ at large $\lambda$ the test is $\nu>1$, using a nondecreasing modification on a compact interval. A finite commutator norm at every derivative order is possible. A common estimate with a divergent logarithmic integral would eliminate the desired nonscalar probes. In the convergent regime one can repeat the construction in every reverse system, including the massive deformation and the infinite-spin net. For any fixed $F$ and strong-star separability a countable dense set suffices. Rescale individual letters by nonzero constants if a common upper cost is needed, keeping the calibration. This does not change the generated algebras. Energy regularity restricts a representative while leaving the reverse class intact.

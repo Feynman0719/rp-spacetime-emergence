@@ -1,0 +1,54 @@
+Part VI | Local reproduction with the recorded toolchain
+
+1. Finite calculations and numerical tables
+PASS  All finite checks and table comparisons passed.
+Identical archived log verification.log 776334aa3cf88ccae4cbd878924bfccaf7e7df3ff95d96b8bb0157972a37ab9e
+
+2. Fresh compilation of each local Lean module and axiom audit
+PASS  120 theorems in 20 modules
+Identical archived log lean/AxiomAudit.log 9b10857bfbe644b4186819ad98642f4d24718fe76fdc9c8fa6f14cfd09298ee1
+
+3. TeX build with fixed dates and three passes
+Output written on .scratch/tex/Technical-VI.pdf (78 pages, 862795 bytes).
+Output written on .scratch/tex/K-VI.pdf (11 pages, 376045 bytes).
+Identical archived PDF Technical-VI.pdf 117dc622088e747636bd984cc404064f50910c79a3addeea3a22b52439947166
+Identical archived PDF K-VI.pdf d64426249178fa6e90e9466ae790503390e54292ade48e9bc3531b36fa70fcd8
+
+4. Proof index, pages and source positions
+Part VI statement tags 96 in 12 numbered sections
+Ledger classes Conditional 3, Counterexample 7, Definition 1, Direct 44, Direct on free input 4, Direct on model 8, Direct using classification 1, External 12, External application 2, Mixed 14
+PASS  All statement tags, page numbers and file positions match the TeX sources.
+
+5. PDF destinations, fonts, text and page margins
+Part VI | PDF and render checks
+Python 3.13.2 pypdf 6.7.5 Pillow 11.3.0
+pdftoppm version 26.11.0
+Technical-VI.pdf 117dc622088e747636bd984cc404064f50910c79a3addeea3a22b52439947166
+  All printed statement headings match their destinations.
+  78 A4 pages, 61 bookmarks, 15 embedded fonts
+  96 statement targets, 501 internal links, 16 distinct source URLs
+  Rendered all 78 pages at 110 dpi. Minimum clear edges in mm (left, top, right, bottom)
+  27.25 14.55 27.02 13.16
+K-VI.pdf d64426249178fa6e90e9466ae790503390e54292ade48e9bc3531b36fa70fcd8
+  11 A4 pages, 10 bookmarks, 14 embedded fonts
+  0 statement targets, 0 internal links, 5 distinct source URLs
+  Rendered all 11 pages at 110 dpi. Minimum clear edges in mm (left, top, right, bottom)
+  27.02 14.78 27.25 13.16
+PASS  PDF checks completed. The program does not assess mathematical correctness.
+
+6. Markdown targets, paper cross-references and numerical inventory
+Local Markdown links 283 including PDF pages 101 and source positions 96
+External Markdown links 29 not requested during offline replay
+Matching TeX page assignments and PDF destinations 96
+Lean map 120 theorems in 20 modules
+Verification coverage 19 groups, 18 tables, 416 data rows
+PASS  Internal release documentation checks completed.
+
+7. Replay of saved filesystem observations only
+Protection evidence | 25 roots, 5358 baseline paths, 3141 changed, 1645 unavailable.
+Offline report and saved differences agree. Full preservation is not certified.
+
+PASS  Calculation logs, local Lean compilation, PDF rebuilds and release checks agree.
+WARNING  The saved observations include protected-path changes and unavailable names.
+The last step verifies their reporting only. It does not visit the protected paths.
+The full analytical arguments and imported theorems require mathematical review.

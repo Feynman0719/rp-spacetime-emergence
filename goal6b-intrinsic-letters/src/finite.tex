@@ -1,0 +1,35 @@
+
+\subsection{A finite and quantitative version}
+
+\begin{theorem}[A stable finite protocol at a known spectrum]\label{th:finite}
+Let there be $n\ge1$ distinct positive energies with known finite multiplicities, besides the simple vacuum. Write $E_p$ for the projection at energy $p$. Use $N$ centered self-adjoint contractions and, in each positive-energy eigenspace, a square basis $F_p$ consisting of columns $E_p X_i\Om$ with specified indices. Assume its least singular value is at least $\sigma>0$. This choice is possible for some $\sigma$ under \eqref{eq:total}. List the distinct energy differences $\Lambda$, including zero, and let $D=|\Lambda|$. Choose $\tau>0$ such that $\exp(\ii\tau\lambda)$ are distinct for $\lambda\in\Lambda$. Put
+\begin{equation}\label{eq:vand}
+    V_{l\lambda}=\exp(\ii l\tau\lambda),\quad 1\le l\le D,
+    \qquad \kappa=\max_\lambda\sum_l |(V^{-1})_{\lambda l}| .
+\end{equation}
+Use the chronological data $R(X_i,\alpha_s X_j)$ and $S(X_i,\alpha_s X,\alpha_{s+t}X_j)$, where $X$ is any channel and each gap runs through $\tau,2\tau,\ldots,D\tau$.
+
+Suppose two such systems on the same spectrum, with the same basis indices and lower bound, have entrywise discrepancies at most $\epsilon_1,\epsilon_2$ for these two data sets. In a single gauge matching the vacua and time groups, each corresponding channel pair satisfies
+\begin{equation}\label{eq:finiteerror}
+ \begin{aligned}
+          \|X-\widetilde X\|&\le n b+\sqrt n\,e,\\
+      f&=\frac{N\kappa\epsilon_1}{2\sigma},\qquad
+      e=\frac{\sqrt N\kappa\epsilon_1+f}{\sigma},\qquad
+      b=\frac{N\kappa^2\epsilon_2+2\sqrt N f}{\sigma^2}.
+ \end{aligned}
+\end{equation}
+In particular the ideal data on this grid are complete.
+\end{theorem}
+\begin{proof}
+The coefficient of $\exp(\ii p s)$ for $p>0$ in $R$ is $\ii\ip{X_i\Om}{E_pX_j\Om}$. Write $\xi_i=X_i\Om$ and $c(t)=[X,\alpha_t X_j]\Om$. Since the inner commutator is skew-adjoint, $S$ is $-2\re\ip{\xi_i}{T(s)c(t)}$. Its coefficient at $(p,q)$ for $q\ge p>0$ is
+\begin{equation}\label{eq:shell}
+                   -\ip{E_p\xi_i}{X E_q\xi_j} .
+\end{equation}
+Indeed at output $p$ the subtracted term $E_p T(t)X_j T(-t)X\Om$ has frequencies $p-r$ with $r>0$ since $X$ is centered. Even $q=p$ is therefore accessible. Both variables have frequencies in $\Lambda$. The matrix in \eqref{eq:vand} is invertible by the Vandermonde formula, since the nodes are distinct and nonzero. Inverting one and two variables bounds the respective coefficient errors by $\kappa\epsilon_1$ and $\kappa^2\epsilon_2$. No time reversal or infinite average occurs here.
+
+At each positive energy choose the polar gauge of the basis matrix, so $F_p$ is positive definite and $F_p^2$ is its observed Gram matrix. These identifications use just one direct-sum unitary. The two positive square roots differ by at most $f$. In fact the squared matrices differ by at most $N\kappa\epsilon_1$ using the maximum entry. For $A,B\ge\sigma\one$ the solution $Y=A-B$ of $AY+YB=A^2-B^2$ has norm at most $\|A^2-B^2\|/(2\sigma)$ by integrating $\exp(-tA)(A^2-B^2)\exp(-tB)$ from zero to infinity. The measured Gram column against a basis differs by at most $\sqrt N\kappa\epsilon_1$. Subtract the basis change, bound the column norm by one and invert the basis to get error at most $e$ in $E_p\xi_i$.
+
+For the pair of bases at $p,q$, formula \eqref{eq:shell} gives $F_p^* X F_q$ to within $N\kappa^2\epsilon_2$ in norm between the data sets. Each basis has norm at most $\sqrt N$. Changing the two bases costs at most $2\sqrt N f$ by telescoping. Invert both and take adjoints for $p>q$ to get block error at most $b$. An $n$ by $n$ operator block matrix of that entry bound has norm at most $nb$ by Cauchy--Schwarz. The two vacuum corners together form a self-adjoint off-diagonal matrix of norm equal to the norm of its column, at most $\sqrt n\,e$. The mean is fixed. This proves \eqref{eq:finiteerror}.
+\end{proof}
+
+For integer energies and distinct differences modulo $D$, one can take $\tau=2\pi/D$ and $\kappa=1$ by Fourier orthogonality. Near aliasing of frequencies or a nearly dependent set of columns can make \eqref{eq:finiteerror} ineffective. Neither a spectral truncation error nor a bound on preparation of infinite-dimensional modular projections is included. Finite-dimensional systems themselves have no proper future by Proposition~\ref{prop:analytic}.

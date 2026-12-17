@@ -1,0 +1,61 @@
+
+\subsection{Small perturbations have different meanings}
+
+\begin{proposition}[Finite-time continuity]\label{prop:duhamel}
+For a bounded self-adjoint change $H_\lambda=H+\lambda V$ and contractions $X_j,Y_j$ with $\|X_j-Y_j\|\le\epsilon_j$, a word at times $t_j$ has change of vacuum mean at most
+\begin{equation}\label{eq:duhamel}
+       2\|\Om_\lambda-\Om\|+\sum_j\big(\epsilon_j+2|\lambda|\,|t_j|\,\|V\|\big).
+\end{equation}
+One may use the same prepared vector. If $H\ge gQ$, $g>0$, and $\delta=|\lambda|\|V\|<g/2$, the perturbed ground vector can be chosen with
+$\|\Om_\lambda-\Om\|\le\sqrt{2}\delta/(g-\delta)$.
+For a bounded time-dependent change replace $|\lambda|\,|t_j|\|V\|$ by the integral of its norm between $0$ and $t_j$.
+\end{proposition}
+\begin{proof}
+For the autonomous case differentiate the product of the two evolutions in the Duhamel formula on the common domain, then extend by density. The difference of the unitaries is at most $|t|\,|\lambda|\|V\|$. For a strongly measurable perturbation of integrable norm, the interaction-picture integral equation follows by summing its time-ordered iterates, bounded by the exponential series. The propagator is unitary by the adjoint equation and uniqueness. The integral norm bound follows from the equation without the exponential loss. Conjugation costs two such differences. Telescope the products and change the two external unit vectors.
+
+For the ground statement, the perturbed spectrum is bounded below by $-\delta$ and its infimum is at most $\delta$ by the vacuum test. Its spectral subspace below $g/2$ is nonzero and has dimension at most one, since any subspace of dimension two contains a unit vector perpendicular to $\Om$, of expectation at least $g-\delta$. Hence it gives a simple eigenvector with energy $e$ of modulus at most $\delta$. Project its eigenvalue equation with $Q$ and invert $H-e$ on $\Ho$ to obtain $\|Q\Om_\lambda\|\le\delta/(g-\delta)$. Choose phase for nonnegative overlap and use $1-c\le1-c^2$ for $0\le c\le1$.
+\end{proof}
+
+\begin{counterexample}[There is no open ball of stable ray clocks]\label{ce:gap}
+For any simple positive clock $G$ with a standard nontrivial future, $G+\lambda Q$, $\lambda>0$, has the same eigenvectors at zero and is an arbitrarily small bounded change. No new choice of all-time total letters can give a standard future at that clock.
+\end{counterexample}
+\begin{proof}
+There is a gap $(0,\lambda)$ and the spectral logarithm \eqref{eq:log} fails for every nonzero centered vector. Alternatively Borchers scaling from a standard inward action would dilate the nonzero positive spectrum by every positive factor. A nonempty positive spectrum with a gap cannot be invariant under these dilations.
+\end{proof}
+
+The perturbation $\lambda Q$ is deliberately global. A nontrivial bounded perturbation inside a separating algebra cannot annihilate the vacuum, or even leave its line fixed. Indeed $V\Om=c\Om$ there implies $V=c\one$. Thus combining exact preservation of the vacuum and nontrivial local autonomous perturbations without a new state would be inconsistent. A different statement for genuine local controls is useful.
+
+\begin{proposition}[A finite pulse inside a future]\label{prop:cocycle}
+Let $\alpha^G_t(M)\subset M$ for $t\ge0$, with standard $M$ and a proper inclusion at positive times. For bounded self-adjoint $V\in M$ let $G_\lambda=G+\lambda V$. For $t>0$,
+\[
+       W_t=\exp(\ii tG_\lambda)\exp(-\ii tG)\in M,\qquad
+       \ad\exp(\ii tG_\lambda) M=W_t\alpha_t^G(M)W_t^*\subsetneq M .
+\]
+Hence actual inclusion and its properness persist at every such $t>0$. The equality at $t=0$ is understood. A time-ordered pulse whose interaction-picture factors lie in $M$ also gives an inner unitary there. If a finite pulse has ended and the later observable family is $\ad W$ of the unperturbed one, all late stationary record conclusions hold with the transported vector $W\Om$ and transported clock $WGW^*$.
+\end{proposition}
+\begin{proof}
+The product defining $W_t$ solves $W_t'= \ii\lambda W_t\alpha_t^G(V)$ with $W_0=1$ on vectors. All bounded time-ordered terms belong to $M$ by strong closure and inward invariance. Their norm bounds are $(|\lambda|t\|V\|)^k/k!$. The same argument uses an integrated bound for a pulse. Inner conjugation inside $M$ preserves properness. For the last statement all vacuum word values agree after transport. Keeping the old state fixed would require a new stationarity and prediction check.
+\end{proof}
+
+\subsection{Pointer and reversible algebras}
+
+\begin{proposition}[A reversible algebra alone gives no cut]\label{prop:pointer}
+Let a detector supply a von Neumann algebra $C$ invariant under both signs of time. Using all of $C$, or any family generating it already at zero, gives a constant future. This applies to the full reversible algebra of the following finite dephasing dynamics, with self-adjoint noise operators $L_j$,
+\[
+          \mathcal L(X)=\ii[H,X]-\tfrac12\sum_j[L_j,[L_j,X]] .
+\]
+In matrix dimension $d$ the fixed algebra is $\{H,L_j\}'$. The algebra of elements with constant Hilbert--Schmidt norm under the forward semigroup is
+$C=\{\alpha_t(L_j):t\in\R,\text{ all }j\}'$.
+\end{proposition}
+\begin{proof}
+Every translate generates $C$ if the original list does, which proves the first assertion. Along the semigroup trajectory $X(s)$,
+\[
+     \frac{\rd}{\rd s}\|X(s)\|_2^2=-\sum_j\|[L_j,X(s)]\|_2^2
+\]
+by cyclicity of trace. Constancy forces every commutator to vanish, and then uniqueness of the remaining differential equation gives $X(s)=\alpha_s(X(0))$. Analyticity in finite dimension extends commutation to all real $s$. This is exactly the stated commutant condition, which conversely suffices. For a fixed operator the remaining Hamiltonian commutator must also vanish. The algebra $C$ is time invariant by its formula.
+\end{proof}
+
+For a qubit with $H=\diag(0,1)$, a noise matrix $\diag(1,-1)$ leaves the diagonal algebra fixed. Noise $\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$ instead has conjugates spanning both transverse Pauli matrices and leaves only scalars reversible. Thus selecting a noise coupling introduces a mark. Neither conclusion gives a half-sided cut. Infinite-dimensional noise models with unbounded couplings need separate analysis. We use only the first assertion there.
+
+\sthead{Balance of evidence.}
+A zero remote predictor is necessary and sufficient for standardness under the stated word hypotheses. It passes every ordinary reverse example. Exact band limitation rejects even the preferred cases. Fast but subexponential transfer in the integrable regime admits dense families on both sides. Local perturbations of a specified algebra can preserve isotony without selecting the algebra or the new vacuum. We next change the available input by allowing observed interactions between probes.

@@ -1,0 +1,126 @@
+\section{What survives when all local operators disappear}\label{sec:obstructions}
+
+\begin{counterexample}[The three reverse encodings]\label{ce:three}
+The free massive neutral scalar, the canonical Bose field of a massless irreducible continuous-spin representation, and their tensor product all satisfy the ordinary four-dimensional input. Their bounded algebras are respectively cyclic, scalar, and nontrivial with a proper joint vacuum space.
+\end{counterexample}
+\begin{proof}
+Use the free wedge constructions of V.5c and \cite[Prop.~9.1 and Cor.~9.2]{LMR}. For the ordinary scalar, the smeared one-particle space of every open double cone has dense complex span by \lref{lem:positive} below. The corresponding Weyl operators applied to the vacuum are total. Indeed, a vector orthogonal to the resulting exponential vectors gives an entire function of any finite list of real field parameters after removal of the Gaussian. Its Taylor coefficients vanish. Polarization on real linear combinations and complex linearity then annihilate every symmetric tensor power. These operators belong to every containing wedge. For the continuous-spin field the cited corollary gives $\C\one$ for every bounded intersection, even though spacelike cone intersections are cyclic.
+
+Tensor products preserve \eqref{eq:wedge} by the tensor product commutant and modular formulas. Nonnegative energy with one vacuum in each factor gives one vacuum for the sum. If $x$ lies in the product intersection, every normal slice on the first factor belongs to every continuous-spin wedge containing $O$. Thus all such slices are scalar. Taking any normal state on the second factor defines $a$ with $x=a\otimes\one$, since product vector functionals separate operators. A reverse slice gives $a\in B_{\rm sc}(O)$. The converse inclusion follows directly, so
+\begin{equation}\label{eq:spectator}
+ B_{\otimes}(O)=B_{\rm sc}(O)\Ot\C\one,\qquad
+ E_O=E_{\Loc}=\one_{\rm sc}\otimes P_{\Om_\infty}.
+\end{equation}
+In particular \emph{every} mixed bounded-region vacuum moment agrees with the scalar theory. The mixed wedge moments need not agree. The same slice proof works for any second net with scalar intersections.
+\end{proof}
+
+\begin{lemma}[Positive-energy continuation]\label{lem:positive}
+If $\ip{\eta}{U(a)\xi}$ vanishes on a nonempty open set of translations it vanishes everywhere. For the positive massive scalar shell, restrictions $f^+$ of Fourier transforms of real test functions in any nonempty open set have dense complex span in the one-particle space.
+\end{lemma}
+\begin{proof}
+For any future timelike $e$, the generator $P(e)$ is nonnegative. The function of $z$ at $a+ze$ extends boundedly to the upper half-plane with continuous boundary values by spectral integration. A boundary interval of zeros gives zero on the line by reflection and analytic uniqueness. Saturate the open set along a basis of timelike vectors, one at a time. For the second assertion, orthogonality for a fixed compactly supported test function persists under small translations. The first assertion and Fourier uniqueness of the finite measure with density $\bar\eta f^+$ on the shell give $\bar\eta f^+=0$ almost everywhere. Real bumps with sufficiently small support have nonzero transform near any prescribed momentum. A countable subcover proves the claim.
+\end{proof}
+
+\subsection{A massive obstruction with unchanged modular data}
+
+The next example distinguishes absence of continuous spin from localization even when the full vacuum representation, all mass multiplicities and all modular unitaries and conjugations are kept fixed. We use the field-generated wedge algebras in \cite{Lech}. This specifies the model without identifying two constructions merely because their two-point functions coincide.
+
+\begin{inputthm}[Lechner's field construction]\label{in:deform}
+Work on the symmetric Fock space of a real scalar of mass $m>0$ in four dimensions, with the usual vacuum and representation. Take a smooth phase $\chi$ with $\chi(0)=1$, $\overline{\chi(t)}=\chi(-t)=\chi(t)^{-1}$, polynomial bounds on each derivative and one-sided Fourier support as in \cite[Def.~3.4]{Lech}. In the paper's notation $\chi=R$. For a unit spatial direction $u$ use the admissible matrix with longitudinal parameter $\kappa>0$ and zero transverse parameter,
+\[
+ Q_u(q^0,\mathbf q)=\kappa(\mathbf q\cdot u,q^0u).
+\]
+In particular $\chi(t)=\exp(\ii t)$ is allowed in that convention. For a wedge $b+W_u$, $W_u=\{x:\mathbf x\cdot u>|x^0|\}$, real test functions supported there have self-adjoint smeared fields $\phi_u(f)$ whose exponential groups lie in that wedge algebra. The field only connects adjacent particle sectors. On the vacuum $\phi_u(f)\Om=f^+$, independent of $u$. For the annihilation part the map from sector $n$ to $n-1$ is
+\begin{equation}\label{eq:annih}
+ \sqrt n\int \overline{f^+(q)}
+   \prod_{\ell=1}^{n-1}\chi(Q_u q\cdot p_\ell)\,
+        \psi_n(q,p_1,\ldots,p_{n-1})\rd\mu_m(q),
+\end{equation}
+where $\mu_m$ is invariant shell measure in the one-particle normalization. A simultaneous Fourier sign change conjugates the phases and leaves the argument intact. The net is isotone, covariant, standard and wedge dual. The wedge $J$ and $\Delta$ coincide with the undeformed scalar ones. These are the inputs from \cite[eqs.~(3.28), (4.20)--(4.25), Props.~5.1, 5.3, Thm.~5.2]{Lech}. We use equality with the undeformed modular data, fixing the sign by \eqref{eq:wedge}.
+\end{inputthm}
+
+\begin{lemma}[Two different phase products]\label{lem:phase}
+If $\chi$ in Input~\ref{in:deform} is nonconstant and $u,v$ are orthogonal spatial unit vectors, the two products in \eqref{eq:annih} for $u$ and $v$ differ almost everywhere in the $n$ shell variables for each $n\ge2$.
+\end{lemma}
+\begin{proof}
+First $\chi$ is real analytic. For completeness, choose the Fourier sign so the supporting half-line is positive (or reflect the real variable). Let $F(x,y)$ be the Poisson extension of $\chi$ for $y>0$. It is bounded and continuous up to the line locally, since the Poisson kernels are an approximate identity and $\chi$ is bounded and continuous. In the Fourier variable $\lambda$ away from zero its multiplier is $\exp(-y|\lambda|)$. This identity follows by testing against smooth compactly supported frequency functions away from zero and applying Fubini to the integrable kernel. Thus $G=(\partial_x+\ii\partial_y)F$ has distributional Fourier support in $\{0\}$ on every horizontal line. Its supremum on that line is at most $C/y$ by scaling the integrable first derivatives of the kernel. Such a bounded $G$ is constant in $x$. Indeed convolving with $r^{-1}k(\cdot/r)$, with $k$ Schwartz and $\hat k=1$ near zero, leaves it fixed and bounds its $x$-derivative by $r^{-1}\|k'\|_1\|G\|_\infty$. Let $r\to\infty$. Harmonicity gives $(\partial_x-\ii\partial_y)G=0$, so $G$ is constant and the bound at infinity makes it zero. Now $F$ is holomorphic and extends locally across the line by $1/\overline{F(\bar z)}$ on the other side. Continuity and unit modulus on the line justify this gluing by Morera's theorem.
+
+The shell is the analytic graph $q^0=(m^2+|\mathbf q|^2)^{1/2}$ with positive smooth measure density. The difference is analytic and nonzero somewhere. Put $q$ and $p_2,\ldots,p_{n-1}$ at rest, and vary $\mathbf p_1$ along $u$. The two factors reduce to $\chi(t)$, with $t$ ranging over $\R$, and $1$. A nonzero real analytic function on a connected Euclidean space has a null zero set. One proof on boxes uses the isolated-zero theorem in one variable and Fubini. Choose an interior slice in the last variable on which the function in the other variables is not identically zero. By induction almost every remaining line has a nonzero value at that slice. Analytic continuation and a countable cover give the claim, applied to the squared modulus of the difference.
+\end{proof}
+
+\begin{theorem}[Trivial bounded intersections for the massive deformation]\label{th:massive}
+Under Input~\ref{in:deform}, if $\chi$ is nonconstant, $B(O)=\C\one$ for every bounded double cone. In particular no test depending only on $(U,\Om,\{J_W,\Delta_W\}_W)$ can separate joint generation or even nontriviality from failure on the V.5b class.
+\end{theorem}
+\begin{proof}
+\emph{Two common exterior field tests.}
+For a fixed bounded $O$ take two translated wedges $Y=b+W_u$ and $Z=c+W_v$ with orthogonal $u,v$ such that $O\subset Y'\cap Z'$ and $Y\cap Z$ has nonempty interior. For example take $b,c$ far enough along their respective positive spatial axes. Points at time zero far in the $u+v$ direction lie in both wedges. For $A\in B(O)$ and real $f$ supported compactly in $Y\cap Z$, wedge locality makes $A$ commute with the two exponential groups. Differentiation at zero on $\Om$ gives, for $\psi=A\Om$,
+\[
+ \psi\in\Dom\phi_u(f)\cap\Dom\phi_v(f),\qquad
+ \phi_u(f)\psi=A f^+=\phi_v(f)\psi .
+\]
+No assertion about the domain of a product of these unbounded fields is needed.
+
+\emph{Even sector.}
+The unitary $(-1)^N$ preserves every wedge algebra, since it changes the sign of the fields. Suppose $A$ is even and subtract its vacuum expectation. Now $\psi_0=\psi_1=0$. If $\psi_{n-2}=0$ for $n\ge2$, project the displayed identity to sector $n-1$. Only \eqref{eq:annih} applied to $\psi_n$ survives on each side. This step is valid even if $\psi$ has infinite mean number. Test against finite-particle vectors in sector $n-1$ and move each self-adjoint field to that vector. The sector maps and their adjoints are bounded for each fixed $n$ by the usual $\sqrt n\|f^+\|$ estimate, directly from Cauchy--Schwarz and $|\chi|=1$.
+
+Thus the contraction in $q$ of the phase difference times $\psi_n$ vanishes for all such $f^+$. This product is square integrable. By \lref{lem:positive} the complex span of the test vectors is dense, and contraction is continuous into the remaining sector. Equivalently all simple-tensor pairings vanish. The product vanishes almost everywhere. By \lref{lem:phase}, $\psi_n=0$. Induction leaves just the subtracted scalar. Separation for a containing wedge implies that every even element of $B(O)$ is scalar.
+
+\emph{Odd sector.}
+Consider the algebraic union of all bounded algebras. It is directed, invariant under translations and parity, and its even subalgebra is scalar. For two odd elements $a\ne0$ and $b$, write $aa^*=c\one$ and $a^*b=d\one$. Then $c>0$ and $cb=da$, simply because $(aa^*)b=a(a^*b)$. Thus the odd subspace has dimension at most one. A nonzero odd element would give a nonzero translation-invariant line $\C a\Om$ orthogonal to $\Om$. A line affords a character, hence a joint momentum eigenvector. In positive particle sectors the total momentum has no atoms. Indeed, at fixed other momenta, a specified total spatial momentum fixes the first momentum to a single point of zero measure. Fubini excludes any such vector. The odd part therefore vanishes. Taking $\chi=1$ recovers the cyclic scalar example of Counterexample~\ref{ce:three}.
+\end{proof}
+
+\head{Boundary of the argument}The input includes the actual fields, their common vacuum vectors and their sector maps. The proof does not extend to an arbitrary warped algebra or to dimension two by changing symbols. It requires two different nonopposite exterior directions. The earlier obstruction of Buchholz--Lechner--Summers \cite[Lem.~4.6]{BLS} concerns simultaneous cyclicity for two intersections over an identity neighborhood. The scalar conclusion above uses the additional field structure. No priority claim is made.
+
+\begin{corollary}[A second invisible factor without massless particles]\label{cor:massivetensor}
+Tensor an ordinary positive-mass scalar with the massive deformation of \tref{th:massive}. One obtains a mass gap, finitely many stable single-particle species of spin zero and the same bounded vacuum system as the first scalar, with $E_{\Loc}<\one$.
+\end{corollary}
+\begin{proof}
+Apply the slice argument of \eqref{eq:spectator}. The representation is the tensor product of two positive-mass free representations. The mass of each multiparticle configuration is at least the sum of the constituent masses by the reverse timelike triangle inequality. There is no massless particle spectrum.
+\end{proof}
+
+\subsection{Which extra correlations are decisive here?}
+
+\begin{proposition}[A fourth-order test in the deformation family]\label{prop:four}
+Fix the two exterior wedges of \tref{th:massive} and any nonempty open set $X$ in their overlap. For real $f,h\in C_c^\infty(X)$ put $V_w(t,f)=\exp(\ii t\phi_w(f))$ and define
+\begin{equation}\label{eq:four}
+ \mathcal C(f,h)=\lim_{t\to0}\lim_{s\to0}
+ \frac{\|(V_u(t,f)-V_v(t,f))(V_u(s,h)-\one)\Om\|^2}{t^2s^2}.
+\end{equation}
+Within Input~\ref{in:deform} the following are equivalent.
+\begin{enumerate}
+ \item $\mathcal C(f,h)=0$ for every such pair.
+ \item $\chi=1$.
+ \item Some bounded intersection is nontrivial.
+ \item Every double cone is cyclic.
+\end{enumerate}
+In contrast all two-field vacuum pairings, including different directions, coincide for all $\chi$.
+\end{proposition}
+\begin{proof}
+The inner limit is a norm derivative on the vacuum with fixed bounded left multiplier. Its vector before that multiplier is $\ii h^+$. The outer derivative exists on this one-particle vector and gives
+$\mathcal C(f,h)=\|(\phi_u(f)-\phi_v(f))h^+\|^2$.
+The term in the vacuum sector cancels. The creation difference on the one-particle space is bounded for fixed $f$. If the score is always zero, density of the complex span of the $h^+$ makes that difference the zero map. Its adjoint is the annihilation difference from sector two for that $f$. Vanishing for all $f$ would then force every symmetric two-particle vector to vanish by the $n=2$ contraction argument of \tref{th:massive} for a nonconstant phase. This is impossible. A constant phase is one by normalization. Conversely the undeformed fields agree and the other equivalences follow from \tref{th:massive} and Counterexample~\ref{ce:three}. Two-field pairings are just inner products of the common one-particle vacuum vectors.
+\end{proof}
+
+The numerator in \eqref{eq:four} expands into ordered vacuum words of length at most four in bounded letters. The limits and the quantification over test functions remain essential. The assertion depends on a specified generator family. It is not an invariant test of general wedge nets with arbitrary alphabets. It shows explicitly how the reverse encoding in V.5b can carry a restriction absent from the modular unitaries, even without determining any $B(O)$ first.
+
+\begin{theorem}[Instability at finite precision]\label{th:instability}
+Let $\chi_\lambda(x)=\exp(\ii\lambda x)$ for $\lambda\ge0$ at fixed $\kappa>0$. Every fixed finite mixed word of the field exponentials and their adjoints converges strongly, together with its adjoint, to the free word as $\lambda\downarrow0$. Vacuum matrix elements converge as well, also with fixed Poincar\'e transports interspersed. Yet $E_{\Loc}(\lambda)=P_\Om$ for every $\lambda>0$, while $E_{\Loc}(0)=\one$.
+
+More generally, for any finite list of contractions from specified free wedges, one can choose contractions from the corresponding deformed wedges reproducing any prescribed finite set of their ordered vacuum moments to any positive error for all sufficiently small $\lambda>0$. The same letters can be reused in the different records.
+\end{theorem}
+\begin{proof}
+On every fixed sector the phase multipliers in \eqref{eq:annih} converge strongly by dominated convergence. The annihilation operator there is a fixed bounded contraction against $f^+$ times the normalization and the multiplier. Its adjoint has the reversed factorization, so the creation operator also converges strongly on its sector. For a vector $\zeta$ supported in sectors up to $n$, every fixed power converges by the finite-sector bounds. Uniformly in $\lambda$,
+\[
+  \|\phi_{u,\lambda}(f)^k\zeta\|\le
+     (2\|f^+\|)^k\sqrt{(n+k)!/n!}\,\|\zeta\| .
+\]
+Indeed, on sectors up to $j$ each of the two parts has norm at most $\sqrt{j+1}\|f^+\|$. The exponential series on $\zeta$ thus converges absolutely and uniformly on compact parameter intervals by the ratio test. It equals the unitary exponential by the spectral theorem, for example by the Taylor remainder on the imaginary axis. This proves convergence on a dense set and hence everywhere by unitarity. Use both signs of the parameter, covariance, and uniform boundedness in products. The projection statement follows from \tref{th:massive}.
+
+For the unit-ball assertion let $x$ be one of the free contractions, $0<r<1$, and
+\[
+ a=rx(\one-r^2x^*x)^{-1/2},\qquad F_1(p)=p(\one+p^*p)^{-1/2}.
+\]
+Then $F_1(a)=rx$. Approximate $a$ strongly-star by uniformly bounded polynomials in its wedge generators by Kaplansky density followed by norm approximation. Continuous functional calculus on bounded positive intervals preserves this convergence by polynomial approximation. Therefore $F_1$ of these polynomials approximates $rx$ strongly-star and consists of contractions. Send $r$ toward one. Choose finitely many polynomial formulas simultaneously at zero so the moment errors are less than half the tolerance. Keep the formulas fixed in the deformed generators. Their norms before $F_1$ are bounded by coefficient sums independently of $\lambda$, and $F_1$ gives contractions in the respective wedges. Strong-star convergence now gives the remaining half of the tolerance.
+\end{proof}
+
+Thus no acceptance rule containing a positive-radius neighborhood of finitely many such scalar vacuum records can certify even a single nontrivial bounded intersection throughout this input class. This obstruction concerns finite accuracy and freely chosen V.5b letters. It leaves room for exact identities, calibrated constraints on a complete family, or a priori uniform estimates on all words.

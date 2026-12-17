@@ -1,0 +1,188 @@
+\clearpage
+\subsection{Stable readout with one binary reference and long waits}\label{sub:longwait}
+
+We can prescribe the vacuum column, even in an arbitrarily thin bounded energy interval, while varying the energy transfer on other inputs. Here one fixed binary reference measures an arbitrary unknown with a stable inverse. The price is access to arbitrarily late times and large energy transfers. We use just one pattern of five times.
+
+On $\mathfrak C_m$ fix any unit $f\in\Ho$ and the nonempty space
+\[
+ \mathcal R_f=\{R=R^*=R^{-1}:R\Om=f\}
+\]
+with the strong operator topology. All its members have zero vacuum mean and the same two-point law $\ip f{T(t-s)f}$ at $s,t$. For a positive integer $\ell$ write $v_j=T(j\ell)v$ and $R_j=\alpha_{j\ell}R$ within that experiment. Set
+\begin{equation}\label{eq:timepattern}
+   A=R_{-12},\qquad B=R_{-5},\qquad F=R_1,\qquad G=R_3,\qquad C=[F,G].
+\end{equation}
+With one unknown $X=X^*$ at zero the following fourth derivative is chronological. The factor $\ii^4$ is one.
+\begin{equation}\label{eq:onecurve}
+              \Phi_\ell(X)=\vac\big([A,[B,[X,C]]]\big).
+\end{equation}
+A common shift makes all times nonnegative. Only their common scale changes.
+
+\begin{lemma}[Two calibrations of the same response]\label{lem:swaps}
+Write $u=f_{-12}$, $v=f_{-5}$, $w=BA\Om$. Then
+\begin{equation}\label{eq:fourpulse}
+ \Phi_\ell(X)=2\re\big(\ip w{XC\Om}+\ip{Cw}{X\Om}
+                    -\ip u{XCv}-\ip{Cu}{Xv}\big).
+\end{equation}
+Fix a unit $g\perp\Om$. At a chosen scale prescribe one of the following rows for the \emph{same time-zero} $R$. A double arrow interchanges the two indicated unit vectors, including the phases shown. In either row $R$ fixes $f_j$ for $j=-13,-15,-6,-8$.
+\begin{align}
+ \mathrm{q}:\quad & f_{-7}\leftrightarrow g_5,\qquad
+         f_2\leftrightarrow g_{-1},\qquad f_{-2}\leftrightarrow -g_{-3},
+                  \label{eq:qrow}\\
+ \mathrm{v}:\quad & f_{-7}\leftrightarrow-\ii g_5,\qquad
+         f_2\leftrightarrow f_{19},\qquad f_{-2}\leftrightarrow f_{17},
+                      \notag\\
+        & g_{-1}\leftrightarrow f_9,\qquad g_{-3}\leftrightarrow\ii f_7 .
+                  \label{eq:vrow}
+\end{align}
+The resulting responses are, respectively,
+\begin{equation}\label{eq:slots}
+       4\big(\ip g{Xg}-\vac(X)\big),\qquad
+       4\re\ip g{X\Om}.
+\end{equation}
+With norm error at most $\eta$ in each indicated action and exact $R\Om=f$, the error in either formula is at most $36\eta\|X\|$.
+\end{lemma}
+\begin{proof}
+Expand the two outer brackets against the self-adjoint $[X,C]$ and move the skew-adjoint $C$ to the other slot. This gives \eqref{eq:fourpulse}. In both rows $F,G$ fix $u,v$, so $Cu=Cv=0$. In the first row $w=g$, $FG\Om=g$, $GF\Om=-g$. Since $FG,GF$ are inverses, $C\Om=2g$ and $Cg=-2\Om$.
+In the second row $w=-\ii g$ and $FG\Om=GF\Om=f_{20}$. The last two swaps give $Fg=f_{10}$ and $Gg=\ii f_{10}$. Involution gives $Cg=2\ii g$, so $Cw=2g$. This proves \eqref{eq:slots}.
+
+For approximate actions $w$ costs $\eta$, $C\Om$ costs $2\eta$ and $Cu,Cv$ each cost $4\eta$, by telescoping the two products of contractions. In the first row $Cg$ costs $2\eta$ by taking inverses, in the second at most $4\eta$ by applying $F,G$ twice. Hence $Cw$ costs at most $6\eta$ since $\|C\|\le2$. The four terms in \eqref{eq:fourpulse} thus cost at most $(4+6+4+4)\eta\|X\|$ before doubling.
+\end{proof}
+
+\begin{theorem}[A stable fourth-order measurement on one time pattern]\label{th:longwait}
+In each $\mathcal R_f$ there is a dense $G_\delta$ of references for which the two values \eqref{eq:slots} are limits of \eqref{eq:onecurve} at unbounded positive integer scales for every unit $g\in\Ho$. The scales can be chosen independently of $X$, with convergence uniform on its unit ball. There is also an explicit example for which the two values are read \emph{exactly}, at designated scales for a countable dense sphere.
+
+In particular for $Z=X-Y-\vac(X-Y)\one$ and
+$\delta=\sup_{\ell\ge1}|\Phi_\ell(X)-\Phi_\ell(Y)|$,
+\begin{equation}\label{eq:stablefourth}
+        \frac{\delta}{16}\le\|Z\|\le
+                   \frac{1+\sqrt5}{8}\,\delta.
+\end{equation}
+The right inequality holds even using just the two calibrated rows on the dense sphere, with the supremum taken on these rows or their limits. Its constant is sharp for that restricted comparison. The mean is separate. Among finite reference families the response order is optimal even without requiring stability.
+\end{theorem}
+\begin{proof}
+\emph{Exact implementation.}
+Work with the energy realization \eqref{eq:spectraltype}. Partition $(m,\infty)$ into consecutive intervals of length $2\pi$, up to endpoints. In each multiplicity coordinate on each interval take the basis
+$(2\pi)^{-1/2}\exp(\ii nE)$, $n\in\mathbb Z$, supported on that interval. Integer translations in time shift these Fourier indices. Take $f$ to be the index-zero vector on the first interval and first coordinate. Take a countable dense list of normalized finite combinations, including $f$, in $\Ho$. We may repeat each target arbitrarily often. Interchange $\Om,f$. For each request $(g,\mathrm{q})$ or $(g,\mathrm{v})$ take a fresh scale $\ell>2(1+N+K)$, where $N$ bounds all previous absolute indices and $K$ bounds the absolute indices in $g$.
+
+All the specified vectors in that row, including the four fixed ones, have disjoint Fourier supports, distinct from the old supports. Indeed each lies within $K$ indices of a different nonzero integer multiple of $\ell$. Thus every indicated two-dimensional exchange has an orthonormal pair, and the pairs for all requests and the vacuum exchange are mutually orthogonal. Define $R$ by their Hilbert direct sum, with identity on the remaining space. This is one self-adjoint unitary. The choice of scales and the entire operator are independent of any unknown coupling.
+
+\emph{Generic implementation.}
+The space $\mathcal R_f$ is completely metrizable, being closed in the strong unit ball. A complete metric comes from evaluation on a countable total list. Strong limits preserve products here by the uniform bound and preserve self-adjointness by matrix elements. For each target in a countable dense sphere, each row, every positive rational tolerance and every integer lower bound on the scale, require the finitely many prescribed actions to hold within strict tolerance at some larger integer scale. Each such requirement is open by evaluation.
+
+To prove density take a reference $R_0$ and the finitely many vectors specifying any basic neighborhood. Retain its action on their span together with their $R_0$-images and $\Om,f$. This is a finite-dimensional invariant space. For every $\xi\in\Ho$, $T(t)\xi\to0$ weakly as $|t|\to\infty$ by absolute continuity and Fourier decay of integrable functions. For example approximate the scalar densities in $L^1$ by step functions of bounded support. In either row all the integer multipliers of $\ell$ are distinct and nonzero. Consequently projection off the retained space changes each specified vector by $o(1)$ and the projected Gram matrix tends to the identity. Gram--Schmidt in the complement changes the vectors by another $o(1)$, by continuity at an orthonormal Gram matrix. On these new vectors perform the exact exchanges and fixed actions. Extend by identity on the rest of the complement. The new reflection agrees with $R_0$ on the retained space and meets the requirement for sufficiently large $\ell$.
+
+Baire's theorem yields a dense $G_\delta$ meeting all requests. For every unit $g$ use successively closer targets and tolerances going to zero with increasing scales. The errors in \eqref{eq:slots} due to changing $g$ by $\epsilon$ are at most $8\epsilon\|X\|$ by telescoping. Apply Lemma~\ref{lem:swaps}. This argument even allows $f$ supported in any given narrow bounded energy interval of positive length.
+
+\emph{Norm and order.}
+Taking the supremum in the two rows gives precisely $4s$ and $4r$ for $s=\|QZQ\|$ and $r=\|Z\Om\|$, by self-adjointness and the available phases. Apply \eqref{eq:metersnorm}. The two-dimensional matrix with entries $0,r,r,r$ on the vacuum and one excited unit vector has norm $(1+\sqrt5)r/2$ and both row suprema $4r$. It can be scaled to be a contraction. Conversely each of the sixteen words in \eqref{eq:onecurve} has absolute difference at most $\|Z\|$ after centering. The lower bound on the necessary order follows from Theorem~\ref{th:reference} and infinite multiplicity. The argument requires no comparison between two unknowns within one measurement.
+\end{proof}
+
+\begin{theorem}[Two finite kicks when the unknown is only a readout]\label{th:kickonly}
+Use the references constructed in Theorem~\ref{th:longwait}, with row $\mathrm{q}$ including the prescribed early actions. The new $X$ need never be used as a perturbation. Measure its mean after two kicks of the known binary letter at $-12\ell,-5\ell$, then read out $X$ at time zero. Gains $(\pi/2,\pi/2)$ and the four pairs $(\pm\pi/4,\pm\pi/4)$ suffice, with the signs independent. If the mean without kicks and all these expectations for $X,Y$ differ by at most $\epsilon$, then
+\[
+                              \|X-Y\|\le4\epsilon.
+\]
+One kick cannot suffice for every bounded readout, even allowing arbitrary strengths and times, with any fixed finite family of finite-outcome controls.
+\end{theorem}
+\begin{proof}
+Write $Z=X-Y$, now without centering. Use the adjoint-action convention of \sref{sec:tomo}. At gains $\pi/2$ the measured difference is $\ip{BA\Om}{ZBA\Om}$. Row $\mathrm{q}$ or its limiting version gives $|\ip g{Zg}|\le\epsilon$ throughout the excited unit sphere, so $\|QZQ\|\le\epsilon$. For a reflection $D$,
+\[
+  \ad\exp(\ii\pi D/4)Y-\ad\exp(-\ii\pi D/4)Y=\ii[D,Y]
+\]
+by expanding the exponentials. The signed sum of four experiments is therefore
+\[
+ -\vac([A,[B,Z]])=-2\re\ip{BA\Om}{Z\Om}+2\re\ip{u}{Zv}.
+\]
+Its modulus is at most $4\epsilon$. Since $u,v\in\Ho$ are units, the second term costs at most $2\epsilon$. Thus $\|QZ\Om\|\le3\epsilon$ by row $\mathrm{q}$ and all phases of $g$. The block diagonal part of $Z$ has norm at most $\epsilon$ by the additional mean. The off-diagonal part has norm $\|QZ\Om\|$ by squaring, proving the estimate.
+
+After just one kick the state vector belongs to the closed span of all time translates of the controls' spectral projections applied to the vacuum. There are only finitely many starting vectors. This gives a proper subspace by infinite multiplicity, so the projection onto its orthogonal complement and zero are indistinguishable. Two finite kicks can include two occurrences of each reflection in a mean, which is consistent with the order-four lower bound for derivatives.
+\end{proof}
+
+\sthead{Entrywise implementation.}
+For the exact version row $\mathrm{q}$ directly measures the quadratic form at a requested unit $g$. For the column, choose the dense list closed under the additional requests $(f_{-12}\pm f_{-5})/\sqrt2$ for every assigned scale. These are normalized finite Fourier sums as the two indices are distinct. An enumeration of all normalized nonzero finite combinations with rational complex coefficients already includes these requests. The difference of their two quadratic forms is $2\re\ip u{Xv}$. Together with the four signed observations this returns $\re\ip g{X\Om}$ exactly. Include $\ii g$ for its imaginary part. Complex polarization of the quadratic form supplies the excited matrix elements. This procedure uses only the known reference as the driving interaction. Its two waits can be very long.
+
+\begin{proposition}[What a short experiment or a small drift can hide]\label{prop:longcost}
+The following limitations hold on $\mathfrak C_m$.
+\begin{enumerate}
+ \item In every $\mathcal R_f$ the references unable to identify all unknowns even at all orders are strongly dense. All the successful references just constructed have $b(\lambda)=1$ for every $\lambda>0$ in Lemma~\ref{lem:wordtail}.
+ \item For any finite fixed list of bounded references and any fixed order, a bounded time horizon precludes a uniform inverse into operator norm. The same holds for a bounded number of finite kicks with bounded gains and a final readout.
+ \item For the explicit example one can have a difference of eight in \eqref{eq:onecurve} after an arbitrarily small positive Hamiltonian perturbation preserving the given vacuum. At fixed time and with fixed $H$, an error $\epsilon$ in operator norm in the reference itself costs at most $64\epsilon\|X\|$ in \eqref{eq:onecurve}, uniformly in the times for contractions.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+For (i) keep the finite invariant piece in the density proof above and put identity on the entire complement. The span of all time translates of that piece is a proper reducing space for time, by spectral multiplicity. It is also invariant under the new reference and all its shifts because the change from identity has range in the finite piece. Use Theorem~\ref{th:reference}. Conversely given $\lambda$ and any tolerance, truncate $f$ in energy at $E$ with smaller error. Row $\mathrm{q}$ sends $T(-7\ell)f$ by $R$ arbitrarily close to $T(5\ell)g$ for a unit $g$ supported above $E+\lambda$, allowing approximation in the explicit case. This proves the supremum assertion. Norm continuity of the orbit is therefore impossible, even with a compact-energy vacuum column.
+
+For (ii) put the first time at zero by stationarity. The reference words of bounded length from the vacuum give a compact set of vectors, by joint strong continuity on compact time boxes and finiteness of the names. Include adjoints. The projections onto energies above $\Lambda$ tend to zero uniformly on this set by finite nets and the contraction bound. Comparing such a projection with zero as the unknown gives arbitrarily small differences in every measured word, by using the exterior strings as in Proposition~\ref{prop:refunstable}. For the final readout the same compactness applies to the prepared vectors, since the exponentials also depend continuously on bounded gains. For reflections all gains reduce modulo $2\pi$.
+
+For (iii) repeat the column request $\mathrm{v}$ for $g=f$ on unbounded scales. Use $X=|f\rangle\langle\Om|+|\Om\rangle\langle f|$. At $H+\gamma Q$ all fixed-time references are conjugated by $\exp(\ii t\gamma Q)$ at their respective times $t$. Excited-to-excited actions in the table stay fixed. Hence $w$ becomes $\exp(-12\ii\ell\gamma)(-\ii f)$, $Cf=2\ii f$ persists and $C\Om$ becomes a multiple of $f_{20}$ killed by $X$. Both shifted exterior columns are still killed by $C$. Formula~\eqref{eq:fourpulse}, with the actual new columns, gives $4\cos(12\ell\gamma)$. Take $\gamma=\pi/(12\ell)$. The norm-error assertion follows by replacing four reference factors in each of sixteen words, one factor at a time.
+\end{proof}
+
+\sthead{Scope of this selection criterion.}
+The lower bound in \eqref{eq:stablefourth} controls the forward error. The upper bound applies to the difference of actual laws with the reference fixed. It requires uniform control across the indicated scales. The two-kick version uses finite-strength means, avoiding the need to estimate a derivative of an unknown interaction. Neither experiment selects a target apparatus from the state. A calibration of $R$ and the ability to measure a candidate $X$ remain independent resources. One can even choose a band-limited $f$, where the linear-response gap screen discards $R$ by analyticity of the column. The apparatus need not itself be among the retained letters.
+
+
+\begin{figure}[htbp]
+\centering\patternpanel
+\caption{The five slots in one record. The left two pulses prepare a column. In the derivative protocol $X$ is the third kick, $F$ the fourth and $G$ the final readout. The finite-kick protocol stops at $X$ and uses it as a readout. Each blue label is a time shift of the same binary control.}
+\label{fig:slots}
+\end{figure}
+
+\sthead{Which stability is measured?}
+For fixed $R,H$, two data sets within a uniform noise budget $\eta$ of the same readings differ by at most $2\eta$ in the comparison norm. Equation~\eqref{eq:stablefourth} thus bounds the diameter of the compatible centered operators by $(1+\sqrt5)\eta/4$. The same argument for Theorem~\ref{th:kickonly} gives $8\eta$ on the full operators if the mean has the same error. The hypotheses concern errors in the observed quantities, with no statistical model for achieving such a budget. A single finite set of waits cannot justify one on the entire sequence.
+
+\clearpage
+\subsection{How long must the waits be for a finite matrix?}\label{sub:address}
+
+The previous explicit scale choice was deliberately simple. It may grow exponentially in the number of measurements. We give a different implementation that is efficient in the number of integer time steps. It still presupposes a reference that can make arbitrary energy transfers.
+
+\begin{proposition}[Sharp sample count and a linear bound on the time scale]\label{prop:scale}
+Fix $n\ge1$ of the excited Fourier basis vectors above. In addition to the mean,
+\[
+                   J=n(n+2)
+\]
+scalar samples of \eqref{eq:onecurve} are necessary and sufficient to determine the compression of an arbitrary Hermitian unknown to those vectors and $\Om$. One fixed reflection can realize this with integer scales at most $290J$. For any nested enumeration of the basis a single reference can achieve $580J$ simultaneously at every $n$ and still give the dense-sphere comparison in Theorem~\ref{th:longwait}. The constants on scale are upper bounds only. The count assumes a predetermined list of linear measurements.
+
+For response discrepancies at most $\epsilon$ on the chosen $J$ samples, the corresponding compression of the centered difference has operator norm at most
+\begin{equation}\label{eq:finiteaddress}
+                       \sqrt{n(8n-3)}\,\epsilon/4.
+\end{equation}
+For these particular samples a linear dependence on $n$ cannot be avoided.
+\end{proposition}
+\begin{proof}
+There are $(n+1)^2$ independent real coordinates in the compression, varying on a ball even for contractions supported there. The mean gives one and each response is a real linear functional. This proves the lower bound including the need for at least $J$ distinct positive integer scales.
+
+Take row $\mathrm{q}$ at each $e_i$ and both $(e_i+e_j)/\sqrt2,(e_i+\ii e_j)/\sqrt2$ for every $i<j$. Take row $\mathrm{v}$ at $e_i,\ii e_i$. These are $n^2$ and $2n$ samples respectively. Polarization gives all entries, without any restriction on the action off the compression. The centered diagonal and each real coordinate of the vacuum column cost at most $\epsilon/4$. For the real and imaginary parts of an off-diagonal entry one also subtracts the average of two diagonal entries, giving $\epsilon/2$. Summing the squares of the entry bounds gives \eqref{eq:finiteaddress} by the Hilbert--Schmidt estimate. For $n>1$ the excited matrix with zeros on the diagonal and all ones off it, extended by zero on the rest, has norm $n-1$ and largest response four on these samples. Scale down to obtain contractions.
+
+\emph{Avoiding collisions.}
+Each basis address to be used or fixed in one request consists of a cell, a multiplicity label and a Fourier index $p\ell+k$, where the nonzero integer $p$ is the subscript in that row. Let $S_j$ count addresses in request $j$, starting at $j=1$. If $g$ has $d$ Fourier terms then $S_j$ is at most $11+3d$, including the four fixes. Within one shifted vector its original addresses are distinct. Any possible collision between different vectors of a row excludes at most one scale since the multipliers differ. Each old address, including that of $f$, can exclude at most one scale for each new address. Thus the number of forbidden integers is bounded by
+\[
+               S_j\left(1+\sum_{i<j} S_i\right)+\binom{S_j}{2}.
+\]
+Use the first available scale starting at $j$. For the requested matrix entries $S_i\le17$, so the scale is at most $j+17(1+17(j-1))+136\le290j$. The fixed vector $f_{-13}$ at one scale cannot reuse its address from an earlier scale. In particular the scale cannot repeat. After any finite list, add the remaining dense-sphere requests recursively by the same finite exclusion rule.
+
+For the simultaneous assertion order the matrix requests by their last basis index, inserting at most one extra request after each. The extra list enumerates the dense sphere in both rows with repetitions. Charge the matrix requests their actual sizes, at most $14$ since only row $\mathrm{q}$ uses two terms. Insert the next extra request as soon as the accumulated total including it is at most $17$ times the resulting number of requests. The reserve increases by at least three on each matrix request, so every extra request is eventually inserted. At every matrix request the total earlier size is at most $17(j-1)$, and its position among all requests through the $n$th vector is at most $2J$. This proves the simultaneous bound. The auxiliary scales themselves need not satisfy it.
+\end{proof}
+
+\subsection{Recomputing the two protocols on the same unknown}
+The file \texttt{long\_pattern.csv} uses 47 requests on two energy cells, with the largest scale $144$. The script stores a vector by its nonzero Fourier coefficients and uses exact integer shifts. A swap of orthonormal $x,y$ has matrix $\one-|x-y\rangle\langle x-y|$. All swaps have disjoint supports. For each of the sixteen words it computes the two exterior vectors around $X$, then accumulates their outer product with the sign of the word. The full resulting finite-support functional is compared with \eqref{eq:slots} \emph{before} restricting the unknown. The finite kicks are computed separately by the two trigonometric terms of each exponential. No periodic boundary is introduced.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Protocol & Real rows & Rank & Condition ratio & Operator error\\
+\midrule
+Mean and fourth derivatives &25&25&40.64&$7.66\cdot10^{-16}$\\
+Mean and processed finite kicks &25&25&6.20&$7.34\cdot10^{-16}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent In \texttt{long\_rank.csv} both systems reconstruct a five-dimensional compression of the same 21-dimensional test matrix. The latter includes entries on the eight pairs of exterior columns. The second protocol combines multiple means per row. These ratios are for the resulting matrices in orthonormal coordinates. They do not compare the costs of estimating a derivative and a mean. For the drift test at scale $144$ in \texttt{long\_drift.csv}, increasing the generator off the ground by $\pi/1728$ changes the value from $4$ to $-4$.
+
+\begin{figure}[htbp]
+\centering\waitpanel
+\caption{A nested set of finite matrix requests. The top line uses the first allowed scale at each step, using only the address exclusions in Proposition~\ref{prop:scale}. The lower line counts independent real entries after measuring the mean. Neither curve includes the calibration cost of the apparatus.}
+\label{fig:waits}
+\end{figure}
+
+In \texttt{long\_scale.csv} a separate schedule through $n=32$ uses $1088$ samples at scales no larger than $2566$, without additional dense targets. The time span is fifteen times the scale. For this finite matrix the upper error factor in \eqref{eq:finiteaddress} is $22.495$ rounded up and the witness gives $7.75$. The dimension-independent comparison in Theorem~\ref{th:longwait} uses the whole dense sphere.

@@ -1,0 +1,124 @@
+\subsection{An interacting model at every scale in two dimensions}\label{sub:twist}
+
+Here we analyze a different massive example. We use an existing construction for strict locality and scattering, then estimate the \emph{physical} energy map of its full bounded intersections. In $1+1$ dimensions both orientations of a wedge are included. In the two light coordinates a diamond is a rectangle. It has a smallest containing right wedge and a smallest containing left wedge. Thus the intersection of those two algebras is exactly the intersection in \eqref{eq:deflocal}.
+
+\begin{inputthm}[A finite charge twist]\label{in:twist}
+Let $M_c$ be the right wedge of a mass-one complex free scalar, consisting of two real fields. Its rotation has integer charge $Q$, with $V=\exp(2\pi\ii Q/3)$ and $V^3=\one$. On two copies use product translations and vacuum and set
+\begin{equation}\label{eq:twist}
+ Z=\exp(2\pi\ii Q\otimes Q/3),\qquad
+ M=(M_c\otimes\one)\vee\ad Z(\one\otimes M_c).
+\end{equation}
+Take the opposite algebra $M'$ and all translates. This is a strictly local, asymptotically complete model with nonidentity factorizing scattering \cite[Thms.~3.2, 4.6, 4.8, 5.1]{Tan}. In particular each diamond has cyclic vacuum. The right modular group is the tensor product of the two free boost actions. The translated parallel wedge inclusions at all strictly positive spacelike separations have modular nuclearity and split.
+\end{inputthm}
+
+\head{Verification of the inputs}The charge rotations preserve translations, the vacuum and $M_c$. Only the subgroup of order three is needed, since the exponential in \eqref{eq:twist} uses the charges modulo three. For a real free massive scalar in two dimensions the translated wedge maps are nuclear for translations inside the wedge \cite[Prop.~4.2]{BL}. Reflection gives either orientation. The free complex doublet and then the twist use \cite[Lem.~4.7, Thm.~4.8 and \S4.1]{Tan}. The wedge-split route is also given there in Theorems 4.1 and 4.6. For the two copies and charges $q,q'=\pm1$, the ordered mixed scattering entries are $\exp(2\pi\ii q q'/3)$, with inverse entries in the reverse order and unit entries within the same copy. This is the constant matrix in \cite[\S5.1]{Tan}. The mass-one shell has multiplicity four. Nuclearity of a bounded energy map is a different statement from the cited wedge assertion.
+
+\begin{lemma}[Implementing different rotations at the two ends]\label{lem:edgeunitary}
+In the free four-component Bose space of \eqref{eq:twist}, prescribe independent real plane rotations of each doublet on each of the two exterior spatial half-lines, with a nonempty open interval between the half-lines. There is a unitary $D$ acting by those rotations on the corresponding time-zero Weyl algebras. For each integer $r\ge1$ there are constants $c,C>0$ such that, for $0<\beta\le1$ and $w=(1+c\beta h)^r$, $h(p)=\sqrt{1+p^2}$,
+\begin{equation}\label{eq:transfer}
+       \|\Gamma_+(w)D^{\pm1}\ee^{-\beta H}\|\le C,\qquad H=\mathrm d\Gamma(h).
+\end{equation}
+The statement includes the indicated range in the domain of the unbounded factor.
+\end{lemma}
+\begin{proof}
+\emph{A real one-particle generator.}
+Write $C_0 f(p)=\overline{f(-p)}$. For a fixed real skew matrix $L$ in one doublet take a real smooth profile $\chi$, constant on both tails with derivative supported strictly inside the intervening interval. On the Cauchy data \eqref{eq:scalarphase} apply $\chi L$ to both real tests. On the one-particle wave function the operation is $A_0=P_0+B_0 C_0$, where
+\[
+ T_\pm=h^{\pm1/2}\chi h^{\mp1/2},\qquad
+ P_0=L(T_-+T_+)/2,\qquad B_0=L(T_--T_+)/2 .
+\]
+Here $T_\pm$ are bounded. To verify this, subtract $\chi$ from each. The kernel then contains the factor $((h(p)/h(q))^{\pm1/2}-1)\hat\chi(p-q)$ up to normalization. The ratio minus one vanishes on the diagonal and has modulus at most $|p-q|$ by $h\ge1$ and $|h(p)-h(q)|\le|p-q|$. In distributions $\ii k\hat\chi(k)=\widehat{\chi'}(k)$, so division after this cancellation leaves a kernel dominated by an integrable rapidly decreasing function of $p-q$. This proves boundedness by convolution. Also $T_-^*=T_+$ and both are $C_0$-real. Consequently $P_0^*=-P_0$ and $C_0B_0^* C_0=B_0$.
+
+Use a finite sum of such generators to realize the desired angles at each end. Choose a real smooth compact time average $\eta$ of integral one with support smaller than the distance of the transition zones to both half-lines. Set
+\[
+ A=\int \eta(t)\ee^{\ii t h}A_0\ee^{-\ii t h}\rd t=P+B C_0 .
+\]
+The integral acts on vectors. Finite propagation, as in \sref{sec:fields}, puts the backward evolved half-line tests where each profile is constant. There $A$ acts by exactly the prescribed constant generator. Exponentiation gives the required rotations on each of the two real subspaces.
+
+We still have $P^*=-P$, $C_0B^*C_0=B$. The kernel of $B$ acquires the rapidly decreasing Fourier factor at $\pm(h(p)+h(q))$. The diagonal singularity has canceled in $T_--T_+$. Hence $h^k B h^k$ is Hilbert--Schmidt for every nonnegative integer $k$. For $w=(1+\eps h)^r$, $0<\eps\le1$, we have
+\begin{equation}\label{eq:weighted}
+ \|wP w^{-1}-P\|\le C_r\eps,\qquad
+ \|w^{\pm1}B w^{\pm1}-B\|_2\le C_r\eps .
+\end{equation}
+Indeed $|w(p)/w(q)-1|\le r\eps |p-q|(1+|p-q|)^{r-1}$. This removes the diagonal distribution in the kernel of $P$, leaving an $O(\eps)$ convolution bound, since the frequency ratios grow at most polynomially in $|p-q|$. The second estimate follows from the polynomially weighted square integrability just proved and the mean value bound for the weights. These identities hold first on smooth rapidly decreasing tests and extend by the kernel estimates and closedness of the multipliers.
+
+\emph{Fock implementation.}
+In a $C_0$-real orthonormal basis define $a^*(B)=\sum B_{ij}a_i^*a_j^*$ and $a(B)=a^*(B)^*$. The creator on the $n$-sector has norm at most $\sqrt{(n+1)(n+2)}\|B\|_2$ by symmetrizing the tensor product with the symmetric two-vector of coefficients. The adjoint satisfies the reverse-sector estimate. On finite particle vectors let
+\[
+ G=\mathrm d\Gamma(P)+\tfrac12(a(B)-a^*(B)),\quad
+ \Phi(f)=a^*(f)+a(f).
+\]
+This $G$ is skew symmetric. The CCR and symmetry of $B$ give $[G,\Phi(f)]=\Phi(A f)$. Indeed the annihilation pair contributes $a(B C_0 f)$ and the negative creation pair contributes $a^*(B C_0 f)$, including the factors $1/2$.
+
+For clarity, the formal exponentials here have the following justification. On sectors up to $n$ the generator has norm at most $C_0'(n+2)$ into sectors up to $n+2$. Thus for a finite vector $\psi$ ending at $n$ the series for $V(t)\psi=\sum t^j G^j\psi/j!$ converges absolutely for $2C_0'|t|<1$, by the product bound $\prod_{l=1}^j C_0'(n+2l)$. The same holds with one extra field or generator at the output, by a polynomial factor. Termwise differentiation of inner products and skew symmetry give isometry, and the adjoint is $V(-t)$ by pairing on finite vectors. Thus these are unitaries. Multiplication of absolutely convergent series gives the group law for sufficiently small summed absolute times, hence a group by subdivision.
+
+On finite vectors the double series for $V(t)\Phi(f)V(-t)$ converges absolutely for $4C_0'|t|<1$, increasing the constant if needed. A term with $j$ generators and one field is bounded by the same product starting at $n+1$, times $2\|f\|\sqrt{n+2j+2}$ and the vector norm. Summing the two factorial denominators at order $j$ gives $2^j/j!$. Closedness of the field justifies the intermediate application. Regrouping by commutators now gives $\Phi(\exp(tA)f)$. The finite vectors are a core for each free real field by the usual convergent field series (the same product with square-root growth gives entire analytic vectors). Equality on the core implies equality of the self-adjoint fields. Exponentiating and subdividing gives the required Weyl action for $D=V(1)$.
+
+\emph{Weighted bound.}
+Let $N$ be the number operator. Compress $G$ by $E=\one_{\{N\le n,\ H\le R\}}$ on both sides, writing $G_E=EGE$. Its exponential converges strongly to $V(t)$ as both cutoffs tend to infinity. In fact the product bound is uniform for the compressed series. Each finite power converges on finite vectors by sectorwise boundedness and strong convergence of the projections. First use small $t$, then take finite products and use unitarity. The following computation takes place on $E\F_+$ where the multipliers are bounded and invertible.
+
+For $0\le b\le1$ set $W_b=\ee^{bN}\Gamma_+(w)$. Conjugation by $W_b$ sends $P$ in the diagonal term to $wPw^{-1}$, the creation kernel to $\ee^{2b}wBw$ and the annihilation kernel to $\ee^{-2b}w^{-1}Bw^{-1}$. The cutoffs commute with $W_b$. By \eqref{eq:weighted}, the real part of the quadratic form of $W_bG_EW_b^{-1}$ in $\phi$ is bounded in absolute value by
+\[
+          K_r(\eps+b)\ip{\phi}{(N+1)\phi}.
+\]
+Indeed subtract $G_E$, use the diagonal bound on each sector, and bound the pair terms by a constant times $(\eps+b)\sum_n(n+2)\|\phi_n\|\|\phi_{n+2}\|$. Twice each product is at most the sum of squares.
+
+Put $b(t)=\eps(\exp(K_r(1-t))-1)$ for $0\le t\le1$, with $\eps$ small enough that $b(0)\le1$. Differentiating the squared norm of $\phi(t)=W_{b(t)}\exp(\pm tG_E)E\psi$ gives
+\[
+ \tfrac12(\|\phi(t)\|^2)'\le K_r(\eps+b(t))\|\phi(t)\|^2
+\]
+because $b'=-K_r(\eps+b)$. Integrating yields a factor at most $\exp(b(0))$ in norm. Choose $\eps=c\beta$ so that $r\eps+b(0)\le\beta$ and $\eps\le1$. Since $h\ge1$, $W_{b(0)}\le\exp(\beta H)$. Apply the estimate to $\psi=\exp(-\beta H)\xi$. Finally use strong convergence and lower semicontinuity of the norm of a closed positive multiplier, seen by truncating its spectrum. This proves \eqref{eq:transfer} on all vectors.
+\end{proof}
+
+\begin{theorem}[Energy cost of the interacting twist]\label{th:twist}
+For each fixed nonempty diamond $O$ of Input~\ref{in:twist}, the physical energy maps are $p$-nuclear for all $0<p\le1$, and for sufficiently small $\beta>0$
+\[
+ c_O\beta^{-1}\le\log\nu(\Theta_{\beta,O})\le C_O\beta^{-1}.
+\]
+Thus $d_{\rm en}=2$ in the notation of \sref{sec:thermal}. Bounded compact inclusions are split and have nuclear modular maps.
+\end{theorem}
+\begin{proof}
+\emph{Upper bound.}
+It suffices to enclose $O$ in a time-zero diamond and to estimate that algebra. Let $\zeta=\ee^{2\pi\ii/3}$. Split any $x$ in the algebra into its nine degrees $(l,m)$ under $\ad(V\otimes\one)$ and $\ad(\one\otimes V)$, with eigenvalues $\zeta^l,\zeta^m$. Both automorphisms preserve all algebras and each degree projection is a contraction by the finite Fourier formula. Use $x$ below for a homogeneous term.
+
+For free second-copy operators of degree $k$ the twisted representative is $V^k\otimes y$. This follows by taking the first charge spectral projections in $Z$. Thus in the containing right wedge
+\[
+             x=a(V^m\otimes\one)
+\]
+with $a$ in the corresponding untwisted product right wedge. In fact each word can be so ordered by moving powers of $V$ through first-copy operators, and the linear space on the right is ultraweakly closed. Apply the degree projection to the ultraweakly dense word span. Therefore for $y$ in the free left exterior wedge, $xy=\ad(V^m\otimes\one)(y)x$ by free locality.
+
+On the right exterior wedge $x$ commutes with the twisted generators $z\otimes\one$ and $V^k\otimes y_k$ by the opposite wedge condition. Using its first degree $l$ in the second equality shows that
+$x(\one\otimes y_k)=\zeta^{kl}(\one\otimes y_k)x$.
+Consequently $xy=\ad(\one\otimes V^l)(y)x$ for all free right exterior $y$. The desired rotations at the two ends have now been identified. By \lref{lem:edgeunitary} we have $D^* x$ commuting with both free exterior wedges. It lies in the free localized Cauchy algebra by the complement proof of \pref{prop:ball} in one spatial dimension. No factorization of a twisted bounded algebra has been assumed.
+
+Take $w$ from \eqref{eq:transfer}. The energy map on each degree factors as
+\[
+ x\ \longmapsto\ D^* x\
+ \longmapsto\ \Gamma_+(w^{-1})(D^* x)\Om\
+ \longmapsto\ [\ee^{-\beta H}D\Gamma_+(w)]\,
+                \Gamma_+(w^{-1})(D^* x)\Om .
+\]
+The bracket extends boundedly by adjunction in \eqref{eq:transfer}. The product equals $\ee^{-\beta H}x\Om$ since $\Gamma_+(w^{-1})$ is the inverse with range in the domain. Proposition~\ref{prop:scalarupper} gives $\log\nu\le C/\beta$ in the middle for $r>1$, and $p$-nuclearity by choosing $r$ larger for each $p$. The finite sum over degrees costs at most a fixed multiplicative factor in the nuclear norm. For $\beta>1$ postcompose by a contraction. Apply Input~\ref{in:split} and \pref{prop:collar}, using standardness from strict locality and wedge separation.
+
+\emph{Lower bound.}
+Work inside a smaller translated time-zero diamond. Every invariant operator of the first free doublet in this diamond, tensored with the identity, belongs to the twisted intersection. It belongs to the right algebra and commutes with both types of generators of the right exterior. We construct such operators.
+
+Use $n\ge c/\lambda$ disjoint spatial cells of length $\lambda$ in the smaller interval. In each real component use the same family of real smooth normalized bumps, one per cell. As in the scalar proof after \lref{lem:prep}, the derivative bound on their complex span gives energy at most $C/\lambda$ on the span of their $h^{-1/2}$ images. The Gram matrices are real and identical, so use the same real orthonormalization in both components. We obtain mutually orthogonal mode planes, each rotated through $2\pi/3$ by $V$. Let $u$ be the first unit mode of a plane and $u_i=V^i u$ on the one-particle space. On this plane use the invariant contraction
+\[
+ a=\frac{\frac13\sum_{i=0}^2 W(3u_i)-\mu\one}{1+\mu},\qquad
+ \mu=\ee^{-9/2},\qquad
+ r_0^2=\|a\Om\|^2=\frac{(1+2\ee^{-27/2})/3-\ee^{-9}}{(1+\mu)^2}.
+\]
+The formula follows from $\ip{u_i}{u_j}=-1/2$ for distinct indices and the coherent overlap. In particular $r_0>\sqrt2-1$, already using $\ee^{-9/2}<1/50$. This vector has no vacuum component. The normalized vector has mean particle number at most $9/((1+\mu)^2r_0^2)$ by the triangle inequality after $N^{1/2}$. Vacuum vectors of products indexed by subsets are orthogonal after normalization and their norms before normalization are $r_0^{|S|}$. The compression estimate on all the planes bounds their normalized energy by $C'|S|/\lambda$. Now \eqref{eq:many} with $\lambda=L\beta$ and $L$ a sufficiently large fixed constant gives the required lower bound.
+\end{proof}
+
+\begin{counterexample}[Repeating an interacting species]\label{ce:intrepeat}
+Take countably many independent copies of \eqref{eq:twist} on the incomplete vacuum product. There is still a gap, every diamond is cyclic and mixed scattering in any chosen copy is unchanged. The bounded energy maps and the modular maps of nested bounded regions are noncompact, and bounded split fails.
+\end{counterexample}
+\begin{proof}
+The product translations are continuous on finite excitations and then on the whole space. The product vacuum is unique and the gap is at least one by the finite tensor spectral calculus and density. The product wedges and their commutants are standard by finite products, with modular groups the product groups. To see the latter formula one can use the subspaces with all but the first $n$ copies in their vacua. Compression of the product algebra to such a subspace is a vacuum slice in the first $n$ algebras. It preserves adjoints, so the increasing projections commute with the Tomita operator on its defining core and then on its domain by closure. The restricted operator is the finite product Tomita operator by the same slice approximation. The increasing projections tend strongly to one. This also proves the modular formula for the bounded products below.
+
+A diamond intersection contains the product of the corresponding single-copy intersections. In the other direction, slicing out all but any one copy shows it commutes with that copy's bounded commutant. Equivalently, compressing onto the first $n$ copies puts it in the finite product of their intersections by the tensor commutant theorem. Lifting these compressions with identity tails gives uniformly bounded operators converging weakly to the original operator by testing finite vectors. Thus the product is exact. The same compression argument identifies the product wedge commutant. Cyclicity follows by density, and scattering limits of operators in one copy tensor with the other vacua. Finally use the orthogonal excitations and fixed nonzero correlation of Counterexample~\ref{ce:copies}, which require only identical standard nontrivial local inclusions and product dynamics.
+\end{proof}
+
+\head{Dimensional scope}Both interacting constructions in this subsection are in $1+1$ dimensions. The second has infinite multiplicity. Neither gives an all-purpose bound for a four-dimensional interacting theory. The massive four-dimensional obstruction above is wedge-local and has no bounded excitations.
