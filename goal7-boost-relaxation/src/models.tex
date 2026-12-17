@@ -1,0 +1,91 @@
+\section{Countermodels and the two spin tests}
+\subsection{Geometric action with the wrong supplied spin}
+\begin{counterexample}[Scalar multiplicity, after LMR]\label{ce:twist}
+Let $Y$ be the unit future mass hyperboloid with invariant measure and $\mathcal K=L^2(Y)$, with real form the real functions. Let $R_1(l)$ act by pullback. Use the one-particle space of a massless scalar tensor $\mathcal K$, with real wedge spaces the real direct sum of scalar copies in a real orthonormal basis. Quantize by the vacuum Bose functor. Let $U_0$ be the ordinary scalar action, and multiply it by the second quantization of $1\otimes R_1(l)$.
+\end{counterexample}
+\begin{proof}
+Real orthogonal changes of multiplicity basis preserve all the real spaces. Their complex spans and intersections are coordinatewise, and finite-copy products give a dense vacuum orbit for each diamond, by VI A 9.1--9.2 and the scalar cyclicity argument there. Wedge standardness and duality pass by the real direct sum and the CCR commutant formula. All modular groups are the scalar ones. The translations have the original positive energy and unique vacuum. In particular B holds. The supplied boosts act nontrivially on the multiplicity, hence A fails.
+
+Here is the little-group computation behind LMR \cite[\S7]{LMR}, including why a continuum of radii matters. At the standard null vector $q=(1,0,0,1)$ use $\lambda=v^0-v^3>0$ and $z=v_\perp/\lambda$ on $Y$. Then $v^0+v^3=\lambda^{-1}+\lambda |z|^2$. From $d^3v/v^0$ the measure is $\lambda\,d\lambda\,d^2z$. The null rotations fix $\lambda$, add $\lambda a$ to $v_\perp$ and adjust the remaining coordinate by the mass equation. The axial rotations rotate $z$. Thus Fourier transformation in $z$ gives little translations by phases $e^{\pm i k\cdot a}$ with $|k|>0$ almost everywhere. A measurable section $b_p q=p$ and the fibre change $R_1(b_p^{-1})$ yield the Wigner multiplier $R_1(b_p^{-1}l b_{l^{-1}p})$. Polar disintegration in $k$ gives the continuous-spin circles with no atom at radius zero. The entire one-particle space is therefore in $P_{\cs}(U)$, whereas it lies in $E_{\loc}$ and in every six-wedge cyclic space. This proves failure of the supplied-spin conclusion of VI A 4.5 at B. The central rotation is already trivial in this example.
+\end{proof}
+
+\head{Central rotation}
+For a separate failure of the central assertion use the same multiplicity construction with the real regular action on $L^2(\mathrm{SL}(2,\C),\R)$, then complexify. Translation by the nonidentity center is nontrivial on functions supported near the identity. The ordinary field has trivial grading and cyclic diamonds, yet $U(2\pi)$ acts nontrivially. If descent was assumed this example is excluded.
+
+\head{What remains of VI A 4.13}
+That theorem is for a canonical irreducible continuous-spin Bose input. The preceding example is reducible with continuous radius and is a counterexample to extending its conclusion by spectral type alone. It is not a counterexample to that theorem. In fact at B an irreducible supplied representation on a standard-subspace system with nonzero translations cannot carry a nontrivial $R$ on a single fixed continuous-spin radius, as the following argument shows.
+
+\begin{proposition}[Fixed radius and a local sufficient substitute]\label{prop:band}
+On a B system of standard real wedge spaces with duality in four dimensions the same splitting proof applies. If the supplied representation is irreducible of fixed continuous-spin radius $\kappa>0$, then A holds. More generally the exclusion $Q_n E_R(F)=0$ of VI A 4.15 for a band $Q_n$ follows if the following additional conditions hold for each self-adjoint $x$ of the sixfold intersection.
+\begin{enumerate}
+\item $Q_n x\Om$ belongs to the six real Tomita fixed spaces.
+\item After undoing each of the six offsets the projected vector belongs to $\Dom e^{\mp\epsilon K_i}$ for the corresponding sign and some $\epsilon>0$, where $K_i$ generates the supplied boost along $u_i$.
+\end{enumerate}
+Here the ordinary representation descends to the proper group, the three axes are independent in a common frame and $1/n\le\kappa\le n$ on the nonzero null band.
+\end{proposition}
+\begin{proof}
+For the irreducible case use imprimitivity on the massless orbit for $U_0$. A unitary commuting with $U_0$ is a constant operator in the induced trivialization, commuting with the inducing little group. Indeed it is decomposable by translations and its transported field on the Lorentz group is essentially left invariant. Fubini applied to the invariance relation for matrix elements makes it essentially constant. Right equivariance gives commutation with the little group. Thus on the inducing space the supplied little translations have joint generator $A+B$, with $A$ from $U_0$ and $B$ from $R$ on null rotations. The two pairs strongly commute. The latter representation is strongly continuous since a constant multiplier can be tested on one normalized scalar wave packet. We have $|A+B|=\kappa$ in joint spectral calculus. Conjugation by an internal $R$-boost along $q$ fixes $A$ and scales $B$ by any positive number. Hence $|A+sB|=\kappa$ for positive rational $s$. Intersect these countably many full-measure sets and let $s$ grow to get $B=0$. Conjugates of the null rotations generate the Lorentz cover by the shear argument. This proof also works for a globally bounded radius on the whole null representation. It does not apply to a cut of an arbitrary representation unless all factors preserve that cut.
+
+For the band claim, take $\xi=Q_n x\Om$. The first condition and covariance give the spacelike zeros in VI A, \src{directions.tex}, lines 153--164, by symplectic orthogonality of opposite fixed spaces. In the strip estimate at lines 96--105 choose a smaller width than both $\epsilon$ and $\arctan(\beta/R)$ for fixed damping $\beta>0$. The two analytic continuations agree on the real line, giving all pure boost derivatives of $e^{-\beta H}\xi$. The six-parameter smoothing and Casimir estimate at lines 107--140 and 197 now give $\|\I_{[0,r]}(H)\xi\|=O_k(r^k)$ for every $k$, with the inverse radius bounded by $n$. The Fourier density of the compactly supported initial derivative is nonnegative analytic. The last estimate forces all its Taylor coefficients at zero to vanish as in lines 159--166. Hence $\xi=0$. Take complex spans. The first condition follows if $Q_n$ commutes with both $J$ and $\Delta$ at each wedge. Commutation with $J$ alone does not supply the step about $\Delta$ in the printed proof. We make no claim of necessity for these substitutes.
+\end{proof}
+
+\begin{corollary}[Exact calibration needed on the local space]\label{cor:local}
+In an ordinary four-dimensional B system let $L$ be the part of $E_{\loc}\HH$ on the nonzero massless translation sheet. Then
+\[
+ P_{\cs}(U)E_{\loc}=0\quad\Longleftrightarrow\quad R(l)|_L=1\quad\text{for every }l .
+\]
+The ordinary central-rotation conclusion on $E_{\loc}\HH$ is equivalent to $R(-1)$ acting trivially on that whole space.
+\end{corollary}
+\begin{proof}
+Every internal element leaves each bounded intersection and its vacuum orbit invariant. The joint space reduces both representations and $R$. Apply VI A 4.5 to $U_0$, for which exact BW holds. Its central rotation is identity there and its massless little translations on $L$ vanish. If the supplied continuous-spin projector also vanishes there, the supplied little translations vanish too. The comparison of inducing spaces in Proposition~\ref{prop:band} now makes the internal little translations trivial. Their conjugates generate the cover. The converse follows from equality of the two actions on $L$. The central statement follows by multiplication. This argument concerns the joint bounded space, not an arbitrary fixed six-wedge subspace.
+\end{proof}
+
+\head{Approximation}
+On countably many scalar labels let $R^{(m)}$ be identity on the first $m$ and the hyperboloid action on the remaining infinite tail. On finite-label finite-particle vectors the twist is eventually identity for all parameters. Density and unitarity give strong convergence uniformly even over the entire group, while every twist has a continuous-spin part. Conversely exact GMA and one operator-norm comparison as in Corollary~\ref{cor:rigid} suffice. The next two examples distinguish the translation kernel and the role of finite multiplicity.
+
+\subsection{A translation kernel that moves wedges}
+\begin{counterexample}[Failure of the selector at C]\label{ce:kernel}
+In four dimensions C, covariance and duality allow modular words which commute with all their conjugates and yet do not act on the wedges by translations. Thus the selector in VI A 8.1 needs a further condition. This concerns the action of the selected operators. No exponent for arbitrary C systems is asserted.
+\end{counterexample}
+\begin{proof}
+Take the \emph{massive} scalar with the same hyperboloid multiplicity and supplied diagonal Lorentz action as above. Write $K_W^0,J_W,D_W^0$ for its ordinary real spaces, conjugations and scalar modular groups on the one-particle space. For the right wedge, $J_W$ conjugates values and sends $p$ to $-j_Wp$ with $j_W$ the edge reflection, leaving $v$ unchanged. This scalar formula follows by the same shell strip proof as VI A \src{line.tex}, lines 32--34, with transverse mass $\sqrt{m^2+|p_\perp|^2}$. Define the bounded real multiplier
+\[
+ C_W(p,v)=\lambda\sin(p_2v_3-p_3v_2),\qquad \lambda\ne0 .
+\]
+Transport it by the supplied diagonal action, ignoring offsets. The oriented transverse area is invariant under the stabilizing boosts and rotations. A proper half-turn reversing the wedge changes its sign. Thus $C_{W'}=-C_W$, $J_W C_W J_W=-C_W$, and $C_W$ commutes with $D_W^0$ and translations. Set
+\[
+ K_W=e^{\pi C_W/2}K_W^0,\qquad D_W(r)=e^{ir C_W}D_W^0(r).
+\]
+The positive invertible multiplier carries the standard space to a standard space. Conjugating the old Tomita involution by this multiplier gives $J_W e^{-\pi C_W}(\Delta_W^0)^{1/2}$ with the transported domain. Hence the asserted modular groups follow by polar uniqueness. The opposite multiplier is the inverse, which gives symplectic duality. Nested wedges are parallel by testing edge lines in the two defining inequalities. They use the same multiplier, giving isotony. Transport gives covariance and C follows by commutation. Bose quantization preserves all these statements. On the one-particle space $\|D_W(r)-D_W^0(r)\|\le |r\lambda|$. This last comparison is to the untwisted scalar action, which need not be the supplied covariant action for the modified spaces.
+
+For centered wedges all modular words act by pullback in $p$ and a multiplier, with no change of $v$. Pick an axial rotation $k$ by $\pi$ in the 23-plane. It is a finite product of boosts by Lie generation. The corresponding modular word $G$ acts as $e^{if(p,v)}U_{\rm scalar}(k)$ where $f$ is a bounded continuous real sum of transported phases. For $t\ne0$ the commutator $g=G D_W(t)G^{-1}D_W(-t)$ is multiplication by $e^{ih}$ with
+\[
+ h(p,v)= f(p,v)-f(L_W(-t)p,v)-2tC_W(p,v).
+\]
+This uses $C_W(k^{-1}p,v)=-C_W(p,v)$. All conjugates by modular words, including translated ones, are multipliers. They commute, also after second quantization. If the action of $g$ on all wedge algebras were translation by $a$, then $T(-a)g$ would normalize each pair and commute with every modular group. On one particle its multiplier would be Lorentz invariant in $p$, hence independent of $p$ for each $v$ by continuity and transitivity. Connectedness removes the ambiguity modulo $2\pi$ in $h-p\cdot a$. Boundedness of $h$ forces $a=0$ on the massive shell. But averaging $h$ along $p,L_W(-t)p,\ldots,L_W(-(n-1)t)p$ telescopes the two $f$ terms and leaves $-2t C_W(p,v)$ in the limit. This varies with $p$ for generic $v$, a contradiction.
+\end{proof}
+
+The example separates a translation commutant from an internal symmetry. At B the selector has a direct proof in every $d\ge3$. Translations are modular words by the displacement formula in Theorem~\ref{th:split}. Every modular word $g$ acts on translations by some $L$ and on wedge labels by an affine transformation with that same linear part. If it commutes with all its conjugates, commuting with $T(x)gT(-x)=T(x-Lx)g$ forces $L(x-Lx)=x-Lx$ by faithfulness. For $z=x-Lx$ this gives $z^2=0$ by comparing $Lx\cdot z$ with $x\cdot z$, then $x\cdot z=0$ by comparing squared lengths. First take $x=e_0$ to get $Le_0=e_0$, then every such $z$ is orthogonal to $e_0$ and hence zero. Thus $L=1$, and the wedge action is a translation. Conversely translations commute with all their conjugates. This proves VI A 8.1 at B without a lift. Statement 8.2 uses C alone, so 8.3 follows at B. Under C one can still count the prescribed translation actions using 8.2 if those actions are supplied separately.
+
+\begin{counterexample}[Small bounded generators at C]\label{ce:spinone}
+Even joint multiplicity four on a massive one-particle shell permits a nonzero bounded residual under C, arbitrarily small on bounded rapidity intervals. The resulting Fock net need not have finite multiplicity on its multiparticle spectrum.
+\end{counterexample}
+\begin{proof}
+Use the covariant fibres $\C\oplus p^\perp_{\C}$ over $p^2=m^2>0$, $p^0>0$, with the negative Minkowski form on the second part. Proper Lorentz transformations pull back $p$ and act by $1\oplus l$ on values. Put $B(r)=U(L_W(r))$ for a centered wedge, $B(r)=e^{irK}$ and $J$ equal to conjugation followed by the real action of $-j_W$ on momenta and fibres. The involution $J$ commutes with $B$, so $J K J=-K$. The fixed real space of $J e^{-\pi K}$ is standard by decomposing its dense domain into real and imaginary fixed parts. The opposite space has the same $J$ and inverse modular operator, hence is the symplectic complement. These assignments are covariant by construction, using $T(a)$ on translated wedges.
+
+For completeness, an inward shift $a$ preserves this space. In the strip $0\le\Im z\le\pi$, $T(L_W(z)a)$ is contractive by the forward spectrum, since $\Im L_W(z)a$ is future causal. Its product with $e^{izK}\xi$ for $\xi\in\Dom e^{-\pi K}$ continues $B(r)T(a)\xi$. Testing on bounded $K$-spectral intervals identifies the endpoint with $e^{-\pi K}T(a)\xi=T(j_Wa)e^{-\pi K}\xi$ and gives domain membership by increasing the intervals. Applying $J$ proves the assertion. Edge shifts work in both directions. This proves isotony and offset consistency.
+
+Let $A_W=L'_W(0)$ and $q=A_Wp/\sqrt{-(A_Wp)^2}$. The denominator is positive and $q$ is a real unit vector in the second summand. With $e$ the first unit vector use the self-adjoint fibre map
+\[
+ C_W=i\epsilon\big(|q\rangle\langle e|-|e\rangle\langle q|\big).
+\]
+It is covariant, changes sign on the opposite wedge, commutes with its boost and obeys $JC_WJ=-C_W$ by reality of $q$ and equivariance under $-j_W$. Repeat the real-space modification of Counterexample~\ref{ce:kernel}. Now the actual supplied one-particle residual is $e^{irC_W}$ and its norm distance from identity is bounded by $|r\epsilon|$. It is nontrivial for $\epsilon\ne0$. B would force triviality on this standard-subspace system by the finite multiplicity proof, so it fails. It also fails on the Bose net since a geometric modular action there restricts to the one-particle fixed spaces by the second-quantized Tomita formula. No bound on the full Fock operator norm is inferred.
+\end{proof}
+
+\head{Pairwise commutation at C}
+There is even a four-dimensional C example with \emph{all} residuals commuting and nontrivial. Keep the massive shell and a second hyperboloid variable $v$ as in Counterexample~\ref{ce:kernel}. Add a two-dimensional multiplicity with trivial Lorentz action. Start this time with both momenta transformed by the Lorentz action, translations acting only on $p$. Define the initial real spaces by the involutions of Counterexample~\ref{ce:spinone}, using conjugation and pullback by $-j_W$ on both variables. The inward strip proof there is unchanged because the spectral translation factor depends only on $p$. For the right wedge use
+\[
+ C_W(p,v)=i\epsilon\sin(p_2v_3-p_3v_2)
+ \begin{pmatrix}0&-1\\1&0\end{pmatrix}.
+\]
+Transport by the simultaneous Lorentz action. The area changes sign under the opposite half-turn. Under $-j_W$ both transverse vectors reverse, so the area is unchanged and complex conjugation supplies the required minus sign. The multiplier commutes with the initial boost and obeys the same inverse rule for the opposite space. The positive change of real space therefore produces the actual residual $e^{irC_W}$. All these generators are scalar functions times the same matrix, so their groups commute on one particle and after second quantization. This violates A and therefore B by Corollary~\ref{cor:rigid}. Thus commutation upgrades B, while covariance and duality with commutation at C still allow nongeometric modular action.

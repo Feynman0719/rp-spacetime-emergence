@@ -1,0 +1,20 @@
+Part VII | Metadata anomaly follow-up
+Comparison with the pre-existing per-release manifests, not a pre-run content snapshot.
+MATCH final-I-V/ASSUMPTIONS.md 4aa799e5c4bd4ea2259cd94a3e0c1c54f35ea6db6a8b59f5620e713b8220da45
+  end ctime 2026-12-17T10:57:21.999437+09:00 fields atime_ns,ctime_ns,nlink
+  links 1 to 2 current 2
+MATCH final-I-V/PROOF_INDEX.md 7973d3df7eb22896faab1d7fcbbfd656591d1fb452e95a03333e2575e41077e8
+  end ctime 2026-12-17T10:57:21.849087+09:00 fields atime_ns,ctime_ns,nlink
+  links 1 to 2 current 2
+MATCH final-I-V/src/K-V.tex 1e17ae3afea88691f48f8d737f5ed1cb04f16fd2d07f022ad1fd75dd836e6904
+  end ctime 2026-12-17T10:57:22.189637+09:00 fields ctime_ns,nlink
+  links 1 to 2 current 2
+MATCH final-I-V/src/U.tex 8f793a04a1d203e7b8e3e076c618e7ca7f9f90768a2dcc7dad427b26987424c8
+  end ctime 2026-12-17T10:57:22.046926+09:00 fields ctime_ns,nlink
+  links 1 to 2 current 2
+MATCH lean-I-V/lake-manifest.json 83fbfd37c71668329088b2520b9ace7f3417487aabad5b3c60b0bcdbc1f6dce3
+  end ctime 2026-12-17T10:57:28.259527+09:00 fields ctime_ns,nlink
+  links 1 to 2 current 2
+PASS  All 5 contents match. No corresponding inode is in this Part VII folder.
+The two snapshots differ. No process attribution or tree-wide unchanged claim is possible.
+This check reads files only. Access time may change on reads. No link restoration attempted.

@@ -1,0 +1,97 @@
+id,title,proof,route_4d,file,lines,dependency
+2.1,The three reverse encodings,0,0,obstructions.tex,3-15,"Canonical infinite-spin collapse is imported with A. The slice, tensor and visible-word deductions use the given intersections and separation alone."
+2.2,Positive-energy continuation,0,0,obstructions.tex,17-22,"Spectrum and boundary continuation, including the mass-shell version."
+2.3,Lechner's field construction,0,0,obstructions.tex,28-40,"Model input. The equality of modular data is an A output from Lechner, separate from the field and covariance assumptions."
+2.4,Two different phase products,0,0,obstructions.tex,42-49,Analytic phases on the shell.
+2.5,Trivial bounded intersections for the massive deformation,0,0,obstructions.tex,51-72,"Common exterior fields, parity and translations give collapse. The indistinguishability clause also needs the model's identical modular data from 2.3."
+2.6,A second invisible factor without massless particles,0,0,obstructions.tex,74-79,Normal slices and 2.5.
+2.7,A fourth-order test in the deformation family,0,0,obstructions.tex,83-104,"Two-particle contractions, four derivatives and 2.5."
+2.8,Instability at finite precision,0,0,obstructions.tex,106-126,Sector bounds and strong-star density. The family has A independently.
+3.1,Exterior response,0,0,exterior.tex,3-25,Exterior commutants and normal effects. Duality only identifies opposite names.
+3.2,The missing weight,0,0,exterior.tex,27-53,Missing projection and bounded approximation.
+3.3,Three thresholds on the same data,0,0,exterior.tex,55-68,Faithfulness and separation.
+3.4,Exterior indistinguishability,0,0,exterior.tex,72-98,"Simple positive time, invariant join, commuting algebra and compact effects."
+3.5,Exterior polynomials and error control,0,0,exterior.tex,104-119,Bounded strong-star approximation of effects.
+3.6,A sharp upper certificate from Gram forms,0,0,exterior.tex,121-143,Predual extension and trace certificates.
+3.7,Uniform recovery on a fixed compact set,0,0,exterior.tex,151-163,Compact probe sets and 3.4.
+3.8,Finite matrix tests at fixed cost,0,0,records.tex,11-33,"Cyclic lists, positive Gram blocks and extension."
+3.9,How much cross-wedge data suffice,0,0,records.tex,35-53,Reference Parseval expansion and 3.8.
+3.10,Removing the budget too early,0,0,records.tex,55-64,Abstract multiplication systems. No spacetime model assumed.
+3.11,How fast the cost must grow in the example,0,0,records.tex,66-87,Finite word bounds in 3.10.
+3.12,Exact duality at a fixed cost,0,0,dual.tex,12-50,"Commutant column, minimization and separation. Lines 43–50 contain the two-qubit example."
+3.13,A single score for the two requested conditions,0,0,dual.tex,52-69,"Scalar slack, 3.4 and unit-column density on the joint space. Time spectrum enters the limit only."
+4.1,Exact spectral filter,0,0,spin.tex,4-21,Wigner disintegration of supplied U. Reading U from modular coefficients would separately require A or a calibration.
+4.2,Longo--Morinelli--Rehren,A,A,spin.tex,22-24,External LMR hypothesis for the representation being tested. Geometric algebra transport does not identify that representation.
+4.3,A modular restriction for real subspaces,0,0,spin.tex,30-37,Invariance under the abstract modular group is assumed. Gaussian graph core.
+4.4,The restricted net used in III.2b and III.4b,A,"A (spin), B (join)",spin.tex,39-50,Lines 45–47 identify the given lift in spin-statistics. B suffices for the wedge recovery clause by invariance of the bounded join and common Tomita restriction.
+4.5,Projection obstruction without individual cyclicity,A,A or B* + local calibration,spin.tex,52-79,"Fixed-size restriction, lines 72–74 strip, GL and LMR for the specified U. Norm estimates are elementary after the projection result."
+4.6,When the spectral filter alone is exact,A,A,spin.tex,83-95,"Canonical continuous-spin input and 4.5 for the full filter. Given the real intersections, the Fock projection formula alone costs 0."
+4.7,A sufficient record law,0,0,spin.tex,99-112,Mixed Gaussian GNS equivalence. The final model consequence inherits 4.6.
+4.8,Two directions already suffice in the massive deformation,0,0,directions.tex,11-20,Two exterior directions and an open translation semigroup in 2.5.
+4.9,An unbounded common edge,A,B* (fixed radius),directions.tex,23-66,Canonical reflection and imaginary rapidity pi identify real localized vectors. Density also uses ordinary representation theory.
+4.10,Every two-wedge intersection passes,A,B* (fixed radius),directions.tex,68-73,Common-edge case uses 4.9. Other case uses the canonical spacelike-cone result.
+4.11,Continuous-spin Casimir,0,0,directions.tex,78-85,Casimir of the supplied irreducible representation.
+4.12,Low-energy weight under paired boost regularity,A,B* (fixed radius),directions.tex,87-140,"Line 97 imports the two boost domains. After those inputs the small-strip, smoothing and Casimir estimates need no modular identity or exact width."
+4.13,Three independent pairs detect continuous spin,A,B* (fixed radius),directions.tex,142-167,"Rank below three uses 4.9. Rank three uses 4.12 at line 166. Support at 157–164 uses duality, translations and masslessness."
+4.14,A finite choice of algebras for the V.5c test,A,A,directions.tex,169-185,Canonical sums and 4.13. Extracting missing weight afterwards is 3.2.
+4.15,A sufficient modular condition beyond the free functor,A,A or C* + band bounds,directions.tex,187-200,Line 195 needs band reduction and boost domains. Commutation with the six conjugations is additional.
+5.1,Split implications used here,0,0,phase.tex,10-12,External split implications with independent standardness and nuclearity hypotheses.
+5.2,Local upper bounds can miss an entire factor,0,0,phase.tex,14-19,"Given the collapsed examples of 2.1 and 2.5, only isometric tensor embedding and ordinary modular tensorization."
+5.3,Transverse weak mixing,0,0,phase.tex,23-28,Spacelike mixing from spectrum and rotations.
+5.4,Parallel wedge obstruction,0,0,phase.tex,30-39,"Edge translations normalize each standard pair, hence commute with its modular group by functoriality. No null scaling."
+5.5,Upper bounds are unnecessary,0,0,phase.tex,41-46,Repetition and orthogonal excitations. A of the example is checked separately.
+5.6,A direct collar estimate,0,0,phase.tex,50-71,"Time collar, analytic submean estimate and Tomita identity. Modular inclusion monotonicity is independent of spacetime boosts."
+5.7,A conditional positive route,0,0,phase.tex,75-81,Translation density of a subnet and 2.2.
+5.8,A nonconstant massive scattering function in two dimensions,0,0,phase.tex,85-92,External two-dimensional scattering construction and pole check. No new identification with the given boost.
+5.9,A finite charge twist,0,0,twist.tex,5-14,Model input with modular equality as an output of the twist construction.
+5.10,Implementing different rotations at the two ends,0,0,twist.tex,16-71,"Free propagation, charge rotation and energy estimates."
+5.11,Energy cost of the interacting twist,0,0,twist.tex,73-113,"Twist decomposition, mode estimates and 5.6. The energy estimates use no identification of a modular group."
+5.12,Repeating an interacting species,0,0,twist.tex,115-124,"Repetition, slices and tensor products. The modular group formula transports the known free action of 5.9."
+6.1,Ordered wedge scattering,0,0,scattering.tex,6-25,"External ordered scattering. Translation covariance, duality, shell isolation and swaps. Completeness is separate."
+6.2,Enlarging a fixed radius,A,B*,scattering.tex,27-36,Invokes the supplied boost strip of 4.5. Only a nonempty analytic strip is used there.
+6.3,Keeping the scattering products inside a subspace,0,0,scattering.tex,38-45,Scattering approximants from 6.1 stay in a closed invariant space.
+6.4,Shell generation and the cyclicity radius,A,B*,scattering.tex,47-64,Joint equivalence at 61 costs 0. The radius assertion at 63 invokes 6.2.
+6.5,A positive tolerance on the shell,A,B*,scattering.tex,68-97,Multiplicity threshold and joint conclusions cost 0. Enlarged-radius conclusions inherit 6.4.
+6.6,Complete ordered scattering can miss the entire shell,0,0,scattering.tex,101-115,"Uses only the joint clause of 6.4, BLS noncyclicity and shell irreducibility. The example has A independently."
+6.7,Right spectral convention for the warp,0,0,warping.tex,5-14,Translation spectral integral.
+6.8,Continuity on bounded energy input,0,0,warping.tex,16-45,Momentum cutoffs and uniform derivatives.
+6.9,Equality for the massive scalar exponential phase,0,0,warping.tex,48-93,"Smearing, graph convergence and duality for both nets. Modular coincidences follow separately from model identification."
+7.1,Bounded inclusion count,A,C*,incidence.tex,"14-25,87-110",The proof translates algebra order into exact geometric predicates. Count uses 7.3 and 7.4.
+7.2,An expectation bound for localized probes,A,A,incidence.tex,27-43,Lines 38–40 use the full operator for the specified generator. The tangent inequality needs only a positive strip width with the stated norm bound.
+7.3,Order reflection,A,C*,incidence.tex,45-68,Signed expectation contradiction at 67 via 7.2.
+7.4,Sign patterns,0,0,incidence.tex,72-85,Finite polynomial signs.
+7.5,One nontrivial bounded algebra suffices,A,C*,metric.tex,"22-43,89-100",Upper estimate costs 0. Lower estimate invokes the orbit cube 7.7.
+7.6,A strip bound for moving wedges,A,C*,metric.tex,47-70,"Lines 55–63 use the physical generator and boundary at pi, with real complexified translations on both edges."
+7.7,A cube from one orbit,A,C*,metric.tex,72-87,The translation and boost stabilizer exclusions use 7.2 and 7.6.
+7.8,An unrounded dimension from the bounded state,A,C*,responses.tex,"25-34,65-109","Lower dimension needs 7.9, while smooth upper coverings and polarization alone cost 0."
+7.9,No common direction of increase,A,C*,responses.tex,36-51,"Derivative sign implies semigroup inclusion, then 7.2 and 7.6 exclude stabilizers on real spaces."
+7.10,A common set for small increments,0,0,responses.tex,54-63,Covering and monotone increments.
+7.11,Only bounded modular resolvents are needed,A,C*,responses.tex,114-162,Resolvent completion costs 0. The dimension and sign argument imports wedge bounds through 7.8–7.9.
+7.12,Computing the dimension probes from records,0,0,responses.tex,164-195,The two formulas are Gram and graph minimizations with the 3.4 joint limit. Identification of the exponent separately invokes 7.11.
+8.1,Selecting the translations,A,B*,wedges.tex,16-29,"Line 22 literally invokes A to identify the generated image. Its action conclusion uses geometric action and translation conjugation, with a kernel issue at line 28. See the separate audit note."
+8.2,Parallel wedge score,C,C,wedges.tex,40-55,Faithful translations at 20. At 52–54 only null rescaling and preservation of the same wedge enter.
+8.3,Wedge information count,A,B*,wedges.tex,57-71,Inherits 8.1 for available actions and 8.2 for scores. Once translations are supplied the affine count needs only C.
+8.4,The interacting two-dimensional comparison,A,C* (2D),wedges.tex,73-84,Count of wedges uses 8.1–8.3. Bounded counts use 7.2 and 7.6 as specified at 83. The interacting energy claim costs 0.
+9.1,Free second quantization,0,0,fields.tex,5-7,CCR and CAR lattice formulas and abstract modular second quantization.
+9.2,Ball identification,0,0,fields.tex,18-25,"Cauchy support, duality and approximation."
+9.3,Spinor wedges and balls,0,0,fields.tex,39-59,Exact boosts are proved from the spinor solution and a graph core at 47–56. The parity restriction uses that result.
+9.4,Even intersections,0,0,fields.tex,61-66,Even lifts and overlap in the concrete CAR system.
+10.1,Energy growth in four dimensions,0,0,thermal.tex,"11-20,38-62,103-109,135-139",Energy estimates use 9.2–9.4 localization and the separate conformal input for the relevant upper bounds.
+10.2,Orthogonal preparations,0,0,thermal.tex,22-36,Bessel and Jensen estimates.
+10.3,A localized scalar estimate with polynomial damping,0,0,thermal.tex,66-101,"Polynomial damping, projection estimates and a mass gap."
+10.4,An explicit spinor estimate,0,0,thermal.tex,111-133,Graded Fock expansion with localized Cauchy data.
+10.5,A thermal matrix algebra,0,0,thermal.tex,141-174,"Finite Banach nuclear norm for a thermal map, distinct from modular nuclearity."
+10.6,From a real singular system to a modular map,0,0,bose.tex,5-43,Real singular values and the abstract Bose modular map.
+10.7,Scalar towers with a gap,0,0,bose.tex,45-67,"Mass gap, time collar and 10.6."
+11.1,Conformal trace formula,0,0,conformal.tex,10-35,Interval modular covariance is a different hypothesis. No wedge normalization.
+11.2,Integer finite helicity,0,0,conformal.tex,37-39,Conformal helicity decomposition.
+11.3,From one-particle heat to Fock heat,0,0,conformal.tex,41-51,Fock heat summation.
+11.4,Exact modular exponents and coefficients,0,0,conformal.tex,53-71,Interval trace and 11.2–11.3 with product structure.
+11.5,A correction within two free classes,0,0,conformal.tex,77-101,Energy and conformal species counts.
+11.6,Oscillating species counts,0,0,conformal.tex,103-119,Oscillating counts by cutoff estimates.
+11.7,A split theory without a heat dimension,0,0,conformal.tex,121-123,Split via the energy criterion.
+11.8,Time-axis test spaces,0,0,currents.tex,5-12,External current spaces for the line.
+11.9,Matching energy and modular powers,0,0,currents.tex,14-56,"Local modes, 10.2 and interval trace estimates."
+11.10,Time-axis real systems in four dimensions,0,0,line.tex,13-19,External real interval action. Its modular normalization is on intervals.
+11.11,A scalar in higher even dimension,0,0,line.tex,21-50,The scalar wedge equality is proved at 32–34 from the free representation. The angular computation then uses the identified scalar spaces.
+11.12,Indistinguishable time axes in different dimensions,A,"B* (full), 0 (axis)",line.tex,52-94,"The line equivalence uses concrete real systems and multiplicities, with no additional wedge equation. Full-family dimensions at 64 use sections 7–8. The interval and energy powers cost 0."

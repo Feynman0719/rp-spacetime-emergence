@@ -1,0 +1,71 @@
+\section{Five models on the same six wedges}
+For three orthonormal spatial axes $u_i$ put $Y(u,R)=(0,-Ru)+W_u$ and
+\[
+ N_R=\bigcap_{i=1}^3\bigcap_{\pm}M(Y(\pm u_i,R)),\quad
+ F_R=N_R'=\bigvee_{i,\pm} M(Y(\pm u_i,R))',\quad P_R=[N_R\Om].
+\]
+The third model uses the nonconstant admissible phase in VI A 2.5. The fifth uses a scalar times a canonical infinite-spin factor or that massive invisible factor. Neither test uses a parallel pair alone.
+
+\begin{lemma}[Six-wedge input]\label{lem:six}
+For either scalar, $B(D_R)\subset N_R\subset B(D_s)$ if $s>\sqrt3R$, and $P_R=1$. In the massive deformation and the canonical irreducible continuous-spin Bose theory $N_R=\C\I$. For the product, $N_R=N_R^{\rm vis}\otimes\I$, $P_R=\I\otimes P_{\Om_{\rm hid}}$.
+\end{lemma}
+\begin{proof}
+The left inclusion is geometric. Scalar Cauchy tests compactly supported outside the closed cube $[-R,R]^3$ split by a partition of unity into pieces outside its six faces. Their Weyl operators belong to opposite wedges by finite propagation and the time-zero limit. Thus $N_R$ commutes with the exterior data for the radius $s$ ball. The symplectic complement and support argument of VI A \src{fields.tex}, lines 21--25 gives the right inclusion. The smaller ball is cyclic. VI A 4.8 gives collapse already for two nonparallel wedges of the massive deformation. VI A 4.13 gives collapse at rank three for the canonical infinite-spin model. In the product every normal slice over the visible factor is in the scalar invisible intersection. Matrix entries in a visible basis give an operator $x\otimes\I$. Slicing in the other direction places $x$ in the visible intersection. The converse is immediate.
+\end{proof}
+
+\subsection{Two distinct recovery questions}
+Use finite classical registers and natural logarithms. Erase a binary outcome $Y$ with independent probability $0<\eta\le1$, retaining it otherwise, and call the output $Z$. Then $I(X:Y\mid Z)=\eta I(X:Y)$, since on retained values $Y$ is fixed and on erasure the original pair law remains. Conditional mutual information is the average relative entropy to the conditional product. It vanishes precisely when the joint law can be restored from $(X,Z)$ by sampling $Y$ from $Z$ alone while preserving $Z$. This defines a measured Markov test without separate type III entropies or a null-plane assumption.
+
+\begin{counterexample}[Vacuum screening]\label{ce:vac}
+Use commuting binary effects in $N_R$ and $F_R$ for $X,Y$ in the vacuum. Exact recovery for every such pair holds precisely for $N_R=\C\I$.
+\end{counterexample}
+\begin{proof}
+Scalar effects give independence. Conversely independence extends linearly to $\omega(xy)=\omega(x)\omega(y)$ on $N_R,F_R$. Since $\Om$ separates $N_R$, $F_R\Om$ is dense. Using $x^*$ gives $x\Om=\omega(x)\Om$. Separation gives the result. This criterion accepts the two collapsed examples.
+\end{proof}
+
+\begin{theorem}[Preparation loss]\label{th:markov}
+Instead let $X$ select with equal probabilities the vacuum or one fixed faithful normal state $\sigma$ on the ambient $B(\HH)$. Read $e\in F_R$, $0\le e\le1$, as binary $Y$. Then
+\[
+ M_R=\sup_e I(X:Y\mid Z),\quad v_R=\sup_e|\sigma(e)-\omega(e)|,\qquad
+ \eta v_R^2/2\le M_R\le\eta(\log 2)v_R.
+\]
+The limit $M_R\to0$ as $R\to\infty$ is equivalent to joint cyclicity of the $N_R$. On this table it is equivalent to joint bounded cyclicity and holds only for the two free scalars.
+\end{theorem}
+\begin{proof}
+For $p=\omega(e),q=\sigma(e)$ the mutual information is $h((p+q)/2)-(h(p)+h(q))/2$ for binary entropy $h$. Since $-h''\ge4$, the gap is at least $(p-q)^2/2$, with endpoints by continuity. Split the two laws into a common part of mass $1-|p-q|$ and disjoint remainders. Revealing the independent branch flag gives information $|p-q|\log2$. Discarding it cannot increase information by concavity of conditional entropy.
+
+The join $\mathcal R=\bigvee_R N_R$ is translation invariant since a translate by $a$ is contained wedge by wedge at $R+|a^0|+|\mathbf a|$ and one can reverse $a$. Let $P=[\mathcal R\Om]$. If $P\ne1$, $1-P$ belongs to every $F_R$, giving $v_R\ge\sigma(1-P)>0$. If $P=1$, for $a\in\mathcal R,b\in\mathcal R'$ the identity $\omega(b\alpha_t(a))=\omega(\alpha_t(a)b)$ equates positive and negative frequency coefficients. The common Fourier measure is supported at zero, so the value is $\omega(a)\omega(b)$ by vacuum simplicity. Cyclicity gives scalar commutant. The decreasing ultraweakly compact effect sets have only scalar effects in common. Maximizers at integer radii have a convergent subnet, and normality gives $v_R\to0$. Lemma~\ref{lem:six} identifies the joint spaces on this table. In general a larger intersection may have a larger joint space.
+\end{proof}
+This is a quantitative recoding of the distinguishability test in VI A 3.4. It retains its ambient preparation cost. Fixed-radius zero demands equality of exterior states, stronger than cyclicity. Even for a free scalar one can bias a nontrivial exterior projection by mixing a state supported on it with a small faithful component.
+
+\subsection{A modular map on a genuine intersection}
+For $L>\sqrt3 R$ put $M=M(Y(u_1,L))$, always standard. Consider
+\[
+ \Xi_R:N_R\to\HH,\qquad x\mapsto\Delta_M^{1/4}x\Om,\qquad
+ X_R=(1+\Delta_M)^{-1/2}\Xi_R .
+\]
+\begin{proposition}[Size and range]\label{prop:nuclear}
+All five $\Xi_R$ are Banach nuclear. The two pure collapsed indices are one. The free indices exceed one. The product has exactly the visible index. The range of $X_R$ is dense exactly for the free rows.
+\end{proposition}
+\begin{proof}
+Choose $\sqrt3 R<s<s'<L$. For the two scalar vacua, Lechner--Sanders \cite[Def.~2.4, Thm.~5.1]{LS} gives summable powers of approximation numbers for the modular map from $B(D_s)$ with outer algebra $B(D_{s'})$. These are the usual local algebras by VI A 9.2. For power $p<1$ the decreasing errors are $O(n^{-1/p})$. Dyadic approximant differences have summable nuclear prices since rank $k$ into Hilbert space costs at most $k$ times the operator norm. The outer wedge Tomita graph extends the outer ball graph. Form order on their positive squares and square-root monotonicity give $\|\Delta_M^{1/4}\xi\|\le\|\Delta_{B(D_{s'})}^{1/4}\xi\|$ on the smaller form domain. Thus the desired map factors by restriction to $N_R$ and a contraction.
+
+On scalars the index is one. For a nontrivial projection $p$ the restriction to $\C p+\C(1-p)$ has index $\|\Xi_R(p)\|+\|\Xi_R(1-p)\|$ by coordinate expansion and the dual $\ell^1$ norm. The two images are independent by separation and injectivity of the modular operator. Strict triangle inequality gives an index greater than $\|\Xi_R(1)\|=1$. In the product the visible map is followed by the isometry $\xi\mapsto\xi\otimes\Om_{\rm hid}$ with contractive left inverse, so even all approximation numbers agree.
+
+Finally $X_R(x)=f(\Delta_M)x\Om$ with $f(s)=s^{1/4}/\sqrt{1+s}$ bounded, positive on $s>0$. The functional calculus has dense range and sends dense sets to dense sets. In the last three rows $P_R$ commutes with $\Delta_M$ by vacuum invariance or tensorization. Hence the closure of the range equals $P_R\HH$. For general systems this last inference requires a reduction hypothesis.
+\end{proof}
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}Yccccc@{}}
+\toprule
+Model & $N_R$ & Vacuum & $M_R\to0$ & $\nu(\Xi_R)$ & Dense $X_R$\\
+\midrule
+Massive scalar & nonscalar & no & yes & $>1$ & yes\\
+Massless scalar & nonscalar & no & yes & $>1$ & yes\\
+Massive deformation & scalar & yes & no & $1$ & no\\
+Canonical infinite spin & scalar & yes & no & $1$ & no\\
+Scalar times hidden & visible & no & no & visible & no\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\noindent The vacuum column asks for exact recovery in Counterexample~\ref{ce:vac}. The range requirement explicitly inspects the ambient space. No threshold on even the whole index function can distinguish a visible scalar from its invisible extension.

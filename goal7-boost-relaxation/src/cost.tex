@@ -1,0 +1,50 @@
+\section{The unit cost, entropy and a nuclear index}
+In this section the exterior is the left matrix algebra $M_n$ in standard form. Identify the Hilbert space with Hilbert--Schmidt matrices and the vacuum with $\sqrt\rho$, $\rho>0$, $\Tr\rho=1$. The preparation has marginal $\tau\ge0$ of trace one. This fixes both the direction of the entropy and the domain norm of the modular map. By VI A 3.12 the unit cost is
+\[
+ J=\sup_{a\ge0}\{\Tr\tau[1-(1+a)^{-1}]-\Tr\rho a\}.
+\]
+The variable $a$ represents $p^*p$. Write $v=\frac12\|\tau-\rho\|_1$ and $m=\lambda_{\min}(\rho)$. Logs are natural. In the matrix case the positive Araki relative entropy in the indicated order is $D(\tau\|\rho)=\Tr\tau(\log\tau-\log\rho)$ \cite{Araki}. For invertible $\tau$ this follows by applying $-\log$ of left $\rho$ times right $\tau^{-1}$ to $\sqrt\tau$ in the relative modular formula. For singular $\tau$ use the support convention $0\log0=0$.
+
+\begin{theorem}[Sharp preparation envelope]\label{th:cost}
+For $p_i=\ip{e_i}{\tau e_i},q_i=\ip{e_i}{\rho e_i}$,
+\[
+ J=\max_{\{e_i\}}\sum_i(\sqrt{p_i}-\sqrt{q_i})_+^2,\qquad
+ v^2/4\le J\le\min\{v,\ D(\tau\|\rho),\ (1-\sqrt m)^2\}.
+\]
+The last bound is attained by a pure preparation on a minimum eigenvector.
+\end{theorem}
+\begin{proof}
+Diagonalize $a$. In each coordinate maximize $p(1-1/r)-q(r-1)$ for $r\ge1$. The maximum occurs at $\max(1,\sqrt{p/q})$ by differentiation, giving the formula. Bases form a compact set. Each positive summand is at most $p_i-q_i$ there and at most $p_i(1-\sqrt m)^2$. The positive differences sum to at most $v$ by spectral decomposition of $\tau-\rho$. Using its positive spectral projector as a two-outcome test in the same scalar maximization gives $J\ge v^2/(\sqrt p+\sqrt q)^2\ge v^2/4$ if $v>0$.
+
+For every basis, dropping the positive-part restriction gives $2-2\sum_i\sqrt{p_iq_i}$. Cauchy--Schwarz on $\sqrt\tau e_i,\sqrt\rho e_i$ bounds this above by $2-2\Tr\sqrt\tau\sqrt\rho$. In eigenbases $u_j,w_k$ of the two states with eigenvalues $s_j,r_k$, use the probabilities $s_j|\ip{u_j}{w_k}|^2$ for $s_j>0$. The mean of $\sqrt{r_k/s_j}$ is exactly $\Tr\sqrt\tau\sqrt\rho$. Apply $-2\log x\ge2(1-x)$ and average. This gives the desired entropy bound without a commutativity assumption. Testing the minimum eigendirection gives equality in the spectral bound.
+\end{proof}
+
+\begin{proposition}[Banach nuclear norm]\label{prop:index}
+With the operator norm on $M_n$,
+\[
+ \nu_\rho=\nu(x\mapsto\Delta_\rho^{1/4}x\sqrt\rho)
+ =\nu(x\mapsto\rho^{1/4}x\rho^{1/4})=(\Tr\rho^{1/4})^2 .
+\]
+For qubits this fixes the worst possible $J$ exactly, but cannot identify the actual cost.
+\end{proposition}
+\begin{proof}
+In the eigenbasis the matrix-unit decomposition has price $\sum_{ij}r_i^{1/4}r_j^{1/4}$. The identity from Hilbert--Schmidt to operator norm is a contraction. The trace of its composition with the map equals that price, and the trace of each composed rank-one term is bounded in modulus by its price. This proves equality. The modular formula follows from the polar decomposition of $x\sqrt\rho\mapsto x^*\sqrt\rho$, with conjugation the adjoint and modular operator left $\rho$ times right $\rho^{-1}$.
+
+For $n=2$, $\sqrt{\nu_\rho}=m^{1/4}+(1-m)^{1/4}$ increases strictly on $(0,1/2]$. Thus Theorem~\ref{th:cost} gives the envelope as a function of the index. With the very same index, $\tau=\rho$ gives zero and the minimum eigenvector gives the envelope. For $n=3$, fix $1<c<2^{3/4}$. At small $m$, the sum of fourth roots along $(m,x,1-m-x)$ varies continuously from a value near one at $x=m$ to a value near $2^{3/4}$ at $x=(1-m)/2$. Choose it equal to $c$. At fixed index $c^2$ the worst cost tends to one and the relative entropy of the extremizer diverges. There is no uniform upper bound strictly below one from those indices.
+\end{proof}
+
+There is no uniform reverse entropy bound vanishing with $J$. Take $\rho=\operatorname{diag}(e^{-k^2},1-e^{-k^2})$ and $\tau=\operatorname{diag}(1/k,1-1/k)$ for integers $k\ge2$. Then $J\le v\le1/k$, while the first term in $D$ is $k-(\log k)/k$ and the other tends to zero. Changing the outer algebra, using a thermal map as in VI A 10.5 or replacing the Banach norm by a Hilbert trace norm changes the question.
+
+\head{Noncommuting two-qubit check}
+The example is between VI A 3.12 and 3.13 in \src{dual.tex}, lines 43--50. For $0\le t\le1/2$ use
+\[
+ \rho=\begin{pmatrix}1/4&1/8\\1/8&3/4\end{pmatrix},\quad
+ a=\operatorname{diag}(t,0),\quad
+ T=\rho-\operatorname{diag}(0,((1+t)^2-1)/4),\quad \tau=(1+a)T(1+a).
+\]
+The minimum of $\det T$ on this interval is $3/32$. Thus $\tau$ is positive and its trace is one. The off-diagonal entry of $[\rho,\tau]$ is nonzero for $t>0$. The objective as a function of a positive matrix $b$ is concave, since the inverse has second directional derivative $2R h R h R\ge0$ for $R=(1+b)^{-1}$ and Hermitian $h$. Its gradient at $a$ is $T-\rho\le0$ and $(T-\rho)a=0$. Hence the tangent bound proves global optimality, independently of column duality. Direct substitution gives $J=t^2/4$. At $t=1/2$,
+\[
+ J=1/16,\qquad v=\sqrt{26}/16,\qquad
+ D(\tau\|\rho)\simeq0.23234873,\qquad \nu_\rho\simeq2.64021780 .
+\]
+The reverse entropy is about $0.21751777$. The script checks the tangent certificate, an explicit feasible column and the trace witness separately. All continuum conclusions in the preceding section use exact arguments, never the qubit values.

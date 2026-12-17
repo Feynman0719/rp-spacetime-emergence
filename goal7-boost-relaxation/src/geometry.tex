@@ -1,0 +1,67 @@
+\section{Dimension with only translation scaling}
+\head{Why the original generator cannot be substituted}
+Write $D_{b+W_u}(r)=e^{irG_b}$, suppressing $u$, and $G=G_0$. At C one has
+\[
+ T(-a)e^{irG}T(a)=T((L_u(r)-1)a)e^{irG}.
+\]
+A vector smooth for $U$ need not even be in $\Dom G$. Conversely, positivity of a modular expectation does not imply positivity of the supplied boost expectation. In Counterexample~\ref{ce:twist} choose two real smooth scalar wedge vectors $f,g$ with $\Im\ip f g\ne0$. Such vectors come from real compactly supported tests in a diamond and its overlapping time translate, since the derivative of the imaginary pairing at time zero is positive for a nonzero test of positive excitation energy. On the multiplicity hyperboloid the boost along the axis is translation of a rapidity coordinate $s$ at fixed transverse momentum. Take the orthonormal real vectors $a_n,b_n$ obtained by normalizing an even compact smooth envelope times $\cos ns,\sin ns$ respectively, with common transverse bump. Their norms before normalization tend to the same positive constant and $\langle a_n,\partial_s b_n\rangle=n+o(n)$ by integration by parts. For $\xi=f\otimes a_n\pm g\otimes b_n$ the additional boost expectation has either sign and grows linearly in $n$, whereas the scalar part is fixed. On Fock space the self-adjoint bounded operator $(W(t\xi)-W(-t\xi))/(2i)$ has vacuum column $t\xi+O(t^3)$ in the boost graph norm, in the field convention for Weyl operators. This follows from the exponential series with the degree-$k$ derivative bounded by $k\|\xi\|^{k-1}\|K_{\rm supplied}\xi\|$ before the factorial normalization. Choose the negative sign of the expectation and then small $t$. Hence VI A 7.2 for the supplied boost can actually fail at B.
+
+\begin{lemma}[Paired modular moments]\label{lem:pair}
+Suppose $\psi$ is in the domains of the translation generators and
+\[
+ \|e^{-\pi G_b}\psi\|\le\|\psi\|,\qquad
+ \|e^{\pi G_c}\psi\|\le\|\psi\|
+\]
+with the corresponding domain membership. Write $h=\ip\psi{H\psi}$ and $\mathbf p=\ip\psi{\mathbf P\psi}$. The spectral first absolute moments of $G_b,G_c$ are finite, and their signed form means obey
+\[
+ 0\le m_b,\quad m_c\le0,\qquad
+ m_b-m_c=(\mathbf c-\mathbf b)\cdot u\,h-(c^0-b^0)\mathbf p\cdot u .
+\]
+All offsets have finite first absolute moment on this vector.
+\end{lemma}
+\begin{proof}
+Set $f_b(r)=\ip\psi{D_{b+W_u}(r)\psi}$. By C and translation covariance,
+$D_{b+W_u}(r)=T((1-L_u(r))b)D_{W_u}(r)$.
+Move the translation to the first vector before differentiating a difference. Strong continuity of the second factor gives
+\[
+ f_b(r)-f_c(r)=ir\big((\mathbf c-\mathbf b)\cdot u\,h-(c^0-b^0)\mathbf p\cdot u\big)+o(r).
+\]
+This uses no modular derivative. For the centered Gaussian density $\phi_\delta$ of standard deviation $\delta$, integrate the imaginary part of this difference against $r\phi_\delta(r)/\delta^2$. Rescaling and the Gaussian tails give the displayed coefficient as the limit. Fubini and the Fourier transform identify the expression with
+\[
+ \int s e^{-\delta^2s^2/2}\,d\mu_b(s)-
+ \int s e^{-\delta^2s^2/2}\,d\mu_c(s)
+\]
+for the two spectral measures. The negative part of the first and the positive part of the second have finite limits by the exponential bounds. The remaining terms increase with the same sign as $\delta\downarrow0$. Their sum has a finite limit, so both are integrable. Apply $e^{\mp 2\pi s}\ge1\mp 2\pi s$ to obtain the signs. For any other offset $a$, $1-\cos(rs)$ integrated against $dr/r^2$ is a positive constant times $|s|$. The integral test for the first moment is therefore finiteness of $\int\|(D_{a+W_u}(r)-1)\psi\|^2\,dr/r^2$. Moving a translation by the displayed group identity, or writing the difference as $(T((1-L_u(r))(a-b))-1)\psi$ plus a unitary times $(D_{b+W_u}(r)-1)\psi$, adds only $O(r)$ in norm at zero. The tails are integrable. This proves the last assertion.
+\end{proof}
+
+For $\psi$ a smooth self-adjoint vacuum column in $B(D_\rho)$ take $b=(0,-\rho u)$ and $c=(0,\rho u)$. Opposite duality gives the second bound. Thus $|m_0|\le\rho h$, and the form mean of $G_b$ on $T(z)\psi$ is
+\[
+ m_0+(\mathbf z-\mathbf b)\cdot u\,h-(z^0-b^0)\mathbf p\cdot u.
+\]
+This follows by transport and the difference calculation, now with integrable first moments. A further one-sided Tomita bound on the translated vector enforces a nonnegative mean. This is exactly the inequality needed in VI A \src{incidence.tex}, lines 52--67. In that argument rotation and physical boosting of the small test set $z^0\,\mathbf p\cdot u/h\ge|z^0|\tanh t$ by supplied covariance. The bound at the target wedge becomes $h(\rho+R-|\mathbf z|-|z^0|\tanh t)<0$ for a point outside $D_R$ and the chosen small $\rho$. No modular equality on $U$ enters this contradiction.
+
+\begin{lemma}[Moving wedges]\label{lem:moving}
+Let $b_0=(0,-Ru)$, $b=L_u(t)b_0$ for all $t$. Suppose $\|e^{-\pi G_b}\psi\|\le\|\psi\|$ with domain membership for all these offsets, and the analogous bounds for the reversed axis and its own $b_0$. Then $\psi\in\C\Om$ at C.
+\end{lemma}
+\begin{proof}
+For a compact momentum set $F$ and $\eta=E(F)\eta$, write $T_F$ for translations cut to $F$. The functions
+\[
+ \ip{\eta}{T_F((L_u(z)-1)b)e^{izG_b}\psi}
+\]
+on $0\le\Im z\le\pi$ are continuous, holomorphic inside, and identical by boundary uniqueness on the real line where they equal $\ip\eta{D_{W_u}(r)\psi}$. On both edges the translation argument is real. At $z=s+iy$ use $b=L_u(-s)b_0$, making the imaginary part of the argument uniformly bounded. The modular factor is bounded by $\|\psi\|$ by spectral log convexity. The common function is therefore bounded in the strip and has edge bound $\|\eta\|\|\psi\|$. Multiply by $e^{-\epsilon z^2}$ on expanding rectangles and send $\epsilon$ to zero to extend the edge bound throughout. Approximation then gives these bounds for all $\eta$. Testing on compact spectral intervals of $G$ identifies the upper edge by analytic uniqueness, so $\|e^{-\pi G}\psi\|\le\|\psi\|$. The reversed axis gives $e^{\pi G}$ by duality. Averaging the squared estimates forces $\cosh(2\pi G)=1$ on $\psi$ in spectral calculus.
+
+Thus the translation spectral measure of $\psi$ is invariant under the physical boost on momentum by C. A finite invariant measure on either nonnegative null coordinate is concentrated at zero, by disjoint dilates of $[1,e)$. Both coordinates vanish, and the future cone then gives momentum zero. Vacuum uniqueness finishes the proof.
+\end{proof}
+
+\begin{theorem}[Transfer to the VI A counts]\label{th:counts}
+With the independent hypotheses of VI A retained, C suffices for 7.1, 7.3, 7.5--7.9 and 7.11. In particular the small-diamond inclusion exponent and the two response exponents remain $2d$, and the metric estimate remains $2d-1\le h_\omega\le2d$. The graph formulas of 7.12 already hold below C. The specific two-dimensional applications of 8.4 need only C on the boost side.
+\end{theorem}
+\begin{proof}
+Order reflection follows from the paired-moment argument above. The finite polynomial argument of 7.4 then gives the count. For 7.7 and 7.9 the translation or semigroup stabilizer of a real orbit would bound the paired means on translates of two smooth centered columns with distinct mean velocities, constructed using the original covariance as at \src{metric.tex}, line 76. The affine translation formula forces $h\mathbf a=a^0\mathbf p$ for both, hence $a=0$. Invariance under a boost plus translation permits shifting the origin to remove the boost-plane translation since the infinitesimal boost is invertible there. The residual translation is in the common edge. Transporting the Tomita bounds for a containing diamond gives both moving families in Lemma~\ref{lem:moving}. A nonzero centered vector cannot satisfy them. This proves the needed exclusions, including the conclusion of 7.6. The local powers argument of 7.7, metric covers of 7.5 and rotation average of 7.9 now apply verbatim. In particular smoothness of probes is still taken for $U$.
+
+For 7.11 a derivative sign on all smooth probes gives $R_N\le V(t) R_N V(t)^*$ along the indicated semigroup. Inverting quadratic forms as at \src{responses.tex}, lines 145--161, gives $\|S_N V(-t)\psi\|\le\|\psi\|$ on fixed real vectors, with domain membership. Every containing wedge Tomita operator extends that graph, so the paired bounds hold for time translates. The same two-velocity argument excludes a nonzero time semigroup. Rotation averaging forces zero derivative for every probe, and hence the moving bounds for both signs of the flow. The preceding exclusion finishes the sign lemma. The remaining volume proof uses only monotonicity, smooth probe transport and finite estimates. In the two-dimensional examples 8.4 the even probe supplies zero spatial mean and order reflection, as on \src{wedges.tex}, lines 81--83. For the wedge count there, $T(a)D_{W_R}(r)$ transports both orientations by C and duality. Its group is generated by the modular unitaries because $1-L(r)$ is invertible for $r\ne0$.
+\end{proof}
+
+\head{A separate radius issue}
+For VI A 6.2 at B in four dimensions replace $U$ by $U_0$ in the continuation proof. Indeed
+$K_r=[\{B(gD_r)\Om:g\in G\}]\HH$ is a span of algebras indexed by the geometric orbit and is unchanged. For each open family of allowed motions, the $U_0$-boost strips and positive translations continue the corresponding coefficients, giving the same sandwich. The scattering hypotheses and the shell multiplicities in 6.4--6.5 still refer to the supplied representation. Only the span statement is substituted. No C-only radius theorem is claimed.

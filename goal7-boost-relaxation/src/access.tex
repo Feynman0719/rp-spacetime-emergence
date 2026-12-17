@@ -1,0 +1,43 @@
+\section{Laboratory access and word completeness}
+Use VI B \src{setting.tex}, lines 41--45. Let $T(t)=e^{itH}$ have simple ground vector $\Om$ and $H\ge0$. A countable list of centered bounded self-adjoint channels has translates $X_i(t)$. Put $K_j$ equal to the closed complex span of words of length at most $j$ on $\Om$, including the empty word. Rational times suffice by strong continuity. Write $K_\infty=\overline{\bigcup_jK_j}$, $P=[K_1]$ and $Q=1-P_\Om$. All these spaces reduce time.
+
+\head{Three distinct promises}
+Word cyclicity is $K_\infty=\HH$. The single-column promise (L) is $K_1=\HH$, equivalently the centered translates span $Q\HH$ after closure. Laboratory access specifies which channels can be driven and compared with independent names and time labels, and whether coherent correlations with any reference vectors can be measured. Linear independence is unnecessary. For a \emph{fixed} list (L) is exactly word cyclicity plus the assertion that each vacuum word can be approximated in norm by the vacuum and single translated columns. The latter is $K_\infty=K_1$, a condition internal to the record completion checkable by Gram distances given all words. Neither equality by itself grants experimental access. Conversely access to individually distinct controls does not imply either density assertion.
+
+\begin{theorem}[Exact boundary for two responses]\label{th:two}
+Assume access to the unrestricted VI B 4.1 responses $i\omega([A,B])$ and $-\omega([A,[B,C]])$ for arbitrary named translates, with means. On the class of bounded self-adjoint lists without extra operator relations these identify exactly the compressed experiment on $K_1$. If $K_1\ne\HH$, even among word-cyclic lists on the same time system there is no uniqueness at any such list. In this sense (L) is a pointwise identifiability boundary for the two-response protocol.
+\end{theorem}
+\begin{proof}
+Every two- or three-letter vacuum moment equals the corresponding moment of the compressions, because both outer vacuum columns lie in $K_1$. The compressed list has the same columns and satisfies (L) in that space. VI B 4.1 therefore identifies it up to one time- and vacuum-preserving unitary. Conversely identical compressions up to that equivalence give identical data.
+
+For any one named channel replace $X_i$ by $X_i+t(1-P)$ for a real $t\ne0$. The new list is centered, bounded and self-adjoint with the same compressed experiment, since $P$ commutes with time. The old cyclic space contains $K_1$ and is invariant under $1-P$, so contains the new cyclic space. The same reasoning with the roles reversed gives equality. Any equivalence of the two named systems would fix their common columns and $K_1$ pointwise. On $K_1^\perp$ it would conjugate a bounded self-adjoint compression to that compression plus $t$ times identity, impossible by a spectral endpoint. The perturbation can be arbitrarily small. The argument assumes a nonempty list and permits changes of the norm and polynomial identities. It is not a claim about a binary alphabet of fixed spectrum.
+\end{proof}
+
+\begin{example}[One three-level control]
+Take $H=\operatorname{diag}(0,1,2)$, $\Om=e_0$, and
+\[
+ X_t=\begin{pmatrix}0&1&0\\1&0&1\\0&1&t\end{pmatrix}.
+\]
+Then $K_1=\Span\{e_0,e_1\}$ and $K_2=\HH$. All time-labelled words up to length four agree, while $\omega(X_t^5)=t$ because a path to vertex two and back needs four steps. This is failure with actual ambient word cyclicity.
+\end{example}
+
+\begin{theorem}[Weaker promises and a sharp access test]\label{th:access}
+With every ordered moment the canonical realization is the experiment on $K_\infty$. Ambient word cyclicity is necessary and sufficient for its canonical isometry to be onto. For a specified accessible set of word columns $\mathcal D$ containing $\Om$, a sufficient alternative is density of their time span and access to their Gram entries and all one-letter insertions between them. For independent calibrated reference vectors the analogous density condition is necessary and sufficient for unrestricted bounded operator identification by such matrix elements alone.
+\end{theorem}
+\begin{proof}
+Gram quotient and completion map formal words isometrically onto $K_\infty$, intertwining time by label shift and letters by left multiplication. The indicated range is exactly the closure, so surjectivity has the stated condition. For the selected columns and their translates, Gram entries reconstruct that space with time and vacuum. One insertion gives every matrix element on the dense linear span and hence the bounded operator. Word columns of depth $k$ require at most $2k+1$ ordered letters, as in VI B 4.17. With independent slot times, VI B 4.19 converts this into responses through order $2k$ under the positive simple-vacuum hypothesis. The example shows strict weakening when $k=2$. For independent references, if their closed time span $L$ is proper, both zero and a projection onto a missing direction have identical reference matrices. This proves necessity in the stated observation model. With probes on two different sides, density is needed on each for arbitrary nonsymmetric operators, by the same rank-one argument.
+\end{proof}
+
+\head{An economical independent check}
+If a known total family $d_j$ can be compared coherently with the named words, test for each $j$ whether the infimum of $\|d_j-\sum c_w w\Om\|^2$ over finite rational complex combinations is zero. All terms are Gram entries. This is exactly word cyclicity. Replace words by single columns plus vacuum to check (L). A missing direction orthogonal to all these probes defeats a universal check on unrestricted subspaces. No finite error cutoff is implicit.
+
+\begin{proposition}[When time multiplicity certifies surjectivity]\label{prop:iso}
+For a separable simple-vacuum laboratory, every time-intertwining isometry of the laboratory into itself fixing $\Om$ is onto if and only if the spectral multiplicity of time is finite almost everywhere. Thus agreement of the full time type with that of the completion forces ambient word cyclicity precisely as a universal test in this finite-multiplicity regime.
+\end{proposition}
+\begin{proof}
+The spectral theorem decomposes a commuting isometry into isometries on the fibres. Finite-dimensional isometries are onto. Conversely on any positive-measure set of infinite multiplicity choose the measurable standard $\ell^2$ model, fix the first $n$ coordinates and shift all later coordinates forward by one. Use identity elsewhere. The vacuum is fixed, the range is proper, and both $v_n$ and $v_n^*$ converge strongly to identity by finite-coordinate approximation. Equality of full spectral type means unitary equivalence including multiplicities. Composing such an equivalence with the completion embedding gives the isometry in question.
+
+For a total original list set $\widehat X_i=v_n X_i v_n^*$. Every word has the same expectation because $v_n^*v_n=1$ and $v_n\Om=\Om$. Its vacuum columns lie in $v_n\HH$, and their closure equals that range for a word-cyclic source. The letters converge strongly-star to the originals. The restricted time type remains the original type. This proves the obstruction of VI B 11.4, including its extension to a positive-measure infinite-multiplicity band. In the fifth physical model, using only $X_i^{\rm vis}\otimes1$ similarly leaves every ambient hidden excitation untested, even with genuinely localized visible letters.
+\end{proof}
+
+The premise that VI B 11.4 defeats \emph{stipulated ambient} word cyclicity needs correction. Its two realizations differ on that very premise. It defeats certification by the completed record. Theorem~\ref{th:two} explains why the weaker ambient promise still fails for two responses. At all orders the weaker promise suffices. No protocol-independent minimum on channel names follows.

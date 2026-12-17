@@ -1,0 +1,6 @@
+model,input,range,proxy_rank,proxy_dim,proxy_missing,proxy_CMI_lower_eta1,vacuum_exact,asymptotic_loss_zero,nuclear_index,dense_X
+massive_scalar,A9.2,full,3,3,0,0,False,True,finite_gt_1,True
+massless_scalar,A9.2,full,3,3,0,0,False,True,finite_gt_1,True
+massive_deformation,A4.8,vac,1,3,0.83333333333,0.34722222222,True,False,1,False
+continuous_spin,A4.13,vac,1,3,0.83333333333,0.34722222222,True,False,1,False
+scalar_x_hidden,VII5.1,visible,3,9,0.73333333333,0.26888888889,False,False,visible,False

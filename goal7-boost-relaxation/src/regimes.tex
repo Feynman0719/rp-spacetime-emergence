@@ -1,0 +1,25 @@
+\section{What the original proofs consume}
+\head{Fixed background}
+Use VI A, \src{setting.tex}, lines 5--32. Write $M(W)$ for the isotone wedge family on separable $\HH$, standard at the unit vacuum $\Om$, with $M(W')=M(W)'$. Retain the strongly continuous covariant representation $U$ of the connected Poincar\'e cover, nontrivial space, forward spectrum and unique translation vacuum. Take the ordinary case unless stated. Denote translations by $T(a)=\exp i(a^0H-\mathbf a\cdot\mathbf P)$ and scalar products linear in the second slot. The ball diamond $D_R$ has tips $\pm R e_0$. Let $B(O)=\bigcap_{W\supset O}M(W)$ and $E_{\loc}=[\bigcup_n B(D_n)\Om]$, using brackets for closed complex span projection.
+
+For $W_u=\{x:\mathbf x\cdot u>|x^0|\}$, the boost $\Lambda_W(r)$ has positive off-diagonal $\sinh r$ in the $(0,u)$ plane. At an affine wedge the transformation includes its offset. Write $L_W$ for its linear part and put
+\[
+ D_W(r)=\Delta_W^{-ir/(2\pi)},\qquad B_W(r)=U(\widetilde\Lambda_W(r)).
+\]
+Continuous lifts start at the identity. The question concerns the following decreasing demands.
+\begin{description}[style=nextline,leftmargin=1em,labelwidth=0pt]
+\item[A \quad Exact W or BW] $D_W(r)=B_W(r)$ as operators for every wedge and rapidity.
+\item[B \quad Geometric modular action (GMA)] In addition to C,
+$\ad D_W(r)M(Y)=M(\Lambda_W(r)Y)$ for all $Y$. We require the indicated labels. A permutation without identification, or a condition on modular conjugations such as the CGMA of BDFS \cite{BDFS}, is a different premise.
+\item[C \quad Borchers] $\ad D_W(r)T(a)=T(L_W(r)a)$. This holds from the two inward null half-lines by the Borchers relation \cite{LMR,Lecrev}. For the future inward ray use its nonnegative generator. For the past inward ray use the reversed future ray in the opposite wedge and duality. Edge shifts normalize the standard pair, so commute with $D_W$. These directions span spacetime. We take the displayed relation as the exact interface.
+\end{description}
+A bare translation group without the supplied Lorentz action cannot define the quotient $D_W B_W^{-1}$. No reconstruction from C alone is presumed. For a unitary preserving a standard pair, commutation with the Tomita operator follows on $x\Om$ and then on its closure. Polar uniqueness gives commutation with $J$ and the modular group. We use this functoriality also between different pairs.
+
+\head{If the geometric speed is left open}
+Suppose in four dimensions that $D_W(r)$ transports every wedge by one common proper orthochronous affine map $g$. A translation preserving every wedge algebra commutes with all modular groups and is zero by C and faithfulness. Comparing $Y$ and $a+Y$ therefore forces the linear part of $g$ to be $L_W(r)$. For a centered wedge the remaining displacement is fixed by every axial boost and edge rotation, since those commute with $D_W(r)$ and equality of actions with the same linear part forces equal displacements. Their common fixed space is zero. Translate back for an affine wedge. Thus this form of geometric covariance already gives B.
+
+\head{Source-only audit}
+See \src{DEPENDENCIES.md} for all statements and split conclusions. The original routes have 69 entries below C, one using C and 26 using A somewhere. The recovery clause of 4.4 uses B. The proof of 8.1 at \src{wedges.tex}, lines 20--28, explicitly identifies the generated group with the supplied image. Merely declaring the kernel geometric would skip a step. No entire numbered proof requires exactly B in this first pass. Zero records absence of a boost dependency in the stated calculation, allowing separately identified model facts. In particular the existence of canonical examples with A is sometimes an output. A source-use label cannot establish logical necessity of every hypothesis.
+
+\head{New arguments}
+Sections 2--4 give weaker routes separately. In particular, an analytic coefficient on a strip may need only positive width. The numerical factor $2\pi$ enters when identifying an imaginary endpoint with the real reflected geometry. It is already fixed on translations by C. Indeed translations are faithful. If $T(a)=1$, the pairing with $a$ is constant in $2\pi\mathbb Z$ on each connected orbit in the spectrum. Rotate a nonzero spatial momentum and then vary its energy by boosts to obtain $a=0$. Such a momentum exists by the spectrum, covariance and vacuum hypotheses. In the massive two-dimensional cases the same conclusion follows on a mass hyperbola. Thus a second rapidity scaling on translations would agree on a nonzero null vector, forcing the same scale.

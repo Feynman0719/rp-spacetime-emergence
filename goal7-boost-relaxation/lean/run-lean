@@ -1,0 +1,17 @@
+#!/bin/sh
+# Run the pinned compiler with read-only dependencies. All local output stays in Part VII.
+set -eu
+cd "$(dirname "$0")"
+PACK=${VII_PACKAGES:-../../lean-I-V/.lake/packages}
+if [ ! -d "$PACK" ]; then PACK=.lake/packages; fi
+if [ ! -f "$PACK/mathlib/.lake/build/lib/lean/Mathlib.olean" ]; then
+    echo "Set VII_PACKAGES to a built package directory, or install the locked dependencies here." >&2
+    exit 2
+fi
+out=../.scratch/olean
+mkdir -p "$out/BoostVII"
+export LEAN_PATH="$out"
+for p in "$PACK"/*; do
+    if [ -d "$p/.lake/build/lib/lean" ]; then LEAN_PATH="$LEAN_PATH:$p/.lake/build/lib/lean"; fi
+done
+exec lean -DautoImplicit=false -DwarningAsError=true "$@"

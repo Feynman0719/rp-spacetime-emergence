@@ -1,0 +1,36 @@
+Part VII | Lean kernel compilation and declaration audit
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib checkout HEAD and manifest fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Checking the distributed local sources. Dependency object files are trusted.
+COMPILED BoostVII/Residual.lean 1a025a7d3a271f570f1fa78102ee50a1f8d5a922e92a551a6b78a6d33aa9f3eb
+COMPILED BoostVII/Costs.lean 1c0a5a643ef7090081dbec258a8351a8f09dff5c72496e10618e6fec5b6e25c9
+COMPILED BoostVII/Access.lean 0e853866c09cf46928626b107b9bcd52c0b27382dad2b1ac6ac47412a90f0c19
+COMPILED BoostVII.lean 74dfd574b058221aef263a75711e5ca1d4845104223daf6b1ce73f4afc15cc91
+Lean options  autoImplicit=false  warningAsError=true
+Audit of every named theorem and lemma in BoostVII
+'BoostVII.Residual.equal_actions' depends on axioms: [propext]
+'BoostVII.Residual.cocycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoostVII.Residual.direct_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoostVII.Residual.dual' depends on axioms: [propext]
+'BoostVII.Residual.transport' depends on axioms: [propext]
+'BoostVII.Residual.flip_kills' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoostVII.Residual.product_residual' depends on axioms: [propext]
+'BoostVII.Residual.approximate_minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoostVII.Residual.distance_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoostVII.Costs.square_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoostVII.Costs.one_effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoostVII.Costs.tv_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoostVII.Costs.markov_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoostVII.Costs.plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoostVII.Costs.half_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoostVII.Costs.gaussian_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoostVII.Costs.sum_effects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoostVII.Costs.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoostVII.Access.compress_product' depends on axioms: [propext]
+'BoostVII.Access.compress_words' depends on axioms: [propext, Quot.sound]
+'BoostVII.Access.identical_triples' depends on axioms: [propext]
+'BoostVII.Access.invisible_block' depends on axioms: [propext]
+'BoostVII.Access.compression_defect' depends on axioms: [propext]
+PASS  23 theorems in 3 modules
+Observed dependencies  Classical.choice, Quot.sound, propext
+Scope  Lean statements and their explicit hypotheses only.

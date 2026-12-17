@@ -1,0 +1,4 @@
+pairs,rank,common_edge_dim,cube_radius_over_R,LMR_collapse_A4.13,deformation_collapse_A4.8
+1,1,2,unbounded,False,False
+2,2,1,unbounded,False,True
+3,3,0,1.7320508076,True,True

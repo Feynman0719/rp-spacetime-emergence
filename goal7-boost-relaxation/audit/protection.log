@@ -1,0 +1,12 @@
+Part VII | Restricted metadata comparison
+First pass 2026-12-17T01:27:55.910768+00:00 2026-12-17T01:27:55.912437+00:00
+Last pass  2026-12-17T01:58:17.304569+00:00 2026-12-17T01:58:17.305694+00:00
+Selected directories and named reference files 101
+final-I-V/ASSUMPTIONS.md [('atime_ns', 1797420641534171701, 1797472644440906025), ('ctime_ns', 1797423551269452980, 1797472641999437128), ('nlink', 1, 2)]
+final-I-V/PROOF_INDEX.md [('atime_ns', 1797420641485564391, 1797472645166393352), ('ctime_ns', 1797423553098370802, 1797472641849086761), ('nlink', 1, 2)]
+final-I-V/src/K-V.tex [('ctime_ns', 1797423549366090458, 1797472642189637362), ('nlink', 1, 2)]
+final-I-V/src/U.tex [('ctime_ns', 1797423545066505635, 1797472642046926218), ('nlink', 1, 2)]
+lean-I-V/lake-manifest.json [('ctime_ns', 1797423546864832479, 1797472648259527145), ('nlink', 1, 2)]
+Names with observed differences or lookup errors 5
+Scope  Named paths only, no recursive walk, content hash, ACL inspection or attribution.
+Ordinary reference reads can affect access times. Agreement does not certify all files.

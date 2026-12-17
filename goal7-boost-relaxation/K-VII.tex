@@ -1,0 +1,46 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{vii-style}
+\renewcommand{\runname}{Research brief}
+\hypersetup{pdftitle={What survives without exact modular boosts?}}
+\begin{document}
+\mast{RESEARCH BRIEF}{What survives without\\exact modular boosts?}{A guide to the results and counterexamples in Part VII}
+\noindent Keep a covariant standard wedge family with ordinary duality, forward translation spectrum and a unique vacuum. Define $D_W(r)=\Delta_W^{-ir/(2\pi)}$ and denote the supplied geometric boost by $B_W(r)$. The parameter $r$ is rapidity. The original proof audit covers 96 numbered items in 24 TeX sources. The results below include separate replacement proofs.
+\section{Translation scaling fixes the units}
+Borchers scaling (C) fixes how $D_W$ conjugates translations. Hence
+\[
+ D_W(r)=V_W(r)B_W(r),\qquad [V_W(r),T(a)]=0,\qquad V_{W'}(r)=V_W(-r).
+\]
+The quotient is a group because the supplied boost normalizes the standard pair. It may move other wedges. A massive scalar with a continuous multiplicity label and a transverse phase produces a dual covariant net where the modular-word definition of translations in VI A 8.1 also selects operators moving wedges in other ways.
+\section{Geometric action fixes a canonical choice}
+If the modular unitaries move every wedge by the designated boost (B), there is a four-dimensional canonical lift $U_0$ with exact boosts. All choices with the same translations are $U_0(a,l)R(l)$ for a strongly continuous Lorentz-cover representation in the internal group. The proof uses the central lifting result of Brunetti, Guido and Longo, then duality and a rotation reversing the wedge.
+
+\noteBox{A sharp single comparison}{At B, exact BW for the supplied action follows if $\|V_W(r)-1\|<2$ at one nonzero rapidity. A nontrivial internal action scales the generator of a unipotent subgroup. Its disjoint spectral bands support a bilateral shift, forcing distance two. Finite lists of vectors cannot substitute for operator norm.}
+\head{Why spin differs}
+Real massless scalar copies labelled by the unit hyperboloid retain all their cyclic diamonds when the supplied Lorentz action also moves the labels. The little translations act by shifts in a transverse plane, giving nonzero radii almost everywhere after Fourier transformation. This realizes the mechanism of Longo, Morinelli and Rehren, section 7. VI A 4.5 fails for that supplied representation. The canonical irreducible theorem 4.13 has different hypotheses. On an entire fixed-radius system at B, scaling the internal part while the total radius remains fixed forces that part to vanish.
+
+\clearpage
+\section{Bounded dimensions need less}
+The geometric boost expectation in VI A 7.2 can have the wrong sign. Use the modular generators of a pair of opposite translated wedges instead. Their exponential bounds control opposite tails. Gaussian differentiation of the difference of their coefficients gives an integrable first moment and the required displacement inequality. The moving-wedge argument now makes a candidate vector invariant under a modular group. Its finite momentum distribution is boost invariant and thus supported at zero. These two replacements give the bounded exponents of VI A under C with the other hypotheses retained. The modular wedge count itself follows under B.
+\section{Which measurements detect missing states?}
+For three orthogonal axes use the intersection $N_R$ of six shifted wedges, one pair per axis. Read its commutant for a binary experiment in which a fair label $X$ selects the vacuum or a faithful ambient preparation. Erase an exterior bit $Y$ independently with probability $\eta>0$ to get $Z$. The optimum $M_R=\sup I(X:Y\mid Z)$ lies between $\eta v_R^2/2$ and $\eta(\log2)v_R$, where $v_R$ is the exterior state distance in total variation convention.
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}Yccc@{}}
+\toprule
+Model & $N_R$ & $M_R\to0$ & Modular index\\
+\midrule
+Massive scalar & cyclic & yes & finite, $>1$\\
+Massless scalar & cyclic & yes & finite, $>1$\\
+Massive deformation & scalar & no & 1\\
+Canonical infinite spin & scalar & no & 1\\
+Scalar times invisible & visible only & no & visible value\\
+\bottomrule
+\end{tabularx}
+\end{center}
+The map sends $x\in N_R$ to $\Delta_M^{1/4}x\Om$ for a wedge $M$ with a collar beyond the cube. Its entire nuclear index function misses the hidden factor. Vacuum independence across $N_R,N_R'$ holds exactly for scalar $N_R$. The successful asymptotic test retains the ambient preparation premise of VI A.
+
+For the noncommuting qubits at $t=1/2$ the unit cost is $1/16$, the relative entropy $D(\tau\|\rho)$ is about $0.23235$ nats, and the standard matrix modular index is $2.64022$. In general $v^2/4\le J_1\le\min(v,D,(1-\sqrt{\lambda_{\min}(\rho)})^2)$. The index depends on $\rho$ alone.
+\section{Which laboratory is identified?}
+Two unrestricted response orders identify the compression to the vacuum and single translated columns. Adding a multiple of the complementary projection leaves those responses and word cyclicity unchanged. With all moments, ambient word cyclicity suffices. VI B 11.4 shows why the record alone cannot certify that promise at infinite time multiplicity. Independent comparisons with a known total family provide a direct test.
+
+\smallskip\noindent\footnotesize\textsf{For proofs, sources and protocol boundaries see the technical report, the dependency ledger and the proof index.}
+\end{document}

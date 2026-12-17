@@ -1,0 +1,12 @@
+\contentsline {section}{\numberline {1}What the original proofs consume}{2}{section.1}%
+\contentsline {section}{\numberline {2}The residual group and exact calibration}{3}{section.2}%
+\contentsline {section}{\numberline {3}Countermodels and the two spin tests}{5}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Geometric action with the wrong supplied spin}{5}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}A translation kernel that moves wedges}{7}{subsection.3.2}%
+\contentsline {section}{\numberline {4}Dimension with only translation scaling}{8}{section.4}%
+\contentsline {section}{\numberline {5}Five models on the same six wedges}{11}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Two distinct recovery questions}{11}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}A modular map on a genuine intersection}{12}{subsection.5.2}%
+\contentsline {section}{\numberline {6}The unit cost, entropy and a nuclear index}{13}{section.6}%
+\contentsline {section}{\numberline {7}Laboratory access and word completeness}{14}{section.7}%
+\contentsline {section}{\numberline {8}Conclusions and verification boundaries}{16}{section.8}%

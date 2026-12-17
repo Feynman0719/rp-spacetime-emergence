@@ -1,0 +1,61 @@
+\Needspace{14\baselineskip}
+\section{The residual group and exact calibration}
+\begin{proposition}[One wedge and an opposite pair]\label{prop:res}
+At C,
+\[
+ V_W(r)=D_W(r)B_W(-r)\in\{T(a):a\in\R^d\}',\qquad V_W(r)\Om=\Om .
+\]
+This is a strongly continuous group. It normalizes $M(W)$ and commutes with $D_W$, $J_W$ and the stabilizing boosts and edge rotations. Moreover
+\[
+ V_{gW}(r)=U(g)V_W(r)U(g)^*,\quad V_{a+W}=V_W,\quad
+ V_{W'}(r)=V_W(-r).
+\]
+B holds precisely when every residual preserves every wedge algebra.
+\end{proposition}
+\begin{proof}
+Conjugating translations by the two factors cancels the linear transformations. The stabilizer acts by vacuum normalizers. In particular all $B_W(s)$ commute with $D_W(r)$, which converts the general quotient cocycle
+$V(r+s)=V(r)\ad B_W(r)(V(s))$ to the group law. Edge rotations here are taken around the affine edge origin and commute with the boost. Covariance of polar decompositions gives transport and hence offset independence. The modular operator of the commutant is the inverse and the opposite rapidity reverses. Finally the given boosts already move all wedge labels correctly.
+\end{proof}
+
+In a joint spectral direct integral the commuting group is a measurable unitary multiplier $e^{irC_W(p)}$ on momentum multiplicity spaces. This follows by decomposing the spectral projections of its generator in the translation commutant. Representatives are understood almost everywhere, with null sets for each comparison. Stabilizer transport relates these fibres by the little-group matrices in any chosen trivialization. In particular the flip relates a generator to its negative. A scalar constant on a flip orbit must vanish. Even a multiplicity-one massive scalar in four dimensions has only the zero solution: invariance under the axial boost and transverse circle makes a scalar multiplier a function of $|p_\perp|$ on the shell (use rapidity and polar coordinates, and translation invariance almost everywhere). A half-turn reversing the axis preserves that radius. Apply the argument to rational rapidities and then continuity. The same calculation works for a single nonzero massless scalar shell off the null set $p_\perp=0$. This argument requires a reducing multiplicity-one shell. It gives no conclusion about arbitrary multiparticle fibres.
+
+\begin{theorem}[Classification at B in four dimensions]\label{th:split}
+There is a canonical representation $U_0$ of the connected cover with the given translations and all the modular boosts. Put
+\[
+ {\cal I}=\{k\text{ unitary}: k\Om=\Om,\ \ad k M(Y)=M(Y)\text{ for all wedges }Y\}.
+\]
+It centralizes $U_0$. All supplied covariant vacuum representations with these translations are exactly
+\[
+ U(a,l)=U_0(a,l)R(l),\qquad R:\mathrm{SL}(2,\C)\longrightarrow{\cal I}
+\]
+with $R$ a strongly continuous homomorphism. Thus $V_W(r)=R(\widetilde L_W(r))^{-1}$. Descent to a quotient additionally requires the total action of the relevant center to be trivial.
+\end{theorem}
+\begin{proof}
+Use the lifting argument of VI B, \src{lift.tex}, lines 3--17, now starting from all wedges. In the direct product of the proper orthochronous Poincar\'e group and the physical unitaries generate pairs $(a,T(a))$ and $(\Lambda_W(r),D_W(r))$. Represent the first component faithfully by left translation on its Haar space. Coordinate boosts and translations generate the Lie algebra since boost brackets give rotations. The group they generate is onto: the span of their infinitesimals conjugated by products is invariant under their Lie brackets by differentiation. A basis of conjugates gives an open identity neighborhood by the inverse function theorem. Connectedness finishes the assertion. This argument also works on the cover.
+
+An element above the identity acts internally by B. Internal unitaries commute with all $D_W$. They also commute with translations since
+\[
+ D_{a+W}(r)D_W(-r)=T((1-L_W(r))a).
+\]
+For nonzero rapidity the displacements fill the boost plane, and these planes span. Thus the kernel is central and the continuous generator lifts meet Definition 1.4 of \cite{BGL}. Corollary 1.8 there gives a homomorphic lift to the pairs. Its physical component is $U_0$. Its translation discrepancy is a central homomorphism invariant under Lorentz transformations by C, hence trivial on the same spanning displacements. The discrepancy along each centered boost is also central. Conjugate by the lift of a spatial half-turn taking the wedge to its opposite. Both families reverse by duality and the group law. The discrepancy equals its inverse and vanishes by halving the parameter. Conjugating centered coordinate boosts gives the full assertion including offsets. Generation proves uniqueness.
+
+For a second implementer, $U_0(g)^*U(g)$ is internal. All internal elements commute with $U_0$, so the quotient is multiplicative, trivial on translations and strongly continuous. Conversely multiplication by any such $R$ preserves all premises. No hypothesis on cyclicity of bounded intersections entered the lift.
+\end{proof}
+
+\begin{corollary}[Rigidity and its topology]\label{cor:rigid}
+At B in four dimensions the following are equivalent to A, each by itself.
+\begin{enumerate}
+\item One residual at one nonzero rapidity equals the identity.
+\item The residual groups commute pairwise.
+\item For one wedge and one nonzero rapidity $r$, $\|V_W(r)-1\|<2$.
+\end{enumerate}
+Sufficient conditions include strong compactness of the internal group, or finite joint translation spectral multiplicity almost everywhere. Under C alone, pairwise commutation fails to imply A, as shown at the end of Section 3.
+\end{corollary}
+\begin{proof}
+Let $b$ be a diagonal boost in $\mathrm{SL}(2,\C)$ with entries $e^{r/2},e^{-r/2}$. For an upper triangular unipotent $n(z)$, conjugation by $b$ scales $z\in\C$ by $e^r$. Lower triangular unipotents have the inverse scale. If $R(b)=1$, the commutators with these subgroups kill every unipotent under $R$. They generate the group by row operations (the product of upper, lower and upper shears with entries $a,-1/a,a$ gives the antidiagonal matrix with entries $a,-1/a$, hence also diagonals by products). The same conclusion follows for abelian image. Pairwise commuting residuals give such an image by generation.
+
+For the sharp norm claim suppose $R$ is nontrivial. At least one real line of upper or lower shears then has nonzero self-adjoint generator $A$. Uniqueness of generators gives $R(b) A R(b)^*=e^{\pm r}A$. Write $q=e^{|r|}>1$. Some spectral interval $[q^j,q^{j+1})$ of $|A|$ has nonzero projection. For a unit vector $\xi$ in it the vectors $R(b)^k\xi$ are orthonormal, since the scaled half-open intervals are disjoint. For $v_n=n^{-1/2}\sum_{k=0}^{n-1}(-1)^k R(b)^k\xi$ one has $\|(R(b)+1)v_n\|=\sqrt{2/n}$. Thus $\|R(b)-1\|=2$. This proves the sharp threshold for any single nonzero rapidity. Strong compactness gives a convergent subsequence of contracting boost powers with unitary limit. Conjugating the unipotents to the identity then forces trivial images. For finite multiplicity, on the translation direct integral the real unipotent generator is a Hermitian matrix almost everywhere. Conjugation by the fixed $R(b)$ scales it by a nonunit positive factor. A finite spectrum admits only zero. It suffices to use real and imaginary lines in the two triangular groups, with rational parameters to fix null sets.
+\end{proof}
+
+\head{Clock comparison}
+In VI B 7.3, $T_{\rm lab}(t)=T(te_0)Z(t)$ with $Z$ commuting with the geometric representation and normalizing the wedges. A conjugation reverses the geometric time and commutes with the internal unitary, giving the two half-time correction of VI B. Here both $D_W$ and $B_W$ commute with $J_W$ as groups for the same wedge, so that sign test cannot calibrate their quotient. A single common internal abelian clock cannot supply the nonabelian error of Theorem~\ref{th:split}. In $1+1$ dimensions there is no connected spatial flip. Keeping both orientations, define the canonical action by $T(a)D_{W_R}(r)$ using C and duality. It transports every wedge. A commuting internal one-parameter group may multiply these boosts, with inverse on the opposite orientation. Two identical massive real scalars and rotations of their two real labels give an explicit example. Its deviation can be made arbitrarily small strongly on fixed time intervals by rescaling the charge. This dimension is excluded from the four-dimensional rigidity claims.

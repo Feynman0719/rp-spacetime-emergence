@@ -1,0 +1,20 @@
+Part VII | reproducible finite tests
+Python 3.13.2 NumPy 2.2.4 SciPy 1.15.2
+Source inventory 24 files 2658 lines 96 numbered entries
+Original routes {'0': 69, 'A': 26, 'C': 1}
+PASS  residual                    5 rows
+PASS  shell                       9 rows
+PASS  shears                      9 rows
+PASS  shift                       9 rows
+PASS  moments                    12 rows
+PASS  qubits                     33 rows
+      t=1/2   J=1/16   TV=sqrt(26)/16   D=0.2323487325   nu=2.6402178000
+PASS  entropy                    32 rows
+PASS  reverse                     8 rows
+PASS  recovery                  242 rows
+PASS  models                      5 rows
+PASS  axes                        3 rows
+PASS  kinematics                  6 rows
+PASS  access                     15 rows
+PASS  finite diagnostics and conditional verdicts
+No inference of continuum localization, nuclearity or strong convergence from samples.
